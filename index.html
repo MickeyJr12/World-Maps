@@ -75,10 +75,10 @@
           0.674
         ); /* Couleur des éléments dans le mode trouver, utilisé dans viewSub pour zBox*/
         --colorSpan: #9aa6e8;
-
+        --backgroundBlue : rgba(17, 23, 79, 0.9);
         --areaB: env(safe-area-inset-bottom);
       }
-      .textPasFini{
+      .textPasFini {
         display: -webkit-box;
         -webkit-box-orient: vertical;
         -webkit-line-clamp: 1;
@@ -2536,7 +2536,7 @@
         background: rgba(0, 0, 0, 0.78);
         backdrop-filter: none;
         z-index: 140;
-        transition : opacity 0.3s ease;
+        transition: opacity 0.3s ease;
       }
       .Maps:has(#cadrePic.active) {
         #cachePic {
@@ -2935,32 +2935,31 @@
           transform 0.25s cubic-bezier(0.58, 0, 0, 1.39),
           opacity 0.25s ease;
 
-          span {
-            font-weight : 500;
-            align-self : flex-start;
-            color:var(--colorSpan);
-
-          }
-          #secTexte{
-            gap : inherit;
-            margin-top:10px;
-            padding-top:10px;
-            border-top:1px solid rgba(255,255,255,.12);
-          }
-          #noteTexte{
-            margin:8px 0 0;
-            font-size:11px;
-            line-height:1.4;
-            font-style:italic;
-            color:var(--colorSpan);
-            opacity:.75;
-          }
-          .line {
-            opacity : 0.2;
-            outline : 0.5px solid var(--colorSpan);
-            border-radius : 50rem;
-            width : 100%;
-          }
+        span {
+          font-weight: 500;
+          align-self: flex-start;
+          color: var(--colorSpan);
+        }
+        #secTexte {
+          gap: inherit;
+          margin-top: 10px;
+          padding-top: 10px;
+          border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        #noteTexte {
+          margin: 8px 0 0;
+          font-size: 11px;
+          line-height: 1.4;
+          font-style: italic;
+          color: var(--colorSpan);
+          opacity: 0.75;
+        }
+        .line {
+          opacity: 0.2;
+          outline: 0.5px solid var(--colorSpan);
+          border-radius: 50rem;
+          width: 100%;
+        }
         .itmL {
           /* Ligne */
           display: flex;
@@ -3410,19 +3409,18 @@
         width: calc(var(--padW) / 2 + var(--widthItem) + var(--gapStat) / 2);
       }
 
-      #phonePlay:has(#cadre){
-        #carteChoiceStat{
-          display : none;
+      #phonePlay:has(#cadre) {
+        #carteChoiceStat {
+          display: none;
         }
-        .wrapperStatChoice{
+        .wrapperStatChoice {
           grid-template-columns: repeat(2, 1fr);
-
         }
-        #statChoiceIn{
-          width : calc(50% - var(--padW) / 2);
+        #statChoiceIn {
+          width: calc(50% - var(--padW) / 2);
         }
-        #statChoiceIn.bilan{
-          left : 50%
+        #statChoiceIn.bilan {
+          left: 50%;
         }
       }
       #cadreYChoice {
@@ -4671,7 +4669,7 @@
         }
         .headerInfoPCalque {
           max-height: 1rem;
-          max-width : 18rem;
+          max-width: 18rem;
         }
       }
       #cadreCalque.expend {
@@ -4760,11 +4758,10 @@
           justify-content: center;
           overflow: hidden;
           max-height: 0;
-          max-width : 0;
+          max-width: 0;
           padding: 0;
           width: 100%;
           transition: all 0.4s ease;
-
 
           svg {
             flex-shrink: 0;
@@ -6714,16 +6711,279 @@
         filter: brightness(0.9);
       }
 
+      #wrapperTRHome {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        position: absolute;
+        top: calc(env(safe-area-inset-top) + 1rem);
+        right: 1.5rem;
+      }
+      /* CSS user */
+      #cadreUser {
+        display: flex;
+        flex-direction: column;
+        touch-action: none;
+        align-items: center;
+        justify-content: flex-start;
+        position: fixed;
+        z-index: 150;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        box-sizing: border-box;
+        background: rgba(255, 250, 250);
+        gap: 0.4rem;
+        /* width: calc(100% - 1.5rem); */
+        width: 100%;
+        min-height: 20rem;
+        top: calc(env(safe-area-inset-top) + 1rem);
+        transform: translateY(calc(100% + 1rem));
+        bottom: 0;
+        padding: 0.5rem;
+        padding-bottom: calc(env(safe-area-inset-bottom) + 0.6rem);
+        color: black;
+        outline: 1px solid rgba(255, 255, 255, 0.15);
+        pointer-events: none;
+        transition:
+          transform 0.4s ease,
+          opacity 0.2s ease;
+      }
+      #cadreUser.active {
+        transform: none;
+        pointer-events: all;
+      }
+
+      #crossUser {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-self: flex-end;
+        cursor: pointer;
+        height: 2.5rem;
+        width: 2.5rem;
+        border-radius: 50%;
+        transition: background 0.2s ease;
+      }
+      #crossUser svg {
+        fill: rgba(255, 255, 255, 0.6);
+        border-radius: 50%;
+        height: 100%;
+      }
+      #crossUser:active {
+        background: rgba(0, 0, 0, 0.05);
+      }
+
+      #headerUser {
+        display: flex;
+        justify-content: space-between;
+        box-sizing: border-box;
+        align-items: center;
+        font-size: 1.2rem;
+        font-weight: 600;
+        width: 100%;
+        .TRHeader {
+          display: flex;
+          align-items: center;
+          gap: 0.6rem;
+        }
+      }
+      #contentUser {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: flex-start;
+        box-sizing : border-box;
+        padding : 0.6rem 0;
+        align-items: center;
+        overflow-y: auto;
+        overflow-x: hidden;
+        scrollbar-width: none;
+        gap: 0.25rem;
+       
+      }
+      #topMCadreUser {
+        color : white;
+        flex-direction: row;
+        gap : 1rem;
+        justify-content : flex-start;
+        padding : 0.8rem 1rem ;
+        background :  #1230f0;
+        box-shadow:0 6px 16px rgba(18,48,240,.28);
+        .wrapperRight{
+          display : flex;
+          gap : 0.5rem;
+          flex-direction : column;
+          justify-content : center;
+          align-items : flex-start;
+          span {
+            display : flex;
+            align-items : center;
+            gap : 0.25rem;
+            color : rgba(255,255,255,0.75);
+            font-size : 0.8rem;
+          }
+          #nbrRepTot{
+            color : white;
+            font-weight : 600;
+          }
+          div {
+            display : flex;
+            font-weight : 600;
+            align-items : center;
+            gap : 0.25rem;
+            font-size : 1.5rem;
+            svg {
+              
+              height : 0.96rem;
+            }
+          }
+        }
+      }
+      .ring {
+        position: relative;
+        width: 104px;
+        height: 104px;
+        flex: none;
+      }
+      .ring svg {
+        width: 100%;
+        height: 100%;
+        transform: rotate(-90deg);
+      }
+      .ring circle {
+        fill: none;
+        stroke-width: 10;
+      }
+      .ring-piste {
+        stroke: rgba(255, 255, 255, 0.22);
+      }
+      .ring-arc {
+        stroke: #67f0a0;
+        stroke-linecap: round;
+        transition: stroke-dashoffset 0.8s;
+      }
+      .ring-txt {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .ring-pct {
+        width: 68%;
+        text-align: center;
+        white-space: nowrap;
+        overflow: hidden;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1.1;
+      }
+      .ring-lbl {
+        font-size: 10px;
+        opacity: 0.75;
+      }
+      .mCadreUser {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        box-sizing: border-box;
+        padding: 0.4rem;
+        border-radius: 0.6rem;
+        box-shadow:0 2px 10px rgba(18,48,240,.07);
+        width: 100%;
+        .lineMCadre{
+          width : calc(100% - 2rem);
+          outline : 0.5px solid rgba(0,0,0,0.08);
+        }
+      }
+      .itemRepUser{
+        display : flex;
+        align-items : center;
+        justify-content : space-between;
+        box-sizing : border-box;
+        padding : 0.4rem;
+        width : 100%;
+        .iconRep {
+          display : flex;
+          justify-content : center;
+          align-items : center;
+          padding : 0.2rem;
+          height : 1.4rem;
+          width : 1.4rem;
+          border-radius : 50%;
+          svg {
+            stroke : currentColor;
+            height : 85%;
+          }
+        }
+        span{
+            font-weight : 700;
+            font-size : 1.15rem;
+          }
+        .left{
+            display : flex;
+            align-items : center;
+            flex-direction : row;
+            flex-wrap : nowrap;
+            gap : 0.6rem;
+            font-size : 0.92rem;
+            span {
+              font-weight : 200;
+              color : rgba(0,0,0,0.5);
+            }
+          }
+      }
+
+      #itmRepTrackGood{
+        color : rgba(180, 139, 4, 0.8);
+        
+        .iconRep{
+          background : rgba(230, 180, 14, 0.2);
+        }
+      }
+
+       #itmRepGood{
+        color : rgba(17, 191, 92, 0.8);
+        .iconRep{
+          background : rgba(17, 191, 92, 0.2);
+        }
+      }
+
+       #itmRepBad{
+        color : rgba(180, 30, 30, 0.8);
+        .iconRep{
+          background : rgba(180, 30, 30, 0.2);
+        }
+      }
+      #btnUser {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 2.4rem;
+        height: 2.4rem;
+        border-radius: 0.8rem;
+        background: rgba(21, 54, 244, 1);
+        outline: 1px solid rgba(255, 255, 255, 0.2);
+        transition: transform 0.25s ease;
+        svg {
+          height: 1.5rem;
+        }
+      }
+      #btnUser:active {
+        transform: scale(0.96);
+      }
+
+      /* Fin CSS user */
+
       #btnTrackDays {
         /* État normal : partie non jouée */
         display: flex;
         align-items: center;
         justify-content: space-around;
         z-index: 1;
-        position: absolute;
         opacity: 1;
-        right: 1.5rem;
-        top: calc(env(safe-area-inset-top) + 1rem);
         color: white;
         border-radius: 0.8rem;
         box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
@@ -15946,66 +16206,204 @@
       </div>
     </div>
 
+    <div id="cadreUser">
+      <div class="lineMove" style="margin: 0">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          id="Layer_1"
+          data-name="Layer 1"
+          viewBox="0 11 24 3"
+          style="overflow: visible; margin-bottom: -0.4rem"
+        >
+          <path
+            d="M22.5,14H1.5c-.83,0-1.5-.67-1.5-1.5s.67-1.5,1.5-1.5H22.5c.83,0,1.5,.67,1.5,1.5s-.67,1.5-1.5,1.5Z"
+            fill="rgba(0,0,0,0.25)"
+          />
+        </svg>
+      </div>
+
+      <div id="headerUser">
+        <span>Statistiques</span>
+        <div class="TRHeader">
+          <div id="crossUser">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path
+                fill="currentColor"
+                d="M16,8a1,1,0,0,0-1.414,0L12,10.586,9.414,8A1,1,0,0,0,8,9.414L10.586,12,8,14.586A1,1,0,0,0,9.414,16L12,13.414,14.586,16A1,1,0,0,0,16,14.586L13.414,12,16,9.414A1,1,0,0,0,16,8Z"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div id="contentUser">
+        <div id="topMCadreUser" class="mCadreUser">
+          <div class="ring">
+            <svg viewBox="0 0 120 120">
+              <circle class="ring-piste" cx="60" cy="60" r="52" />
+              <circle class="ring-arc" id="ringArc" cx="60" cy="60" r="52" />
+            </svg>
+            <div class="ring-txt">
+              <div class="ring-pct" id="ringPct" data-base="24">0%</div>
+              <div class="ring-lbl">réussite</div>
+            </div>
+          </div>
+
+          <div class="wrapperRight">
+            <div>
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" color="currentcolor"><path d="M23 12C23 18.0751 18.0751 23 12 23C5.92487 23 1 18.0751 1 12C1 5.92487 5.92487 1 12 1C18.0751 1 23 5.92487 23 12ZM3.00683 12C3.00683 16.9668 7.03321 20.9932 12 20.9932C16.9668 20.9932 20.9932 16.9668 20.9932 12C20.9932 7.03321 16.9668 3.00683 12 3.00683C7.03321 3.00683 3.00683 7.03321 3.00683 12Z" fill="currentColor"></path> <path d="M12 5C11.4477 5 11 5.44771 11 6V12.4667C11 12.4667 11 12.7274 11.1267 12.9235C11.2115 13.0898 11.3437 13.2343 11.5174 13.3346L16.1372 16.0019C16.6155 16.278 17.2271 16.1141 17.5032 15.6358C17.7793 15.1575 17.6155 14.5459 17.1372 14.2698L13 11.8812V6C13 5.44772 12.5523 5 12 5Z" fill="currentColor"></path></svg>
+
+              <span>Temps de jeu total</span>
+            </div>
+
+            <div > 24 h 00</div>
+
+            <span> <span id="nbrRepTot">17 850</span> réponses </span>
+
+          </div>
+
+
+        </div>
+        <div class="mCadreUser">
+          <div class="itemRepUser" id="itmRepGood">
+            <div class="left">
+            <div class="iconRep">
+              <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 5L8 15l-5-4"></path></svg>
+            </div>
+            <span>Bonnes</span>
+          </div>
+          <span>1800</span>
+          </div>
+
+          <div class="lineMCadre"></div>
+
+          <div class="itemRepUser" id="itmRepBad">
+            <div class="left">
+            <div class="iconRep">
+              <svg viewBox="0 -0.5 25 25" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.96967 16.4697C6.67678 16.7626 6.67678 17.2374 6.96967 17.5303C7.26256 17.8232 7.73744 17.8232 8.03033 17.5303L6.96967 16.4697ZM13.0303 12.5303C13.3232 12.2374 13.3232 11.7626 13.0303 11.4697C12.7374 11.1768 12.2626 11.1768 11.9697 11.4697L13.0303 12.5303ZM11.9697 11.4697C11.6768 11.7626 11.6768 12.2374 11.9697 12.5303C12.2626 12.8232 12.7374 12.8232 13.0303 12.5303L11.9697 11.4697ZM18.0303 7.53033C18.3232 7.23744 18.3232 6.76256 18.0303 6.46967C17.7374 6.17678 17.2626 6.17678 16.9697 6.46967L18.0303 7.53033ZM13.0303 11.4697C12.7374 11.1768 12.2626 11.1768 11.9697 11.4697C11.6768 11.7626 11.6768 12.2374 11.9697 12.5303L13.0303 11.4697ZM16.9697 17.5303C17.2626 17.8232 17.7374 17.8232 18.0303 17.5303C18.3232 17.2374 18.3232 16.7626 18.0303 16.4697L16.9697 17.5303ZM11.9697 12.5303C12.2626 12.8232 12.7374 12.8232 13.0303 12.5303C13.3232 12.2374 13.3232 11.7626 13.0303 11.4697L11.9697 12.5303ZM8.03033 6.46967C7.73744 6.17678 7.26256 6.17678 6.96967 6.46967C6.67678 6.76256 6.67678 7.23744 6.96967 7.53033L8.03033 6.46967ZM8.03033 17.5303L13.0303 12.5303L11.9697 11.4697L6.96967 16.4697L8.03033 17.5303ZM13.0303 12.5303L18.0303 7.53033L16.9697 6.46967L11.9697 11.4697L13.0303 12.5303ZM11.9697 12.5303L16.9697 17.5303L18.0303 16.4697L13.0303 11.4697L11.9697 12.5303ZM13.0303 11.4697L8.03033 6.46967L6.96967 7.53033L11.9697 12.5303L13.0303 11.4697Z" fill="currentColor"></path></svg>
+            </div>
+            <span>Erreurs</span>
+          </div>
+          <span>135</span>
+          </div>
+
+          <div class="lineMCadre"></div>
+
+           <div class="itemRepUser" id="itmRepTrackGood">
+            <div class="left">
+            <div class="iconRep">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" ><path d="M12 15C8.68629 15 6 12.3137 6 9V3.44444C6 3.0306 6 2.82367 6.06031 2.65798C6.16141 2.38021 6.38021 2.16141 6.65798 2.06031C6.82367 2 7.0306 2 7.44444 2H16.5556C16.9694 2 17.1763 2 17.342 2.06031C17.6198 2.16141 17.8386 2.38021 17.9397 2.65798C18 2.82367 18 3.0306 18 3.44444V9C18 12.3137 15.3137 15 12 15ZM12 15V18M18 4H20.5C20.9659 4 21.1989 4 21.3827 4.07612C21.6277 4.17761 21.8224 4.37229 21.9239 4.61732C22 4.80109 22 5.03406 22 5.5V6C22 6.92997 22 7.39496 21.8978 7.77646C21.6204 8.81173 20.8117 9.62038 19.7765 9.89778C19.395 10 18.93 10 18 10M6 4H3.5C3.03406 4 2.80109 4 2.61732 4.07612C2.37229 4.17761 2.17761 4.37229 2.07612 4.61732C2 4.80109 2 5.03406 2 5.5V6C2 6.92997 2 7.39496 2.10222 7.77646C2.37962 8.81173 3.18827 9.62038 4.22354 9.89778C4.60504 10 5.07003 10 6 10M7.44444 22H16.5556C16.801 22 17 21.801 17 21.5556C17 19.5919 15.4081 18 13.4444 18H10.5556C8.59188 18 7 19.5919 7 21.5556C7 21.801 7.19898 22 7.44444 22Z" stroke="currentColor" stroke-width="2" stroke-linecurrentcap="round" stroke-linejoin="round"></path></svg>
+            </div>
+            <span>Série record</span>
+          </div>
+          <span>23</span>
+          </div>
+
+
+        </div>
+        <div class="mCadreUser"></div>
+      </div>
+    </div>
+    <!-- Fin cadreUser -->
+
     <div id="phoneHome">
-      <div id="btnTrackDays">
-        <svg
-          id="svgTrackR"
-          viewBox="0 0 24 24"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-          <g
-            id="SVGRepo_tracerCarrier"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ></g>
-          <g id="SVGRepo_iconCarrier">
-            <path
-              fill-rule="evenodd"
-              clip-rule="evenodd"
-              d="M10.3671 4.06132C9.6671 4.56707 5 8.15805 5 13.9996C5 14.9188 5.18106 15.8291 5.53284 16.6784C5.88463 17.5277 6.40024 18.2993 7.05025 18.9493C7.70026 19.5993 8.47194 20.115 9.32122 20.4667C10.146 20.8084 11.0282 20.989 11.9203 20.9991C9.74796 20.9567 8 19.1824 8 16.9999C8 16.8024 8.01432 16.6082 8.04197 16.4184C8.04315 16.4071 8.04459 16.3957 8.04628 16.3843C8.3817 14.1305 10.4553 12.2171 11.4581 11.4101C11.7785 11.1523 12.2216 11.1523 12.5421 11.4101C13.5448 12.2171 15.6183 14.1305 15.9537 16.3843C15.9554 16.3957 15.9569 16.4071 15.958 16.4184C15.9857 16.6082 16 16.8024 16 16.9999C16 19.1824 14.252 20.9567 12.0797 20.9991C12.9718 20.989 13.854 20.8084 14.6788 20.4667C15.5281 20.115 16.2997 19.5993 16.9497 18.9493C17.5998 18.2993 18.1154 17.5277 18.4672 16.6784C18.807 15.8579 18.9875 14.9804 18.9994 14.093C18.9998 14.0815 19 14.07 19 14.0584L18.9999 14.0268L19 13.9997L18.9999 13.9996L18.9998 13.9995C18.9734 9.75884 16.1044 7.4446 15.5813 7.05781C15.5323 7.02155 15.4671 7.02196 15.4181 7.05823C15.2083 7.21337 14.6241 7.67639 13.9967 8.44729C13.9251 8.53521 13.7845 8.5184 13.7361 8.41591C12.5573 5.92135 10.9243 4.40726 10.5386 4.07102C10.4888 4.02764 10.4206 4.02266 10.3671 4.06132Z"
-              fill="#ff4c0d"
-            ></path>
-            <path
-              fill-rule="evenodd"
-              clip-rule="evenodd"
-              d="M8.04628 16.3844C8.3817 14.1306 10.4553 12.2172 11.4581 11.4102C11.7785 11.1523 12.2216 11.1523 12.5421 11.4102C13.5448 12.2172 15.6183 14.1306 15.9537 16.3844C15.9554 16.3958 15.9569 16.4071 15.958 16.4184C15.9857 16.6083 16 16.8025 16 17C16 19.2091 14.2091 21 12 21C9.79086 21 8 19.2091 8 17C8 16.8024 8.01432 16.6083 8.04197 16.4184C8.04315 16.4071 8.04459 16.3958 8.04628 16.3844Z"
-              fill="#fc9502"
-            ></path>
-          </g>
-        </svg>
+      <div id="wrapperTRHome">
+        <div id="btnTrackDays">
+          <svg
+            id="svgTrackR"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+            <g
+              id="SVGRepo_tracerCarrier"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            ></g>
+            <g id="SVGRepo_iconCarrier">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M10.3671 4.06132C9.6671 4.56707 5 8.15805 5 13.9996C5 14.9188 5.18106 15.8291 5.53284 16.6784C5.88463 17.5277 6.40024 18.2993 7.05025 18.9493C7.70026 19.5993 8.47194 20.115 9.32122 20.4667C10.146 20.8084 11.0282 20.989 11.9203 20.9991C9.74796 20.9567 8 19.1824 8 16.9999C8 16.8024 8.01432 16.6082 8.04197 16.4184C8.04315 16.4071 8.04459 16.3957 8.04628 16.3843C8.3817 14.1305 10.4553 12.2171 11.4581 11.4101C11.7785 11.1523 12.2216 11.1523 12.5421 11.4101C13.5448 12.2171 15.6183 14.1305 15.9537 16.3843C15.9554 16.3957 15.9569 16.4071 15.958 16.4184C15.9857 16.6082 16 16.8024 16 16.9999C16 19.1824 14.252 20.9567 12.0797 20.9991C12.9718 20.989 13.854 20.8084 14.6788 20.4667C15.5281 20.115 16.2997 19.5993 16.9497 18.9493C17.5998 18.2993 18.1154 17.5277 18.4672 16.6784C18.807 15.8579 18.9875 14.9804 18.9994 14.093C18.9998 14.0815 19 14.07 19 14.0584L18.9999 14.0268L19 13.9997L18.9999 13.9996L18.9998 13.9995C18.9734 9.75884 16.1044 7.4446 15.5813 7.05781C15.5323 7.02155 15.4671 7.02196 15.4181 7.05823C15.2083 7.21337 14.6241 7.67639 13.9967 8.44729C13.9251 8.53521 13.7845 8.5184 13.7361 8.41591C12.5573 5.92135 10.9243 4.40726 10.5386 4.07102C10.4888 4.02764 10.4206 4.02266 10.3671 4.06132Z"
+                fill="#ff4c0d"
+              ></path>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M8.04628 16.3844C8.3817 14.1306 10.4553 12.2172 11.4581 11.4102C11.7785 11.1523 12.2216 11.1523 12.5421 11.4102C13.5448 12.2172 15.6183 14.1306 15.9537 16.3844C15.9554 16.3958 15.9569 16.4071 15.958 16.4184C15.9857 16.6083 16 16.8025 16 17C16 19.2091 14.2091 21 12 21C9.79086 21 8 19.2091 8 17C8 16.8024 8.01432 16.6083 8.04197 16.4184C8.04315 16.4071 8.04459 16.3958 8.04628 16.3844Z"
+                fill="#fc9502"
+              ></path>
+            </g>
+          </svg>
 
-        <svg
-          id="svgTrackB"
-          viewBox="0 0 24 24"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-          <g
-            id="SVGRepo_tracerCarrier"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ></g>
-          <g id="SVGRepo_iconCarrier">
-            <path
-              fill-rule="evenodd"
-              clip-rule="evenodd"
-              d="M10.3671 4.06132C9.6671 4.56707 5 8.15805 5 13.9996C5 14.9188 5.18106 15.8291 5.53284 16.6784C5.88463 17.5277 6.40024 18.2993 7.05025 18.9493C7.70026 19.5993 8.47194 20.115 9.32122 20.4667C10.146 20.8084 11.0282 20.989 11.9203 20.9991C9.74796 20.9567 8 19.1824 8 16.9999C8 16.8024 8.01432 16.6082 8.04197 16.4184C8.04315 16.4071 8.04459 16.3957 8.04628 16.3843C8.3817 14.1305 10.4553 12.2171 11.4581 11.4101C11.7785 11.1523 12.2216 11.1523 12.5421 11.4101C13.5448 12.2171 15.6183 14.1305 15.9537 16.3843C15.9554 16.3957 15.9569 16.4071 15.958 16.4184C15.9857 16.6082 16 16.8024 16 16.9999C16 19.1824 14.252 20.9567 12.0797 20.9991C12.9718 20.989 13.854 20.8084 14.6788 20.4667C15.5281 20.115 16.2997 19.5993 16.9497 18.9493C17.5998 18.2993 18.1154 17.5277 18.4672 16.6784C18.807 15.8579 18.9875 14.9804 18.9994 14.093C18.9998 14.0815 19 14.07 19 14.0584L18.9999 14.0268L19 13.9997L18.9999 13.9996L18.9998 13.9995C18.9734 9.75884 16.1044 7.4446 15.5813 7.05781C15.5323 7.02155 15.4671 7.02196 15.4181 7.05823C15.2083 7.21337 14.6241 7.67639 13.9967 8.44729C13.9251 8.53521 13.7845 8.5184 13.7361 8.41591C12.5573 5.92135 10.9243 4.40726 10.5386 4.07102C10.4888 4.02764 10.4206 4.02266 10.3671 4.06132Z"
-              fill="#3DC8FF"
-            ></path>
-            <path
-              fill-rule="evenodd"
-              clip-rule="evenodd"
-              d="M8.04628 16.3844C8.3817 14.1306 10.4553 12.2172 11.4581 11.4102C11.7785 11.1523 12.2216 11.1523 12.5421 11.4102C13.5448 12.2172 15.6183 14.1306 15.9537 16.3844C15.9554 16.3958 15.9569 16.4071 15.958 16.4184C15.9857 16.6083 16 16.8025 16 17C16 19.2091 14.2091 21 12 21C9.79086 21 8 19.2091 8 17C8 16.8024 8.01432 16.6083 8.04197 16.4184C8.04315 16.4071 8.04459 16.3958 8.04628 16.3844Z"
-              fill="#02ADFC"
-              fill-opacity="0.24"
-            ></path>
-          </g>
-        </svg>
+          <svg
+            id="svgTrackB"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+            <g
+              id="SVGRepo_tracerCarrier"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            ></g>
+            <g id="SVGRepo_iconCarrier">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M10.3671 4.06132C9.6671 4.56707 5 8.15805 5 13.9996C5 14.9188 5.18106 15.8291 5.53284 16.6784C5.88463 17.5277 6.40024 18.2993 7.05025 18.9493C7.70026 19.5993 8.47194 20.115 9.32122 20.4667C10.146 20.8084 11.0282 20.989 11.9203 20.9991C9.74796 20.9567 8 19.1824 8 16.9999C8 16.8024 8.01432 16.6082 8.04197 16.4184C8.04315 16.4071 8.04459 16.3957 8.04628 16.3843C8.3817 14.1305 10.4553 12.2171 11.4581 11.4101C11.7785 11.1523 12.2216 11.1523 12.5421 11.4101C13.5448 12.2171 15.6183 14.1305 15.9537 16.3843C15.9554 16.3957 15.9569 16.4071 15.958 16.4184C15.9857 16.6082 16 16.8024 16 16.9999C16 19.1824 14.252 20.9567 12.0797 20.9991C12.9718 20.989 13.854 20.8084 14.6788 20.4667C15.5281 20.115 16.2997 19.5993 16.9497 18.9493C17.5998 18.2993 18.1154 17.5277 18.4672 16.6784C18.807 15.8579 18.9875 14.9804 18.9994 14.093C18.9998 14.0815 19 14.07 19 14.0584L18.9999 14.0268L19 13.9997L18.9999 13.9996L18.9998 13.9995C18.9734 9.75884 16.1044 7.4446 15.5813 7.05781C15.5323 7.02155 15.4671 7.02196 15.4181 7.05823C15.2083 7.21337 14.6241 7.67639 13.9967 8.44729C13.9251 8.53521 13.7845 8.5184 13.7361 8.41591C12.5573 5.92135 10.9243 4.40726 10.5386 4.07102C10.4888 4.02764 10.4206 4.02266 10.3671 4.06132Z"
+                fill="#3DC8FF"
+              ></path>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M8.04628 16.3844C8.3817 14.1306 10.4553 12.2172 11.4581 11.4102C11.7785 11.1523 12.2216 11.1523 12.5421 11.4102C13.5448 12.2172 15.6183 14.1306 15.9537 16.3844C15.9554 16.3958 15.9569 16.4071 15.958 16.4184C15.9857 16.6083 16 16.8025 16 17C16 19.2091 14.2091 21 12 21C9.79086 21 8 19.2091 8 17C8 16.8024 8.01432 16.6083 8.04197 16.4184C8.04315 16.4071 8.04459 16.3958 8.04628 16.3844Z"
+                fill="#02ADFC"
+                fill-opacity="0.24"
+              ></path>
+            </g>
+          </svg>
 
-        <span id="txtTrackDays">0</span>
+          <span id="txtTrackDays">0</span>
+        </div>
+
+        <div id="btnUser">
+          <svg
+            viewBox="0 0 1329 1353"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              x="25"
+              y="432"
+              width="393"
+              height="896"
+              rx="50"
+              stroke-width="75"
+              stroke="white"
+            />
+            <rect
+              x="468"
+              y="25"
+              width="393"
+              height="1303"
+              rx="50"
+              stroke-width="75"
+              stroke="white"
+            />
+            <rect
+              x="911"
+              y="233"
+              width="393"
+              height="1095"
+              rx="50"
+              stroke-width="75"
+              stroke="white"
+            />
+          </svg>
+        </div>
       </div>
       <div id="homeTitle">
         <div
@@ -23826,42 +24224,62 @@
                       rel="noopener"
                     ></a>
                   </div>
-                </div>                
-              <div id="secTexte">
-  <span data-ilg="texte">Texte</span>
+                </div>
+                <div id="secTexte">
+                  <span data-ilg="texte">Texte</span>
 
-  <div class="itmL">
-    <div class="sectionL" data-ilg="source">Source</div>
-    <div class="valL">
-      <a data-txt="site" data-txt-href="url" target="_blank" rel="noopener"></a>
-    </div>
-  </div>
+                  <div class="itmL">
+                    <div class="sectionL" data-ilg="source">Source</div>
+                    <div class="valL">
+                      <a
+                        data-txt="site"
+                        data-txt-href="url"
+                        target="_blank"
+                        rel="noopener"
+                      ></a>
+                    </div>
+                  </div>
 
-  <div class="itmL">
-    <div class="sectionL" data-ilg="licence">Licence</div>
-    <div class="valL">
-      <a data-txt="license" data-txt-href="licenseUrl" target="_blank" rel="noopener"></a>
-    </div>
-  </div>
+                  <div class="itmL">
+                    <div class="sectionL" data-ilg="licence">Licence</div>
+                    <div class="valL">
+                      <a
+                        data-txt="license"
+                        data-txt-href="licenseUrl"
+                        target="_blank"
+                        rel="noopener"
+                      ></a>
+                    </div>
+                  </div>
 
-  <div class="itmL">
-    <div class="sectionL" data-ilg="auteurs">Auteurs</div>
-    <div class="valL">
-      <a data-txt="historyLabel" data-txt-href="historyUrl" target="_blank" rel="noopener"></a>
-    </div>
-  </div>
+                  <div class="itmL">
+                    <div class="sectionL" data-ilg="auteurs">Auteurs</div>
+                    <div class="valL">
+                      <a
+                        data-txt="historyLabel"
+                        data-txt-href="historyUrl"
+                        target="_blank"
+                        rel="noopener"
+                      ></a>
+                    </div>
+                  </div>
 
-  <div class="itmL">
-    <div class="sectionL" data-ilg="version">Version</div>
-    <div class="valL">
-      <a data-txt="revisionLabel" data-txt-href="revisionUrl" target="_blank" rel="noopener"></a>
-    </div>
-  </div>
+                  <div class="itmL">
+                    <div class="sectionL" data-ilg="version">Version</div>
+                    <div class="valL">
+                      <a
+                        data-txt="revisionLabel"
+                        data-txt-href="revisionUrl"
+                        target="_blank"
+                        rel="noopener"
+                      ></a>
+                    </div>
+                  </div>
 
-  <p id="noteTexte" data-ilg="texteadapte">Texte adapté. Les éventuelles parenthèses ont été retirées.</p>
-</div>
-
-
+                  <p id="noteTexte" data-ilg="texteadapte">
+                    Texte adapté. Les éventuelles parenthèses ont été retirées.
+                  </p>
+                </div>
               </div>
             </div>
             <!-- Fin wrapperLicence -->
@@ -25337,7 +25755,9 @@
                         </svg>
 
                         <div class="boxTxtItemStat">
-                          <div data-ilg="arriveestouristes">Arrivées de touristes</div>
+                          <div data-ilg="arriveestouristes">
+                            Arrivées de touristes
+                          </div>
                           <span data-ilg="voyageavecnuitee"
                             >Voyage avec nuitée</span
                           >
@@ -25398,7 +25818,9 @@
                           ></path>
                         </svg>
                         <div class="boxTxtItemStat">
-                          <div data-ilg="departstouristes">Départs de touristes</div>
+                          <div data-ilg="departstouristes">
+                            Départs de touristes
+                          </div>
                           <span data-ilg="residentsvoyageantetranger"
                             >Résidents voyageant à l'étranger</span
                           >
@@ -25550,7 +25972,9 @@
                           ></path>
                         </svg>
                         <div class="boxTxtItemStat">
-                          <div data-ilg="recettestourisme">Recettes du tourisme</div>
+                          <div data-ilg="recettestourisme">
+                            Recettes du tourisme
+                          </div>
                           <span data-ilg="dollarsamericainscourantsus"
                             >Dollars américains courants (US$)</span
                           >
@@ -35945,17 +36369,17 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         fichier: { fr: "Fichier", en: "File" },
         inconnu: { fr: "Inconnu", en: "Unknown" },
         creditsPhoto: { fr: "Crédits", en: "Credits" },
-        texte:       { fr: "Texte", en: "Text" },
-        auteurs:     { fr: "Auteurs", en: "Authors" },
-        historique:  { fr: "Historique", en: "History" },
-        version:     { fr: "Version", en: "Revision" },
+        texte: { fr: "Texte", en: "Text" },
+        auteurs: { fr: "Auteurs", en: "Authors" },
+        historique: { fr: "Historique", en: "History" },
+        version: { fr: "Version", en: "Revision" },
         texteadapte: {
           fr: "Texte adapté. Les éventuelles parenthèses ont été retirées.",
-          en: "Text adapted. Any parentheses have been removed."
+          en: "Text adapted. Any parentheses have been removed.",
         },
         textetraduit: {
           fr: "Texte traduit et adapté. Les éventuelles parenthèses ont été retirées.",
-          en: "Text translated and adapted. Any parentheses have been removed."
+          en: "Text translated and adapted. Any parentheses have been removed.",
         },
 
         // langue stats
@@ -36044,12 +36468,27 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           fr: "Hausse des prix en 1 an (%)",
           en: "Price increase over 1 year (%)",
         },
-        arriveestouristes: { fr: "Arrivées de touristes", en: "Tourist arrivals" },
+        arriveestouristes: {
+          fr: "Arrivées de touristes",
+          en: "Tourist arrivals",
+        },
         voyageavecnuitee: { fr: "Voyage avec nuitée", en: "Overnight trip" },
-        departstouristes: { fr: "Départs de touristes", en: "Tourist departures" },
-        residentsvoyageantetranger: { fr: "Résidents voyageant à l'étranger", en: "Residents traveling abroad" },
-        arriveestouristespour1000: { fr: "Arrivées de touristes pour 1000 habitants", en: "Tourist arrivals per 1,000 inhabitants" },
-        arriveespour1000: { fr: "Arrivées pour 1 000 habitants", en: "Arrivals per 1,000 inhabitants" },
+        departstouristes: {
+          fr: "Départs de touristes",
+          en: "Tourist departures",
+        },
+        residentsvoyageantetranger: {
+          fr: "Résidents voyageant à l'étranger",
+          en: "Residents traveling abroad",
+        },
+        arriveestouristespour1000: {
+          fr: "Arrivées de touristes pour 1000 habitants",
+          en: "Tourist arrivals per 1,000 inhabitants",
+        },
+        arriveespour1000: {
+          fr: "Arrivées pour 1 000 habitants",
+          en: "Arrivals per 1,000 inhabitants",
+        },
         recettestourisme: { fr: "Recettes du tourisme", en: "Tourism revenue" },
         energie: { fr: "Énergie", en: "Energy" },
         mixenergetique: { fr: "Mix énergétique", en: "Energy mix" },
@@ -59098,6 +59537,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const svgTrackB = document.getElementById("svgTrackB");
       const svgTrackR = document.getElementById("svgTrackR");
       const btnTrackDays = document.getElementById("btnTrackDays");
+      const btnUser = getId("btnUser");
+      const crossUser = getId("crossUser");
+
+      const cadreUser = getId("cadreUser");
       const crossTrack = document.getElementById("crossTrack");
       const btnPlayTrack = document.getElementById("btnPlayTrack");
       const txtCadreTrack = document.getElementById("txtCadreTrack");
@@ -61232,6 +61675,51 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       });
 
       //fin script premium
+
+      // script user
+      btnUser.addEventListener("click", () => {
+        cadreUser.classList.add("active");
+      });
+      crossUser.addEventListener("click", () => {
+        cadreUser.classList.remove("active");
+      });
+
+      /* Réduit la police tant que le texte dépasse de son conteneur */
+      function fitText(el) {
+        if (!el.clientWidth)
+          return; /* conteneur caché (display:none) : on ne mesure pas */
+        let s = +el.dataset.base;
+        el.style.fontSize = s + "px";
+        while (el.scrollWidth > el.clientWidth && s > 10) {
+          s--;
+          el.style.fontSize = s + "px";
+        }
+      }
+
+      /* Met à jour le texte ET l'arc à partir d'un pourcentage (0 à 100) */
+      function setProgress(pct) {
+        const arc = document.getElementById("ringArc"),
+          txt = document.getElementById("ringPct"),
+          C =
+            2 *
+            Math.PI *
+            arc.r.baseVal.value; /* circonférence calculée depuis le rayon */
+        const v = Math.max(
+          0,
+          Math.min(100, Number.isFinite(pct) ? pct : 0),
+        ); /* borne et protège contre NaN */
+        arc.style.strokeDasharray = C;
+        arc.style.strokeDashoffset = C * (1 - v / 100);
+        txt.textContent = Math.round(v) + "%";
+        fitText(txt);
+      }
+
+      /* Variante directe depuis les compteurs */
+      const setProgressFromCounts = (bonnes, total) =>
+        setProgress(total ? (bonnes / total) * 100 : 0);
+
+      setProgressFromCounts(1342, 1730); /* affiche 78 % */
+      // fin script user
 
       btnTrackDays.addEventListener("click", () => {
         phoneHome.style.transition = "transform 0.4s ease";
@@ -64491,8 +64979,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         getId("backMaps"),
         getId("cadre"),
         document.querySelector(".messageViewMap"),
-        getId('cadrePic'),
-        getId('cadreStat'),
+        getId("cadrePic"),
+        getId("cadreStat"),
       ];
 
       //z-index des éléments de maps dans 4 choix
@@ -66405,7 +66893,11 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         getId("boxImg").querySelector("img"),
       ].forEach((el) => {
         el.addEventListener("click", () => {
-          if (L_noFlag.includes(currentCountry?.id) || tfNewEl || (!el.querySelector("svg") && el === mSilhouette))
+          if (
+            L_noFlag.includes(currentCountry?.id) ||
+            tfNewEl ||
+            (!el.querySelector("svg") && el === mSilhouette)
+          )
             return;
           hapticFeedback("medium");
           tfNewEl = true;
@@ -66420,10 +66912,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           newFlag.id = "newFlag";
           const box = el.getBoundingClientRect();
           const ratio = box.width / box.height;
-          const MAX_FLAG_H = "20rem"
+          const MAX_FLAG_H = "20rem";
 
           newFlag.style.position = "fixed";
-          newFlag.style.maxHeight = "20rem"
+          newFlag.style.maxHeight = "20rem";
           newFlag.style.pointerEvents = "none";
           newFlag.style.background = "transparent";
           newFlag.style.zIndex = "130";
@@ -66451,7 +66943,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             const bordersList = createEl("div");
             bordersList.className = "bordersList";
-            const MAX_FLAG_H = "20rem"
+            const MAX_FLAG_H = "20rem";
             const flagH = `min((100vw - 2rem) / ${ratio}, ${MAX_FLAG_H})`;
 
             // bordersList.style.top = `calc(20% + (100vw - 2rem) / ${ratio})`;
@@ -66491,7 +66983,11 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           }
 
           if (
-            [drapeauCadre, mDrapeauCadre, cadreStat.querySelector('#boxImg').querySelector('img')].includes(el) &&
+            [
+              drapeauCadre,
+              mDrapeauCadre,
+              cadreStat.querySelector("#boxImg").querySelector("img"),
+            ].includes(el) &&
             currentCountry.id in desFlag
           ) {
             const cadreDesFlag = createEl("div");
@@ -66503,8 +66999,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             cadreDesFlag.append(title);
             title.textContent = D_ilg.lesaviezvous[currentIlg];
             const spn = createEl("span");
-            const txt = desFlag[currentCountry.id][currentIlg]
-            spn.textContent = txt[0].toUpperCase() + txt.slice(1)
+            const txt = desFlag[currentCountry.id][currentIlg];
+            spn.textContent = txt[0].toUpperCase() + txt.slice(1);
             cadreDesFlag.append(spn);
 
             const flagH = `min((100vw - 2rem) / ${ratio}, ${MAX_FLAG_H})`;
@@ -68327,15 +68823,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         cadrePic.style.transform = ""; // la fermeture remet le transform CSS par défaut
         cachePic.style.opacity = "";
 
-        cadrePic.classList.remove('active')
-        cachePic.classList.remove('active')
-        
+        cadrePic.classList.remove("active");
+        cachePic.classList.remove("active");
+
         contentCadre.style.transform = "";
         contentCadre.style.transition = "";
       });
 
-      crossPic.addEventListener('pointerdown',(e)=>e.stopPropagation())
-
+      crossPic.addEventListener("pointerdown", (e) => e.stopPropagation());
 
       RArrowPic.addEventListener("click", () => {
         const i = mCadresImgPic.indexOf(query(".mCadreImg.active"));
@@ -68376,7 +68871,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
       }
 
-
       // Move Pic
       let movePic = false;
       let startYPic = 0; // clientY au pointerdown
@@ -68386,14 +68880,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (tfNewEl) return;
         // on ne démarre le drag que si le doigt est au-dessus du carousel
         if (e.clientY > carouselPic.getBoundingClientRect().top) return;
-        
+
         cadrePic.setPointerCapture(e.pointerId);
         movePic = true;
         startYPic = e.clientY;
         dyPic = 0;
-        
+
         // on fige la position ouverte en inline, sans transition
-        const topPic  = cadrePic.getBoundingClientRect().top;
+        const topPic = cadrePic.getBoundingClientRect().top;
         cadrePic.style.transition = "none";
         cadrePic.style.transform = "translateY(0px)";
         cadrePic.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
@@ -68550,69 +69044,89 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       // }
 
       function fillLinks(root, prefix, data) {
-  const hrefKey = prefix + "Href";
-  root.querySelectorAll(`[data-${prefix.replace(/[A-Z]/g, m => "-" + m.toLowerCase())}]`).forEach((el) => {
-    el.textContent = data[el.dataset[prefix]] ?? D_ilg.inconnu[currentIlg];
+        const hrefKey = prefix + "Href";
+        root
+          .querySelectorAll(
+            `[data-${prefix.replace(/[A-Z]/g, (m) => "-" + m.toLowerCase())}]`,
+          )
+          .forEach((el) => {
+            el.textContent =
+              data[el.dataset[prefix]] ?? D_ilg.inconnu[currentIlg];
 
-    if (el.dataset[hrefKey]) {
-      const href = data[el.dataset[hrefKey]];
-      if (href) {
-        el.href = href;
-        el.style.color = "var(--colorSpan)";
-        el.style.textDecoration = "underline";
-      } else {
-        el.removeAttribute("href");
-        el.style.color = "";
-        el.style.textDecoration = "";
+            if (el.dataset[hrefKey]) {
+              const href = data[el.dataset[hrefKey]];
+              if (href) {
+                el.href = href;
+                el.style.color = "var(--colorSpan)";
+                el.style.textDecoration = "underline";
+              } else {
+                el.removeAttribute("href");
+                el.style.color = "";
+                el.style.textDecoration = "";
+              }
+            }
+          });
       }
-    }
-  });
-}
 
-function fillLicence(item) {
-  getId("itmAuteur").style.display = item.author ? "flex" : "none";
+      function fillLicence(item) {
+        getId("itmAuteur").style.display = item.author ? "flex" : "none";
 
-  fillLinks(getId("cadreLicence"), "pic", { ...item, sourceName: "Wikimedia Commons" });
+        fillLinks(getId("cadreLicence"), "pic", {
+          ...item,
+          sourceName: "Wikimedia Commons",
+        });
 
-  const t = item.textSource;
-  getId("secTexte").style.display = t ? "block" : "none";
-  if (!t) return;
+        const t = item.textSource;
+        getId("secTexte").style.display = t ? "block" : "none";
+        if (!t) return;
 
-  fillLinks(getId("secTexte"), "txt", {
-    ...t,
-    historyLabel: D_ilg.historique[currentIlg],
-    revisionLabel: new Date(t.revisionDate).toLocaleDateString(currentIlg, {
-      day: "numeric", month: "short", year: "numeric"
-    }),
-  });
-}
+        fillLinks(getId("secTexte"), "txt", {
+          ...t,
+          historyLabel: D_ilg.historique[currentIlg],
+          revisionLabel: new Date(t.revisionDate).toLocaleDateString(
+            currentIlg,
+            {
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+            },
+          ),
+        });
+      }
 
-  function fillLicence(item) {
-  getId("itmAuteur").style.display = item.author ? "flex" : "none";
+      function fillLicence(item) {
+        getId("itmAuteur").style.display = item.author ? "flex" : "none";
 
-  fillLinks(getId("cadreLicence"), "pic", { ...item, sourceName: "Wikimedia Commons" });
+        fillLinks(getId("cadreLicence"), "pic", {
+          ...item,
+          sourceName: "Wikimedia Commons",
+        });
 
-  const init = item.initIlgDes;                 // "fr", "en" ou null
-  const langSource = init ?? currentIlg;        // langue de l'article à créditer
-  const traduit = init !== null && init !== currentIlg;
+        const init = item.initIlgDes; // "fr", "en" ou null
+        const langSource = init ?? currentIlg; // langue de l'article à créditer
+        const traduit = init !== null && init !== currentIlg;
 
-  const t = item.textSource?.[langSource];
-  getId("secTexte").style.display = t ? "block" : "none";
-  if (!t) return;
+        const t = item.textSource?.[langSource];
+        getId("secTexte").style.display = t ? "block" : "none";
+        if (!t) return;
 
-  fillLinks(getId("secTexte"), "txt", {
-    ...t,
-    historyLabel: D_ilg.historique[currentIlg],
-    revisionLabel: new Date(t.revisionDate).toLocaleDateString(currentIlg, {
-      day: "numeric", month: "short", year: "numeric"
-    }),
-  });
+        fillLinks(getId("secTexte"), "txt", {
+          ...t,
+          historyLabel: D_ilg.historique[currentIlg],
+          revisionLabel: new Date(t.revisionDate).toLocaleDateString(
+            currentIlg,
+            {
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+            },
+          ),
+        });
 
-  const note = getId("noteTexte");
-  note.dataset.ilg = traduit ? "textetraduit" : "texteadapte";
-  note.textContent = D_ilg[note.dataset.ilg][currentIlg];
-}
-
+        const note = getId("noteTexte");
+        note.dataset.ilg = traduit ? "textetraduit" : "texteadapte";
+        note.textContent = D_ilg[note.dataset.ilg][currentIlg];
+      }
 
       function fillCadrePic(id) {
         if (cadrePic.dataset.crtId === id) return;
@@ -68657,7 +69171,7 @@ function fillLicence(item) {
         cadrePic.dataset.crtId = id;
         const sites = D_pic[id].sort((a, b) => b.fame - a.fame);
 
-        sites.forEach((s,index) => {
+        sites.forEach((s, index) => {
           const slide = createEl("div");
           slide.classList.add("slide", "slidePic");
           const wrapperPicSlide = createEl("div");
@@ -68730,14 +69244,14 @@ function fillLicence(item) {
           // img.src = s.image;
           // mImg.src = s.image;
 
-            const mode = index === 0 ? "eager" : "lazy";
-  img.loading = mode;
-  mImg.loading = mode;
-  img.decoding = "async";
-  mImg.decoding = "async";
+          const mode = index === 0 ? "eager" : "lazy";
+          img.loading = mode;
+          mImg.loading = mode;
+          img.decoding = "async";
+          mImg.decoding = "async";
 
-  img.src = s.image;
-  mImg.src = s.image;
+          img.src = s.image;
+          mImg.src = s.image;
 
           const wrapperTxtPic = createEl("div");
           wrapperTxtPic.className = "wrapperTxtPic";
