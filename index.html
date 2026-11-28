@@ -6796,7 +6796,7 @@
         padding : 0.6rem 0;
         align-items: center;
         overflow-y: auto;
-        overflow-x: hidden;
+        overflow-x: visible;
         scrollbar-width: none;
         gap: 0.25rem;
        
@@ -6860,6 +6860,8 @@
       .ring-arc {
         stroke: #67f0a0;
         stroke-linecap: round;
+        stroke-dasharray:326.73;    /* 2π × 52 */
+        stroke-dashoffset:326.73;   /* = circonférence : arc vide */
         transition: stroke-dashoffset 0.8s;
       }
       .ring-txt {
@@ -6895,7 +6897,7 @@
         width: 100%;
         .lineMCadre{
           width : calc(100% - 2rem);
-          outline : 0.5px solid rgba(0,0,0,0.08);
+          outline : 0.1px solid rgba(0,0,0,0.08);
         }
       }
       .itemRepUser{
@@ -16256,7 +16258,7 @@
               <span>Temps de jeu total</span>
             </div>
 
-            <div > 24 h 00</div>
+            <div id="totalTime"> 24 h 00</div>
 
             <span> <span id="nbrRepTot">17 850</span> réponses </span>
 
@@ -16272,7 +16274,7 @@
             </div>
             <span>Bonnes</span>
           </div>
-          <span>1800</span>
+          <span class="nbrRep">1800</span>
           </div>
 
           <div class="lineMCadre"></div>
@@ -16284,7 +16286,7 @@
             </div>
             <span>Erreurs</span>
           </div>
-          <span>135</span>
+          <span class="nbrRep">135</span>
           </div>
 
           <div class="lineMCadre"></div>
@@ -16296,12 +16298,11 @@
             </div>
             <span>Série record</span>
           </div>
-          <span>23</span>
+          <span class="nbrRep" >23</span>
           </div>
 
 
         </div>
-        <div class="mCadreUser"></div>
       </div>
     </div>
     <!-- Fin cadreUser -->
@@ -35165,7 +35166,11 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               }),
           );
       });
-
+      let newStartUser;
+      let intervChronoUser;
+      let currentChronoUser = 0;
+      let nbrTotGood = 0; // nombre totale de bonnes réponses, tout mode confondu
+      let nbrTotBad = 0; // nombre totale de mauvaises réponses, tout mode confondu
       let maxStreakGood = 0; // Maximum de bonnes réponses d'affilés tout mode confondu ( ne se change pas si on passe d'un mode à l'autre)
       let crtStreakGood = 0; // Série en cours
       let D_maxStreak = { modeChoix: 0, modeTrouver: 0, modeClasser: 0 }; // Maximum de bonnes réponses d'affilé, par mode
@@ -42649,7 +42654,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
       }
 
-      function animateCounter(element, start, end, duration) {
+      function animateCounter(element, start, end, duration, unity = null) {
         const startTime = performance.now();
 
         // fonction d'easing "ease-out" — démarre vite, ralentit à la fin
@@ -42667,7 +42672,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           );
           element.textContent = currentValue.toLocaleString(
             D_ilg.tolocalestring[currentIlg],
-          );
+          ) + (unity ? unity : "");
           if (progress < 1) {
             requestAnimationFrame(update);
           }
@@ -44973,6 +44978,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       // script user
       btnUser.addEventListener("click", () => {
         cadreUser.classList.add("active");
+        fillCadreUser()
       });
       crossUser.addEventListener("click", () => {
         cadreUser.classList.remove("active");
@@ -45004,7 +45010,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         ); /* borne et protège contre NaN */
         arc.style.strokeDasharray = C;
         arc.style.strokeDashoffset = C * (1 - v / 100);
-        txt.textContent = Math.round(v) + "%";
+        animateCounter(txt, 0, Math.round(v), 800, "%");
+        // txt.textContent = Math.round(v) + "%";
         fitText(txt);
       }
 
@@ -45012,7 +45019,70 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const setProgressFromCounts = (bonnes, total) =>
         setProgress(total ? (bonnes / total) * 100 : 0);
 
-      setProgressFromCounts(1342, 1730); /* affiche 78 % */
+      function formatDuration(seconds){ // formate le temps : exemple 125s → 2 min 5
+  const fr = currentIlg === 'fr';
+  const sp = fr ? '\u00A0' : '';                       /* espace insécable en français */
+  const U = fr ? {h:'h', m:'min', s:'s'} : {h:'h', m:'m', s:'s'};
+  const pad = n => String(n).padStart(2, '0');
+
+  let s = Number.isFinite(seconds) ? Math.max(0, seconds) : 0;
+
+  /* Moins d'une minute : secondes */
+  if (s < 60) return Math.round(s) + sp + U.s;
+
+  /* Moins de 10 min : minutes + secondes */
+  if (s < 600) {
+    let m = Math.floor(s / 60), sec = Math.round(s % 60);
+    if (sec === 60) { m++; sec = 0; }
+    return sec ? `${m}${sp}${U.m}${sp}${pad(sec)}${sp}${U.s}` : `${m}${sp}${U.m}`;
+  }
+
+  /* On arrondit à la minute la plus proche */
+  const total = Math.round(s / 60);
+
+  /* Moins d'une heure : minutes seules */
+  if (total < 60) return total + sp + U.m;
+
+  const h = Math.floor(total / 60), m = total % 60;
+
+  /* Jusqu'à 99 h : heures + minutes */
+  if (h < 100) return fr ? `${h}${sp}${U.h}${sp}${pad(m)}`
+                         : `${h}${U.h}${sp}${pad(m)}${U.m}`;
+  /* À partir de 100 h : heures seules, avec séparateur de milliers */
+  return Math.round(s / 3600).toLocaleString(fr ? 'fr-FR' : 'en-US') + sp + U.h;
+}
+
+
+      function fillCadreUser(){
+        const itmRepGood = getId('itmRepGood')
+        itmRepGood.querySelector('.nbrRep').textContent = fmtN(nbrTotGood)
+
+        const itmRepBad = getId('itmRepBad')
+        itmRepBad.querySelector('.nbrRep').textContent = fmtN(nbrTotBad)
+
+        const itmRepTrackGood = getId('itmRepTrackGood')
+        itmRepTrackGood.querySelector('.nbrRep').textContent = fmtN(maxStreakGood)
+
+        const totRep =  nbrTotGood + nbrTotBad
+        const ringArc = getId('ringArc')
+        ringArc.style.transition = "none"
+        ringArc.style.strokeDasharray = 326.73
+        ringArc.style.strokeDashoffset = 326.73
+        requestAnimationFrame(()=>{
+        ringArc.style.transition = ""
+        setProgressFromCounts(nbrTotGood, totRep);
+        })
+
+        getId('nbrRepTot').textContent = fmtN(totRep)
+
+        getId('totalTime').textContent = formatDuration(currentChronoUser);
+
+        
+      }
+
+
+
+
       // fin script user
 
       btnTrackDays.addEventListener("click", () => {
@@ -46680,6 +46750,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           barreChronoIn.style.width = "0%"; // ← saute instantanément à 0
           barreChronoIn.offsetHeight; // force reflow
           startChrono(val);
+          startChronoUser(currentChronoUser,getQNumber());
         }
 
         //Reset mode4Choix
@@ -47026,6 +47097,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             });
 
             const correct = currentCountry.id === idBonneReponse;
+            correct ? nbrTotGood+=1 : nbrTotBad+=1;
             majStreakGood(correct, L_config.m);
             D_stat.get("all").modeTrouver[idBonneReponse][L_config.r] += 1;
             cadreNext.classList.add("visible");
@@ -47050,7 +47122,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               cadreNext.classList.add("bad");
               playSound("bad");
               hapticFeedback("error");
-
               spanNext.textContent = "✗ " + D_ilg.mauvaisereponse[currentIlg];
               fillPm(currentCountry.id, idBonneReponse);
               pColor_m.set(currentCountry, { hover: "", current: "red" });
@@ -47445,12 +47516,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           } else if (nbrGood < nbr / 2) {
             majStreakGood(false, L_config.m);
             playSound("bad");
+            nbrTotBad+=1
             hapticFeedback("error");
             spanNext.textContent = "✗ " + D_ilg.mauvaisordre[currentIlg];
             cadreNext.className = "cadreNext visible bad";
           } else {
             majStreakGood(true, L_config.m);
             playSound("good");
+            nbrTotGood+=1
             hapticFeedback("success");
             fillQuetes();
             D_stat.get("good").modeClasser += 1;
@@ -47672,6 +47745,19 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         clearInterval(intervChronoQ);
       }
 
+      function startChronoUser(timeQ,numQ) {
+        if(numQ === 1)return
+        newStartUser = Date.now();
+        intervChronoUser = setInterval(() => {
+          currentChronoUser = Math.floor(timeQ + (Date.now() - newStartUser) / 1000);
+        }, 100);
+      }
+
+      function pauseChronoUser() {
+        clearInterval(intervChronoUser);
+      }
+
+
       function pauseChrono() {
         clearInterval(intervChrono);
         barreChronoIn.style.width =
@@ -47693,6 +47779,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           if (currentChrono <= 0) {
             L_config.m !== "modeClasser" ? activerCarte() : "";
             pauseChrono();
+            pauseChronoUser();
             barreChronoIn.style.width = "100%";
             //Changer les btnsChoix, afficher cadreNext
             btns4Choix.forEach((b) => {
@@ -47865,6 +47952,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         // btnCartePm.classList.remove("lockP");
 
         startChronoQ(currentChronoQ);
+        startChronoUser(currentChronoUser);
         spnScore.textContent = score;
         btnCarte.style.opacity = "0";
         if (L_config.m === "modeChoix") {
@@ -48063,6 +48151,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             return;
           }
           const correct = btn === cHasard;
+          correct ? nbrTotGood+=1 : nbrTotBad+=1;
+
           majStreakGood(correct, L_config.m);
           D_stat.get("all").modeChoix[idBonneReponse][L_config.r] += 1;
           if (correct)
@@ -48090,6 +48180,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           }
           cadreNext.classList.add("visible");
           pauseChrono();
+          pauseChronoUser();
 
           fillPm(idProps_m.get(btn), idBonneReponse);
 
@@ -48224,6 +48315,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       function affichePm() {
         pauseChrono();
         pauseChronoQ();
+        pauseChronoUser();
         cadrePm.classList.add("active");
         if (viewMapsPm) {
           viewMapsPm = false;
@@ -49207,6 +49299,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         ) {
           startChrono(currentChrono);
           startChronoQ(currentChronoQ);
+          startChronoUser(currentChronoUser);
         }
 
         // if (
@@ -61812,6 +61905,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           crtStreakGood,
           D_maxStreak,
           D_crtStreak,
+          nbrTotGood,
+          nbrTotBad,
+          currentChronoUser,
+
         };
         // localStorage.setItem(SAVE_KEY, JSON.stringify(data)); // Ancienne version stockage
         await AppStorage.set(SAVE_KEY, JSON.stringify(data));
@@ -61845,6 +61942,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           oneTimeMessage = data.oneTimeMessage ?? false;
           currentIlg = data.currentIlg ?? "fr";
           currentUnity = data.currentUnity ?? "km²";
+          nbrTotGood = data.nbrTotGood ?? 0;
+          nbrTotBad = data.nbrTotBad ?? 0;
+          currentChronoUser = data.currentChronoUser ?? 0;
           currentIlg === "fr"
             ? (buildContinents(),
               buildOrganisations(),
