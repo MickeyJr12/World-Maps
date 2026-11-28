@@ -6754,7 +6754,7 @@
         top: calc(env(safe-area-inset-top) + 1rem);
         transform: translateY(calc(100% + 1rem));
         bottom: 0;
-        padding: 0.5rem 0.9rem;
+        padding: 0.6rem 0;
         padding-bottom: calc(env(safe-area-inset-bottom) + 0.6rem);
         color: black;
         outline: 1px solid rgba(255, 255, 255, 0.15);
@@ -6792,6 +6792,7 @@
         display: flex;
         justify-content: space-between;
         box-sizing: border-box;
+        padding : 0 0.6rem;
         align-items: center;
         font-size: 1.2rem;
         font-weight: 600;
@@ -6821,8 +6822,7 @@
         
         align-items: center;
         overflow-y: auto;
-        padding:0.6rem 1rem 1rem;
-        padding : 0.6rem 0;
+        padding : 0.6rem 0.5rem;
         gap:0.8rem;     
         overflow-y:auto;
         scrollbar-width: none;
@@ -62217,8 +62217,9 @@ document.addEventListener("pointerup", () => {
 
       function loop() {
         requestAnimationFrame(loop);
-        console.log(choisingYStat);
+        console.log(cadreUser.style.transition, phoneHome.style.transition);
       }
+      
 
       // Modifier : tfPm.textContent = "✓ Correct" dans fillPm
       // document.addEventListener('click',(e)=>console.log(e.target.closest("*").parentNode),true)
