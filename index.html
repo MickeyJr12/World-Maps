@@ -6792,7 +6792,7 @@
         display: flex;
         justify-content: space-between;
         box-sizing: border-box;
-        padding : 0 0.6rem;
+        padding : 0 0.8rem;
         align-items: center;
         font-size: 1.2rem;
         font-weight: 600;
@@ -6822,7 +6822,7 @@
         
         align-items: center;
         overflow-y: auto;
-        padding : 0.6rem 0.5rem;
+        padding : 0.6rem 0.8rem;
         gap:0.8rem;     
         overflow-y:auto;
         scrollbar-width: none;
@@ -6920,11 +6920,11 @@
         box-sizing: border-box;
         background : #fff;
         padding: 0.4rem;
-        border-radius: 0.6rem;
+        border-radius: 0.8rem;
         box-shadow:0 2px 10px rgba(18,48,240,.07);
         width: 100%;
         .lineMCadre{
-          width : calc(100% - 2rem);
+          width : calc(100% - 1.6rem);
           outline : 0.1px solid rgba(0,0,0,0.08);
         }
       }
@@ -6933,7 +6933,7 @@
         align-items : center;
         justify-content : space-between;
         box-sizing : border-box;
-        padding : 0.4rem;
+        padding : 0.6rem 0.4rem;
         width : 100%;
         .iconRep {
           display : flex;
@@ -6987,6 +6987,35 @@
           background : rgba(180, 30, 30, 0.2);
         }
       }
+
+      /* CSS playTime */
+      .mCadreTrack{background:#fff;border-radius:1.25rem;padding:1.1rem 1rem;width:100%;box-sizing:border-box;
+  box-shadow:0 2px 12px rgba(18,48,240,.12);color:#14206b}
+.trackHead{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+#trackRange{display:flex;gap:4px}
+.chipTrack{border:1px solid #d5d9f7;background:transparent;border-radius:20px;padding:5px 12px;
+  font:600 12px inherit;color:#6b74b8;cursor:pointer}
+.chipTrack.on{background:#1230f0;border-color:#1230f0;color:#fff}
+.trackTop{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:14px}
+#trackBig{font-size:22px;font-weight:700}
+#trackSub{font-size:12px;font-weight:600;color:#6b74b8}
+#trackBars{display:flex;align-items:flex-end;height:90px;gap:4px;margin-top:16px}
+#trackBars.scrub{touch-action:none}   /* empêche le défilement vertical pendant le glissement (30 j seulement) */
+#trackBars div{flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;cursor:pointer}
+#trackBars span{display:block;width:100%;border-radius:4px;background:#dfe2fb;transition:height .25s}
+#trackBars div.sel span{background:#1230f0}
+#trackAxis{display:flex;gap:4px;margin-top:8px}
+#trackAxis div{flex:1;min-width:0;display:flex;justify-content:center;font-size:10px;font-weight:600;
+  color:#6b74b8;white-space:nowrap;height:12px}
+.trackTotal{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:12px;
+  border-top:1px solid #e3e6fb;font-size:14px;color:#6b74b8;font-weight:600}
+.trackTotal b{color:#14206b;font-size:16px}
+      /* fin CSS playTime */
+
+
+
+
+
       #btnUser {
         display: flex;
         justify-content: center;
@@ -7006,6 +7035,20 @@
       }
 
       /* Fin CSS user */
+
+        #cacheTrackDays {
+        background: rgba(0, 0, 0, 0.78);
+        backdrop-filter: none;
+        z-index: 140;
+        transition: opacity 0.3s ease;
+      }
+      body:has(#cadreTrackDays.active) {
+        #cacheTrackDays {
+          opacity: 1;
+          pointer-events: all;
+        }
+      }
+
 
       #btnTrackDays {
         /* État normal : partie non jouée */
@@ -12778,6 +12821,7 @@
       </div>
     </div>
 
+    <div id="cacheTrackDays"class="cache"></div>
     <div id="cadreTrackDays">
       <div class="lineMove">
         <svg
@@ -16335,9 +16379,27 @@
           </div>
           <span class="nbrRep" >23</span>
           </div>
-
-
         </div>
+
+
+        <div class="mCadreTrack">
+  <div class="trackHead">
+    <span id="trackTitle"></span>
+    <div id="trackRange">
+      <button class="chipTrack on" data-r="w"></button>
+      <button class="chipTrack" data-r="m"></button>
+      <button class="chipTrack" data-r="y"></button>
+    </div>
+  </div>
+  <div class="trackTop"><span id="trackBig"></span><span id="trackSub"></span></div>
+  <div id="trackBars"></div>
+  <div id="trackAxis"></div>
+</div>
+
+
+
+
+
       </div>
     </div>
     <!-- Fin cadreUser -->
@@ -35204,6 +35266,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       let newStartUser;
       let intervChronoUser;
       let currentChronoUser = 0;
+      let D_time = { j: {}, m: {} };
       let nbrTotGood = 0; // nombre totale de bonnes réponses, tout mode confondu
       let nbrTotBad = 0; // nombre totale de mauvaises réponses, tout mode confondu
       let maxStreakGood = 0; // Maximum de bonnes réponses d'affilés tout mode confondu ( ne se change pas si on passe d'un mode à l'autre)
@@ -42890,6 +42953,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const txtMotivation = document.getElementById("txtMotivation");
 
       const cadreTrackDays = document.getElementById("cadreTrackDays");
+      const cacheTrackDays = document.getElementById("cacheTrackDays");
       const boxIconeTrack = document.getElementById("boxIconeTrack");
 
       const mCadresTrackDPremium = document.querySelectorAll(
@@ -45176,6 +45240,8 @@ document.addEventListener("pointerup", () => {
 
 
       function fillCadreUser(){
+         getId('totalTime').textContent = formatDuration(Math.floor(currentChronoUser));
+        renderTrack();          /* avant le return, pour toujours se mettre à jour */
         const itmRepGood = getId('itmRepGood')
 
         const itmRepBad = getId('itmRepBad')
@@ -45215,11 +45281,170 @@ document.addEventListener("pointerup", () => {
       }
 
 
+      // chrono selon le temps
 
+let pending = {};                /* ms pas encore converties en secondes */
+
+const dayKey = d => d.toLocaleDateString('sv-SE');   /* "2026-11-29", date locale */
+
+/* Ajoute l'intervalle [debut, fin] en ms, coupé à minuit */
+function addTime(debut, fin){
+  while (debut < fin){
+    const d = new Date(debut);
+    const minuit = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1).getTime();
+    const part = Math.min(fin, minuit) - debut;
+    const k = dayKey(d);
+    pending[k] = (pending[k] || 0) + part;
+    debut += part;
+  }
+}
+
+/* Transfère les secondes entières vers D_time, garde les ms restantes */
+function flushTemps(){
+  for (const k in pending){
+    const sec = Math.floor(pending[k] / 1000);
+    if (!sec) continue;
+    pending[k] -= sec * 1000;
+    D_time.j[k] = (D_time.j[k] || 0) + sec;
+  }
+  /* regroupe par mois les jours de plus de 400 jours */
+  const limite = dayKey(new Date(Date.now() - 400 * 864e5));
+  for (const k in D_time.j){
+    if (k < limite){
+      const m = k.slice(0, 7);
+      D_time.m[m] = (D_time.m[m] || 0) + D_time.j[k];
+      delete D_time.j[k];
+    }
+  }
+}
+
+/* Lecture (en secondes), du plus ancien à aujourd'hui */
+function derniersJours(n){
+  flushTemps();
+  const out = [];
+  for (let i = n - 1; i >= 0; i--){
+    const d = new Date(); d.setDate(d.getDate() - i);
+    out.push(D_time.j[dayKey(d)] || 0);
+  }
+  return out;
+}
+
+function derniersMois(n = 12){
+  flushTemps();
+  const parMois = { ...D_time.m };
+  for (const k in D_time.j){ const m = k.slice(0, 7); parMois[m] = (parMois[m] || 0) + D_time.j[k]; }
+  const out = [];
+  for (let i = n - 1; i >= 0; i--){
+    const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() - i);
+    out.push(parMois[dayKey(d).slice(0, 7)] || 0);
+  }
+  return out;
+}
+
+const TXT_TRACK = {
+  fr:{title:'Temps de jeu', total:'Temps de jeu total', w:'7 j', m:'30 j', y:'12 mois',
+      pw:'cette semaine', pm:'ces 30 jours', py:'ces 12 mois', avg:'moy.', day:'jour', month:'mois'},
+  en:{title:'Play time', total:'Total play time', w:'7 d', m:'30 d', y:'12 mo',
+      pw:'this week', pm:'last 30 days', py:'last 12 months', avg:'avg.', day:'day', month:'month'}
+};
+
+let rangeTrack = 'w';
+let selectTrack = () => {};
+function renderTrack(r = rangeTrack){
+  rangeTrack = r;
+  const T = TXT_TRACK[currentIlg] || TXT_TRACK.fr;
+  const loc = currentIlg === 'fr' ? 'fr-FR' : 'en-US';
+  const $ = id => document.getElementById(id);
+
+  /* textes traduits */
+  $('trackTitle').textContent = T.title;
+  document.querySelectorAll('#trackRange .chipTrack').forEach(b => {
+    b.textContent = T[b.dataset.r];
+    b.classList.toggle('on', b.dataset.r === r);
+  });
+
+  /* données (secondes) et dates correspondantes */
+  const n = r === 'y' ? 12 : r === 'm' ? 30 : 7;
+  const v = r === 'y' ? derniersMois(12) : derniersJours(n);
+  const ds = [];
+  for (let i = n - 1; i >= 0; i--){
+    const d = new Date();
+    if (r === 'y'){ d.setDate(1); d.setMonth(d.getMonth() - i); } else d.setDate(d.getDate() - i);
+    ds.push(d);
+  }
+
+  const somme = v.reduce((a, b) => a + b, 0), max = Math.max(...v, 1);
+  const per = r === 'w' ? T.pw : r === 'm' ? T.pm : T.py;
+  const moyLbl = r === 'y' ? T.month : T.day;
+
+  const bars = $('trackBars'), axis = $('trackAxis');
+  bars.innerHTML = ''; axis.innerHTML = '';
+  v.forEach((x, i) => {
+    const d = document.createElement('div');
+    if (i === n - 1) d.className = 'sel';
+    d.innerHTML = `<span style="height:${Math.max(4, x / max * 100)}%"></span>`;
+    d.onclick = () => selectTrack(i);
+    bars.appendChild(d);
+
+    const a = document.createElement('div');
+    a.textContent = r === 'w' ? ds[i].toLocaleDateString(loc, {weekday:'narrow'}).toUpperCase()
+                  : r === 'y' ? ds[i].toLocaleDateString(loc, {month:'narrow'}).toUpperCase()
+                  : (i % 5 === 4 || i === n - 1) ? ds[i].getDate() : '';
+    axis.appendChild(a);
+  });
+
+  selectTrack = (i) => {
+  [...bars.children].forEach((c, j) => c.classList.toggle('sel', j === i));
+  $('trackBig').textContent = formatDuration(v[i]);
+  $('trackSub').textContent = r === 'y'
+    ? ds[i].toLocaleDateString(loc, {month:'long', year:'numeric'})
+    : ds[i].toLocaleDateString(loc, {weekday:'short', day:'numeric', month:'short'});
+};
+
+bars.classList.toggle('scrub', r === 'm');   /* mode glissement actif seulement sur 30 j */
+
+  $('trackBig').textContent = formatDuration(somme);
+  $('trackSub').textContent = `${per} · ${T.avg} ${formatDuration(somme / n)} / ${moyLbl}`;
+}
+
+document.getElementById('trackRange').addEventListener('click', e => {
+  const b = e.target.closest('.chipTrack');
+  if (b) renderTrack(b.dataset.r);
+});
+
+(() => {
+  const bars = document.getElementById('trackBars');
+  let scrub = false, last = -1;
+
+  /* index de la barre la plus proche du doigt, borné entre la première et la dernière */
+  const idxFrom = e => {
+    const r = bars.getBoundingClientRect(), n = bars.children.length;
+    return Math.max(0, Math.min(n - 1, Math.floor((e.clientX - r.left) / r.width * n)));
+  };
+  const pick = e => {
+    const i = idxFrom(e);
+    if (i !== last){ last = i; selectTrack(i); }   /* ne met à jour que si on change de jour */
+  };
+
+  bars.addEventListener('pointerdown', e => {
+    if (rangeTrack !== 'm') return;      /* inactif en 7 j et 12 mois : le clic normal s'en charge */
+    e.stopPropagation();                 /* évite que le cadre entier se mette à glisser */
+    bars.setPointerCapture(e.pointerId);
+    scrub = true; last = -1;
+    pick(e);
+  });
+  bars.addEventListener('pointermove', e => { if (scrub) pick(e); });
+
+  const end = () => { scrub = false; };
+  bars.addEventListener('pointerup', end);
+  bars.addEventListener('pointercancel', end);
+})();
 
       // fin script user
 
       btnTrackDays.addEventListener("click", () => {
+
+
         phoneHome.style.transition = "transform 0.4s ease";
         cadreTrackDays.style.transition = "top 0.4s ease";
         phoneHome.style.pointerEvents = "none";
@@ -45238,6 +45463,7 @@ document.addEventListener("pointerup", () => {
 
       crossTrack.addEventListener("click", (e) => {
         cadreTrackDays.style.top = "";
+        cacheUser.style.opacity = ""
         phoneHome.style.transition = "transform 0.25s ease";
         cadreTrackDays.style.transition = "top 0.25s ease";
         phoneHome.style.pointerEvents = "";
@@ -45278,6 +45504,7 @@ document.addEventListener("pointerup", () => {
           cadreTrackDays.style.top = Math.max(0, e.clientY - difYT) + "px";
           phoneHome.style.transition = "none";
           phoneHome.style.transform = `scale(${Math.max(0.94, Math.min(0.94 + ((0.04 * cadreTrackDays.getBoundingClientRect().top) / window.innerHeight) * 1.75, 1))})`;
+          cacheUser.style.opacity = 1 - Math.max(0, Math.min(cadreTrackDays.getBoundingClientRect().top / (window.innerHeight * 0.5), 1));
         }
       });
 
@@ -47876,16 +48103,30 @@ document.addEventListener("pointerup", () => {
       }
 
       function pauseChronoQ() {
-        clearInterval(intervChronoQ);
-      }
+  clearInterval(intervChronoUser);
+  const now = Date.now();
+  if (!document.hidden && now - lastTickUser <= 2000) addTime(lastTickUser, now);
+  flushTemps();
+}
 
-      function startChronoUser(timeQ,numQ) {
-        if(numQ === 1)return
-        newStartUser = Date.now();
-        intervChronoUser = setInterval(() => {
-          currentChronoUser = Math.floor(timeQ + (Date.now() - newStartUser) / 1000);
-        }, 100);
-      }
+     let lastTickUser = 0;
+
+function startChronoUser(timeQ, numQ){
+  if (numQ === 1) return;
+  newStartUser = Date.now();
+  lastTickUser = newStartUser;
+  intervChronoUser = setInterval(() => {
+    const now = Date.now();
+    
+    /* temps par jour : on ignore les trous (onglet en arrière-plan, mise en veille) */
+    if (!document.hidden && now - lastTickUser <= 2000){
+      addTime(lastTickUser, now)
+      currentChronoUser = timeQ + (now - newStartUser) / 1000;
+    } ;
+    lastTickUser = now;
+  }, 100);
+}
+
 
       function pauseChronoUser() {
         clearInterval(intervChronoUser);
@@ -62013,6 +62254,7 @@ document.addEventListener("pointerup", () => {
       let totalDays = 0;
 
       async function saveProgress() {
+        flushTemps();
         const data = {
           lvlPlayer,
           nbrProgLvl,
@@ -62042,6 +62284,7 @@ document.addEventListener("pointerup", () => {
           nbrTotGood,
           nbrTotBad,
           currentChronoUser,
+          D_time,
 
         };
         // localStorage.setItem(SAVE_KEY, JSON.stringify(data)); // Ancienne version stockage
@@ -62079,6 +62322,7 @@ document.addEventListener("pointerup", () => {
           nbrTotGood = data.nbrTotGood ?? 0;
           nbrTotBad = data.nbrTotBad ?? 0;
           currentChronoUser = data.currentChronoUser ?? 0;
+          D_time = data.D_time ?? { j: {}, m: {} };
           currentIlg === "fr"
             ? (buildContinents(),
               buildOrganisations(),
