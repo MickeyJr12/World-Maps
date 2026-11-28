@@ -2538,7 +2538,7 @@
         z-index: 140;
         transition: opacity 0.3s ease;
       }
-      .Maps:has(#cadrePic.active) {
+      body:has(#cadrePic.active) {
         #cachePic {
           opacity: 1;
           pointer-events: all;
@@ -6720,6 +6720,20 @@
         right: 1.5rem;
       }
       /* CSS user */
+
+       #cacheUser {
+        background: rgba(0, 0, 0, 0.78);
+        backdrop-filter: none;
+        z-index: 140;
+        transition: opacity 0.3s ease;
+      }
+      body:has(#cadreUser.active) {
+        #cacheUser {
+          opacity: 1;
+          pointer-events: all;
+        }
+      }
+
       #cadreUser {
         display: flex;
         flex-direction: column;
@@ -6732,6 +6746,7 @@
         border-top-right-radius: 1rem;
         box-sizing: border-box;
         background: rgba(255, 250, 250);
+        background : #f6f7ff;
         gap: 0.4rem;
         /* width: calc(100% - 1.5rem); */
         width: 100%;
@@ -6739,7 +6754,7 @@
         top: calc(env(safe-area-inset-top) + 1rem);
         transform: translateY(calc(100% + 1rem));
         bottom: 0;
-        padding: 0.5rem;
+        padding: 0.5rem 0.9rem;
         padding-bottom: calc(env(safe-area-inset-bottom) + 0.6rem);
         color: black;
         outline: 1px solid rgba(255, 255, 255, 0.15);
@@ -6785,6 +6800,16 @@
           display: flex;
           align-items: center;
           gap: 0.6rem;
+          font-size : 1.1rem;
+          .trackDaysUser{
+            display : flex;
+            align-items : center;
+            justify-content : center;
+            color : rgb(235, 136, 15);
+            svg {
+              height : 1.2rem;
+            }
+          }
         }
       }
       #contentUser {
@@ -6793,12 +6818,14 @@
         width: 100%;
         justify-content: flex-start;
         box-sizing : border-box;
-        padding : 0.6rem 0;
+        
         align-items: center;
         overflow-y: auto;
-        overflow-x: visible;
+        padding:0.6rem 1rem 1rem;
+        padding : 0.6rem 0;
+        gap:0.8rem;     
+        overflow-y:auto;
         scrollbar-width: none;
-        gap: 0.25rem;
        
       }
       #topMCadreUser {
@@ -6891,6 +6918,7 @@
         justify-content: center;
         align-items: center;
         box-sizing: border-box;
+        background : #fff;
         padding: 0.4rem;
         border-radius: 0.6rem;
         box-shadow:0 2px 10px rgba(18,48,240,.07);
@@ -6939,7 +6967,7 @@
       }
 
       #itmRepTrackGood{
-        color : rgba(180, 139, 4, 0.8);
+        color : rgb(235, 136, 15);
         
         .iconRep{
           background : rgba(230, 180, 14, 0.2);
@@ -16208,6 +16236,7 @@
       </div>
     </div>
 
+    <div id="cacheUser" class="cache"></div>
     <div id="cadreUser">
       <div class="lineMove" style="margin: 0">
         <svg
@@ -16227,6 +16256,12 @@
       <div id="headerUser">
         <span>Statistiques</span>
         <div class="TRHeader">
+          <div class="trackDaysUser">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.8202 1.17444L12.7809 2.37532C13.9186 3.7975 14.3379 5.20075 14.299 6.54704C14.2612 7.85605 13.7915 9.02304 13.3225 9.98619C13.1649 10.3098 12.9946 10.6349 12.8386 10.9327C12.7663 11.0708 12.697 11.203 12.6335 11.3265C12.4214 11.739 12.2593 12.0804 12.1563 12.3799C12.0528 12.6806 12.0336 12.8708 12.0468 12.991C12.0567 13.0817 12.0872 13.173 12.2071 13.2929C12.4054 13.4912 12.5517 13.5469 12.6404 13.5639C12.731 13.5814 12.8515 13.5757 13.0239 13.5049C13.4095 13.3463 13.8803 12.9334 14.3743 12.314C14.8488 11.719 15.2631 11.0384 15.5634 10.4938C15.712 10.2242 15.8295 9.99387 15.9091 9.83234C15.9488 9.75168 15.979 9.6885 15.9988 9.64651L16.0205 9.59999L16.0252 9.58959L16.0259 9.58824L16.026 9.5879L16.0261 9.58776L16.0261 9.58771L16.6117 8.29169L17.6332 9.28206C19.946 11.5244 20.6617 14.7623 19.1415 17.7019C17.8195 20.2583 15.1123 22 12 22C7.60499 22 4 18.5172 4 14.1697C4 11.8793 5.26687 10.2404 6.64671 8.62914C6.82673 8.41894 7.0107 8.20711 7.19757 7.99194C8.47882 6.5167 9.89649 4.88437 11.1122 2.5397L11.8202 1.17444ZM17.1269 11.7924C16.8148 12.3321 16.4089 12.9705 15.9379 13.561C15.3851 14.2542 14.6528 14.9975 13.7846 15.3546C13.33 15.5415 12.8109 15.6335 12.2624 15.5279C11.7119 15.4219 11.2196 15.1338 10.7929 14.7071C10.3617 14.2759 10.1196 13.7664 10.0586 13.2082C10.0008 12.6794 10.1126 12.1723 10.2651 11.729C10.4181 11.2846 10.6372 10.8353 10.8549 10.412C10.9327 10.2606 11.0095 10.114 11.0856 9.96886C11.2338 9.68618 11.3792 9.40866 11.5243 9.11064C11.9559 8.22433 12.2745 7.36712 12.2998 6.48929C12.3134 6.01847 12.2432 5.51449 12.0273 4.9728C10.9109 6.77097 9.71215 8.14915 8.69763 9.31555C8.51377 9.52693 8.33596 9.73135 8.16579 9.93006C6.7748 11.5543 6 12.6877 6 14.1697C6 17.3667 8.66302 20 12 20C14.3543 20 16.3818 18.6846 17.365 16.7832C18.2267 15.1169 18.1049 13.3127 17.1269 11.7924Z" fill="currentColor"></path></svg>
+            <span>12 j</span>
+
+          </div>
+
           <div id="crossUser">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
               <path
@@ -36049,6 +36084,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         cartographie: { fr: "Cartographie", en: "Mapping" },
         sourcesde: { fr: "Sources de données", en: "Data Sources" },
         tauxde: { fr: "Taux de change", en: "Exchange rate" },
+
+        // langue user
+        jourabrev :  {fr : " j", en : "d"},
+
         // langue cadretrackdays
         serie: { fr: "Série", en: "Sreak" },
         joursde: { fr: " jours de suite ", en: " days in a row " },
@@ -42836,10 +42875,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const svgTrackB = document.getElementById("svgTrackB");
       const svgTrackR = document.getElementById("svgTrackR");
       const btnTrackDays = document.getElementById("btnTrackDays");
+      const wrapperTRHome = getId('wrapperTRHome')
       const btnUser = getId("btnUser");
       const crossUser = getId("crossUser");
 
       const cadreUser = getId("cadreUser");
+      const headerUser = getId("headerUser");
+      const cacheUser= getId("cacheUser");
       const crossTrack = document.getElementById("crossTrack");
       const btnPlayTrack = document.getElementById("btnPlayTrack");
       const txtCadreTrack = document.getElementById("txtCadreTrack");
@@ -44978,11 +45020,91 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       // script user
       btnUser.addEventListener("click", () => {
         cadreUser.classList.add("active");
+        phoneHome.style.transform = "scale(0.95)";
+
         fillCadreUser()
       });
       crossUser.addEventListener("click", () => {
+        cadreUser.style.transform = ""; // la fermeture remet le transform CSS par défaut
+        cacheUser.style.opacity = "";
+
         cadreUser.classList.remove("active");
+        cacheUser.classList.remove("active");
+
+        phoneHome.style.transform = "";
+        phoneHome.style.transition = "";
       });
+
+      crossUser.addEventListener("pointerdown",(e)=>{
+        e.stopPropagation()
+      })
+      let moveUser = false;
+let startYUser = 0; // clientY au pointerdown
+let dyUser = 0; // décalage actuel en px (>= 0)
+
+cadreUser.addEventListener("pointerdown", (e) => {
+  if (tfNewEl) return;
+  // on ne démarre le drag que si le doigt est au-dessus du carousel
+  if (e.clientY > headerUser.getBoundingClientRect().bottom) return;
+
+  cadreUser.setPointerCapture(e.pointerId);
+  moveUser = true;
+  startYUser = e.clientY;
+  dyUser = 0;
+
+  // on fige la position ouverte en inline, sans transition
+  const topUser = cadreUser.getBoundingClientRect().top;
+  cadreUser.style.transition = "none";
+  cadreUser.style.transform = "translateY(0px)";
+  cadreUser.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
+  cacheUser.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
+
+  cacheUser.style.opacity =
+    1 - Math.max(0, Math.min(topUser / (window.innerHeight * 0.5), 1));
+  phoneHome.style.transition = "none";
+  cacheUser.style.transition = "none";
+});
+
+document.addEventListener("pointermove", (e) => {
+  if (!moveUser) return;
+
+  dyUser = Math.max(0, e.clientY - startYUser); // on ne peut pas monter au-dessus de la position ouverte
+  cadreUser.style.transform = `translateY(${dyUser}px)`;
+
+  const top = cadreUser.getBoundingClientRect().top; // inclut le transform
+  phoneHome.style.transform = `scale(${
+    0.95 +
+    0.05 *
+      Math.min(
+        1,
+        Math.max(
+          0,
+          (top - window.innerHeight * 0.2) / (window.innerHeight * 0.5),
+        ),
+      )
+  })`;
+  cacheUser.style.opacity =
+    1 - Math.max(0, Math.min(top / (window.innerHeight * 0.5), 1));
+});
+
+document.addEventListener("pointerup", () => {
+  if (!moveUser) return;
+  moveUser = false;
+
+  cadreUser.style.transition = ""; // réactive la transition CSS
+  const top = cadreUser.getBoundingClientRect().top;
+
+  if (top < window.innerHeight * 0.25 && dyUser <= 20) {
+    // retour à la position ouverte
+    cadreUser.style.transform = ""; // laisse .active { transform: none } reprendre la main
+    phoneHome.style.transition = "";
+    cacheUser.style.opacity = "1";
+    cadreUser.classList.add("active");
+    cacheUser.classList.add("active");
+  } else {
+    crossUser.click();
+  }
+});
 
       /* Réduit la police tant que le texte dépasse de son conteneur */
       function fitText(el) {
@@ -45055,13 +45177,25 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function fillCadreUser(){
         const itmRepGood = getId('itmRepGood')
-        itmRepGood.querySelector('.nbrRep').textContent = fmtN(nbrTotGood)
 
         const itmRepBad = getId('itmRepBad')
-        itmRepBad.querySelector('.nbrRep').textContent = fmtN(nbrTotBad)
 
         const itmRepTrackGood = getId('itmRepTrackGood')
+
+        if(
+          itmRepGood.querySelector('.nbrRep').textContent === fmtN(nbrTotGood) &&
+          itmRepBad.querySelector('.nbrRep').textContent === fmtN(nbrTotBad) && 
+          itmRepTrackGood.querySelector('.nbrRep').textContent === fmtN(maxStreakGood)
+        ){
+          return
+        }
+
+        query('.TRHeader').querySelector('span').textContent = txtTrackDays.textContent + D_ilg.jourabrev[currentIlg]
+
+        itmRepGood.querySelector('.nbrRep').textContent = fmtN(nbrTotGood)
+        itmRepBad.querySelector('.nbrRep').textContent = fmtN(nbrTotBad)
         itmRepTrackGood.querySelector('.nbrRep').textContent = fmtN(maxStreakGood)
+
 
         const totRep =  nbrTotGood + nbrTotBad
         const ringArc = getId('ringArc')
@@ -45752,7 +45886,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-        btnTrackDays.style.transform = "translateY(-3rem)";
+        wrapperTRHome.style.transform = "translateY(-3rem)";
         waveBottomHome.style.transform = "translateY(3rem)";
         [btnHomeBox, cadreHome].forEach((box) => {
           box.style.transform = `translateX(-50%) translateY(calc(-50% + 3rem))`;
@@ -47899,7 +48033,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-          btnTrackDays.style.transform = "translateY(-3rem)";
+          wrapperTRHome.style.transform = "translateY(-3rem)";
           waveBottomHome.style.transform = "translateY(3rem)";
           [btnHomeBox, cadreHome].forEach((box) => {
             box.style.transform =
@@ -47919,7 +48053,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           homeTitle.style.transform = "translateX(-50%)";
-          btnTrackDays.style.transform = "";
+          wrapperTRHome.style.transform = "";
           waveBottomHome.style.transform = "";
           [btnHomeBox, cadreHome].forEach((box) => {
             box.style.transform = "translateX(-50%) translateY(-50%)";
@@ -49226,7 +49360,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             });
 
             homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-            btnTrackDays.style.transform = "translateY(-3rem)";
+            wrapperTRHome.style.transform = "translateY(-3rem)";
             waveBottomHome.style.transform = "translateY(3rem)";
             [btnHomeBox, cadreHome].forEach((box) => {
               box.style.transform =
@@ -49247,7 +49381,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             });
 
             homeTitle.style.transform = "translateX(-50%)";
-            btnTrackDays.style.transform = "";
+            wrapperTRHome.style.transform = "";
             waveBottomHome.style.transform = "";
             [btnHomeBox, cadreHome].forEach((box) => {
               box.style.transform = "translateX(-50%) translateY(-50%)";
@@ -49519,7 +49653,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-        btnTrackDays.style.transform = "translateY(-3rem)";
+        wrapperTRHome.style.transform = "translateY(-3rem)";
         waveBottomHome.style.transform = "translateY(3rem)";
         [btnHomeBox, cadreHome].forEach((box) => {
           box.style.transform = `translateX(-50%) translateY(calc(-50% + 3rem))`;
@@ -49617,7 +49751,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-          btnTrackDays.style.transform = "translateY(-3rem)";
+          wrapperTRHome.style.transform = "translateY(-3rem)";
           waveBottomHome.style.transform = "translateY(3rem)";
           [btnHomeBox, cadreHome].forEach((box) => {
             box.style.transform =
@@ -49638,7 +49772,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           homeTitle.style.transform = "translateX(-50%)";
-          btnTrackDays.style.transform = "";
+          wrapperTRHome.style.transform = "";
           waveBottomHome.style.transform = "";
           [btnHomeBox, cadreHome].forEach((box) => {
             box.style.transform = "translateX(-50%) translateY(-50%)";
@@ -60228,7 +60362,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-        btnTrackDays.style.transform = "translateY(-3rem)";
+        wrapperTRHome.style.transform = "translateY(-3rem)";
         waveBottomHome.style.transform = "translateY(3rem)";
         [btnHomeBox, cadreHome].forEach((box) => {
           box.style.transform = `translateX(-50%) translateY(calc(-50% + 3rem))`;
@@ -60280,7 +60414,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           homeTitle.style.transform = "translateX(-50%) translateY(-3rem)";
-          btnTrackDays.style.transform = "translateY(-3rem)";
+          wrapperTRHome.style.transform = "translateY(-3rem)";
           waveBottomHome.style.transform = "translateY(3rem)";
           [btnHomeBox, cadreHome].forEach((box) => {
             box.style.transform =
@@ -60301,7 +60435,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           homeTitle.style.transform = "translateX(-50%)";
-          btnTrackDays.style.transform = "";
+          wrapperTRHome.style.transform = "";
           waveBottomHome.style.transform = "";
           [btnHomeBox, cadreHome].forEach((box) => {
             box.style.transform = "translateX(-50%) translateY(-50%)";
