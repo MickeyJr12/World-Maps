@@ -45243,7 +45243,7 @@ document.addEventListener("pointerup", () => {
 
         getId('nbrRepTot').textContent = fmtN(totRep)
 
-        getId('totalTime').textContent = formatDuration(currentChronoUser);
+        getId('totalTime').textContent = formatDuration(getTotTime());
 
         
       }
@@ -48071,35 +48071,39 @@ document.getElementById('trackRange').addEventListener('click', e => {
       }
 
       function pauseChronoQ() {
-  clearInterval(intervChronoUser);
-  const now = Date.now();
-  if (!document.hidden && now - lastTickUser <= 2000) addTime(lastTickUser, now);
-  flushTemps();
+  clearInterval(intervChronoQ);
 }
 
-     let lastTickUser = 0;
+function getTotTime(){
+  flushTemps();                                   /* inclut les secondes en attente */
+  let total = 0;
+  for (const k in D_time.j) total += D_time.j[k];
+  for (const k in D_time.m) total += D_time.m[k];
+  return total;                                   /* en secondes */
+}
 
+let lastTickUser = 0;
 function startChronoUser(timeQ, numQ){
   if (numQ === 1) return;
-  newStartUser = Date.now();
-  lastTickUser = newStartUser;
-  intervChronoUser = setInterval(() => {
-    const now = Date.now();
-    
-    /* temps par jour : on ignore les trous (onglet en arrière-plan, mise en veille) */
-    if (!document.hidden && now - lastTickUser <= 2000){
-      addTime(lastTickUser, now)
-      currentChronoUser = timeQ + (now - newStartUser) / 1000;
-    } ;
-    lastTickUser = now;
-  }, 100);
+  currentChronoUser = timeQ;                     /* point de départ */
+  lastTickUser = Date.now();
+  intervChronoUser = setInterval(tickChronoUser, 100);
 }
 
+function tickChronoUser(){
+  const now = Date.now();
+  if (!document.hidden && now - lastTickUser <= 2000){
+    addTime(lastTickUser, now);                              /* temps par jour */
+    currentChronoUser += (now - lastTickUser) / 1000;        /* total : le même morceau */
+  }
+  lastTickUser = now;                                        /* le trou est sauté */
+}
 
-      function pauseChronoUser() {
-        clearInterval(intervChronoUser);
-      }
-
+function pauseChronoUser(){
+  clearInterval(intervChronoUser);
+  tickChronoUser();                                          /* compte le dernier morceau avant l'arrêt */
+  flushTemps();
+}
 
       function pauseChrono() {
         clearInterval(intervChrono);
