@@ -6832,6 +6832,7 @@
         color : white;
         flex-direction: row;
         gap : 1rem;
+        padding : 0.4rem;
         justify-content : flex-start;
         padding : 0.8rem 1rem ;
         background :  #1230f0;
@@ -6919,7 +6920,7 @@
         align-items: center;
         box-sizing: border-box;
         background : #fff;
-        padding: 0.4rem;
+        padding: 0 0.4rem;
         border-radius: 0.8rem;
         box-shadow:0 2px 10px rgba(18,48,240,.07);
         width: 100%;
@@ -6989,10 +6990,25 @@
       }
 
 
+      body:has(#contentRepMode.active){
+        #boxArrowUser{
+          svg{
+            transform : rotate(90deg);
+          }
+        }
+      }
        #itmRepMode{
+        flex-direction : column;
         color : #7C3AED;
         .iconRep{
           background : #EDE4FF; 
+        }
+
+        #headerRepMode{
+        display : flex;
+        align-items : center;
+        justify-content : space-between;
+        width : 100%;
         }
       }
 
@@ -7007,6 +7023,136 @@
         transition : transform 0.3s ease;
       }
     }
+
+
+    #contentRepMode{
+      display : flex;
+      flex-direction : column; 
+      width : 100%;
+      align-items : center;
+      justify-content : flex-start;
+      overflow : hidden;
+      box-sizing : border-box;
+      gap : 0.2rem;
+      padding : 0.2rem 0;
+      max-height : 0;
+      opacity : 0;
+      padding : 0;
+      transition : all 0.4s ease, opacity 0.4s ease;
+      #headerContentRepMode{
+        display : flex;
+        gap : 0.6rem;
+        align-self : flex-end;
+        span{
+          display : flex;
+          align-items : center;
+          font-size : 0.75rem;
+          font-weight : 200;
+          gap : 0.2rem;
+          color : var(--color);
+          .circleRepMode{
+            background : var(--color);
+            border-radius : 50%;
+            height : 0.4rem;
+            width : 0.4rem;
+          }
+        }
+
+      }
+    }
+    #contentRepMode.active{
+      opacity : 1;
+    }
+    .itmRepModeD{
+      display : flex;
+      flex-direction : column;
+      align-items : center;
+      justify-content : center;
+      gap : 0.18rem;
+      width : 100%;
+      color : rgba(0,0,0,0.6);
+      .header{
+        display : flex;
+        justify-content : space-between;
+        align-items : center;
+        width : 100%;
+        span{
+          display : flex;
+          align-items : center;
+          gap : 0.25rem;
+          font-weight : 200;
+          font-size : 0.86rem;
+          svg{
+            overflow : visible;
+            height : 0.96rem;
+          }
+        }
+        div{
+          font-weight : 500;
+          font-size : 0.96rem;
+        }
+      }
+
+      .barre{
+        display : flex;
+        overflow : hidden;
+        justify-content : space-between;
+        align-items : center;
+        border-radius : 50rem;
+        height : 0.4rem;
+        width : 100%;
+        gap : 0.1rem;
+        .barreInG{
+        height : 100%;
+        border-top-left-radius : 50rem;
+        border-bottom-left-radius : 50rem;
+          background : rgba(17, 191, 92, 0.8);
+        }
+        .barreInO{
+          height : 100%;
+          border-top-right-radius : 50rem;
+          border-bottom-right-radius : 50rem;
+          flex : 1;
+          background : rgb(235, 136, 15);
+        }
+      }
+
+      .bottom{
+         display : flex;
+        justify-content : space-between;
+        align-items : flex-end;
+        width : 100%;
+        font-size : 0.68rem;
+        .bottomLeft{
+          display : flex; 
+          align-items : center;
+          gap : 0.25rem;
+          span{
+            color : rgba(17, 191, 92, 0.8);
+            font-weight : 500;
+          }
+          div{
+            color : rgba(0,0,0,0.5);
+            font-weight : 200;
+          }
+        }
+        .bottomRight{
+          display : flex; 
+          align-items : center;
+          gap : 0.25rem;
+          span{
+            font-size : 0.92rem;
+            color : rgba(0,0,0,0.5);
+            font-weight : 400;
+          }
+          div{
+            color : rgba(0,0,0,0.5);
+            font-weight : 200;
+          }
+        }
+      }
+    }
+
 
 
 
@@ -16406,6 +16552,7 @@
           <div class="lineMCadre"></div>
 
           <div class="itemRepUser" id="itmRepMode">
+            <div id="headerRepMode">
             <div class="left">
             <div class="iconRep">
               <svg style="stroke : none" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 1C19 0.447715 19.4477 0 20 0C20.5523 0 21 0.447715 21 1V1.58582L22.2709 0.314894C22.6614 -0.0756305 23.2946 -0.0756294 23.6851 0.314895C24.0757 0.705419 24.0757 1.33858 23.6851 1.72911L22.4142 3H23C23.5523 3 24 3.44772 24 4C24 4.55228 23.5523 5 23 5H20.4142L12.7017 12.7125C12.3112 13.103 11.678 13.103 11.2875 12.7125C10.897 12.322 10.897 11.6888 11.2875 11.2983L19 3.58582V1Z" fill="currentColor"></path> <path d="M17.3924 3.78908C17.834 3.3475 17.7677 2.61075 17.2182 2.31408C15.6655 1.47581 13.8883 1 12 1C5.92487 1 1 5.92487 1 12C1 18.0751 5.92487 23 12 23C18.0751 23 23 18.0751 23 12C23 10.1154 22.5261 8.34153 21.6909 6.79102C21.3946 6.24091 20.6574 6.17424 20.2155 6.61606L20.1856 6.64598C19.8554 6.97615 19.8032 7.48834 20.016 7.90397C20.6451 9.1326 21 10.5249 21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C13.4782 3 14.8732 3.35638 16.1037 3.98791C16.5195 4.20129 17.0322 4.14929 17.3627 3.81884L17.3924 3.78908Z" fill="currentColor"></path> <path d="M14.3899 6.79159C14.8625 6.31902 14.7436 5.52327 14.1062 5.32241C13.4415 5.11295 12.7339 5 12 5C8.13401 5 5 8.13401 5 12C5 15.866 8.13401 19 12 19C15.866 19 19 15.866 19 12C19 11.2702 18.8883 10.5664 18.6811 9.9049C18.4811 9.26659 17.6846 9.14697 17.2117 9.61995L17.1194 9.71224C16.8382 9.99337 16.7595 10.4124 16.8547 10.7984C16.9496 11.1833 17 11.5858 17 12C17 14.7614 14.7614 17 12 17C9.23858 17 7 14.7614 7 12C7 9.23858 9.23858 7 12 7C12.4172 7 12.8225 7.0511 13.21 7.1474C13.5965 7.24347 14.0166 7.16496 14.2982 6.88331L14.3899 6.79159Z" fill="currentColor"></path> <path d="M11.078 9.15136C11.4874 9.01484 11.6934 9.48809 11.3882 9.79329L10.5827 10.5989C9.80254 11.379 9.80254 12.6438 10.5827 13.4239C11.3628 14.204 12.6276 14.204 13.4077 13.4239L14.2031 12.6285C14.5089 12.3227 14.9822 12.5301 14.8429 12.9397C14.441 14.1209 13.3135 15 12 15C10.3431 15 9 13.6569 9 12C9 10.6796 9.88827 9.54802 11.078 9.15136Z" fill="currentColor"></path></svg>
@@ -16422,6 +16569,114 @@
                         d="M17.921,1.505a1.5,1.5,0,0,1-.44,1.06L9.809,10.237a2.5,2.5,0,0,0,0,3.536l7.662,7.662a1.5,1.5,0,0,1-2.121,2.121L7.688,15.9a5.506,5.506,0,0,1,0-7.779L15.36.444a1.5,1.5,0,0,1,2.561,1.061Z"
                       />
               </svg>
+          </div>
+          </div>
+
+          <div id="contentRepMode">
+            <div id="headerContentRepMode">
+              <span style="--color : rgba(17, 191, 92, 0.8)">
+                <div class="circleRepMode"></div>
+                <div>Bonnes</div>
+              </span>
+              <span style="--color : rgb(235, 136, 15)">
+                <div class="circleRepMode"></div>
+                <div>Erreurs</div>
+              </span>
+            </div>
+
+            <div class="itmRepModeD" id="d4Choix">
+              <div class="header">
+                <span>
+                  <svg viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" fill="" stroke=""><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <title>grid</title> <desc>Created with Sketch Beta.</desc> <defs> </defs> <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" sketch:type="MSPage"> <g id="Icon-Set-Filled" sketch:type="MSLayerGroup" transform="translate(-104.000000, -935.000000)" fill="currentColor"> <path d="M128,935 L124,935 C121.791,935 120,936.791 120,939 L120,943 C120,945.209 121.791,947 124,947 L128,947 C130.209,947 132,945.209 132,943 L132,939 C132,936.791 130.209,935 128,935 L128,935 Z M128,951 L124,951 C121.791,951 120,952.791 120,955 L120,959 C120,961.209 121.791,963 124,963 L128,963 C130.209,963 132,961.209 132,959 L132,955 C132,952.791 130.209,951 128,951 L128,951 Z M112,951 L108,951 C105.791,951 104,952.791 104,955 L104,959 C104,961.209 105.791,963 108,963 L112,963 C114.209,963 116,961.209 116,959 L116,955 C116,952.791 114.209,951 112,951 L112,951 Z M112,935 L108,935 C105.791,935 104,936.791 104,939 L104,943 C104,945.209 105.791,947 108,947 L112,947 C114.209,947 116,945.209 116,943 L116,939 C116,936.791 114.209,935 112,935 L112,935 Z" id="grid" sketch:type="MSShapeGroup"> </path> </g> </g> </g></svg>
+                  <span>4 choix</span>
+                </span>
+                <div>80%</div>
+              </div>
+              <div class="barre">
+                <div class="barreInG" style="width : 50%"></div>
+                <div class="barreInO"></div>
+              </div>
+
+              <div class="bottom">
+                <div class="bottomLeft">
+                <span>702</span>
+                <div>bonnes</div>
+                </div>
+
+                <div class="bottomRight">
+                <span>1200</span>
+                <div>au total</div>
+                </div>
+
+
+              </div>
+            </div>
+
+          <div class="lineMCadre"></div>
+
+                  <div class="itmRepModeD" id="dTrouver">
+              <div class="header">
+                <span>
+                  <svg fill="currentColor" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linejoin: round; stroke-miterlimit: 2;"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <rect id="Icons" x="-640" y="-128" width="1280" height="800" style="fill:none;"></rect> <g id="Icons1" serif:id="Icons"> <g id="Strike"> </g> <g id="H1"> </g> <g id="H2"> </g> <g id="H3"> </g> <g id="list-ul"> </g> <g id="hamburger-1"> </g> <g id="hamburger-2"> </g> <g id="list-ol"> </g> <g id="list-task"> </g> <g id="trash"> </g> <g id="vertical-menu"> </g> <g id="horizontal-menu"> </g> <g id="sidebar-2"> </g> <g id="Pen"> </g> <g id="Pen1" serif:id="Pen"> </g> <g id="clock"> </g> <g id="external-link"> </g> <g id="hr"> </g> <g id="info"> </g> <g id="warning"> </g> <g id="plus-circle"> </g> <g id="minus-circle"> </g> <g id="vue"> </g> <g id="cog"> </g> <g id="logo"> </g> <g id="radio-check"> </g> <g id="eye-slash"> </g> <g id="eye"> </g> <g id="toggle-off"> </g> <g id="shredder"> </g> <path d="M39.94,44.142c-3.387,2.507 7.145,-8.263 4.148,-4.169c0.075,-0.006 -0.064,0.221 -0.53,0.79c0,0 8.004,7.95 11.933,11.996c1.364,1.475 -1.097,4.419 -2.769,2.882c-3.558,-3.452 -11.977,-12.031 -11.99,-12.045l-0.792,0.546Z"></path> <path d="M28.179,48.162c5.15,-0.05 10.248,-2.183 13.914,-5.806c4.354,-4.303 6.596,-10.669 5.814,-16.747c-1.34,-10.415 -9.902,-17.483 -19.856,-17.483c-7.563,0 -14.913,4.731 -18.137,11.591c-2.468,5.252 -2.473,11.593 0,16.854c3.201,6.812 10.431,11.518 18.008,11.591c0.086,0 0.172,0 0.257,0Zm-0.236,-3.337c-7.691,-0.074 -14.867,-6.022 -16.294,-13.648c-1.006,-5.376 0.893,-11.194 4.849,-15.012c4.618,-4.459 11.877,-5.952 17.913,-3.425c5.4,2.261 9.442,7.511 10.187,13.295c0.638,4.958 -1.141,10.154 -4.637,13.733c-3.067,3.14 -7.368,5.014 -11.803,5.057c-0.072,0 -0.143,0 -0.215,0Z" style="fill-rule:nonzero;"></path> <g id="spinner--loading--dots-" serif:id="spinner [loading, dots]"> </g> <g id="react"> </g> <g id="check-selected"> </g> <g id="turn-off"> </g> <g id="code-block"> </g> <g id="user"> </g> <g id="coffee-bean"> </g> <g id="coffee-beans"> <g id="coffee-bean1" serif:id="coffee-bean"> </g> </g> <g id="coffee-bean-filled"> </g> <g id="coffee-beans-filled"> <g id="coffee-bean2" serif:id="coffee-bean"> </g> </g> <g id="clipboard"> </g> <g id="clipboard-paste"> </g> <g id="clipboard-copy"> </g> <g id="Layer1"> </g> </g> </g></svg>
+                  <span>Trouver</span>
+                </span>
+                <div>80%</div>
+              </div>
+              <div class="barre">
+                <div class="barreInG" style="width : 50%"></div>
+                <div class="barreInO"></div>
+              </div>
+
+              <div class="bottom">
+                <div class="bottomLeft">
+                <span>702</span>
+                <div>bonnes</div>
+                </div>
+
+                <div class="bottomRight">
+                <span>1200</span>
+                <div>au total</div>
+                </div>
+
+
+              </div>
+            </div>
+
+
+          <div class="lineMCadre"></div>
+            
+               <div class="itmRepModeD" id="dClasser">
+              <div class="header">
+                <span>
+                  <svg viewBox="0 0 136 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M124.667 65.1657C124.667 63.6073 123.398 62.3323 121.834 62.3323H119.001C115.873 62.3323 113.335 59.7993 113.335 56.6656C113.335 53.5319 115.873 50.9988 119.001 50.9988C120.565 50.9988 121.834 49.7238 121.834 48.1655C121.834 46.6071 120.565 45.3321 119.001 45.3321H107.668C104.541 45.3321 102.002 42.799 102.002 39.6653C102.002 36.5316 104.541 33.9986 107.668 33.9986H119.001C126.809 33.9986 133.167 40.351 133.167 48.1655C133.167 50.5682 132.561 52.8349 131.501 54.8239C134.266 57.4079 136 61.0856 136 65.1657C136 72.9801 129.642 79.3326 121.834 79.3326H107.668C104.541 79.3326 102.002 76.7995 102.002 73.6658C102.002 70.5321 104.541 67.9991 107.668 67.9991H121.834C123.398 67.9991 124.667 66.724 124.667 65.1657ZM9.96384 43.3771C8.12795 44.3687 6.41672 45.2924 5.00013 46.1538C1.0847 48.5395 -0.76819 52.5345 0.29708 56.3256C1.31702 59.9749 4.78481 62.3323 9.11955 62.3323H28.3397C31.4676 62.3323 34.0061 59.7993 34.0061 56.6656C34.0061 53.5319 31.4676 50.9988 28.3397 50.9988H19.6249C26.8268 46.8904 34.0061 41.728 34.0061 33.9986C34.0061 24.6258 26.3792 16.9984 17.0071 16.9984C7.63498 16.9984 0.00809722 24.6258 0.00809722 33.9986C0.00809722 37.1323 2.54661 39.6653 5.67443 39.6653C8.80224 39.6653 11.3408 37.1323 11.3408 33.9986C11.3408 30.8649 13.8849 28.3318 17.0071 28.3318C20.1292 28.3318 22.6734 30.8705 22.6734 33.9986C22.6734 36.5146 13.1087 41.677 9.96384 43.3771ZM60.6775 17.4517L62.3377 15.7913V39.6653C62.3377 42.799 64.8762 45.3321 68.0041 45.3321C71.1319 45.3321 73.6704 42.799 73.6704 39.6653V8.18656C73.6704 4.86585 71.6872 1.90214 68.6217 0.627126C65.5505 -0.642225 62.0487 0.0491175 59.7029 2.39515L52.6653 9.43325C50.4498 11.6489 50.4498 15.2303 52.6653 17.446C54.8808 19.6617 58.4676 19.6674 60.6775 17.4517ZM73.6704 56.6656H62.3377C54.5125 56.6656 48.1719 63.0067 48.1719 70.8324V121.833C48.1719 129.659 54.5125 136 62.3377 136H73.6704C81.4956 136 87.8362 129.659 87.8362 121.833V70.8324C87.8362 63.0067 81.4956 56.6656 73.6704 56.6656ZM121.834 90.666H113.335C105.509 90.666 99.1689 97.0071 99.1689 104.833V121.833C99.1689 129.659 105.509 136 113.335 136H121.834C129.659 136 136 129.659 136 121.833V104.833C136 97.0071 129.659 90.666 121.834 90.666ZM22.6734 73.6658H14.1739C6.34872 73.6658 0.00809722 80.0069 0.00809722 87.8327V121.833C0.00809722 129.659 6.34872 136 14.1739 136H22.6734C30.4986 136 36.8392 129.659 36.8392 121.833V87.8327C36.8392 80.0069 30.4986 73.6658 22.6734 73.6658Z" fill="currentColor"/>
+</svg>
+
+                  <span>Classer</span>
+                </span>
+                <div>80%</div>
+              </div>
+              <div class="barre">
+                <div class="barreInG" style="width : 50%"></div>
+                <div class="barreInO"></div>
+              </div>
+
+              <div class="bottom">
+                <div class="bottomLeft">
+                <span>702</span>
+                <div>bonnes</div>
+                </div>
+
+                <div class="bottomRight">
+                <span>1200</span>
+                <div>au total</div>
+                </div>
+
+
+              </div>
+            </div>
+
+
           </div>
           </div>
 
@@ -35884,7 +36139,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         el.style.maxHeight = el.getBoundingClientRect().height + "px";
         void el.offsetHeight;
         el.style.transition = "";
-        el.style.maxHeight = "0px";
+        el.style.maxHeight = "";
         el.style.padding = "";
       }
 
@@ -45454,6 +45709,21 @@ document.getElementById('trackRange').addEventListener('click', e => {
   bars.addEventListener('pointerup', end);
   bars.addEventListener('pointercancel', end);
 })();
+
+
+  const headerRepMode = getId('headerRepMode')
+  const contentRepMode = getId('contentRepMode')
+
+  headerRepMode.addEventListener('click',()=>{
+    contentRepMode.classList.contains('active') ? 
+    (reduceHeight(contentRepMode), contentRepMode.classList.remove('active') ) 
+    : 
+    (maxHeight(contentRepMode, "0.2rem 0"), contentRepMode.classList.add('active'))
+  })
+
+
+
+
 
       // fin script user
 
