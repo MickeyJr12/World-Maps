@@ -7010,9 +7010,7 @@
 
       body:has(#contentRepMode.active) {
         #boxArrowUser {
-          svg {
             transform: rotate(90deg);
-          }
         }
       }
       #itmRepMode {
@@ -7034,11 +7032,11 @@
         display: flex;
         align-items: center;
         height: 100%;
+        transform: rotate(-90deg);
+        transition: transform 0.4s ease;
         svg {
           height: 0.92rem;
-          transform: rotate(-90deg);
           fill: rgba(0, 0, 0, 0.5);
-          transition: transform 0.3s ease;
         }
       }
 
@@ -48681,6 +48679,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             almostClasser.set(getQNumber(), true);
             spanNext.textContent = "~ Presque !";
             majStreakGood(false, L_config.m);
+            nbrTotBad += 1;
             playSound("bad");
             hapticFeedback("error");
           } else if (nbrGood < nbr / 2) {
