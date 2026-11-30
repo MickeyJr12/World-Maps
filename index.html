@@ -7145,6 +7145,8 @@
           display: flex;
           justify-content: space-between;
           align-items: center;
+          box-sizing: border-box;
+          padding-bottom : 0.15rem;
           width: 100%;
           font-size: 0.68rem;
           .bottomLeft {
@@ -7152,10 +7154,14 @@
             align-items: flex-end;
             gap: 0.25rem;
             span {
+              display : flex; 
+              align-items : flex-end;
               color: rgba(17, 191, 92, 0.8);
               font-weight: 500;
             }
             div {
+              display : flex;
+              align-items : flex-end;
               color: rgba(0, 0, 0, 0.5);
               font-weight: 200;
             }
@@ -7165,11 +7171,15 @@
             align-items: flex-end;
             gap: 0.25rem;
             span {
+              display : flex;
+              align-items : flex-end;
               font-size: 0.92rem;
               color: rgba(0, 0, 0, 0.5);
               font-weight: 400;
             }
             div {
+              display : flex;
+              align-items : flex-end;
               color: rgba(0, 0, 0, 0.5);
               font-weight: 200;
             }
@@ -7181,7 +7191,7 @@
       .mCadreTrack {
         background: #fff;
         border-radius: 1.25rem;
-        padding: 1.1rem 1rem;
+        padding: 1rem;
         width: 100%;
         box-sizing: border-box;
         box-shadow: 0 2px 12px rgba(18, 48, 240, 0.12);
