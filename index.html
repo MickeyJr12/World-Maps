@@ -46169,7 +46169,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         selectTrack = (i) => {
-          [...bars.children].forEach((c, j) =>
+          hapticFeedback("light")
+          ;[...bars.children].forEach((c, j) =>
             c.classList.toggle("sel", j === i),
           );
           $("trackBig").textContent = formatDuration(v[i]);
