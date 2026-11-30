@@ -7278,16 +7278,16 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        margin-top: 16px;
-        padding-top: 12px;
+        margin-top: 0.4rem;
+        padding-top: 0.2rem;
         border-top: 1px solid #e3e6fb;
-        font-size: 14px;
+        font-size: 0.8rem;
         color: #6b74b8;
-        font-weight: 600;
+        font-weight: 500;
       }
       .trackTotal b {
         color: #14206b;
-        font-size: 16px;
+        font-size: 0.92rem;
       }
       /* fin CSS playTime */
 
@@ -16996,6 +16996,8 @@
           </div>
         </div>
 
+<!-- HTML playtime -->
+
         <div class="mCadreTrack">
           <div class="trackHead">
             <span id="trackTitle"></span>
@@ -17010,7 +17012,14 @@
           </div>
           <div id="trackBars"></div>
           <div id="trackAxis"></div>
+<div class="trackTotal">
+  <span id="trackTotalLbl"></span>
+  <b id="trackTotalVal"></b>
+</div>
         </div>
+<!-- Fin HTML playtime -->
+
+
       </div>
     </div>
     <!-- Fin cadreUser -->
@@ -45993,8 +46002,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         getId("nbrRepTot").textContent = fmtN(totRep);
+        getId("totalTime").textContent = formatDuration(Math.floor(getTotTime()));
 
-        getId("totalTime").textContent = formatDuration(getTotTime());
       }
 
       // chrono selon le temps
@@ -46081,6 +46090,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           avg: "moy.",
           day: "jour",
           month: "mois",
+           tw: "Total des 7 derniers jours",
+  tm: "Total des 30 derniers jours",
+  ty: "Total des 12 derniers mois",
         },
         en: {
           title: "Play time",
@@ -46094,6 +46106,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           avg: "avg.",
           day: "day",
           month: "month",
+           tw: "Total, last 7 days",
+  tm: "Total, last 30 days",
+  ty: "Total, last 12 months",
         },
       };
 
@@ -46158,31 +46173,29 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         selectTrack = (i) => {
-          [...bars.children].forEach((c, j) =>
-            c.classList.toggle("sel", j === i),
-          );
-          $("trackBig").textContent = formatDuration(v[i]);
-          $("trackSub").textContent =
-            r === "y"
-              ? ds[i].toLocaleDateString(loc, {
-                  month: "long",
-                  year: "numeric",
-                })
-              : ds[i].toLocaleDateString(loc, {
-                  weekday: "short",
-                  day: "numeric",
-                  month: "short",
-                });
-        };
+  [...bars.children].forEach((c, j) =>
+    c.classList.toggle("sel", j === i),
+  );
+  $("trackBig").textContent = formatDuration(v[i]);
+  $("trackSub").textContent =
+    r === "y"
+      ? ds[i].toLocaleDateString(loc, { month: "long", year: "numeric" })
+      : ds[i].toLocaleDateString(loc, {
+          weekday: "short",
+          day: "numeric",
+          month: "short",
+        });
+};
 
-        bars.classList.toggle(
-          "scrub",
-          r === "m",
-        ); /* mode glissement actif seulement sur 30 j */
+        bars.classList.toggle("scrub", r === "m");
 
-        $("trackBig").textContent = formatDuration(somme);
-        $("trackSub").textContent =
-          `${per} · ${T.avg} ${formatDuration(somme / n)} / ${moyLbl}`;
+        /* pied de cadre : total de la période */
+        $("trackTotalLbl").textContent = T["t" + r];
+        $("trackTotalVal").textContent = formatDuration(somme);
+
+        /* affichage initial : le dernier jour (aujourd'hui) / le mois en cours */
+        selectTrack(n - 1);
+
       }
 
       document.getElementById("trackRange").addEventListener("click", (e) => {
@@ -47904,7 +47917,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (L_config.m !== "modeClasser") {
           cadreNext.classList.remove("good", "bad", "none", "visible");
         }
-        pauseChrono();
+        pauseChrono();        
+        pauseChronoUser();        
         idMauvaiseReponse = "null";
         currentChrono = val;
         currentChronoQ = 0;
@@ -48426,7 +48440,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   ? (L_config.sub ? D_us : L_q)[p_id].s
                   : (L_config.sub ? D_us : L_q)[p_id].p,
               );
-
               const nbrClasser = document.createElement("div");
               nbrClasser.className = "nbrClasser";
               const jsp = document.createElement("div");
@@ -48924,7 +48937,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       let lastTickUser = 0;
       function startChronoUser(timeQ, numQ) {
-        if (numQ === 1) return;
         currentChronoUser = timeQ; /* point de départ */
         lastTickUser = Date.now();
         intervChronoUser = setInterval(tickChronoUser, 100);
@@ -49139,8 +49151,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         // btnCarte.classList.remove("lockP");
         // btnCartePm.classList.remove("lockP");
 
+
         startChronoQ(currentChronoQ);
-        startChronoUser(currentChronoUser);
         spnScore.textContent = score;
         btnCarte.style.opacity = "0";
         if (L_config.m === "modeChoix") {
