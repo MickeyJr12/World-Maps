@@ -46186,7 +46186,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                 });
         };
 
-        bars.classList.toggle("scrub", r === "m");
+        bars.classList.toggle("scrub", ["m","y"].includes(r) );
 
         /* pied de cadre : total de la période */
         $("trackTotalLbl").textContent = T["t" + r];
@@ -46224,7 +46224,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         };
 
         bars.addEventListener("pointerdown", (e) => {
-          if (rangeTrack !== "m")
+          if (!["m","y"].includes(rangeTrack))
             return; /* inactif en 7 j et 12 mois : le clic normal s'en charge */
           e.stopPropagation(); /* évite que le cadre entier se mette à glisser */
           bars.setPointerCapture(e.pointerId);
