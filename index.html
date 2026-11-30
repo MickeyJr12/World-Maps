@@ -6823,12 +6823,11 @@
         align-items: center;
         overflow-y: auto;
         padding: 0.8rem;
-        padding-bottom : calc(var(--areaB) + 0.8rem);
+        padding-bottom: calc(var(--areaB) + 0.8rem);
         gap: 0.8rem;
         overflow-y: auto;
         scrollbar-width: none;
 
-        
         --fade: 0.25rem; /* hauteur du dégradé */
         -webkit-mask-image: linear-gradient(
           to bottom,
@@ -6844,9 +6843,6 @@
           black calc(100% - var(--fade)),
           transparent 100%
         );
-      
-
-
       }
       #topMCadreUser {
         color: white;
@@ -7010,7 +7006,7 @@
 
       body:has(#contentRepMode.active) {
         #boxArrowUser {
-            transform: rotate(90deg);
+          transform: rotate(90deg);
         }
       }
       #itmRepMode {
@@ -7124,13 +7120,13 @@
             border-bottom-left-radius: 50rem;
             background: rgba(17, 191, 92, 0.8);
           }
-          .barreInG.none{
-            width : 100%;
-            border-radius : 50rem;
-            background : rgba(205,205,205);
+          .barreInG.none {
+            width: 100%;
+            border-radius: 50rem;
+            background: rgba(205, 205, 205);
           }
-          .barreInG.all{
-            border-radius : 50rem;
+          .barreInG.all {
+            border-radius: 50rem;
           }
           .barreInO {
             height: 100%;
@@ -7139,8 +7135,8 @@
             flex: 1;
             background: rgb(235, 136, 15);
           }
-          .barreInO.all{
-            border-radius : 50rem;
+          .barreInO.all {
+            border-radius: 50rem;
           }
         }
 
@@ -16996,7 +16992,7 @@
           </div>
         </div>
 
-<!-- HTML playtime -->
+        <!-- HTML playtime -->
 
         <div class="mCadreTrack">
           <div class="trackHead">
@@ -17012,14 +17008,12 @@
           </div>
           <div id="trackBars"></div>
           <div id="trackAxis"></div>
-<div class="trackTotal">
-  <span id="trackTotalLbl"></span>
-  <b id="trackTotalVal"></b>
-</div>
+          <div class="trackTotal">
+            <span id="trackTotalLbl"></span>
+            <b id="trackTotalVal"></b>
+          </div>
         </div>
-<!-- Fin HTML playtime -->
-
-
+        <!-- Fin HTML playtime -->
       </div>
     </div>
     <!-- Fin cadreUser -->
@@ -45878,7 +45872,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function fillCadreUser() {
         getId("totalTime").textContent = formatDuration(
-          Math.floor(currentChronoUser),
+          Math.floor(getTotTime()),
         );
         renderTrack(); /* avant le return, pour toujours se mettre à jour */
         const itmRepGood = getId("itmRepGood");
@@ -45887,11 +45881,11 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const itmRepTrackGood = getId("itmRepTrackGood");
 
-        contentRepMode.style.transition  = "none"
-        contentRepMode.style.maxHeight = "0"
-        contentRepMode.style.padding = "0"
-        contentRepMode.classList.remove('active')
-        requestAnimationFrame(()=>contentRepMode.style.transition = "")
+        contentRepMode.style.transition = "none";
+        contentRepMode.style.maxHeight = "0";
+        contentRepMode.style.padding = "0";
+        contentRepMode.classList.remove("active");
+        requestAnimationFrame(() => (contentRepMode.style.transition = ""));
 
         if (
           itmRepGood.querySelector(".nbrRep").textContent ===
@@ -45911,85 +45905,73 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         itmRepTrackGood.querySelector(".nbrRep").textContent =
           fmtN(maxStreakGood);
 
-        
         //****
 
-
-
-        const L_choix = D_stat.get('good').modeChoix
+        const L_choix = D_stat.get("good").modeChoix;
         let nChoix = 0;
 
-        Object.values(L_choix).forEach(val=>{
-          Object.values(val).map(n=> nChoix += n)
-        })
+        Object.values(L_choix).forEach((val) => {
+          Object.values(val).map((n) => (nChoix += n));
+        });
 
-        const L_allChoix = D_stat.get('all').modeChoix
+        const L_allChoix = D_stat.get("all").modeChoix;
         let nAllChoix = 0;
 
-        Object.values(L_allChoix).forEach(val=>{
-          Object.values(val).map(n=> nAllChoix += n)
-        })
+        Object.values(L_allChoix).forEach((val) => {
+          Object.values(val).map((n) => (nAllChoix += n));
+        });
 
-
-
-
-        const L_trouver = D_stat.get('good').modeTrouver
+        const L_trouver = D_stat.get("good").modeTrouver;
         let nTrouver = 0;
 
-        Object.values(L_trouver).forEach(val=>{
-          Object.values(val).map(n=> nTrouver += n)
-        })
+        Object.values(L_trouver).forEach((val) => {
+          Object.values(val).map((n) => (nTrouver += n));
+        });
 
-        const L_allTrouver = D_stat.get('all').modeTrouver
+        const L_allTrouver = D_stat.get("all").modeTrouver;
         let nAllTrouver = 0;
 
-        Object.values(L_allTrouver).forEach(val=>{
-          Object.values(val).map(n=> nAllTrouver += n)
-        })
+        Object.values(L_allTrouver).forEach((val) => {
+          Object.values(val).map((n) => (nAllTrouver += n));
+        });
 
-
-        let nClasser = D_stat.get('good').modeClasser
-        let nAllClasser = D_stat.get('all').modeClasser
-
+        let nClasser = D_stat.get("good").modeClasser;
+        let nAllClasser = D_stat.get("all").modeClasser;
 
         const D_rep = {
-        "d4Choix" : {n : nChoix, all : nAllChoix}, 
-        "dTrouver" : {n : nTrouver, all : nAllTrouver},
-        "dClasser" : {n : nClasser, all : nAllClasser},
-      }
+          d4Choix: { n: nChoix, all: nAllChoix },
+          dTrouver: { n: nTrouver, all: nAllTrouver },
+          dClasser: { n: nClasser, all: nAllClasser },
+        };
 
-      ;[d4Choix,dTrouver,dClasser].forEach(el=>{
-        const n = D_rep[el.id].n
-        const all = D_rep[el.id].all
-        const noRep = all === 0;
-        el.querySelector('.header').querySelector('div').textContent = all === 0 ? "-" : Math.floor(n*100/all) + "%";
-        el.querySelector('.bottomLeft').querySelector('span').textContent = noRep ? "" : n;
-        el.querySelector('.bottomLeft').querySelector('div').textContent = noRep ? D_ilg.pasencorejoue[currentIlg] : D_ilg[n > 1 ? "bonnes" : "bonne"][currentIlg] ;
-        
-        el.querySelector('.bottomRight').querySelector('span').textContent = all
+        [d4Choix, dTrouver, dClasser].forEach((el) => {
+          const n = D_rep[el.id].n;
+          const all = D_rep[el.id].all;
+          const noRep = all === 0;
+          el.querySelector(".header").querySelector("div").textContent =
+            all === 0 ? "-" : Math.floor((n * 100) / all) + "%";
+          el.querySelector(".bottomLeft").querySelector("span").textContent =
+            noRep ? "" : n;
+          el.querySelector(".bottomLeft").querySelector("div").textContent =
+            noRep
+              ? D_ilg.pasencorejoue[currentIlg]
+              : D_ilg[n > 1 ? "bonnes" : "bonne"][currentIlg];
 
-        const barreIng = el.querySelector('.barreInG')
-        barreIng.classList.toggle('none',noRep);
-        barreIng.classList.toggle('none',noRep);
-        barreIng.classList.toggle('all', n === all);
-        all !== 0 ? barreIng.style.width = `${Math.floor(n*100/all)}%` : "";
+          el.querySelector(".bottomRight").querySelector("span").textContent =
+            all;
 
-        el.querySelector('.barreInO').classList.toggle('all', n === 0);
+          const barreIng = el.querySelector(".barreInG");
+          barreIng.classList.toggle("none", noRep);
+          barreIng.classList.toggle("none", noRep);
+          barreIng.classList.toggle("all", n === all);
+          all !== 0
+            ? (barreIng.style.width = `${Math.floor((n * 100) / all)}%`)
+            : "";
 
-
-
-      })
-
-
-
-
-
-
-
+          el.querySelector(".barreInO").classList.toggle("all", n === 0);
+        });
 
         //****
-
-
 
         const totRep = nbrTotGood + nbrTotBad;
         const ringArc = getId("ringArc");
@@ -46002,8 +45984,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         getId("nbrRepTot").textContent = fmtN(totRep);
-        getId("totalTime").textContent = formatDuration(Math.floor(getTotTime()));
-
       }
 
       // chrono selon le temps
@@ -46032,10 +46012,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       /* Transfère les secondes entières vers D_time, garde les ms restantes */
       function flushTemps() {
         for (const k in pending) {
-          const sec = Math.floor(pending[k] / 1000);
-          if (!sec) continue;
-          pending[k] -= sec * 1000;
-          D_time.j[k] = (D_time.j[k] || 0) + sec;
+          if (!pending[k]) continue;
+          D_time.j[k] = (D_time.j[k] || 0) + pending[k] / 1000;
+          pending[k] = 0;
         }
         /* regroupe par mois les jours de plus de 400 jours */
         const limite = dayKey(new Date(Date.now() - 400 * 864e5));
@@ -46090,9 +46069,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           avg: "moy.",
           day: "jour",
           month: "mois",
-           tw: "Total des 7 derniers jours",
-  tm: "Total des 30 derniers jours",
-  ty: "Total des 12 derniers mois",
+          tw: "Total des 7 derniers jours",
+          tm: "Total des 30 derniers jours",
+          ty: "Total des 12 derniers mois",
         },
         en: {
           title: "Play time",
@@ -46106,9 +46085,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           avg: "avg.",
           day: "day",
           month: "month",
-           tw: "Total, last 7 days",
-  tm: "Total, last 30 days",
-  ty: "Total, last 12 months",
+          tw: "Total, last 7 days",
+          tm: "Total, last 30 days",
+          ty: "Total, last 12 months",
         },
       };
 
@@ -46173,19 +46152,22 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
         selectTrack = (i) => {
-  [...bars.children].forEach((c, j) =>
-    c.classList.toggle("sel", j === i),
-  );
-  $("trackBig").textContent = formatDuration(v[i]);
-  $("trackSub").textContent =
-    r === "y"
-      ? ds[i].toLocaleDateString(loc, { month: "long", year: "numeric" })
-      : ds[i].toLocaleDateString(loc, {
-          weekday: "short",
-          day: "numeric",
-          month: "short",
-        });
-};
+          [...bars.children].forEach((c, j) =>
+            c.classList.toggle("sel", j === i),
+          );
+          $("trackBig").textContent = formatDuration(v[i]);
+          $("trackSub").textContent =
+            r === "y"
+              ? ds[i].toLocaleDateString(loc, {
+                  month: "long",
+                  year: "numeric",
+                })
+              : ds[i].toLocaleDateString(loc, {
+                  weekday: "short",
+                  day: "numeric",
+                  month: "short",
+                });
+        };
 
         bars.classList.toggle("scrub", r === "m");
 
@@ -46195,7 +46177,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         /* affichage initial : le dernier jour (aujourd'hui) / le mois en cours */
         selectTrack(n - 1);
-
       }
 
       document.getElementById("trackRange").addEventListener("click", (e) => {
@@ -47917,8 +47898,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (L_config.m !== "modeClasser") {
           cadreNext.classList.remove("good", "bad", "none", "visible");
         }
-        pauseChrono();        
-        pauseChronoUser();        
+        pauseChrono();
+        pauseChronoUser();
         idMauvaiseReponse = "null";
         currentChrono = val;
         currentChronoQ = 0;
@@ -49150,7 +49131,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         oneTimeMap = false;
         // btnCarte.classList.remove("lockP");
         // btnCartePm.classList.remove("lockP");
-
 
         startChronoQ(currentChronoQ);
         spnScore.textContent = score;
