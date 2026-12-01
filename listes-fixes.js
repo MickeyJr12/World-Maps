@@ -323,7 +323,7 @@ const P_info = {
             "ME",
             "GR",
             "MK",
-            null
+            "XK",
         ],
         "mapLink": "https://goo.gl/maps/BzN9cTuj68ZA8SyZ8",
         "brics": false,
@@ -7788,7 +7788,7 @@ const P_info = {
             "AL",
             "BA",
             "HR",
-            null,
+            "XK",
             "RS"
         ],
         "mapLink": "https://goo.gl/maps/4THX1fM7WqANuPbB8",
@@ -8006,7 +8006,7 @@ const P_info = {
             "AL",
             "BG",
             "GR",
-            null,
+            "XK",
             "RS"
         ],
         "mapLink": "https://goo.gl/maps/55Q8MEnF6ACdu3q79",
@@ -10567,7 +10567,7 @@ const P_info = {
             "BG",
             "HR",
             "HU",
-            null,
+            "XK",
             "MK",
             "ME",
             "RO"
@@ -136724,5 +136724,7 @@ const desFlag = {
         "en": "the bird represents the long history of the country; white stands for peace, green for agriculture, yellow for mineral wealth, red for the blood shed to achieve independence, and black for the people"
     }
 }
+
+
 
 
