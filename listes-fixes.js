@@ -48818,68 +48818,6 @@ const D_pic = {
             }
         },
         {
-            "id": "Q43512",
-            "name": {
-                "fr": "K2",
-                "en": "K2"
-            },
-            "city": {
-                "id": "Q911737",
-                "fr": "Xian autonome tadjik de Taxkorgan",
-                "en": "Taxkorgan Tajik Autonomous County"
-            },
-            "country": {
-                "id": "Q408",
-                "iso": "AU",
-                "fr": "Australie",
-                "en": "Australia"
-            },
-            "coordinates": {
-                "latitude": 35.881111111111,
-                "longitude": 76.513333333333
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chogori.jpg/1280px-Chogori.jpg",
-            "file": "Chogori.jpg",
-            "author": "Zacharie Grossen",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chogori.jpg",
-            "fame": 112,
-            "description": {
-                "fr": "Le K2 est un sommet du massif du Karakoram ou Karakorum, qui est situé sur la frontière sino-pakistanaise, dans la région autonome du Gilgit-Baltistan. Pilier sud-ouest ou Magic Line, techniquement difficile, 1986. Face sud ou Polish Line, première et unique ascension en 1986. Dent sud-sud-ouest, 1994.",
-                "en": "K2, also known as Mount Godwin-Austen, at 8,611 metres above sea level, is the second-highest mountain on Earth, after Mount Everest at 8,849 metres. 2019 On 25 July 2019, Anja Blacha became the first German woman to summit K2. She climbed without the use of supplemental oxygen. 2022 On 22 July 2022, 145 summits on K2 were recorded in a single day, making it a record for the highest number of summits in a single day ever on K2. The 2022 season also saw the highest number of summits in a season at 200, taking over the previous record of 62 summits in 2018."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "K2",
-                    "url": "https://fr.wikipedia.org/wiki/K2",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=241055470",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/K2?action=history",
-                    "revisionDate": "2026-11-05",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « K2 », version du 2026-11-05 (https://fr.wikipedia.org/w/index.php?oldid=241055470). Auteurs : voir https://fr.wikipedia.org/wiki/K2?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "K2",
-                    "url": "https://en.wikipedia.org/wiki/K2",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1385799229",
-                    "historyUrl": "https://en.wikipedia.org/wiki/K2?action=history",
-                    "revisionDate": "2026-11-15",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « K2 », version du 2026-11-15 (https://en.wikipedia.org/w/index.php?oldid=1385799229). Auteurs : voir https://en.wikipedia.org/wiki/K2?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q45178",
             "name": {
                 "fr": "opéra de Sydney",
@@ -49094,10 +49032,10 @@ const D_pic = {
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraser_Island_view_from_Indian_Head.jpg",
             "fame": 62,
             "description": {
-                "fr": "L'île Fraser",
+                "fr": "K'gari, également connue sous son ancien nom de Fraser Island, est une île de sable classée au patrimoine mondial, située le long de la côte sud-est, dans la région de Wide Bay–Burnett, dans le Queensland, en Australie. Le gouvernement du Queensland a géré le site de Bogimbah sous la direction du fils et de l'épouse d'Archibald Meston jusqu'en février 1900, date à laquelle la gestion a été transférée au Conseil australien des missions. À cette époque, Bogimbah était devenu un centre de détention pour les populations autochtones de tout le Queensland.",
                 "en": "K'gari, also known by its former name Fraser Island, is a World Heritage-listed sand island along the south-eastern coast in the Wide Bay–Burnett region of Queensland, Australia. The Queensland Government ran the Bogimbah site under the direction of Archibald Meston's son and wife until February 1900, when control was handed over to the Australian Board of Missions. By this time, Bogimbah had become an incarceration facility for Indigenous people from around Queensland."
             },
-            "initIlgDes": null,
+            "initIlgDes": "en",
             "textSource": {
                 "fr": {
                     "type": "wikipedia",
@@ -50991,7 +50929,7 @@ const D_pic = {
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis.jpg",
             "fame": 68,
             "description": {
-                "fr": "Manneken-Pis [ma.nə.kən.pis], signifiant « le petit homme [qui] pisse » en bruxellois, est une fontaine sous la forme d'une statue en bronze de 55,5 centimètres de hauteur qui représente un petit garçon nu en train d'uriner. L'obscurité entourant ses origines a donné matière à de nombreuses historiettes. Le premier à les mettre par écrit en 1824 est le prolifique auteur français Jacques Collin de Plancy. D'autres sont ensuite rapportées par différents écrivains, dont Guillaume Devogel dans ses célèbres Légendes bruxelloises.",
+                "fr": "Manneken-Pis, signifiant « le petit homme [qui] pisse » en bruxellois, est une fontaine sous la forme d'une statue en bronze de 55,5 centimètres de hauteur qui représente un petit garçon nu en train d'uriner. L'obscurité entourant ses origines a donné matière à de nombreuses historiettes. Le premier à les mettre par écrit en 1824 est le prolifique auteur français Jacques Collin de Plancy. D'autres sont ensuite rapportées par différents écrivains, dont Guillaume Devogel dans ses célèbres Légendes bruxelloises.",
                 "en": "Manneken Pis is a landmark 55.5 cm bronze fountain sculpture in central Brussels, Belgium, depicting a puer mingens: a nude boy urinating into the fountain's basin. The story was passed down over time and the statue was erected as a tribute to the well-known legend. Another legend tells of the young boy who was awoken by a fire and was able to put out the fire with his urine. In the end, this helped stop the king's castle from burning down."
             },
             "initIlgDes": null,
@@ -73183,7 +73121,7 @@ const D_pic = {
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_new_old_amphitheater_in_Pula_Istria_(19629095974).jpg",
             "fame": 37,
             "description": {
-                "fr": "L'amphithéâtre de Pula ou colisée de Pula, est un amphithéâtre romain dans un état de conservation exceptionnel, situé à Pula, en Istrie. Ce colisée fut construit au Ier siècle, sous le règne de l'empereur Auguste, puis fut reconstruit et agrandi par l'empereur Vespasien, en 79 apr.",
+                "fr": "L'amphithéâtre de Pula ou colisée de Pula, est un amphithéâtre romain dans un état de conservation exceptionnel, situé à Pula, en Istrie. Ce colisée fut construit au Ier siècle, sous le règne de l'empereur Auguste, puis fut reconstruit et agrandi par l'empereur Vespasien, en 79 apr. J.-C.",
                 "en": "The Amphitheatre in Pula, better known as the Pula Arena, is a Roman amphitheatre located in Pula, Istria, Croatia. It is believed that construction began during the reign of Emperor Augustus and was funded by the central state treasury of the Roman Empire. It was replaced by a small stone amphitheatre during the reign of Emperor Claudius. In 79 AD it was enlarged to accommodate gladiator fights by Vespasian and to be completed in 81 AD under Emperor Titus."
             },
             "initIlgDes": null,
@@ -75219,7 +75157,7 @@ const D_pic = {
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:16-03-30-Klagemauer_Jerusalem_RalfR-DSCF7673.jpg",
             "fame": 84,
             "description": {
-                "fr": "Le mur des Lamentations — ou le Mur occidental selon l’appellation traditionnelle juive — est une partie du mur de soutènement de l'esplanade de l'ancien temple de Jérusalem, situé dans le quartier juif de la vieille ville de Jérusalem. J.-C. et détruit par les armées romaines en 70, à la suite de la première guerre judéo-romaine. Le mur actuel semble postérieur à l'extension hérodienne et daterait du début du Ier siècle apr.",
+                "fr": "Le mur des Lamentations — ou le Mur occidental selon l’appellation traditionnelle juive — est une partie du mur de soutènement de l'esplanade de l'ancien temple de Jérusalem, situé dans le quartier juif de la vieille ville de Jérusalem. J.-C. et détruit par les armées romaines en 70, à la suite de la première guerre judéo-romaine.",
                 "en": "The Western Wall is an ancient retaining wall of the built-up hill known to Jews and Christians as the Temple Mount of Jerusalem. This seems to indicate that Herod did not finish building the entire wall by the time of his death in 4 BCE. The find confirms the description by historian Josephus Flavius, which states that construction was finished only during the reign of King Agrippa II, Herod's great-grandson."
             },
             "initIlgDes": null,
@@ -105969,68 +105907,6 @@ const D_pic = {
             }
         },
         {
-            "id": "Q428858",
-            "name": {
-                "fr": "mosquée al-Haram",
-                "en": "Al-Masjid Al-Haram"
-            },
-            "city": {
-                "id": "Q5806",
-                "fr": "La Mecque",
-                "en": "Mecca"
-            },
-            "country": {
-                "id": "Q851",
-                "iso": "SA",
-                "fr": "Arabie saoudite",
-                "en": "Saudi Arabia"
-            },
-            "coordinates": {
-                "latitude": 21.4225,
-                "longitude": 39.82611111111111
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Khalili_Collection_Hajj_and_Arts_of_Pilgrimage_arc.pp_0211.04_CROP.jpg/1280px-Khalili_Collection_Hajj_and_Arts_of_Pilgrimage_arc.pp_0211.04_CROP.jpg",
-            "file": "Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.04 CROP.jpg",
-            "author": "Khalili Collections",
-            "license": "Public domain",
-            "licenseUrl": null,
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Hajj_and_Arts_of_Pilgrimage_arc.pp_0211.04_CROP.jpg",
-            "fame": 109,
-            "description": {
-                "fr": "La mosquée al-Haram, ou grande mosquée de la Mecque, est une mosquée à La Mecque, en Arabie saoudite. En outre, il doubla la taille de l'aile nord et l'ouest de la salle de prière, et bâtit le minaret de Bab al-Umra sur l'angle nord-ouest, qui fut le premier minaret de la mosquée. En 776, en raison du nombre croissant des pèlerins, le calife Al-Mahdî acheta, lors de son pèlerinage, les maisons situées entre la mosquée d'Al-Haram et le Mas'a.",
-                "en": "Masjid al-Haram, also known as the Great Mosque of Mecca, is a mosque in Mecca, Saudi Arabia, serving as the holiest and most important mosque in Islam. Furthermore, a Quranic verse recounting Muhammad's night journey —an event often presented today as a miracle— to the Masjid al-Aqsa offers clues suggesting that the Masjid al-Haram mentioned in the Quran might differ from the one located in Mecca."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Mosquée al-Haram",
-                    "url": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_al-Haram",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=241311483",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_al-Haram?action=history",
-                    "revisionDate": "2026-11-13",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Mosquée al-Haram », version du 2026-11-13 (https://fr.wikipedia.org/w/index.php?oldid=241311483). Auteurs : voir https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_al-Haram?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Masjid al-Haram",
-                    "url": "https://en.wikipedia.org/wiki/Masjid_al-Haram",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1387760127",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Masjid_al-Haram?action=history",
-                    "revisionDate": "2026-11-25",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Masjid al-Haram », version du 2026-11-25 (https://en.wikipedia.org/w/index.php?oldid=1387760127). Auteurs : voir https://en.wikipedia.org/wiki/Masjid_al-Haram?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q486080",
             "name": {
                 "fr": "Masjid al-Nabawi",
@@ -126710,68 +126586,6 @@ const D_pic = {
     ],
     "ZM": [
         {
-            "id": "Q43278",
-            "name": {
-                "fr": "chutes Victoria",
-                "en": "Victoria Falls"
-            },
-            "city": {
-                "id": "Q738382",
-                "fr": "Province Méridionale",
-                "en": "Southern Province"
-            },
-            "country": {
-                "id": "Q953",
-                "iso": "ZM",
-                "fr": "Zambie",
-                "en": "Zambia"
-            },
-            "coordinates": {
-                "latitude": -17.924777777778,
-                "longitude": 25.858055555556
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_05.jpg/1280px-Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_05.jpg",
-            "file": "Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 05.jpg",
-            "author": "Diego Delso",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_05.jpg",
-            "fame": 111,
-            "description": {
-                "fr": "Les chutes Victoria sont des chutes d'eau situées sur le fleuve Zambèze, qui constitue à cet endroit la frontière entre la Zambie, à proximité de la ville de Livingstone, et le Zimbabwe. Bien qu'elles fussent connues des populations locales sous le nom de Mosi-oa-Tunya, la « fumée qui gronde », David Livingstone, l'explorateur écossais qui fut le premier Européen à observer les chutes en 1855, les renomma en l'honneur de la reine Victoria du Royaume-Uni.",
-                "en": "Victoria Falls is a waterfall on the Zambezi River, located on the border between Zambia and Zimbabwe. David Livingstone was the first European recorded to have viewed the falls on 16 November 1855, from an island now known as Livingstone Island, one of two land masses in the middle of the river, immediately upstream from the falls near the Zambian shore."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Chutes Victoria",
-                    "url": "https://fr.wikipedia.org/wiki/Chutes_Victoria",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=241053783",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Chutes_Victoria?action=history",
-                    "revisionDate": "2026-11-05",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Chutes Victoria », version du 2026-11-05 (https://fr.wikipedia.org/w/index.php?oldid=241053783). Auteurs : voir https://fr.wikipedia.org/wiki/Chutes_Victoria?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Victoria Falls",
-                    "url": "https://en.wikipedia.org/wiki/Victoria_Falls",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1385744853",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Victoria_Falls?action=history",
-                    "revisionDate": "2026-11-15",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Victoria Falls », version du 2026-11-15 (https://en.wikipedia.org/w/index.php?oldid=1385744853). Auteurs : voir https://en.wikipedia.org/wiki/Victoria_Falls?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q1047206",
             "name": {
                 "fr": "lac Kariba",
@@ -136724,6 +136538,8 @@ const desFlag = {
         "en": "the bird represents the long history of the country; white stands for peace, green for agriculture, yellow for mineral wealth, red for the blood shed to achieve independence, and black for the people"
     }
 }
+
+
 
 
 

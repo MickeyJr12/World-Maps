@@ -45895,9 +45895,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       }
 
       function fillCadreUser() {
-        getId("totalTime").textContent = formatDuration(
-          Math.floor(getTotTime()),
-        );
+        getId("totalTime").textContent = formatDuration(getTotTime());
         renderTrack(); /* avant le return, pour toujours se mettre à jour */
         const itmRepGood = getId("itmRepGood");
 
@@ -51605,7 +51603,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
           requestAnimationFrame(() => {
             newFlag.style.borderRadius = "0.8rem";
-            newFlag.style.top = "calc(env(safe-area-inset-top) + 2rem)";
+            newFlag.style.top = currentCountry.id in desFlag ? "calc(env(safe-area-inset-top) + 2rem)" : "25%";
             newFlag.style.left = "1rem";
             newFlag.style.width = `min(calc(100% - 2rem),calc(20rem * ${ratio}))`;
             if (svgEl) {
