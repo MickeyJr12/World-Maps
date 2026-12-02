@@ -7483,13 +7483,14 @@
         color: #1330f2;
         box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
         outline: 1px solid rgba(255, 255, 255, 0.2);
-        transition: transform 0.25s ease;
+        transition: transform 0.25s ease, filter 0.2s ease;
         svg {
           height: 1.5rem;
         }
       }
       #btnUser:active {
         transform: scale(0.96);
+        filter : brightness(0.8);
       }
 
       /* Fin CSS user */
@@ -7524,8 +7525,8 @@
         font-size: 1.15rem;
         font-size: 1rem;
         gap: 0.25rem;
-        filter: grayscale(100%);
-        transition: transform 0.25s ease;
+        filter: grayscale(100%) brightness(1);
+        transition: transform 0.25s ease, filter 0.2s ease;
 
         #svgTrackR {
           .etincelle{
@@ -7538,12 +7539,13 @@
           display: flex;
         }
       }
-      #btnTrackDays:active {
+      #btnTrackDays.active:active {
         transform: scale(0.96);
+        filter : grayscale(0) brightness(0.8);
       }
       #btnTrackDays.active {
         /* Partie du jour jouée */
-        filter: grayscale(0);
+        filter: grayscale(0) brightness(1);
         outline: 1px solid rgba(255, 255, 255, 0.2);
         /* background: rgba(21, 54, 244, 1); */
         background: white;
@@ -7569,7 +7571,7 @@
       #btnTrackDays.freeze {
         /* Jouer une partie pour continer la série */
         outline: 1px dashed rgba(255, 255, 255, 0.2);
-        filter: grayscale(0);
+        filter: grayscale(0) brightness(1);
         background: rgba(21, 54, 244, 1);
         #svgTrackR {
           display: none;
