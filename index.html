@@ -16789,7 +16789,7 @@
 
       <div id="topMCadreTD">
         <div id="wrapperTop">
-          <div class="boxIconeTrack">
+          <div class="boxIconeTrack" id="mBoxIconeTD">
             <svg
               viewBox="-33 0 255 255"
               xmlns="http://www.w3.org/2000/svg"
@@ -46157,6 +46157,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       trackDaysUser.addEventListener('pointerdown',(e)=>e.stopPropagation())
       trackDaysUser.addEventListener('click',()=>{
         mCadreTrackDays.classList.add('active')
+        lancerEtincelles(boxsIconeTrack[1])
       })
 
 
@@ -46787,19 +46788,20 @@ cadreUser.addEventListener("pointercancel", finDragUser);
   };
 
   const id = setInterval(creer, intervalle);
-  return () => clearInterval(id); // appelle-la pour arrêter
+  D_etincelles.set(conteneur,id)
 }
 
 // Utilisation
-const D_stopEtincelles = new Map()
-D_stopEtincelles.set(boxsIconeTrack[0],lancerEtincelles(boxsIconeTrack[0]))
-// D_stopEtincelles.set(boxsIconeTrack[1],lancerEtincelles(boxsIconeTrack[1]))
-D_stopEtincelles.set(getId("svgTrackR"),lancerEtincelles(getId("svgTrackR")))
+const D_etincelles = new Map()
+
+lancerEtincelles(getId("svgTrackR"))
 
 
 btnTrackDays.addEventListener("click", () => {
         cadreTrackDays.classList.add("active");
         phoneHome.style.transform = "scale(0.95)";
+        lancerEtincelles(boxsIconeTrack[0])
+
       });
 
       cacheTrackDays.addEventListener('click',()=>mCrossTrackDays.click())
@@ -46809,6 +46811,8 @@ btnTrackDays.addEventListener("click", () => {
         mCadreTrackDays.style.top = "";
         cacheUser.style.opacity = "";
         mCadreTrackDays.classList.remove("active");
+        clearInterval(D_etincelles.get(getId('boxIconTD')))
+
       });
 
       btnPlayTrack.addEventListener("pointerdown", (e) => e.stopPropagation());
@@ -46830,6 +46834,7 @@ btnTrackDays.addEventListener("click", () => {
 
         phoneHome.style.transform = "";
         phoneHome.style.transition = "";
+        clearInterval(D_etincelles.get(getId('boxIconTD')))
       });
 
       // move track days
