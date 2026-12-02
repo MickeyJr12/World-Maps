@@ -6576,8 +6576,40 @@
             }
           }
 
+             .boxIconeTrack {
+          display: flex;
+          position: relative;
+          filter: grayscale(100%);
+          height: 2.8rem;
+          flex-shrink: 0;
+          justify-content: center;
+          align-items: center;
+          border-radius: 0.8rem;
+          background: rgba(218, 37, 37, 0.12);
+          padding: 0.6em;
+          background: radial-gradient(circle, rgba(177, 6, 6,0.18) 0%, rgba(218, 37, 37, 0.12) 50%, rgba(177, 6, 6,0.18) 100%);
+          .etincelle{
+            display : none;
+          }
+        }
+        .boxIconeTrack svg {
+          height: 100%;
+          transform-origin: 50% 90%;
+          filter: drop-shadow(0 2px 3px rgba(200, 60, 0, 0.35));
+        }
+        .boxIconeTrack.active {
+          filter: grayscale(0);
+          svg {
+          animation: flick 1.4s ease-in-out infinite;
 
-           #crossTrackDays {
+          }
+           .etincelle{
+            display : flex;
+          }
+        }
+
+
+           #mCrossTrackDays {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -6588,16 +6620,29 @@
         border-radius: 50%;
         transition: background 0.2s ease;
       }
-      #crossTrackDays svg {
+      #mCrossTrackDays svg {
         fill: rgba(255, 255, 255, 0.6);
         border-radius: 50%;
         height: 100%;
       }
-      #crossTrackDays:active {
+      #mCrossTrackDays:active {
         background: rgba(0, 0, 0, 0.05);
       }
 
-      #cadreTrackDays {
+      #topMCadreTD{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        box-sizing: border-box;
+        background: #fff;
+        padding: 0 0.4rem;
+        border-radius: 0.8rem;
+        margin-bottom: 0.6rem;
+        outline : 1px solid rgba(192, 57, 43, 0.2);
+        width: 100%;
+      }
+      #mCadreTrackDays {
         display: flex;
         flex-direction: column;
         touch-action: none;
@@ -6657,40 +6702,9 @@
             }
           }
         }
-        #boxIconeTrack {
-          display: flex;
-          position: relative;
-          filter: grayscale(100%);
-          height: 2.8rem;
-          flex-shrink: 0;
-          justify-content: center;
-          align-items: center;
-          border-radius: 0.8rem;
-          background: rgba(218, 37, 37, 0.12);
-          padding: 0.6em;
-          background: radial-gradient(circle, rgba(177, 6, 6,0.18) 0%, rgba(218, 37, 37, 0.12) 50%, rgba(177, 6, 6,0.18) 100%);
-          .etincelle{
-            display : none;
-          }
-        }
-        #boxIconeTrack svg {
-          height: 100%;
-          transform-origin: 50% 90%;
-          filter: drop-shadow(0 2px 3px rgba(200, 60, 0, 0.35));
-        }
-        #boxIconeTrack.active {
-          filter: grayscale(0);
-          svg {
-          animation: flick 1.4s ease-in-out infinite;
-
-          }
-           .etincelle{
-            display : flex;
-          }
-        }
 
         #cadreMotiv {
-          display : flex;
+          display : none;
           align-items : center;
           gap : 0.4rem;
           box-sizing: border-box;
@@ -6737,7 +6751,7 @@
           position : absolute;
           left : 50%;
           transform  : translateX(-50%);
-          outline : 1px solid rgba(0,0,0,0.1);
+          outline : 1px solid rgba(192, 57, 43, 0.2);
           height : calc(100% - 1.2rem);
         }
         }
@@ -6746,25 +6760,25 @@
 
       }
      
-       #cadreTrackDays.active {
+       #mCadreTrackDays.active {
         transform: none;
         pointer-events: all;
       }
 
-      /* #cadreTrackDays {
+      #cadreTrackDays {
         display: flex;
         position: fixed;
         color: black;
         flex-direction: column;
         align-items: center;
         touch-action: none;
+        pointer-events : none;
         box-sizing: border-box;
-        z-index: 2000;
+        z-index: 180;
         gap: 1.5rem;
         bottom: 0;
-        top: 105%;
-        left: 50%;
-        transform: translateX(-50%);
+        top: calc(env(safe-area-inset-top) + 1rem);
+        transform: translateY(calc(100% + 1rem));
         border-top-left-radius: 2rem;
         border-top-right-radius: 2rem;
         padding: 1.5rem;
@@ -6774,13 +6788,19 @@
         box-shadow: 0 0 2.5px rgba(0, 0, 0, 0.35);
         width: 100vw;
         transition:
-          top 0.3s ease,
+          transform 0.3s ease,
           border-radius 0.3s ease,
           padding-top 0.3s ease;
+          #boxIconTD{
+            border-radius : 50%;
+            height : 6rem;
+          }
       }
       #cadreTrackDays.active {
-        top: calc(env(safe-area-inset-top) + 2rem);
-      } */
+        /* top: calc(env(safe-area-inset-top) + 2rem); */
+        transform : none;
+        pointer-events : all;
+      }
 
       .mCadreTrackD {
         display: flex;
@@ -6822,16 +6842,6 @@
           rgba(252, 252, 252, 0.8) 50%,
           rgba(255, 255, 255, 0) 100%
         );
-
-        /* background: linear-gradient(
-    115deg,
-    rgba(255,255,255,0) 0%,
-    rgba(255,255,255,0) 20%,
-    rgba(243, 247, 0, 0.25) 50%,
-    rgba(255,255,255,0) 80%,
-
-    rgba(255,255,255,0) 100%
-  ); */
 
         transform: translateX(-150%) skewX(-20deg);
         pointer-events: none;
@@ -7504,7 +7514,7 @@
         z-index: 160;
         transition: opacity 0.3s ease;
       }
-      body:has(#cadreTrackDays.active) {
+      body:has(#mCadreTrackDays.active),body:has(#cadreTrackDays.active) {
         #cacheTrackDays {
           opacity: 1;
           pointer-events: all;
@@ -13331,7 +13341,7 @@
     </div>
 
     <div id="cacheTrackDays" class="cache"></div>
-    <div id="cadreTrackDays2" style="display: none">
+    <div id="cadreTrackDays" >
       <div class="lineMove">
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -13361,10 +13371,72 @@
           />
         </svg>
       </button>
+
+      
       <span style="font-size: 1.5rem" data-ilg="serie">Série</span>
 
+       <div class="boxIconeTrack" id="boxIconTD">
+            <svg
+              viewBox="-33 0 255 255"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              preserveAspectRatio="xMidYMid"
+              fill="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <defs>
+                  <style>
+                    .cls-3 {
+                      fill: url(#linear-gradient-1);
+                    }
+                    .cls-4 {
+                      fill: #fc9502;
+                    }
+                    .cls-5 {
+                      fill: #fce202;
+                    }
+                  </style>
+                  <linearGradient
+                    id="linear-gradient-1"
+                    gradientUnits="userSpaceOnUse"
+                    x1="94.141"
+                    y1="255"
+                    x2="94.141"
+                    y2="0.188"
+                  >
+                    <stop offset="0" stop-color="#ff4c0d"></stop>
+                    <stop offset="1" stop-color="#fc9502"></stop>
+                  </linearGradient>
+                </defs>
+                <g id="fire">
+                  <path
+                    d="M187.899,164.809 C185.803,214.868 144.574,254.812 94.000,254.812 C42.085,254.812 -0.000,211.312 -0.000,160.812 C-0.000,154.062 -0.121,140.572 10.000,117.812 C16.057,104.191 19.856,95.634 22.000,87.812 C23.178,83.513 25.469,76.683 32.000,87.812 C35.851,94.374 36.000,103.812 36.000,103.812 C36.000,103.812 50.328,92.817 60.000,71.812 C74.179,41.019 62.866,22.612 59.000,9.812 C57.662,5.384 56.822,-2.574 66.000,0.812 C75.352,4.263 100.076,21.570 113.000,39.812 C131.445,65.847 138.000,90.812 138.000,90.812 C138.000,90.812 143.906,83.482 146.000,75.812 C148.365,67.151 148.400,58.573 155.999,67.813 C163.226,76.600 173.959,93.113 180.000,108.812 C190.969,137.321 187.899,164.809 187.899,164.809 Z"
+                    class="cls-3"
+                    fill-rule="evenodd"
+                  ></path>
+                  <path
+                    d="M94.000,254.812 C58.101,254.812 29.000,225.711 29.000,189.812 C29.000,168.151 37.729,155.000 55.896,137.166 C67.528,125.747 78.415,111.722 83.042,102.172 C83.953,100.292 86.026,90.495 94.019,101.966 C98.212,107.982 104.785,118.681 109.000,127.812 C116.266,143.555 118.000,158.812 118.000,158.812 C118.000,158.812 125.121,154.616 130.000,143.812 C131.573,140.330 134.753,127.148 143.643,140.328 C150.166,150.000 159.127,167.390 159.000,189.812 C159.000,225.711 129.898,254.812 94.000,254.812 Z"
+                    class="cls-4"
+                    fill-rule="evenodd"
+                  ></path>
+                  <path
+                    d="M95.000,183.812 C104.250,183.812 104.250,200.941 116.000,223.812 C123.824,239.041 112.121,254.812 95.000,254.812 C77.879,254.812 69.000,240.933 69.000,223.812 C69.000,206.692 85.750,183.812 95.000,183.812 Z"
+                    class="cls-5"
+                    fill-rule="evenodd"
+                  ></path>
+                </g>
+              </g>
+            </svg>
+          </div>
+
       <div style="font-size: 1.4rem; font-weight: 550">
-        <span ></span>
+        <span  >1 jour de suite</span>
       </div>
       <div
         style="font-size: 1rem; color: rgba(0, 0, 0, 0.6)"
@@ -13375,11 +13447,19 @@
       <div class="mCadreTrackD">
         <div class="mCadreTrackDPremium"></div>
       
+         <svg viewBox="0 0 61 98" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M34.7077 45.275H26.1077V63.175H34.7077V45.275Z" fill="#E8B04B"/>
+<path d="M52.5076 92.775H8.30757C7.30757 92.775 6.50757 91.975 6.50757 90.975V61.375C6.50757 60.375 7.30757 59.575 8.30757 59.575H52.5076C53.5076 59.575 54.3076 60.375 54.3076 61.375V90.975C54.3076 91.975 53.5076 92.775 52.5076 92.775Z" fill="#333333"/>
+<path d="M1.80762 97.475H59.0076C60.0076 97.475 60.8076 96.675 60.8076 95.675V89.875C60.8076 88.875 60.0076 88.075 59.0076 88.075H1.80762C0.807616 88.075 0.00761648 88.875 0.00761648 89.875V95.675C-0.0923835 96.675 0.807616 97.475 1.80762 97.475Z" fill="#282828"/>
+<path d="M32.0075 0.975L39.8075 16.775C40.1075 17.275 40.6075 17.675 41.1075 17.775L58.5075 20.275C60.0075 20.475 60.5075 22.275 59.5075 23.275L46.9075 35.575C46.5075 35.975 46.3075 36.575 46.4075 37.175L49.4075 54.475C49.6075 55.975 48.1075 57.075 46.8075 56.375L31.2075 48.175C30.7075 47.875 30.1075 47.875 29.5075 48.175L13.9075 56.375C12.6075 57.075 11.1075 55.975 11.3075 54.475L14.3075 37.175C14.4075 36.575 14.2075 35.975 13.8075 35.575L1.3075 23.275C0.207504 22.275 0.807504 20.475 2.3075 20.275L19.7075 17.775C20.3075 17.675 20.8075 17.375 21.0075 16.775L28.8075 0.975C29.5075 -0.325 31.3075 -0.325 32.0075 0.975Z" fill="#FFC54D"/>
+<path d="M40.9075 82.575H19.9075C19.2075 82.575 18.7075 82.075 18.7075 81.375V68.275C18.7075 67.575 19.2075 67.075 19.9075 67.075H40.9075C41.6075 67.075 42.1075 67.575 42.1075 68.275V81.375C42.1075 82.075 41.5075 82.575 40.9075 82.575Z" fill="#FFC54D"/>
+</svg>
+
         <div class="contentmCadreTrackD">
           <span style="color: rgba(0, 0, 0, 0.6)" data-ilg="seriemaximale"
             >Série maximale</span
           >
-          <div id="txtMaxTrack2">0 jours</div>
+          <div class="txtMaxTrack">0 jours</div>
         </div>
       </div>
 
@@ -13420,12 +13500,119 @@
 
       <div class="mCadreTrackD">
         <div class="mCadreTrackDPremium"></div>
+
+            <svg
+          version="1.0"
+          id="Layer_1"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          viewBox="0 0 64 64"
+          enable-background="new 0 0 64 64"
+          xml:space="preserve"
+          fill="#000000"
+        >
+          <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+          <g
+            id="SVGRepo_tracerCarrier"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></g>
+          <g id="SVGRepo_iconCarrier">
+            <g>
+              <g>
+                <g>
+                  <path
+                    fill="#506C7F"
+                    d="M50,2c-0.553,0-1,0.447-1,1v1v2v4c0,0.553,0.447,1,1,1s1-0.447,1-1V6V4V3C51,2.447,50.553,2,50,2z"
+                  ></path>
+                  <path
+                    fill="#506C7F"
+                    d="M14,2c-0.553,0-1,0.447-1,1v1v2v4c0,0.553,0.447,1,1,1s1-0.447,1-1V6V4V3C15,2.447,14.553,2,14,2z"
+                  ></path>
+                </g>
+                <path
+                  fill="#F9EBB2"
+                  d="M62,60c0,1.104-0.896,2-2,2H4c-1.104,0-2-0.896-2-2V17h60V60z"
+                ></path>
+                <path
+                  fill="#F76D57"
+                  d="M62,15H2V8c0-1.104,0.896-2,2-2h7v4c0,1.657,1.343,3,3,3s3-1.343,3-3V6h30v4c0,1.657,1.343,3,3,3 s3-1.343,3-3V6h7c1.104,0,2,0.896,2,2V15z"
+                ></path>
+                <g>
+                  <path
+                    fill="#394240"
+                    d="M11,54h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C10,53.553,10.447,54,11,54z M12,49h4v3h-4V49z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M23,54h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C22,53.553,22.447,54,23,54z M24,49h4v3h-4V49z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M35,54h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C34,53.553,34.447,54,35,54z M36,49h4v3h-4V49z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M11,43h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C10,42.553,10.447,43,11,43z M12,38h4v3h-4V38z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M23,43h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C22,42.553,22.447,43,23,43z M24,38h4v3h-4V38z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M35,43h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C34,42.553,34.447,43,35,43z M36,38h4v3h-4V38z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M47,43h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C46,42.553,46.447,43,47,43z M48,38h4v3h-4V38z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M11,32h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C10,31.553,10.447,32,11,32z M12,27h4v3h-4V27z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M23,32h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C22,31.553,22.447,32,23,32z M24,27h4v3h-4V27z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M35,32h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C34,31.553,34.447,32,35,32z M36,27h4v3h-4V27z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M47,32h6c0.553,0,1-0.447,1-1v-5c0-0.553-0.447-1-1-1h-6c-0.553,0-1,0.447-1,1v5 C46,31.553,46.447,32,47,32z M48,27h4v3h-4V27z"
+                  ></path>
+                  <path
+                    fill="#394240"
+                    d="M60,4h-7V3c0-1.657-1.343-3-3-3s-3,1.343-3,3v1H17V3c0-1.657-1.343-3-3-3s-3,1.343-3,3v1H4 C1.789,4,0,5.789,0,8v52c0,2.211,1.789,4,4,4h56c2.211,0,4-1.789,4-4V8C64,5.789,62.211,4,60,4z M49,3c0-0.553,0.447-1,1-1 s1,0.447,1,1v7c0,0.553-0.447,1-1,1s-1-0.447-1-1V3z M13,3c0-0.553,0.447-1,1-1s1,0.447,1,1v7c0,0.553-0.447,1-1,1s-1-0.447-1-1 V3z M62,60c0,1.104-0.896,2-2,2H4c-1.104,0-2-0.896-2-2V17h60V60z M62,15H2V8c0-1.104,0.896-2,2-2h7v4c0,1.657,1.343,3,3,3 s3-1.343,3-3V6h30v4c0,1.657,1.343,3,3,3s3-1.343,3-3V6h7c1.104,0,2,0.896,2,2V15z"
+                  ></path>
+                </g>
+              </g>
+              <g>
+                <rect x="12" y="27" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="24" y="27" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="36" y="27" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="48" y="27" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="12" y="38" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="24" y="38" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="36" y="38" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="48" y="38" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="12" y="49" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="24" y="49" fill="#B4CCB9" width="4" height="3"></rect>
+                <rect x="36" y="49" fill="#B4CCB9" width="4" height="3"></rect>
+              </g>
+            </g>
+          </g>
+        </svg>
+
+
       
         <div class="contentmCadreTrackD">
           <span style="color: rgba(0, 0, 0, 0.6)" data-ilg="totalde"
             >Total de jours joués</span
           >
-          <div ></div>
+          <div class="txtTotalDays"></div>
         </div>
       </div>
 
@@ -16572,7 +16759,7 @@
     </div>
 
     <!-- HTML track days -->
-    <div id="cadreTrackDays">
+    <div id="mCadreTrackDays">
        <div class="lineMove" id="lineMoveTrackDays" style="margin-bottom : -0.5rem; transform : scale(0.75)">
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -16590,7 +16777,7 @@
         <div>Série</div>
 
 
-        <div id="crossTrackDays">
+        <div id="mCrossTrackDays">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
               <path
                 fill="currentColor"
@@ -16600,9 +16787,9 @@
           </div>
       </div>
 
-      <div class="mCadreUser">
+      <div id="topMCadreTD">
         <div id="wrapperTop">
-          <div id="boxIconeTrack">
+          <div class="boxIconeTrack">
             <svg
               viewBox="-33 0 255 255"
               xmlns="http://www.w3.org/2000/svg"
@@ -16674,8 +16861,6 @@
       <span id="txtMotivation"> Ne t'arrête pas là et ect...</span>  
       </div>
 
-      <div class="lineMCadre"></div>
-
       <div id="bottomTrackDays">
         <div class="lineVBottom"></div>
 
@@ -16690,7 +16875,7 @@
 </svg>
 
 
-        <div id="txtMaxTrack">1</div>
+        <div class="txtMaxTrack">1</div>
         <span>Série maximale</span>
 
         </div>
@@ -16801,7 +16986,7 @@
           </g>
         </svg>
 
-        <div id="txtTotalDays">1</div>
+        <div class="txtTotalDays">1</div>
         <span>Jours joués</span>
         </div>
       </div>
@@ -43819,16 +44004,21 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const cadreUser = getId("cadreUser");
       const headerUser = getId("headerUser");
       const cacheUser = getId("cacheUser");
-      const crossTrackDays = document.getElementById("crossTrackDays");
-      const btnPlayTrack = document.getElementById("btnPlayTrack");
+      const mCrossTrackDays = document.getElementById("mCrossTrackDays");
       const txtCadreTrack = document.getElementById("txtCadreTrack");
-      const txtMaxTrack = document.getElementById("txtMaxTrack");
-      const txtTotalDays = document.getElementById("txtTotalDays");
+      const txtsMaxTrack = queryAll(".txtMaxTrack");
+      const txtsTotalDays = queryAll(".txtTotalDays");
       const txtMotivation = document.getElementById("txtMotivation");
 
-      const cadreTrackDays = document.getElementById("cadreTrackDays");
+      const cadreTrackDays = getId('cadreTrackDays')
+      const btnPlayTrack = document.getElementById("btnPlayTrack");
+      const crossTrack = getId('crossTrack')
+      
+
+
+      const mCadreTrackDays = document.getElementById("mCadreTrackDays");
       const cacheTrackDays = document.getElementById("cacheTrackDays");
-      const boxIconeTrack = document.getElementById("boxIconeTrack");
+      const boxsIconeTrack = queryAll(".boxIconeTrack");
 
       const mCadresTrackDPremium = document.querySelectorAll(
         ".mCadreTrackDPremium",
@@ -45966,7 +46156,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       trackDaysUser.addEventListener('pointerdown',(e)=>e.stopPropagation())
       trackDaysUser.addEventListener('click',()=>{
-        btnTrackDays.click()
+        mCadreTrackDays.classList.add('active')
       })
 
 
@@ -46578,7 +46768,7 @@ cadreUser.addEventListener("pointercancel", finDragUser);
 
   const creer = () => {
     // pas de braises si la série est inactive ou si l'app est en arrière-plan
-    if (document.hidden || !document.getElementById("boxIconeTrack").classList.contains("active")) return;
+    if (document.hidden || !getId("btnTrackDays").classList.contains("active")) return;
     if (conteneur.querySelectorAll(".etincelle").length >= max) return;
 
     const e = document.createElement("span");
@@ -46601,34 +46791,120 @@ cadreUser.addEventListener("pointercancel", finDragUser);
 }
 
 // Utilisation
-const stopEtincelles = lancerEtincelles(document.getElementById("boxIconeTrack"));
-const stopEtincelles2 = lancerEtincelles(document.getElementById("svgTrackR"));
+const D_stopEtincelles = new Map()
+D_stopEtincelles.set(boxsIconeTrack[0],lancerEtincelles(boxsIconeTrack[0]))
+// D_stopEtincelles.set(boxsIconeTrack[1],lancerEtincelles(boxsIconeTrack[1]))
+D_stopEtincelles.set(getId("svgTrackR"),lancerEtincelles(getId("svgTrackR")))
 
-      btnTrackDays.addEventListener("click", () => {
+
+btnTrackDays.addEventListener("click", () => {
         cadreTrackDays.classList.add("active");
+        phoneHome.style.transform = "scale(0.95)";
       });
 
-      cacheTrackDays.addEventListener('click',()=>crossTrackDays.click())
-      crossTrackDays.addEventListener("pointerdown", (e) => e.stopPropagation());
+      cacheTrackDays.addEventListener('click',()=>mCrossTrackDays.click())
+      mCrossTrackDays.addEventListener("pointerdown", (e) => e.stopPropagation());
 
-      crossTrackDays.addEventListener("click", (e) => {
-        cadreTrackDays.style.top = "";
+      mCrossTrackDays.addEventListener("click", (e) => {
+        mCadreTrackDays.style.top = "";
         cacheUser.style.opacity = "";
-        cadreTrackDays.classList.remove("active");
+        mCadreTrackDays.classList.remove("active");
       });
 
       btnPlayTrack.addEventListener("pointerdown", (e) => e.stopPropagation());
       btnPlayTrack.addEventListener("click", () => {
-        crossTrackDays.click();
+        crossTrack.click();
         play.click();
       });
 
-    // drag du cadreTrackDays
-const zoneDrag = cadreTrackDays; // ou la poignée
+
+
+       crossTrack.addEventListener("pointerdown", (e) => e.stopPropagation());
+
+      crossTrack.addEventListener("click", (e) => {
+        cadreTrackDays.style.transform = ""; // la fermeture remet le transform CSS par défaut
+        cacheTrackDays.style.opacity = "";
+
+        cadreTrackDays.classList.remove("active");
+
+        phoneHome.style.transform = "";
+        phoneHome.style.transition = "";
+      });
+
+      // move track days
+      let moveTrack = false;
+let startYTrack = 0;
+let dyTrack = 0;
+let baseTopTrack = 0; // top du cadre à l'ouverture, mesuré une seule fois
+let vhTrack = 0;      // innerHeight, mesuré une seule fois
+let rafTrack = 0;
+
+const clamp02 = (v) => Math.max(0, Math.min(1, v)); // à supprimer si déjà déclarée pour le drag user
+
+function renderTrackMove() {
+  rafTrack = 0;
+  const top = baseTopTrack + dyTrack;
+  cadreTrackDays.style.transform = `translateY(${dyTrack}px)`;
+  phoneHome.style.transform = `scale(${0.95 + 0.05 * clamp02((top - vhTrack * 0.2) / (vhTrack * 0.5))})`;
+  cacheTrackDays.style.opacity = 1 - clamp02(top / (vhTrack * 0.5));
+}
+
+cadreTrackDays.addEventListener("pointerdown", (e) => {
+  if (tfNewEl) return;
+  if (e.clientY > headerTrackDays.getBoundingClientRect().bottom) return;
+
+  cadreTrackDays.setPointerCapture(e.pointerId);
+  moveTrack = true;
+  startYTrack = e.clientY;
+  dyTrack = 0;
+  vhTrack = window.innerHeight;
+  baseTopTrack = cadreTrackDays.getBoundingClientRect().top; // seule mesure du drag
+
+  cadreTrackDays.style.transition = "none";
+  phoneHome.style.transition = "none";
+  cacheTrackDays.style.transition = "none";
+  cadreTrackDays.classList.remove("active");
+  renderTrackMove();
+});
+
+cadreTrackDays.addEventListener("pointermove", (e) => {
+  if (!moveTrack) return;
+  dyTrack = Math.max(0, e.clientY - startYTrack);
+  if (!rafTrack) rafTrack = requestAnimationFrame(renderTrackMove); // 1 rendu max par frame
+});
+
+function finDragTrack() {
+  if (!moveTrack) return;
+  moveTrack = false;
+  cancelAnimationFrame(rafTrack);
+  rafTrack = 0;
+
+  cadreTrackDays.style.transition = "";
+  const top = baseTopTrack + dyTrack;
+
+  if (top < vhTrack * 0.25 && dyTrack <= 20) {
+    cadreTrackDays.style.transform = "";
+    phoneHome.style.transition = "";
+    cacheTrackDays.style.opacity = "1";
+    cadreTrackDays.classList.add("active");
+  } else {
+    crossTrack.click();
+  }
+}
+cadreTrackDays.addEventListener("pointerup", finDragTrack);
+cadreTrackDays.addEventListener("pointercancel", finDragTrack);
+      // fin move track days
+
+
+
+
+
+    // move mCadreTrackDays
+const zoneDrag = mCadreTrackDays; // ou la poignée
 let dragT = false, startYT = 0, dyT = 0, lastYT = 0, lastTT = 0, vyT = 0;
 
 zoneDrag.addEventListener("pointerdown", (e) => {
-  if (e.target.closest("#crossTrackDays")) return;
+  if (e.target.closest("#mCrossTrackDays")) return;
   dragT = true;
   startYT = lastYT = e.clientY;
   lastTT = performance.now();
@@ -46636,7 +46912,7 @@ zoneDrag.addEventListener("pointerdown", (e) => {
   vyT = 0;
   zoneDrag.setPointerCapture(e.pointerId);
 
-  cadreTrackDays.style.transition = "none";
+  mCadreTrackDays.style.transition = "none";
   cacheTrackDays.style.transition = "none";
 });
 
@@ -46644,7 +46920,7 @@ zoneDrag.addEventListener("pointermove", (e) => {
   if (!dragT) return;
 
   dyT = Math.max(0, e.clientY - startYT);
-  cadreTrackDays.style.transform = `translateY(${dyT}px)`;
+  mCadreTrackDays.style.transform = `translateY(${dyT}px)`;
 
   const now = performance.now();
   vyT = (e.clientY - lastYT) / Math.max(1, now - lastTT);
@@ -46652,7 +46928,7 @@ zoneDrag.addEventListener("pointermove", (e) => {
   lastTT = now;
 
   // 0 = ouvert, 1 = descendu de toute sa hauteur
-  const p = Math.min(1, dyT / cadreTrackDays.offsetHeight);
+  const p = Math.min(1, dyT / mCadreTrackDays.offsetHeight);
   cacheTrackDays.style.opacity = 1 - p; // 1 = l'opacité du cache ouvert
 });
 
@@ -46661,14 +46937,14 @@ function finDragT() {
   dragT = false;
 
   // on rend la main au CSS
-  cadreTrackDays.style.transition = "";
+  mCadreTrackDays.style.transition = "";
   cacheTrackDays.style.transition = "";
-  cadreTrackDays.style.transform = "";
+  mCadreTrackDays.style.transform = "";
   cacheTrackDays.style.opacity = "";
 
-  const seuil = cadreTrackDays.offsetHeight * 0.35;
+  const seuil = mCadreTrackDays.offsetHeight * 0.35;
   if (dyT > seuil || vyT > 0.6) {
-    crossTrackDays.click(); // retire .active : le cache fond jusqu'à 0
+    mCrossTrackDays.click(); // retire .active : le cache fond jusqu'à 0
   }
 }
 
@@ -46783,23 +47059,27 @@ zoneDrag.addEventListener("pointercancel", finDragT);
         //f3RTrack.style.animation = "fire3 0.5s linear infinite";
         streak += 1;
         totalDays += 1;
-        boxIconeTrack.classList.remove("active");
+        boxsIconeTrack.forEach(el=>el.classList.remove("active"))
         txtMotivation.textContent =
           L_motivation[
             Object.keys(L_motivation)[
               Math.floor(Math.random() * Object.keys(L_motivation).length)
             ]
           ][currentIlg];
-        txtTotalDays.textContent =
-          totalDays /* +
-          (streak === 1 ? D_ilg.jour[currentIlg] : D_ilg.jours[currentIlg]) */;
+        txtsTotalDays.forEach(txt=>{
+          txt.textContent = totalDays 
+          cadreTrackDays.contains(txt) ? 
+          txt.append(totalDays <= 1 ? D_ilg.jour[currentIlg] : D_ilg.jours[currentIlg]) :
+          ""
+        })
         if (streak >= maxTrack) {
           maxTrack = streak;
-          txtMaxTrack.textContent =
-            maxTrack /* +
-            (streak === 1
-              ? D_ilg.jourde[currentIlg]
-              : D_ilg.joursde[currentIlg]) */;
+          txtsMaxTrack.forEach(txt=>{
+            txt.textContent = maxTrack
+            cadreTrackDays.contains(txt) ? txt.append(streak === 1? D_ilg.jourde[currentIlg]: D_ilg.joursde[currentIlg]) : ""
+          })
+
+          
         }
 
         txtTrackDays.textContent = streak;
@@ -46807,7 +47087,7 @@ zoneDrag.addEventListener("pointercancel", finDragT);
           streak +
           D_ilg[streak === 1 ? "jourde" : "joursde"][currentIlg] +
           (streak === 0 ? "" : "!");
-        boxIconeTrack.classList.add("active");
+        boxsIconeTrack.forEach(el=>el.classList.add("active"))
 
         lastStreakDate = aujourdHui;
         // partie NotifAddTD
@@ -63518,7 +63798,7 @@ zoneDrag.addEventListener("pointercancel", finDragT);
         const aujourdHui = getTodayKey();
         const ecart = nbJoursEntre(lastStreakDate, aujourdHui);
         btnTrackDays.classList.remove("active", "freeze");
-        boxIconeTrack.classList.remove("active");
+        boxsIconeTrack.forEach(el=>el.classList.remove("active"))
         if (ecart >= 2) {
           streak = 0;
           lastStreakDate = null;
@@ -63526,7 +63806,7 @@ zoneDrag.addEventListener("pointercancel", finDragT);
           // return;
         } else if (ecart === 0) {
           btnTrackDays.classList.add("active");
-          boxIconeTrack.classList.add("active");
+          boxsIconeTrack.forEach(el=>el.classList.add("active"))
           txtMotivation.textContent =
             Object.values(L_motivation)[
               Math.floor(Math.random() * Object.keys(L_motivation).length)
@@ -63537,7 +63817,7 @@ zoneDrag.addEventListener("pointercancel", finDragT);
             streak === 0
               ? D_ilg.commencervotreserie[currentIlg]
               : D_ilg.continuervotreserie[currentIlg];
-          boxIconeTrack.classList.remove("active");
+          boxsIconeTrack.forEach(el=>el.classList.remove("active"))
         }
 
         if (streak > maxTrack) {
@@ -63551,16 +63831,19 @@ zoneDrag.addEventListener("pointercancel", finDragT);
           D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
           (streak <= 1 ? "" : "!");
         //***
-        txtMaxTrack.textContent =
-          maxTrack /* +
-          (maxTrack <= 1
-            ? D_ilg.jourde[currentIlg]
-            : D_ilg.joursde[currentIlg]) */;
+        txtsMaxTrack.forEach(txt=>{
+          txt.textContent = maxTrack
+          cadreTrackDays.contains(txt) ? txt.append(streak === 1? D_ilg.jourde[currentIlg]: D_ilg.joursde[currentIlg]) : ""
+        })
+
 
         //***
-        txtTotalDays.textContent =
-          totalDays /* +
-          (totalDays <= 1 ? D_ilg.jour[currentIlg] : D_ilg.jours[currentIlg]) */;
+        txtsTotalDays.forEach(txt=>{
+          txt.textContent = totalDays 
+          cadreTrackDays.contains(txt) ? 
+          txt.append(totalDays <= 1 ? D_ilg.jour[currentIlg] : D_ilg.jours[currentIlg]) :
+          ""
+        })
       }
 
       let savedData = null;
