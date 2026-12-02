@@ -6902,6 +6902,8 @@
         }
       }
 
+      #cadreUser, #phoneHome, #cacheUser { will-change: transform; }
+
       #cadreUser {
         display: flex;
         flex-direction: column;
@@ -6958,6 +6960,7 @@
 
       #headerUser {
         display: flex;
+         touch-action: none;
         justify-content: space-between;
         box-sizing: border-box;
         padding: 0 0.8rem;
@@ -45988,73 +45991,138 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       crossUser.addEventListener("pointerdown", (e) => {
         e.stopPropagation();
       });
+      // move User
       let moveUser = false;
-      let startYUser = 0; // clientY au pointerdown
-      let dyUser = 0; // décalage actuel en px (>= 0)
+let startYUser = 0;
+let dyUser = 0;
+let baseTop = 0;      // top du cadre à l'ouverture, mesuré une seule fois
+let vh = 0;           // innerHeight, mesuré une seule fois
+let rafUser = 0;
 
-      cadreUser.addEventListener("pointerdown", (e) => {
-        if (tfNewEl) return;
-        // on ne démarre le drag que si le doigt est au-dessus du carousel
-        if (e.clientY > headerUser.getBoundingClientRect().bottom) return;
+const clamp01 = (v) => Math.max(0, Math.min(1, v));
 
-        cadreUser.setPointerCapture(e.pointerId);
-        moveUser = true;
-        startYUser = e.clientY;
-        dyUser = 0;
+function renderUser() {
+  rafUser = 0;
+  const top = baseTop + dyUser; // plus besoin de getBoundingClientRect
+  cadreUser.style.transform = `translateY(${dyUser}px)`;
+  phoneHome.style.transform = `scale(${0.95 + 0.05 * clamp01((top - vh * 0.2) / (vh * 0.5))})`;
+  cacheUser.style.opacity = 1 - clamp01(top / (vh * 0.5));
+}
 
-        // on fige la position ouverte en inline, sans transition
-        const topUser = cadreUser.getBoundingClientRect().top;
-        cadreUser.style.transition = "none";
-        cadreUser.style.transform = "translateY(0px)";
-        cadreUser.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
-        cacheUser.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
+cadreUser.addEventListener("pointerdown", (e) => {
+  if (tfNewEl) return;
+  if (e.clientY > headerUser.getBoundingClientRect().bottom) return;
 
-        cacheUser.style.opacity =
-          1 - Math.max(0, Math.min(topUser / (window.innerHeight * 0.5), 1));
-        phoneHome.style.transition = "none";
-        cacheUser.style.transition = "none";
-      });
+  cadreUser.setPointerCapture(e.pointerId);
+  moveUser = true;
+  startYUser = e.clientY;
+  dyUser = 0;
+  vh = window.innerHeight;
+  baseTop = cadreUser.getBoundingClientRect().top; // seule mesure du drag
 
-      document.addEventListener("pointermove", (e) => {
-        if (!moveUser) return;
+  cadreUser.style.transition = "none";
+  phoneHome.style.transition = "none";
+  cacheUser.style.transition = "none";
+  cadreUser.classList.remove("active");
+  cacheUser.classList.remove("active");
+  renderUser();
+});
 
-        dyUser = Math.max(0, e.clientY - startYUser); // on ne peut pas monter au-dessus de la position ouverte
-        cadreUser.style.transform = `translateY(${dyUser}px)`;
+cadreUser.addEventListener("pointermove", (e) => {
+  if (!moveUser) return;
+  dyUser = Math.max(0, e.clientY - startYUser);
+  if (!rafUser) rafUser = requestAnimationFrame(renderUser); // 1 rendu max par frame
+});
 
-        const top = cadreUser.getBoundingClientRect().top; // inclut le transform
-        phoneHome.style.transform = `scale(${
-          0.95 +
-          0.05 *
-            Math.min(
-              1,
-              Math.max(
-                0,
-                (top - window.innerHeight * 0.2) / (window.innerHeight * 0.5),
-              ),
-            )
-        })`;
-        cacheUser.style.opacity =
-          1 - Math.max(0, Math.min(top / (window.innerHeight * 0.5), 1));
-      });
+function finDragUser() {
+  if (!moveUser) return;
+  moveUser = false;
+  cancelAnimationFrame(rafUser);
+  rafUser = 0;
 
-      document.addEventListener("pointerup", () => {
-        if (!moveUser) return;
-        moveUser = false;
+  cadreUser.style.transition = "";
+  const top = baseTop + dyUser;
 
-        cadreUser.style.transition = ""; // réactive la transition CSS
-        const top = cadreUser.getBoundingClientRect().top;
+  if (top < vh * 0.25 && dyUser <= 20) {
+    cadreUser.style.transform = "";
+    phoneHome.style.transition = "";
+    cacheUser.style.opacity = "1";
+    cadreUser.classList.add("active");
+    cacheUser.classList.add("active");
+  } else {
+    crossUser.click();
+  }
+}
+cadreUser.addEventListener("pointerup", finDragUser);
+cadreUser.addEventListener("pointercancel", finDragUser);
 
-        if (top < window.innerHeight * 0.25 && dyUser <= 20) {
-          // retour à la position ouverte
-          cadreUser.style.transform = ""; // laisse .active { transform: none } reprendre la main
-          phoneHome.style.transition = "";
-          cacheUser.style.opacity = "1";
-          cadreUser.classList.add("active");
-          cacheUser.classList.add("active");
-        } else {
-          crossUser.click();
-        }
-      });
+      // let moveUser = false;
+      // let startYUser = 0; // clientY au pointerdown
+      // let dyUser = 0; // décalage actuel en px (>= 0)
+
+      // cadreUser.addEventListener("pointerdown", (e) => {
+      //   if (tfNewEl) return;
+      //   // on ne démarre le drag que si le doigt est au-dessus du carousel
+      //   if (e.clientY > headerUser.getBoundingClientRect().bottom) return;
+
+      //   cadreUser.setPointerCapture(e.pointerId);
+      //   moveUser = true;
+      //   startYUser = e.clientY;
+      //   dyUser = 0;
+
+      //   // on fige la position ouverte en inline, sans transition
+      //   const topUser = cadreUser.getBoundingClientRect().top;
+      //   cadreUser.style.transition = "none";
+      //   cadreUser.style.transform = "translateY(0px)";
+      //   cadreUser.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
+      //   cacheUser.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
+
+      //   cacheUser.style.opacity =
+      //     1 - Math.max(0, Math.min(topUser / (window.innerHeight * 0.5), 1));
+      //   phoneHome.style.transition = "none";
+      //   cacheUser.style.transition = "none";
+      // });
+
+      // document.addEventListener("pointermove", (e) => {
+      //   if (!moveUser) return;
+
+      //   dyUser = Math.max(0, e.clientY - startYUser); // on ne peut pas monter au-dessus de la position ouverte
+      //   cadreUser.style.transform = `translateY(${dyUser}px)`;
+
+      //   const top = cadreUser.getBoundingClientRect().top; // inclut le transform
+      //   phoneHome.style.transform = `scale(${
+      //     0.95 +
+      //     0.05 *
+      //       Math.min(
+      //         1,
+      //         Math.max(
+      //           0,
+      //           (top - window.innerHeight * 0.2) / (window.innerHeight * 0.5),
+      //         ),
+      //       )
+      //   })`;
+      //   cacheUser.style.opacity =
+      //     1 - Math.max(0, Math.min(top / (window.innerHeight * 0.5), 1));
+      // });
+
+      // document.addEventListener("pointerup", () => {
+      //   if (!moveUser) return;
+      //   moveUser = false;
+
+      //   cadreUser.style.transition = ""; // réactive la transition CSS
+      //   const top = cadreUser.getBoundingClientRect().top;
+
+      //   if (top < window.innerHeight * 0.25 && dyUser <= 20) {
+      //     // retour à la position ouverte
+      //     cadreUser.style.transform = ""; // laisse .active { transform: none } reprendre la main
+      //     phoneHome.style.transition = "";
+      //     cacheUser.style.opacity = "1";
+      //     cadreUser.classList.add("active");
+      //     cacheUser.classList.add("active");
+      //   } else {
+      //     crossUser.click();
+      //   }
+      // });
 
       /* Réduit la police tant que le texte dépasse de son conteneur */
       function fitText(el) {
