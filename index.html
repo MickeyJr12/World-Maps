@@ -6568,7 +6568,7 @@
 
        @keyframes flick {
             0%, 100% { transform: scale(1) rotate(-2deg); }
-            50%      { transform: scale(1.08, 1.10) rotate(2deg); }
+            50%      { transform: scale(1.08, 1.06) rotate(2deg); }
           }
           body:has(#btnTrackDays.freeze){
             .trackDaysUser{
@@ -6659,6 +6659,7 @@
         }
         #boxIconeTrack {
           display: flex;
+          position: relative;
           filter: grayscale(100%);
           height: 2.8rem;
           flex-shrink: 0;
@@ -7527,6 +7528,10 @@
         transition: transform 0.25s ease;
 
         #svgTrackR {
+          .etincelle{
+            display : none;
+          }
+
           display: none;
         }
         #svgTrackB {
@@ -7546,6 +7551,16 @@
 
         #svgTrackR {
           display: flex;
+          position : relative;
+
+          .etincelle{
+            display : flex;
+          }
+          svg {
+            filter : drop-shadow(0 2px 3px rgba(200, 60, 0, 0.35));
+            transform-origin : 50% 90%;
+            animation  : flick 1.4s ease-in-out infinite;
+          }
         }
         #svgTrackB {
           display: none;
@@ -12767,9 +12782,7 @@
         }
       }
 
-      #boxIconeTrack {
-  position: relative; /* nécessaire pour positionner les braises */
-}
+     
 
 .etincelle {
   position: absolute;
@@ -17309,8 +17322,9 @@
     <div id="phoneHome">
       <div id="wrapperTRHome">
         <div id="btnTrackDays">
+          <div id="svgTrackR">
           <svg
-            id="svgTrackR"
+            
             viewBox="0 0 24 24"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
@@ -17336,6 +17350,7 @@
               ></path>
             </g>
           </svg>
+          </div>
 
           <svg
             id="svgTrackB"
@@ -46540,7 +46555,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
   const creer = () => {
     // pas de braises si la série est inactive ou si l'app est en arrière-plan
-    if (document.hidden || !conteneur.classList.contains("active")) return;
+    if (document.hidden || !document.getElementById("boxIconeTrack").classList.contains("active")) return;
     if (conteneur.querySelectorAll(".etincelle").length >= max) return;
 
     const e = document.createElement("span");
@@ -46564,11 +46579,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
 // Utilisation
 const stopEtincelles = lancerEtincelles(document.getElementById("boxIconeTrack"));
+const stopEtincelles2 = lancerEtincelles(document.getElementById("svgTrackR"));
 
       btnTrackDays.addEventListener("click", () => {
         cadreTrackDays.classList.add("active");
       });
 
+      cacheTrackDays.addEventListener('click',()=>crossTrackDays.click())
       crossTrackDays.addEventListener("pointerdown", (e) => e.stopPropagation());
 
       crossTrackDays.addEventListener("click", (e) => {
