@@ -46781,10 +46781,17 @@ const D_etincelles = new Map()
 lancerEtincelles(getId("svgTrackR"))
 
 
+let timeShineSweep;
 btnTrackDays.addEventListener("click", () => {
         cadreTrackDays.classList.add("active");
         phoneHome.style.transform = "scale(0.95)";
         lancerEtincelles(boxsIconeTrack[0],{intervalle: 180, max: 15})
+
+        clearTimeout(timeShineSweep)
+        queryAll('.mCadreTrackDPremium').forEach(el=>el.style.animation = "shine-sweep 4s ease")
+        timeShineSweep = setTimeout(()=>{
+        queryAll('.mCadreTrackDPremium').forEach(el=>el.style.animation = "")
+        },1000)
 
       });
 
