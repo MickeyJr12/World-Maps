@@ -6577,7 +6577,7 @@
         }
       }
       body:has(#btnTrackDays.freeze) {
-        .trackDaysUser {
+        .trackUser {
           color: #1330f2;
         }
       }
@@ -6896,7 +6896,7 @@
             display : flex;
             align-items : center;
             width : 100%;
-            gap : 0.25rem;
+            gap : 0.4rem;
             font-size : 0.85rem;
             color : #73c0e6;
             svg {
@@ -7110,17 +7110,23 @@
           align-items: center;
           gap: 0.6rem;
           font-size: 1.1rem;
-          .trackDaysUser {
+          #trackDaysUser{
+            color: rgb(235, 136, 15);
+          }
+          #trackGelUser{
+            color : #1330f2;
+          }
+          
+          .trackUser {
             display: flex;
             align-items: center;
             justify-content: center;
-            color: rgb(235, 136, 15);
             transition: filter 0.2s ease;
             svg {
               height: 1.2rem;
             }
           }
-          .trackDaysUser:active {
+          .trackUser:active {
             filter: brightness(0.8);
           }
         }
@@ -13606,7 +13612,7 @@
             ></path>
           </g>
         </svg>
-        <span> <span>1</span>gel disponible </span>
+        <span> <span class="txtNbrGel">1</span>gel disponible </span>
 
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
 <path id="Vector" d="M12 11V16M12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21ZM12.0498 8V8.1L11.9502 8.1002V8H12.0498Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -17382,7 +17388,17 @@
       <div id="headerUser">
         <span>Statistiques</span>
         <div class="TRHeader">
-          <div class="trackDaysUser">
+
+          <div class="trackUser" id="trackGelUser">
+            <svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" fill="none">
+<path d="M12 17L9 20M12 17L15 20M12 17V12M12 17V21M12 7L9 4M12 7L15 4M12 7V12M12 7V3M12 12L7.66988 9.49995M12 12L16.3301 14.4999M12 12L7.66988 14.4999M12 12L16.3301 9.49995M16.3301 14.4999L17.4282 18.598M16.3301 14.4999L20.4282 13.4019M16.3301 14.4999L19.7942 16.5M7.66988 9.49995L3.57181 10.598M7.66988 9.49995L6.57181 5.40187M7.66988 9.49995L4.20578 7.5M16.3301 9.49995L20.4282 10.598M16.3301 9.49995L17.4282 5.40187M16.3301 9.49995L19.7943 7.5M7.66988 14.4999L6.57181 18.598M7.66988 14.4999L3.57181 13.4019M7.66988 14.4999L4.20584 16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+            <span>0</span>
+          </div>
+
+
+
+          <div class="trackUser" id="trackDaysUser">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -44285,7 +44301,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const wrapperTRHome = getId("wrapperTRHome");
       const btnUser = getId("btnUser");
       const crossUser = getId("crossUser");
-      const trackDaysUser = query(".trackDaysUser");
+      const trackDaysUser = getId("trackDaysUser");
+      const trackUser = queryAll('.trackUser')
 
       const cadreUser = getId("cadreUser");
       const headerUser = getId("headerUser");
@@ -44302,6 +44319,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       const cadreGel = getId('cadreGel')
       const gelDispo = getId('gelDispo')
+      const txtNbrGel = queryAll('.txtNbrGel')
+      let nbrGel = 0;
+
 
       const mCadreTrackDays = document.getElementById("mCadreTrackDays");
       const cacheTrackDays = document.getElementById("cacheTrackDays");
@@ -46441,7 +46461,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const dTrouver = getId("dTrouver");
       const dClasser = getId("dClasser");
 
-      trackDaysUser.addEventListener("pointerdown", (e) => e.stopPropagation());
+      trackUser.forEach(el=>el.addEventListener("pointerdown", (e) => e.stopPropagation()))
       trackDaysUser.addEventListener("click", () => {
         mCadreTrackDays.classList.add("active");
         lancerEtincelles(boxsIconeTrack[1]);
@@ -47376,6 +47396,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         //f3RTrack.style.animation = "fire3 0.5s linear infinite";
         streak += 1;
         totalDays += 1;
+        if(streak%7 === 0 && streak > 0){
+           nbrGel = clamp(0,nbrGel+1,2)
+        }
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
         txtMotivation.textContent =
           L_motivation[
@@ -47383,6 +47406,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               Math.floor(Math.random() * Object.keys(L_motivation).length)
             ]
           ][currentIlg];
+
         txtsTotalDays.forEach((txt) => {
           txt.textContent = totalDays;
           cadreTrackDays.contains(txt)
@@ -47393,6 +47417,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               )
             : "";
         });
+
+        txtNbrGel.forEach(txt=>txt.textContent = nbrGel);
+        
         if (streak >= maxTrack) {
           maxTrack = streak;
           txtsMaxTrack.forEach((txt) => {
@@ -61637,7 +61664,7 @@ function playSound(id) {
         };
       }
 
-      const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+      const clamp = (v, lo, hi = Infinity) => Math.min(Math.max(v, lo), hi);
       const MIN_W = MIN_SIZE; // à unifier : MIN_SIZE (molette) ou initialViewBox[2] / zoomFactorSvg (pinch)
       const MAX_W = initialViewBox[2];
       const DRAG_THRESHOLD = 6; // px avant de considérer que c'est un drag
@@ -64039,6 +64066,7 @@ function playSound(id) {
           lastStreakDate,
           maxTrack,
           totalDays,
+          nbrGel,
           sound,
           onlySouv,
           haptic,
@@ -64082,6 +64110,7 @@ function playSound(id) {
           streak = data.streak ?? 0;
           maxTrack = data.maxTrack ?? 0;
           totalDays = data.totalDays ?? 0;
+          nbrGel = data.nbrGel ?? 0;
           sound = data.sound ?? false;
           onlySouv = data.onlySouv ?? false;
           haptic = data.haptic ?? false;
@@ -64128,16 +64157,40 @@ function playSound(id) {
       }
 
       function trackLoading() {
+        // 1 vérifier si on a des gels dispo, si oui l'utiliser, et ensuite regarder si on est u mutiple de 7 pour gagner un onueau gel
         const aujourdHui = getTodayKey();
         const ecart = nbJoursEntre(lastStreakDate, aujourdHui);
         btnTrackDays.classList.remove("active", "freeze");
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
+
+        function ecart1(){ // action à effectuer lorsque l'écart est de 1 jour
+          streak === 0 ? "" : btnTrackDays.classList.add("freeze");
+          txtMotivation.textContent =
+            streak === 0
+              ? D_ilg.commencervotreserie[currentIlg]
+              : D_ilg.continuervotreserie[currentIlg];
+          boxsIconeTrack.forEach((el) => el.classList.remove("active"));
+        }
+
+        const newnbrGel = nbrGel - ecart + 1
+        nbrGel = clamp(0,newnbrGel,nbrGel);
+        txtNbrGel.forEach(txt=>txt.textContent = nbrGel);
+
         if (ecart >= 2) {
+          
+
+          if(newnbrGel >= 0 ){
+            ecart1()
+            saveProgress();
+            return
+          }
+
           streak = 0;
           lastStreakDate = null;
           saveProgress();
           // return;
-        } else if (ecart === 0) {
+        } 
+        else if (ecart === 0) {
           btnTrackDays.classList.add("active");
           boxsIconeTrack.forEach((el) => el.classList.add("active"));
           txtMotivation.textContent =
@@ -64145,12 +64198,7 @@ function playSound(id) {
               Math.floor(Math.random() * Object.keys(L_motivation).length)
             ][currentIlg];
         } else {
-          streak === 0 ? "" : btnTrackDays.classList.add("freeze");
-          txtMotivation.textContent =
-            streak === 0
-              ? D_ilg.commencervotreserie[currentIlg]
-              : D_ilg.continuervotreserie[currentIlg];
-          boxsIconeTrack.forEach((el) => el.classList.remove("active"));
+            ecart1()
         }
 
         if (streak > maxTrack) {
