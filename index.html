@@ -6835,6 +6835,7 @@
       }
       #cadreTrackDays:has(#cadreGel.active){
         #gelDispo{
+          pointer-events : none;
           opacity : 0.6
         }
       }
@@ -6849,7 +6850,7 @@
         z-index : 100;
         opacity : 0;
         gap : 0.4rem;
-        padding : 0.6rem;
+        padding : 0.75rem;
         border-radius : 0.8rem;
         width : 100%;
         top : calc(100% + 0.8rem);
@@ -6880,7 +6881,7 @@
             padding : 0.4rem;
             box-sizing : border-box;
             border-radius : 0.6rem;
-            background : rgba(15, 133, 250,0.08);
+            background : #e3f1fc;
           }
           svg {
             height : 1.2rem;
@@ -6890,7 +6891,7 @@
           display : flex;
           flex-direction : column;
           width : 100%;
-          gap : 0.4rem;
+          gap : 0.5rem;
           .itmGel{
             display : flex;
             align-items : center;
@@ -47135,8 +47136,16 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       });
 
 
+      cadreGel.addEventListener('click',(e)=>e.stopPropagation())
+      gelDispo.addEventListener('click',(e)=>e.stopPropagation())
+      
       gelDispo.addEventListener('click',()=>{
-        cadreGel.classList.toggle('active')
+        cadreGel.classList.add('active')
+
+        document.addEventListener('click',()=>{
+          cadreGel.classList.remove('active')
+          
+        }, {once : true})
       })
       // move track days
       let moveTrack = false;
