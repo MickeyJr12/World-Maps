@@ -6609,7 +6609,7 @@
         }
 
 
-           #mCrossTrackDays {
+           .crossTD {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -6620,12 +6620,11 @@
         border-radius: 50%;
         transition: background 0.2s ease;
       }
-      #mCrossTrackDays svg {
-        fill: rgba(255, 255, 255, 0.6);
+      .crossTD svg {
         border-radius: 50%;
         height: 100%;
       }
-      #mCrossTrackDays:active {
+      .crossTD:active {
         background: rgba(0, 0, 0, 0.05);
       }
 
@@ -13350,22 +13349,13 @@
           />
         </svg>
       </div>
-      <button class="cross" id="crossTrack" style="margin-bottom: -1.5rem">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          id="Outline"
-          viewBox="0 0 24 24"
-          width="100%"
-          height="100%"
-          fill="black"
-        >
-          <path
-            d="M16,8a1,1,0,0,0-1.414,0L12,10.586,9.414,8A1,1,0,0,0,8,9.414L10.586,12,8,14.586A1,1,0,0,0,9.414,16L12,13.414,14.586,16A1,1,0,0,0,16,14.586L13.414,12,16,9.414A1,1,0,0,0,16,8Z"
-          />
-          <path
-            d="M12,0A12,12,0,1,0,24,12,12.013,12.013,0,0,0,12,0Zm0,22A10,10,0,1,1,22,12,10.011,10.011,0,0,1,12,22Z"
-          />
-        </svg>
+      <button class="cross crossTD" id="crossTrack" style="margin-bottom: -1.5rem">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path
+                fill="currentColor"
+                d="M16,8a1,1,0,0,0-1.414,0L12,10.586,9.414,8A1,1,0,0,0,8,9.414L10.586,12,8,14.586A1,1,0,0,0,9.414,16L12,13.414,14.586,16A1,1,0,0,0,16,14.586L13.414,12,16,9.414A1,1,0,0,0,16,8Z"
+              />
+            </svg>
       </button>
 
       
@@ -16773,7 +16763,7 @@
         <div>Série</div>
 
 
-        <div id="mCrossTrackDays">
+        <div id="mCrossTrackDays" class="crossTD">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
               <path
                 fill="currentColor"
