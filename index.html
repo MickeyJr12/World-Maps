@@ -6936,14 +6936,12 @@
         padding-bottom: 0;
         color: black;
         outline: 1px solid rgba(255, 255, 255, 0.15);
-        pointer-events: none;
         transition:
           transform 0.4s ease,
           opacity 0.2s ease;
       }
       #cadreUser.active {
         transform: none;
-        pointer-events: all;
       }
 
       #crossUser {
@@ -46798,7 +46796,7 @@ lancerEtincelles(getId("svgTrackR"))
 btnTrackDays.addEventListener("click", () => {
         cadreTrackDays.classList.add("active");
         phoneHome.style.transform = "scale(0.95)";
-        lancerEtincelles(boxsIconeTrack[0])
+        lancerEtincelles(boxsIconeTrack[0],{intervalle: 180, max: 15})
 
       });
 
