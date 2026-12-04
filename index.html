@@ -13586,7 +13586,7 @@
       </div>
 
       <div style="font-size: 1.4rem; font-weight: 550">
-        <span>1 jour de suite</span>
+        <span class="txtCadreTrack">1 jour de suite</span>
       </div>
 
       <div id="wrapperGelDispo">
@@ -13617,7 +13617,7 @@
               ></path>
             </g>
           </svg>
-          <span> <span class="txtNbrGel">0</span>gel disponible </span>
+          <span> <span class="txtNbrGel">20</span><div>gels disponible</div> </span>
 
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -13666,7 +13666,7 @@
                   </g>
                 </svg>
               </div>
-              <span>Les gels de série</span>
+              <span data-ilg="lesgelsdeserie">Les gels de série</span>
             </div>
           </div>
 
@@ -13687,7 +13687,7 @@
                   />
                 </svg>
               </div>
-              <span>Sauvez votre série si vous ratez un jour</span>
+              <span data-ilg="sauvezvotreserie">Sauvez votre série si vous ratez un jour</span>
             </div>
 
             <div class="itmGel">
@@ -13706,7 +13706,7 @@
                   />
                 </svg>
               </div>
-              <span>S'utilise tout seul, rien à faire</span>
+              <span data-ilg="sutilisetoutseul">S'utilise tout seul, rien à faire</span>
             </div>
 
             <div class="itmGel">
@@ -13725,9 +13725,8 @@
                   />
                 </svg>
               </div>
-              <span
-                >Gagnez un gel tous les 7 jours consécutifs (2 au maximum)</span
-              >
+              <span data-ilg="gagnezungel"
+                >Gagnez un gel tous les 7 jours consécutifs (2 au maximum)</span>
             </div>
           </div>
         </div>
@@ -13771,41 +13770,6 @@
             >Série maximale</span
           >
           <div class="txtMaxTrack">0 jours</div>
-        </div>
-      </div>
-
-      <div class="mCadreTrackD" style="display: none">
-        <div class="mCadreTrackDPremium"></div>
-        <svg
-          version="1.1"
-          id="Layer_1"
-          xmlns="http://www.w3.org/2000/svg"
-          xmlns:xlink="http://www.w3.org/1999/xlink"
-          viewBox="0 0 512 512"
-          xml:space="preserve"
-          fill="#000000"
-        >
-          <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-          <g
-            id="SVGRepo_tracerCarrier"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ></g>
-          <g id="SVGRepo_iconCarrier">
-            <path
-              style="fill: #99ddff"
-              d="M512,256c0-9.217-7.479-16.696-16.696-16.696h-26.478l32.718-32.718 c6.521-6.521,6.521-17.087,0-23.609s-17.087-6.521-23.609,0l-56.327,56.327h-83.813c-2.168-10.642-6.39-20.536-12.197-29.295 l59.303-59.303h79.663c9.217,0,16.696-7.479,16.696-16.696s-7.479-16.696-16.696-16.696h-46.271l18.728-18.728 c6.521-6.521,6.521-17.087,0-23.609s-17.087-6.521-23.609,0l-18.727,18.728V47.435c0-9.217-7.479-16.696-16.696-16.696 c-9.217,0-16.696,7.479-16.696,16.696v79.663L301.991,186.4c-8.759-5.807-18.652-10.027-29.295-12.197V90.391l56.326-56.326 c6.521-6.521,6.521-17.087,0-23.609s-17.087-6.521-23.609,0l-32.717,32.717V16.696C272.696,7.479,265.217,0,256,0 s-16.696,7.479-16.696,16.696v26.478l-32.718-32.717c-6.521-6.521-17.087-6.521-23.609,0s-6.521,17.087,0,23.609l56.327,56.326 v83.813c-10.642,2.168-20.536,6.39-29.295,12.197l-59.303-59.303V47.435c0-9.217-7.479-16.696-16.696-16.696 s-16.696,7.479-16.696,16.696v46.271L98.587,74.978c-6.521-6.521-17.087-6.521-23.609,0s-6.521,17.087,0,23.609l18.728,18.728 H47.435c-9.217,0-16.696,7.479-16.696,16.696c0,9.217,7.479,16.696,16.696,16.696h79.663l59.303,59.303 c-5.807,8.759-10.027,18.652-12.197,29.295H90.391l-56.326-56.326c-6.521-6.521-17.087-6.521-23.609,0s-6.521,17.087,0,23.609 l32.717,32.717H16.696C7.479,239.304,0,246.783,0,256s7.479,16.696,16.696,16.696h26.478l-32.717,32.718 c-6.521,6.521-6.521,17.087,0,23.609c3.26,3.26,7.532,4.891,11.804,4.891s8.544-1.631,11.804-4.892l56.327-56.326h83.813 c2.168,10.642,6.39,20.536,12.197,29.295l-59.303,59.303H47.435c-9.217,0-16.696,7.479-16.696,16.696 c0,9.217,7.479,16.696,16.696,16.696h46.271l-18.728,18.728c-6.521,6.521-6.521,17.087,0,23.609 c3.261,3.261,7.533,4.892,11.804,4.892s8.544-1.631,11.804-4.892l18.728-18.728v46.271c0,9.217,7.479,16.696,16.696,16.696 s16.696-7.479,16.696-16.696v-79.663l59.303-59.303c8.759,5.807,18.652,10.027,29.295,12.197v83.813l-56.326,56.326 c-6.521,6.521-6.521,17.087,0,23.609s17.087,6.521,23.609,0l32.718-32.718v26.478c0,9.217,7.479,16.696,16.696,16.696 s16.696-7.479,16.696-16.696v-26.478l32.718,32.718c3.261,3.261,7.533,4.892,11.804,4.892s8.544-1.631,11.804-4.892 c6.521-6.521,6.521-17.087,0-23.609l-56.326-56.327v-83.813c10.642-2.168,20.536-6.39,29.295-12.197l59.303,59.303v79.663 c0,9.217,7.479,16.696,16.696,16.696c9.217,0,16.696-7.479,16.696-16.696v-46.271l18.728,18.728 c3.261,3.261,7.533,4.892,11.804,4.892s8.544-1.631,11.804-4.892c6.521-6.521,6.521-17.087,0-23.609l-18.727-18.727h46.271 c9.217,0,16.696-7.479,16.696-16.696c0-9.217-7.479-16.696-16.696-16.696h-79.663L325.6,301.991 c5.807-8.759,10.027-18.652,12.197-29.295h83.813l56.326,56.326c3.261,3.261,7.533,4.892,11.804,4.892s8.544-1.631,11.804-4.892 c6.521-6.521,6.521-17.087,0-23.609l-32.717-32.717h26.478C504.521,272.696,512,265.217,512,256z M256,306.087 c-27.619,0-50.087-22.468-50.087-50.087s22.468-50.087,50.087-50.087s50.087,22.468,50.087,50.087S283.619,306.087,256,306.087z"
-            ></path>
-            <path
-              style="fill: #73c0e6"
-              d="M306.087,256c0,27.619-22.468,50.087-50.087,50.087V512c9.217,0,16.696-7.479,16.696-16.696v-26.478 l32.718,32.718c3.261,3.261,7.533,4.892,11.804,4.892s8.544-1.631,11.804-4.892c6.521-6.521,6.521-17.087,0-23.609l-56.326-56.327 v-83.813c10.642-2.168,20.536-6.39,29.295-12.197l59.303,59.303v79.663c0,9.217,7.479,16.696,16.696,16.696 c9.217,0,16.696-7.479,16.696-16.696v-46.271l18.728,18.728c3.261,3.261,7.533,4.892,11.804,4.892s8.544-1.631,11.804-4.892 c6.521-6.521,6.521-17.087,0-23.609l-18.727-18.727h46.271c9.217,0,16.696-7.479,16.696-16.696c0-9.217-7.479-16.696-16.696-16.696 h-79.663L325.6,301.991c5.807-8.759,10.027-18.652,12.197-29.295h83.813l56.326,56.326c3.261,3.261,7.533,4.892,11.804,4.892 s8.544-1.631,11.804-4.892c6.521-6.521,6.521-17.087,0-23.609l-32.717-32.717h26.478c9.217,0,16.696-7.479,16.696-16.696 s-7.479-16.696-16.696-16.696h-26.478l32.718-32.718c6.521-6.521,6.521-17.087,0-23.609s-17.087-6.521-23.609,0l-56.327,56.327 h-83.813c-2.168-10.642-6.39-20.536-12.197-29.295l59.303-59.303h79.663c9.217,0,16.696-7.479,16.696-16.696 s-7.479-16.696-16.696-16.696h-46.271l18.728-18.728c6.521-6.521,6.521-17.087,0-23.609s-17.087-6.521-23.609,0l-18.727,18.728 V47.435c0-9.217-7.479-16.696-16.696-16.696c-9.217,0-16.696,7.479-16.696,16.696v79.663L301.991,186.4 c-8.759-5.807-18.652-10.027-29.295-12.197V90.391l56.326-56.326c6.521-6.521,6.521-17.087,0-23.609s-17.087-6.521-23.609,0 l-32.717,32.717V16.696C272.696,7.479,265.217,0,256,0v205.913C283.619,205.913,306.087,228.381,306.087,256z"
-            ></path>
-          </g>
-        </svg>
-
-        <div class="contentmCadreTrackD">
-          <span style="color: rgba(0, 0, 0, 0.6)">Gels disponnibles</span>
-          <div>1</div>
         </div>
       </div>
 
@@ -17087,7 +17051,7 @@
       </div>
 
       <div id="headerTrackDays">
-        <div>Série</div>
+        <div data-ilg="serie">Série</div>
 
         <div id="mCrossTrackDays" class="crossTD">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -17162,8 +17126,8 @@
           </div>
 
           <div id="wrapperTxt">
-            <div id="txtCadreTrack">1 jour de suite</div>
-            <span>Série en cours</span>
+            <div class="txtCadreTrack">1 jour de suite</div>
+            <span data-ilg="serieencours">Série en cours</span>
           </div>
         </div>
       </div>
@@ -17228,7 +17192,7 @@
           </svg>
 
           <div class="txtMaxTrack">1</div>
-          <span>Série maximale</span>
+          <span data-ilg="seriemaximale">Série maximale</span>
         </div>
         <div class="celBottomTD">
           <svg
@@ -17403,7 +17367,7 @@
           </svg>
 
           <div class="txtTotalDays">1</div>
-          <span>Jours joués</span>
+          <span data-ilg="joursjoues">Jours joués</span>
         </div>
       </div>
     </div>
@@ -17427,7 +17391,7 @@
       </div>
 
       <div id="headerUser">
-        <span>Statistiques</span>
+        <span data-ilg="statistiques">Statistiques</span>
         <div class="TRHeader">
           <div class="trackUser" id="trackGelUser">
             <svg
@@ -17482,7 +17446,7 @@
             </svg>
             <div class="ring-txt">
               <div class="ring-pct" id="ringPct" data-base="24">0%</div>
-              <div class="ring-lbl">réussite</div>
+              <div class="ring-lbl" data-ilg="mreussite">réussite</div>
             </div>
           </div>
 
@@ -17505,12 +17469,12 @@
                 ></path>
               </svg>
 
-              <span>Temps de jeu total</span>
+              <span data-ilg="tempsdejeutotal">Temps de jeu total</span>
             </div>
 
             <div id="totalTime">24 h 00</div>
 
-            <span> <span id="nbrRepTot">17 850</span> réponses </span>
+            <span> <span id="nbrRepTot">17 850</span> <span data-ilg="mreponses"> réponses </span> </span>
           </div>
         </div>
         <div class="mCadreUser">
@@ -17531,7 +17495,7 @@
                   ></path>
                 </svg>
               </div>
-              <span>Bonnes</span>
+              <span class="lblItmRep">Bonnes</span>
             </div>
             <span class="nbrRep">1800</span>
           </div>
@@ -17552,7 +17516,7 @@
                   ></path>
                 </svg>
               </div>
-              <span>Erreurs</span>
+              <span class="lblItmRep">Erreurs</span>
             </div>
             <span class="nbrRep">135</span>
           </div>
@@ -17577,7 +17541,7 @@
                   ></path>
                 </svg>
               </div>
-              <span>Série record</span>
+              <span data-ilg="seriesrecord">Série record</span>
             </div>
             <span class="nbrRep">23</span>
           </div>
@@ -17612,7 +17576,7 @@
                     ></path>
                   </svg>
                 </div>
-                <span>Par mode de jeu</span>
+                <span data-ilg="parmodedejeu">Par mode de jeu</span>
               </div>
               <div id="boxArrowUser">
                 <svg
@@ -17631,11 +17595,11 @@
               <div id="headerContentRepMode">
                 <span style="--color: rgba(17, 191, 92, 0.8)">
                   <div class="circleRepMode"></div>
-                  <div>Bonnes</div>
+                  <div data-ilg="bonnes">Bonnes</div>
                 </span>
                 <span style="--color: rgb(235, 136, 15)">
                   <div class="circleRepMode"></div>
-                  <div>Erreurs</div>
+                  <div data-ilg="erreurs">Erreurs</div>
                 </span>
               </div>
 
@@ -17685,7 +17649,7 @@
                         </g>
                       </g>
                     </svg>
-                    <span>4 choix</span>
+                    <span data-ilg="choix">4 choix </span>
                   </span>
                   <div>80%</div>
                 </div>
@@ -17697,12 +17661,12 @@
                 <div class="bottom">
                   <div class="bottomLeft">
                     <span>702</span>
-                    <div>bonnes</div>
+                    <div>correctes</div> 
                   </div>
 
                   <div class="bottomRight">
                     <span>1200</span>
-                    <div>au total</div>
+                    <div data-ilg="autotal">au total</div>
                   </div>
                 </div>
               </div>
@@ -17724,7 +17688,7 @@
                       />
                     </svg>
 
-                    <span>Trouver</span>
+                    <span data-ilg="trouver">Trouver</span>
                   </span>
                   <div>80%</div>
                 </div>
@@ -17736,12 +17700,12 @@
                 <div class="bottom">
                   <div class="bottomLeft">
                     <span>702</span>
-                    <div>bonnes</div>
+                    <div>correctes</div>
                   </div>
 
                   <div class="bottomRight">
                     <span>1200</span>
-                    <div>au total</div>
+                    <div data-ilg="autotal">au total</div>
                   </div>
                 </div>
               </div>
@@ -17762,7 +17726,7 @@
                       />
                     </svg>
 
-                    <span>Classer</span>
+                    <span data-ilg="classer">Classer</span>
                   </span>
                   <div>80%</div>
                 </div>
@@ -17774,12 +17738,12 @@
                 <div class="bottom">
                   <div class="bottomLeft">
                     <span>702</span>
-                    <div>bonnes</div>
+                    <div>correctes</div>
                   </div>
 
                   <div class="bottomRight">
                     <span>1200</span>
-                    <div>au total</div>
+                    <div data-ilg="autotal">au total</div>
                   </div>
                 </div>
               </div>
@@ -37555,16 +37519,37 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         tauxde: { fr: "Taux de change", en: "Exchange rate" },
 
         // langue user
+        statistiques: { fr: "Statistiques", en: "Statistics" },
+        tempsdejeutotal: { fr: "Temps de jeu total", en: "Total play time" },
+        mreussite: { fr: "réussite", en: "success rate" },
+        mreponses: { fr: "réponses", en: "answers" },
+        bonnes: { fr: "Bonnes", en: "Correct" },
+        bonne: { fr: "Bonnes", en: "Correct" },
+        erreurs: { fr: "Erreurs", en: "Mistakes" },
+        erreur: { fr: "Erreur", en: "Mistake" },
+        seriesrecord: { fr: "Série record", en: "Best streak" },
+        parmodedejeu: { fr: "Par mode de jeu", en: "By game mode" },
+        correctes: { fr: "correctes", en: "correct" },
+        mcorrect: { fr: "correcte", en: "correct" },
+        autotal: { fr: "au total", en: "total" },
+        serieencours: { fr: "Série en cours", en: "Current streak" },
+        seriemaximale: { fr: "Série maximale", en: "Longest streak" },
+        joursjoues: { fr: "Jours joués", en: "Days played" },
+        geldisponible: { fr: "gel disponible", en: "freeze available" },
+        gelsdisponibles: { fr: "gels disponibles", en: "freezes available" },
+        lesgelsdeserie: { fr: "Les gels de série", en: "Streak freezes" },
+        sauvezvotreserie: { fr: "Sauvez votre série si vous ratez un jour", en: "Save your streak if you miss a day" },
+        sutilisetoutseul: { fr: "S'utilise tout seul, rien à faire", en: "Used automatically, nothing to do" },
+        gagnezungel: { fr: "Gagnez un gel tous les 7 jours consécutifs (2 au maximum)", en: "Earn a freeze every 7 consecutive days (2 maximum)" },
         jourabrev: { fr: " j", en: "d" },
         pasencorejoue: { fr: "Pas encore joué", en: "Not played yet" },
-        bonne: { fr: "bonne", en: "correct" },
-        bonnes: { fr: "bonnes", en: "correct" },
+        mbonne: { fr: "bonne", en: "correct" },
+        mbonnes: { fr: "bonnes", en: "correct" },
 
         // langue cadretrackdays
         serie: { fr: "Série", en: "Sreak" },
         joursde: { fr: " jours de suite ", en: " days in a row " },
         jourde: { fr: " jour de suite ", en: " day in a row " },
-        seriemaximale: { fr: "Série maximale", en: "Best streak" },
         jours: { fr: " jours ", en: " days" },
         jour: { fr: " jour ", en: " day" },
         totalde: { fr: "Total de jours joués", en: "Total days played" },
@@ -44356,7 +44341,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const headerUser = getId("headerUser");
       const cacheUser = getId("cacheUser");
       const mCrossTrackDays = document.getElementById("mCrossTrackDays");
-      const txtCadreTrack = document.getElementById("txtCadreTrack");
+      const txtsCadreTrack = queryAll(".txtCadreTrack");
       const txtsMaxTrack = queryAll(".txtMaxTrack");
       const txtsTotalDays = queryAll(".txtTotalDays");
       const txtMotivation = document.getElementById("txtMotivation");
@@ -46779,6 +46764,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         trackDaysUser.querySelector("span").textContent =
           txtTrackDays.textContent + D_ilg.jourabrev[currentIlg];
 
+        
+        itmRepGood.querySelector(".lblItmRep").textContent = D_ilg[nbrTotGood > 1 ? "bonnes" : "bonne"][currentIlg];
+        itmRepBad.querySelector(".lblItmRep").textContent = D_ilg[nbrTotBad > 1 ? "erreurs" : "erreur"][currentIlg];
+
         itmRepGood.querySelector(".nbrRep").textContent = fmtN(nbrTotGood);
         itmRepBad.querySelector(".nbrRep").textContent = fmtN(nbrTotBad);
         itmRepTrackGood.querySelector(".nbrRep").textContent =
@@ -46831,10 +46820,11 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             all === 0 ? "-" : Math.floor((n * 100) / all) + "%";
           el.querySelector(".bottomLeft").querySelector("span").textContent =
             noRep ? "" : n;
+          el.querySelector(".bottomLeft").querySelector("div").textContent = D_ilg[n > 1 ? "correctes" : "mcorrect"][currentIlg]
           el.querySelector(".bottomLeft").querySelector("div").textContent =
             noRep
               ? D_ilg.pasencorejoue[currentIlg]
-              : D_ilg[n > 1 ? "bonnes" : "bonne"][currentIlg];
+              : D_ilg[n > 1 ? "mbonnes" : "mbonne"][currentIlg];
 
           el.querySelector(".bottomRight").querySelector("span").textContent =
             all;
@@ -47487,10 +47477,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
 
         txtTrackDays.textContent = streak;
-        txtCadreTrack.textContent =
+        txtsCadreTrack.forEach(el=>el.textContent =
           streak +
-          D_ilg[streak === 1 ? "jourde" : "joursde"][currentIlg] +
-          (streak === 0 ? "" : "!");
+          D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
+          (streak <= 0 ? "" : "!"))
         boxsIconeTrack.forEach((el) => el.classList.add("active"));
 
         lastStreakDate = aujourdHui;
@@ -49975,7 +49965,34 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         flushTemps();
       }
 
+      let chronoIng = false; // pour savoir si on remet le chrono lorsqu'on revient sur la page
+      // true : le chrono est actif, on le relance; 
+      // false : on ne fait rien
+      let wasChrono = false; // pour savoir si, quand la page est cachée, le chrono était actif avant ou pas 
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "hidden") {
+          // la page vient de passer en arrière-plan
+          if(chronoIng){
+          pause4Choix.click()
+          cadrePm.style.display = "none"
+          wasChrono = true
+          }
+        } else {
+          // la page est de nouveau visible
+          
+          if(wasChrono){
+            cadrePm.style.transition ="none"
+            btnReprendre.click()
+            cadrePm.style.display  =""
+            requestAnimationFrame(()=>cadrePm.style.transition ="")
+
+            wasChrono = false
+          }
+        }
+      });
+
       function pauseChrono() {
+        chronoIng = false
         clearInterval(intervChrono);
         barreChronoIn.style.width =
           barreChronoIn.getBoundingClientRect().width + "px";
@@ -49985,6 +50002,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (val === "inf" || currentChrono <= 0) {
           return;
         }
+        chronoIng = true;
         newStart = Date.now();
         intervChrono = setInterval(() => {
           currentChrono = Math.floor(time - (Date.now() - newStart) / 1000);
@@ -64235,17 +64253,27 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           streak = 0;
           lastStreakDate = null;
         }
-        txtNbrGel.forEach((txt) => (txt.textContent = nbrGel));
         saveProgress();
       }
 
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "hidden") {
+          // la page vient de passer en arrière-plan
+          
+        } else {
+          trackLoading()
+        }
+      });
+
+
       function trackLoading() {
-        appliquerGels(); // 👈 d'abord
+        appliquerGels();
         const ecart = nbJoursEntre(lastStreakDate, getTodayKey());
 
         btnTrackDays.classList.remove("active", "freeze");
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
         txtNbrGel.forEach((txt) => (txt.textContent = nbrGel));
+        cadreTrackDays.querySelector('.txtNbrGel').parentElement.querySelector('div').textContent = D_ilg[nbrGel > 1 ? "gelsdisponibles" : "geldisponible"][currentIlg]
 
 
         function ecart1() {
@@ -64275,10 +64303,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (streak > totalDays) totalDays = streak;
         txtTrackDays.textContent = streak;
         //***
-        txtCadreTrack.textContent =
+        txtsCadreTrack.forEach(el=>el.textContent =
           streak +
           D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
-          (streak <= 1 ? "" : "!");
+          (streak <= 0 ? "" : "!"))
+
+          
+
         //***
         txtsMaxTrack.forEach((txt) => {
           txt.textContent = maxTrack;
@@ -64880,6 +64911,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
+      
     </script>
 
     <script src="ads.js"></script>
