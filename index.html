@@ -12980,6 +12980,24 @@
         }
       }
 
+      #ephe {
+        display : flex;
+        color : white;
+        position : fixed;
+        justify-content : center;
+        align-items : center;
+        z-index : 100;
+        padding : 1rem;
+        border-radius : 0.8rem;
+        background : var(--backBlueMap);
+        bottom : calc(var(--areaB) + 4rem);
+        right : 1rem;
+        outline : 2px solid white;
+        transition : transform 0.2s ease
+      }
+      #ephe:active {
+        transform : scale(0.92);
+      }
       /* Fin CSS pm */
     </style>
     <!--HTML FLemme-->
@@ -17790,6 +17808,7 @@
     <!-- Fin cadreUser -->
 
     <div id="phoneHome">
+      <div id="ephe">+1 gel</div>
       <div id="wrapperTRHome">
         <div id="btnTrackDays">
           <div id="svgTrackR">
@@ -64960,6 +64979,15 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
+
+
+      const ephe = getId('ephe')
+      ephe.addEventListener('click',()=>{
+        nbrGel = clamp(0,nbrGel+1,2)
+        saveProgress()
+        trackLoading()
+      })
+
     </script>
 
     <script src="ads.js"></script>
