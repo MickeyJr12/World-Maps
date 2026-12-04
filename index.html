@@ -13617,7 +13617,7 @@
               ></path>
             </g>
           </svg>
-          <span> <span class="txtNbrGel">1</span>gel disponible </span>
+          <span> <span class="txtNbrGel">0</span>gel disponible </span>
 
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -64245,6 +64245,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         btnTrackDays.classList.remove("active", "freeze");
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
+        txtNbrGel.forEach((txt) => (txt.textContent = nbrGel));
+
 
         function ecart1() {
           // action à effectuer lorsque l'écart est de 1 jour
