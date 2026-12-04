@@ -17793,7 +17793,6 @@
     <!-- Fin cadreUser -->
 
     <div id="phoneHome">
-      <div id="ephe">+1 gel</div>
       <div id="wrapperTRHome">
         <div id="btnTrackDays">
           <div id="svgTrackR">
@@ -49134,12 +49133,19 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             reponseFound = false;
             while (!reponseFound) {
-              
-              p_id = Object.keys(L_config.sub ? D_us : L_q)[
+              const newL_q = Object.fromEntries(
+              Object.entries(L_q).filter(([id, val]) => (P_info[id].region === P_info[idBonneReponse].region))
+            )
+
+              let p_id = Object.keys(L_config.sub ? D_us : newL_q)[
                 Math.floor(
-                  Math.random() * Object.keys(L_config.sub ? D_us : L_q).length,
+                  Math.random() * Object.keys(L_config.sub ? D_us : newL_q).length,
                 )
               ]; // identifiant de pays au hasard
+              if(!L_config.sub){
+                const L_borders = P_info[idBonneReponse].borders.filter(id=>!L_reponse.includes(id) && (paysDispos.length < 6 ? paysDispoAll : paysDispos).includes(id))
+                L_borders.length && L_borders ? p_id = L_borders[0]: "";
+              }
 
               if (L_exclus.includes(p_id)) {
                 continue;
