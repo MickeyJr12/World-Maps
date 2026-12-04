@@ -7487,6 +7487,7 @@
               align-items: flex-end;
               color: rgba(0, 0, 0, 0.5);
               font-weight: 200;
+              margin-bottom : 0.05rem;
             }
           }
           .bottomRight {
@@ -13617,7 +13618,10 @@
               ></path>
             </g>
           </svg>
-          <span> <span class="txtNbrGel">20</span><div>gels disponible</div> </span>
+          <span>
+            <span class="txtNbrGel">20</span>
+            <div>gels disponible</div>
+          </span>
 
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -13687,7 +13691,9 @@
                   />
                 </svg>
               </div>
-              <span data-ilg="sauvezvotreserie">Sauvez votre série si vous ratez un jour</span>
+              <span data-ilg="sauvezvotreserie"
+                >Sauvez votre série si vous ratez un jour</span
+              >
             </div>
 
             <div class="itmGel">
@@ -13706,7 +13712,9 @@
                   />
                 </svg>
               </div>
-              <span data-ilg="sutilisetoutseul">S'utilise tout seul, rien à faire</span>
+              <span data-ilg="sutilisetoutseul"
+                >S'utilise tout seul, rien à faire</span
+              >
             </div>
 
             <div class="itmGel">
@@ -13726,7 +13734,8 @@
                 </svg>
               </div>
               <span data-ilg="gagnezungel"
-                >Gagnez un gel tous les 7 jours consécutifs (2 au maximum)</span>
+                >Gagnez un gel tous les 7 jours consécutifs (2 au maximum)</span
+              >
             </div>
           </div>
         </div>
@@ -17474,7 +17483,10 @@
 
             <div id="totalTime">24 h 00</div>
 
-            <span> <span id="nbrRepTot">17 850</span> <span data-ilg="mreponses"> réponses </span> </span>
+            <span>
+              <span id="nbrRepTot">17 850</span>
+              <span data-ilg="mreponses"> réponses </span>
+            </span>
           </div>
         </div>
         <div class="mCadreUser">
@@ -17661,7 +17673,7 @@
                 <div class="bottom">
                   <div class="bottomLeft">
                     <span>702</span>
-                    <div>correctes</div> 
+                    <div>correctes</div>
                   </div>
 
                   <div class="bottomRight">
@@ -37538,9 +37550,18 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         geldisponible: { fr: "gel disponible", en: "freeze available" },
         gelsdisponibles: { fr: "gels disponibles", en: "freezes available" },
         lesgelsdeserie: { fr: "Les gels de série", en: "Streak freezes" },
-        sauvezvotreserie: { fr: "Sauvez votre série si vous ratez un jour", en: "Save your streak if you miss a day" },
-        sutilisetoutseul: { fr: "S'utilise tout seul, rien à faire", en: "Used automatically, nothing to do" },
-        gagnezungel: { fr: "Gagnez un gel tous les 7 jours consécutifs (2 au maximum)", en: "Earn a freeze every 7 consecutive days (2 maximum)" },
+        sauvezvotreserie: {
+          fr: "Sauvez votre série si vous ratez un jour",
+          en: "Save your streak if you miss a day",
+        },
+        sutilisetoutseul: {
+          fr: "S'utilise tout seul, rien à faire",
+          en: "Used automatically, nothing to do",
+        },
+        gagnezungel: {
+          fr: "Gagnez un gel tous les 7 jours consécutifs (2 au maximum)",
+          en: "Earn a freeze every 7 consecutive days (2 maximum)",
+        },
         jourabrev: { fr: " j", en: "d" },
         pasencorejoue: { fr: "Pas encore joué", en: "Not played yet" },
         mbonne: { fr: "bonne", en: "correct" },
@@ -46764,9 +46785,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         trackDaysUser.querySelector("span").textContent =
           txtTrackDays.textContent + D_ilg.jourabrev[currentIlg];
 
-        
-        itmRepGood.querySelector(".lblItmRep").textContent = D_ilg[nbrTotGood > 1 ? "bonnes" : "bonne"][currentIlg];
-        itmRepBad.querySelector(".lblItmRep").textContent = D_ilg[nbrTotBad > 1 ? "erreurs" : "erreur"][currentIlg];
+        itmRepGood.querySelector(".lblItmRep").textContent =
+          D_ilg[nbrTotGood > 1 ? "bonnes" : "bonne"][currentIlg];
+        itmRepBad.querySelector(".lblItmRep").textContent =
+          D_ilg[nbrTotBad > 1 ? "erreurs" : "erreur"][currentIlg];
 
         itmRepGood.querySelector(".nbrRep").textContent = fmtN(nbrTotGood);
         itmRepBad.querySelector(".nbrRep").textContent = fmtN(nbrTotBad);
@@ -46820,7 +46842,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             all === 0 ? "-" : Math.floor((n * 100) / all) + "%";
           el.querySelector(".bottomLeft").querySelector("span").textContent =
             noRep ? "" : n;
-          el.querySelector(".bottomLeft").querySelector("div").textContent = D_ilg[n > 1 ? "correctes" : "mcorrect"][currentIlg]
+          el.querySelector(".bottomLeft").querySelector("div").textContent =
+            D_ilg[n > 1 ? "correctes" : "mcorrect"][currentIlg];
           el.querySelector(".bottomLeft").querySelector("div").textContent =
             noRep
               ? D_ilg.pasencorejoue[currentIlg]
@@ -47427,7 +47450,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         const aujourdHui = getTodayKey();
 
         const ecart = nbJoursEntre(lastStreakDate, aujourdHui);
-        if (ecart === 0) {
+        if (ecart <= 0) {
           return;
         }
         btnTrackDays.classList.remove("freeze");
@@ -47477,10 +47500,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
 
         txtTrackDays.textContent = streak;
-        txtsCadreTrack.forEach(el=>el.textContent =
-          streak +
-          D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
-          (streak <= 0 ? "" : "!"))
+        txtsCadreTrack.forEach(
+          (el) =>
+            (el.textContent =
+              streak +
+              D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
+              (streak <= 0 ? "" : "!")),
+        );
         boxsIconeTrack.forEach((el) => el.classList.add("active"));
 
         lastStreakDate = aujourdHui;
@@ -49966,33 +49992,33 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       }
 
       let chronoIng = false; // pour savoir si on remet le chrono lorsqu'on revient sur la page
-      // true : le chrono est actif, on le relance; 
+      // true : le chrono est actif, on le relance;
       // false : on ne fait rien
-      let wasChrono = false; // pour savoir si, quand la page est cachée, le chrono était actif avant ou pas 
+      let wasChrono = false; // pour savoir si, quand la page est cachée, le chrono était actif avant ou pas
       document.addEventListener("visibilitychange", () => {
         if (document.visibilityState === "hidden") {
           // la page vient de passer en arrière-plan
-          if(chronoIng){
-          pause4Choix.click()
-          cadrePm.style.display = "none"
-          wasChrono = true
+          if (chronoIng) {
+            pause4Choix.click();
+            cadrePm.style.display = "none";
+            wasChrono = true;
           }
         } else {
           // la page est de nouveau visible
-          
-          if(wasChrono){
-            cadrePm.style.transition ="none"
-            btnReprendre.click()
-            cadrePm.style.display  =""
-            requestAnimationFrame(()=>cadrePm.style.transition ="")
 
-            wasChrono = false
+          if (wasChrono) {
+            cadrePm.style.transition = "none";
+            btnReprendre.click();
+            cadrePm.style.display = "";
+            requestAnimationFrame(() => (cadrePm.style.transition = ""));
+
+            wasChrono = false;
           }
         }
       });
 
       function pauseChrono() {
-        chronoIng = false
+        chronoIng = false;
         clearInterval(intervChrono);
         barreChronoIn.style.width =
           barreChronoIn.getBoundingClientRect().width + "px";
@@ -64256,15 +64282,34 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         saveProgress();
       }
 
-      document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "hidden") {
-          // la page vient de passer en arrière-plan
-          
-        } else {
-          trackLoading()
-        }
-      });
 
+      /// Mettre un minuteur pour appeler trrackloading à minuit pile
+      let midnightTimer = null;
+
+      function scheduleMidnight() {
+        clearTimeout(midnightTimer); // évite les doublons si trackLoading est rappelé
+
+        const now = new Date();
+        const minuit = new Date(now);
+        minuit.setHours(24, 0, 0, 50); // prochain minuit local (+50 ms de marge)
+
+        midnightTimer = setTimeout(trackLoading, minuit - now);
+      }
+
+      ///// Vérifier le changement d'horaire, pour mettre à jours les trackdays si on change l'heure
+      function jourLocal() {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      }
+
+      let dernierJour = jourLocal(); // ex : "2026-12-04"
+
+      setInterval(() => {
+        if (jourLocal() !== dernierJour) {
+          dernierJour = jourLocal();
+          trackLoading();
+        }
+      }, 60000); 
 
       function trackLoading() {
         appliquerGels();
@@ -64273,8 +64318,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         btnTrackDays.classList.remove("active", "freeze");
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
         txtNbrGel.forEach((txt) => (txt.textContent = nbrGel));
-        cadreTrackDays.querySelector('.txtNbrGel').parentElement.querySelector('div').textContent = D_ilg[nbrGel > 1 ? "gelsdisponibles" : "geldisponible"][currentIlg]
-
+        cadreTrackDays
+          .querySelector(".txtNbrGel")
+          .parentElement.querySelector("div").textContent =
+          D_ilg[nbrGel > 1 ? "gelsdisponibles" : "geldisponible"][currentIlg];
 
         function ecart1() {
           // action à effectuer lorsque l'écart est de 1 jour
@@ -64286,7 +64333,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           boxsIconeTrack.forEach((el) => el.classList.remove("active"));
         }
 
-        if (ecart === 0) {
+        if (ecart <= 0) {
           btnTrackDays.classList.add("active");
           boxsIconeTrack.forEach((el) => el.classList.add("active"));
           txtMotivation.textContent =
@@ -64303,12 +64350,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (streak > totalDays) totalDays = streak;
         txtTrackDays.textContent = streak;
         //***
-        txtsCadreTrack.forEach(el=>el.textContent =
-          streak +
-          D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
-          (streak <= 0 ? "" : "!"))
-
-          
+        txtsCadreTrack.forEach(
+          (el) =>
+            (el.textContent =
+              streak +
+              D_ilg[streak <= 1 ? "jourde" : "joursde"][currentIlg] +
+              (streak <= 0 ? "" : "!")),
+        );
 
         //***
         txtsMaxTrack.forEach((txt) => {
@@ -64333,6 +64381,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               )
             : "";
         });
+        scheduleMidnight();
       }
 
       let savedData = null;
@@ -64911,7 +64960,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
-      
     </script>
 
     <script src="ads.js"></script>
