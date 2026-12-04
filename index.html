@@ -37570,6 +37570,21 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         mbonne: { fr: "bonne", en: "correct" },
         mbonnes: { fr: "bonnes", en: "correct" },
 
+        title: { fr: "Temps de jeu", en: "Play time" },
+        total: { fr: "Temps de jeu total", en: "Total play time" },
+        w: { fr: "7 j", en: "7 d" },
+        m: { fr: "30 j", en: "30 d" },
+        y: { fr: "12 mois", en: "12 mo" },
+        pw: { fr: "cette semaine", en: "this week" },
+        pm: { fr: "ces 30 jours", en: "last 30 days" },
+        py: { fr: "ces 12 mois", en: "last 12 months" },
+        avg: { fr: "moy.", en: "avg." },
+        day: { fr: "jour", en: "day" },
+        month: { fr: "mois", en: "month" },
+        tw: { fr: "Total des 7 derniers jours", en: "Total, last 7 days" },
+        tm: { fr: "Total des 30 derniers jours", en: "Total, last 30 days" },
+        ty: { fr: "Total des 12 derniers mois", en: "Total, last 12 months" },
+
         // langue cadretrackdays
         serie: { fr: "Série", en: "Sreak" },
         joursde: { fr: " jours de suite ", en: " days in a row " },
@@ -46951,53 +46966,19 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         return out;
       }
 
-      const TXT_TRACK = {
-        fr: {
-          title: "Temps de jeu",
-          total: "Temps de jeu total",
-          w: "7 j",
-          m: "30 j",
-          y: "12 mois",
-          pw: "cette semaine",
-          pm: "ces 30 jours",
-          py: "ces 12 mois",
-          avg: "moy.",
-          day: "jour",
-          month: "mois",
-          tw: "Total des 7 derniers jours",
-          tm: "Total des 30 derniers jours",
-          ty: "Total des 12 derniers mois",
-        },
-        en: {
-          title: "Play time",
-          total: "Total play time",
-          w: "7 d",
-          m: "30 d",
-          y: "12 mo",
-          pw: "this week",
-          pm: "last 30 days",
-          py: "last 12 months",
-          avg: "avg.",
-          day: "day",
-          month: "month",
-          tw: "Total, last 7 days",
-          tm: "Total, last 30 days",
-          ty: "Total, last 12 months",
-        },
-      };
+     
 
       let rangeTrack = "w";
       let selectTrack = () => {};
       function renderTrack(r = rangeTrack) {
         rangeTrack = r;
-        const T = TXT_TRACK[currentIlg] || TXT_TRACK.fr;
         const loc = currentIlg === "fr" ? "fr-FR" : "en-US";
         const $ = (id) => document.getElementById(id);
 
         /* textes traduits */
-        $("trackTitle").textContent = T.title;
+        $("trackTitle").textContent = D_ilg.title[currentIlg];
         document.querySelectorAll("#trackRange .chipTrack").forEach((b) => {
-          b.textContent = T[b.dataset.r];
+          b.textContent = D_ilg[b.dataset.r][currentIlg];
           b.classList.toggle("on", b.dataset.r === r);
         });
 
@@ -47016,8 +46997,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const somme = v.reduce((a, b) => a + b, 0),
           max = Math.max(...v, 1);
-        const per = r === "w" ? T.pw : r === "m" ? T.pm : T.py;
-        const moyLbl = r === "y" ? T.month : T.day;
+        const per = r === "w" ? D_ilg.pw[currentIlg] : r === "m" ? D_ilg.pm[currentIlg] : D_ilg.py[currentIlg];
+        const moyLbl = r === "y" ? D_ilg.month[currentIlg] : D_ilg.day[currentIlg];
 
         const bars = $("trackBars"),
           axis = $("trackAxis");
@@ -47068,7 +47049,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         bars.classList.toggle("scrub", ["m", "y"].includes(r));
 
         /* pied de cadre : total de la période */
-        $("trackTotalLbl").textContent = T["t" + r];
+        $("trackTotalLbl").textContent = D_ilg["t" + r][currentIlg];
         $("trackTotalVal").textContent = formatDuration(somme);
 
         /* affichage initial : le dernier jour (aujourd'hui) / le mois en cours */
