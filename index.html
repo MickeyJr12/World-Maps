@@ -7119,11 +7119,13 @@
             color: rgb(235, 136, 15);
           }
           #trackGelUser {
+            position : relative;
             color: #1330f2;
           }
 
           .trackUser {
             display: flex;
+            position : relative;
             align-items: center;
             justify-content: center;
             transition: filter 0.2s ease;
@@ -12980,24 +12982,7 @@
         }
       }
 
-      #ephe {
-        display : flex;
-        color : white;
-        position : fixed;
-        justify-content : center;
-        align-items : center;
-        z-index : 100;
-        padding : 1rem;
-        border-radius : 0.8rem;
-        background : var(--backBlueMap);
-        bottom : calc(var(--areaB) + 4rem);
-        right : 1rem;
-        outline : 2px solid white;
-        transition : transform 0.2s ease
-      }
-      #ephe:active {
-        transform : scale(0.92);
-      }
+ 
       /* Fin CSS pm */
     </style>
     <!--HTML FLemme-->
@@ -49149,6 +49134,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             reponseFound = false;
             while (!reponseFound) {
+              
               p_id = Object.keys(L_config.sub ? D_us : L_q)[
                 Math.floor(
                   Math.random() * Object.keys(L_config.sub ? D_us : L_q).length,
@@ -64981,13 +64967,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       }
 
 
-      const ephe = getId('ephe')
-      ephe.addEventListener('click',()=>{
-        nbrGel = clamp(0,nbrGel+1,2)
-        saveProgress()
-        trackLoading()
-      })
-
+     
+    
     </script>
 
     <script src="ads.js"></script>

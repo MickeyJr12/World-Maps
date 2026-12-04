@@ -14268,7 +14268,7 @@ const P_info = {
         "asean": false
     },
     "BQSA": {
-        "region": "Amériques",
+        "region": "Amérique",
         "subregion": "Caraïbes",
         "unMember": false,
         "population": 1900,
@@ -14318,7 +14318,7 @@ const P_info = {
         "asean": false
     },
     "BQSE": {
-        "region": "Amériques",
+        "region": "Amérique",
         "subregion": "Caraïbes",
         "unMember": false,
         "population": 3200,
@@ -14368,7 +14368,7 @@ const P_info = {
         "asean": false
     },
     "BQBO": {
-        "region": "Amériques",
+        "region": "Amérique",
         "subregion": "Caraïbes",
         "unMember": false,
         "population": 24000,
