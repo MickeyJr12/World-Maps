@@ -12974,16 +12974,6 @@
         }
       }
 
-      #ephe{
-        display : flex;
-        z-index : 8888;
-        background : var(--backBlueMap);
-        height : 2rem;
-        width : 2rem;
-        position : fixed;
-        bottom : 8rem;
-        right : 1rem;
-      }
       /* Fin CSS pm */
     </style>
     <!--HTML FLemme-->
@@ -47436,7 +47426,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         btnTrackDays.querySelector('.circleNotif').style.display = ""
             
         gelDispo.querySelector('.txtNbrGel').textContent = nbrGel
-        mBoom(txtNbrGel[0],nbrGel)
+        mBoom(txtNbrGel[0], {distance : 50,taille :10})
+
       
       }, 800);
         },{ once: true })
@@ -47458,7 +47449,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         //f3RTrack.style.animation = "fire3 0.5s linear infinite";
         streak += 1;
         totalDays += 1;
-        if ( streak > 0 && streak % nbrEphe === 0) {
+        if ( streak > 0 && streak % 7 === 0) {
           if(nbrGel < 2)addGel()
           nbrGel = clamp(0, nbrGel + 1, 2);
         }
@@ -65031,15 +65022,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         await InAppReview.requestReview();
       }
 
-      const ephe = getId('ephe')
-      let nbrEphe = streak + 1
-      ephe.addEventListener('click',()=>{
-        lastStreakDate = getDateKey(-1)
-        nbrGel = nbrGel === 2 ? 0 : nbrGel
-        saveProgress()
-        window.location.reload();
-      })
-
+     
     </script>
 
     <script src="ads.js"></script>
