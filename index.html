@@ -77,6 +77,7 @@
         --colorSpan: #9aa6e8;
         --backgroundBlue: rgba(17, 23, 79, 0.9);
         --areaB: env(safe-area-inset-bottom);
+        --areaT: env(safe-area-inset-top);
         --cubicBezier: cubic-bezier(0.58, 0, 0, 1.39);
       }
       .textPasFini {
@@ -10921,11 +10922,10 @@
           #207dd9 50%,
           #0fe7fa 100%
         );
-
+        height: 100dvh;
         min-height: 100dvh;
         min-width: 100vw;
         width: 100%;
-        padding-top: calc(env(safe-area-inset-top)+2rem);
         gap: 1rem;
         transition:
           transform 0.6s ease,
@@ -11151,16 +11151,16 @@
 
       /* Fin CSS Message */
 
-      .btn-carte {
+      #btnCarte {
         display: flex;
         align-items: center;
         justify-content: center;
-        position: fixed;
+        /* position: fixed; */
         pointer-events: none;
         z-index: 60;
         opacity: 0.5;
-        top: calc(2.2rem + env(safe-area-inset-top));
-        right: 2.2rem;
+        /* top: calc(2.2rem + env(safe-area-inset-top)); */
+        /* right: 2.2rem; */
         gap: 0;
         padding: 0.6rem;
         width: auto; /* icone + padding x2 */
@@ -11181,11 +11181,11 @@
           background 0.3s ease,
           filter 0.3s ease;
       }
-      .btn-carte:active {
+      #btnCarte:active {
         transform: scale(0.9);
       }
 
-      .btn-carte .icone-carte {
+      #btnCarte .icone-carte {
         height: 1.6rem;
         width: 1.6rem;
         flex-shrink: 0;
@@ -11195,7 +11195,7 @@
         fill: #1a5fb4;
       }
 
-      .btn-carte .texte-carte {
+      #btnCarte .texte-carte {
         max-width: 0;
         opacity: 0;
         overflow: hidden;
@@ -11209,7 +11209,7 @@
       }
 
       /* État cliquable */
-      .btn-carte.cliquable {
+      #btnCarte.cliquable {
         pointer-events: all;
         gap: 0.5rem;
         opacity: 1;
@@ -11217,37 +11217,46 @@
         background: white;
         cursor: pointer;
       }
-      .btn-carte.cliquable.lockP {
+      #btnCarte.cliquable.lockP {
         background: rgba(255, 255, 255, 0.5);
       }
-      .btn-carte .mDiamant {
+      #btnCarte .mDiamant {
         display: none;
       }
-      .btn-carte.cliquable.lockP .mDiamant {
+      #btnCarte.cliquable.lockP .mDiamant {
         display: flex;
       }
 
-      .btn-carte.cliquable .texte-carte {
+      #btnCarte.cliquable .texte-carte {
         max-width: 8rem;
         opacity: 1;
       }
 
-      .btn-carte .mDiamant path {
+      #btnCarte .mDiamant path {
         fill: #1a5fb4;
       }
-
+      #wrapperTopPhonePlay{
+        display : flex;
+        align-items : center;
+        justify-content : space-between;
+        width : 100%;
+        box-sizing : border-box;
+        padding : 0 2.2rem;
+        padding-top : calc(2.2rem + var(--areaT));
+        
+      }
       #pause4Choix {
         display: flex;
         align-items: center;
         justify-content: center;
-        position: fixed;
+        /* position: fixed; */
         background: transparent;
         cursor: pointer;
         border: none;
         z-index: 60;
         border-radius: 5px;
-        top: calc(2.2rem + env(safe-area-inset-top));
-        left: 2.2rem;
+        /* top: calc(2.2rem + env(safe-area-inset-top)); */
+        /* left: 2.2rem; */
         width: 2.4rem;
         height: 2.4rem;
         padding: 0.2rem;
@@ -11271,6 +11280,14 @@
         filter: brightness(0.9);
       }
 
+      #wrapperCadreQ{
+        display :flex;
+        flex : 1;
+        min-height : 0;
+        width : 100%;
+        align-items : center;
+        justify-content : center;
+      }
       #cadreQ4Choix {
         display: none;
         justify-content: center;
@@ -11278,16 +11295,17 @@
         align-items: center;
         color: white;
         z-index: 50;
-        margin-bottom: 1.8rem;
+        /* margin-bottom: 1.8rem; */
         font-size: 2rem;
         font-weight: 620;
         letter-spacing: 1px;
         border-radius: 8px;
-        width: clamp(50vw, 55%, 60%);
-        max-width: 250px;
-        /* width : 100%; */
-        /* max-width  : calc(100% - 8rem); */
+        /* width: clamp(50vw, 55%, 60%); */
+        /* max-width: 250px; */
+        width : 100%;
+        max-width  : calc(100% - 6rem);
         height: auto;
+        max-height : 100%;
         text-decoration: underline;
       }
       #cadreQ4Choix.modeChoix {
@@ -24247,6 +24265,23 @@
       </div>
       <!-- html pm3 -->
 
+      <div id="wrapperTopPhonePlay">
+        <div id="pause4Choix">
+        <svg
+          width="90%"
+          xmlns="http://www.w3.org/2000/svg"
+          id="Filled"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M6.5,0A3.5,3.5,0,0,0,3,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,6.5,0Z"
+          />
+          <path
+            d="M17.5,0A3.5,3.5,0,0,0,14,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,17.5,0Z"
+          />
+        </svg>
+      </div>
+
       <button
         class="btn-carte cliquable"
         id="btnCarte"
@@ -24297,24 +24332,12 @@
         </svg>
       </button>
 
-      <div id="pause4Choix">
-        <svg
-          width="90%"
-          xmlns="http://www.w3.org/2000/svg"
-          id="Filled"
-          viewBox="0 0 24 24"
-        >
-          <path
-            d="M6.5,0A3.5,3.5,0,0,0,3,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,6.5,0Z"
-          />
-          <path
-            d="M17.5,0A3.5,3.5,0,0,0,14,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,17.5,0Z"
-          />
-        </svg>
+    
       </div>
-
+      <div id="wrapperCadreQ">
       <div id="cadreQ4Choix">
         <div class="qBox"></div>
+      </div>
       </div>
 
       <div id="titleModeClasser" class="modeClasser"></div>
@@ -49125,6 +49148,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           cBoxHasard = L_cBoxHasard[random]; // Mettre la bonne réponse sur une case au hasard
           cHasard = L_btn4ChoixHasard[random]; // Bouton contenant la bonne réponse
 
+          qBox.style.maxHeight = ""
           // remplir les réponses
 
           btns4Choix.forEach((Btn) => {
@@ -49277,13 +49301,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
                 if (L_config.q === "contourQ") {
                   remplaceImg(qBox,idBonneReponse, "contours_c")
+                  qBox.style.maxHeight = getBCR(wrapperCadreQ).height + "px"
                   // qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
                 } else if (L_config.q === "drapeauQ") {
                   remplaceImg(qBox, idBonneReponse,"flag_c");
-
+                  qBox.style.maxHeight = getBCR(wrapperCadreQ).height + "px"
                   // qBox.innerHTML = `<img class="drapeau4Choix"  src="flag_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
+                  // cadreQ4Choix.style.marginBottom = "1rem";
 
-                  cadreQ4Choix.style.marginBottom = "1rem";
                 } else if (L_config.q === "nomQ") {
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
                     idBonneReponse
@@ -49292,7 +49317,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
                     idBonneReponse
                   ].c;
-                  cadreQ4Choix.style.marginBottom = "3rem";
+                  // cadreQ4Choix.style.marginBottom = "3rem";
                 }
 
           infosCboxs_m.set(getQNumber(), {
@@ -50012,7 +50037,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             document.querySelector(".cadreChrono").style.display = "none";
             label.innerHTML = infinitySVG;
           } else {
-            cadreQ4Choix.style.marginBottom = "";
+            // cadreQ4Choix.style.marginBottom = "";
             document.querySelector(".cadreChrono").style.display = "flex";
             label.textContent = lbl;
           }
