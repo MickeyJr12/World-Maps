@@ -11284,7 +11284,9 @@
         letter-spacing: 1px;
         border-radius: 8px;
         width: clamp(50vw, 55%, 60%);
-        max-width: 200px;
+        max-width: 250px;
+        /* width : 100%; */
+        /* max-width  : calc(100% - 8rem); */
         height: auto;
         text-decoration: underline;
       }
@@ -36732,6 +36734,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         return Math.min(largeurVisible / e.width, 1); // 1 = entièrement visible
       }
 
+      function getBCR(el){return el.getBoundingClientRect()}
+
       function visibleScroll(element, conteneur) {
         // savoir si un élément est partiellement caché ou pas
         const e = element.getBoundingClientRect();
@@ -49242,7 +49246,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   boxQ4Choix.className = "boxQ4Choix"
                   boxQ4Choix.style.transform = "scale(0.9)";
                   boxQ4Choix.style.opacity = "0";
-                  boxQ4Choix.style.boxShadow = link === "flag_c" ? "" : "none";
+                  boxQ4Choix.style.boxShadow = (link === "flag_c" && id !== "NP") ? "" : "none";
 
 
 
@@ -49279,7 +49283,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
                   // qBox.innerHTML = `<img class="drapeau4Choix"  src="flag_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
 
-                  cadreQ4Choix.style.marginBottom = "3rem";
+                  cadreQ4Choix.style.marginBottom = "1rem";
                 } else if (L_config.q === "nomQ") {
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
                     idBonneReponse
@@ -65034,6 +65038,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
+
+
     </script>
 
     <script src="ads.js"></script>
