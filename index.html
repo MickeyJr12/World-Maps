@@ -6828,6 +6828,7 @@
         }
         span {
           display: flex;
+          position : relative;
           gap: 0.4rem;
           font-size: 0.96rem;
           font-weight: 500;
@@ -7687,6 +7688,10 @@
         transition:
           transform 0.25s ease,
           filter 0.2s ease;
+
+        .circleNotif{
+          transform : translate(40%,-40%);
+        }
 
         #svgTrackR {
           .etincelle {
@@ -9867,6 +9872,7 @@
       }
       .xpQ {
         display: flex;
+        position : relative;
         align-items: center;
         justify-content: center;
         border-radius: 0.4rem;
@@ -10015,6 +10021,7 @@
       }
       .xp {
         display: flex;
+        position : relative;
         justify-content: center;
         align-items: center;
         padding: 0.5rem;
@@ -17886,6 +17893,9 @@
           </svg>
 
           <span id="txtTrackDays">0</span>
+
+            <div class="circleNotif" id="notifGel">1</div>
+          
         </div>
 
         <div id="btnUser">
@@ -36853,6 +36863,54 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
       }
 
+
+      function mBoom(span, { // crée une mini explosion autour d'un élément
+  nombre = 10,          // nombre de particules
+  distance = 26,        // distance moyenne parcourue (px)
+  taille = 4,           // diamètre moyen (px)
+  duree = 900,          // durée (ms)
+  couleur = "rgba(56, 189, 248, 0.9)", // bleu clair
+} = {}) {
+  for (let i = 0; i < nombre; i++) {
+    const p = document.createElement("span");
+    const d = taille * (0.6 + Math.random() * 0.8);
+    p.style.cssText = `
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: ${d}px;
+      height: ${d}px;
+      margin: ${-d / 2}px 0 0 ${-d / 2}px;
+      border-radius: 50%;
+      background: ${couleur};
+      box-shadow: 0 0 6px ${couleur};
+      pointer-events: none;
+      z-index: 5;
+    `;
+    span.append(p);
+
+    // Angle réparti sur le cercle, avec un peu de hasard
+    const angle = (i / nombre) * Math.PI * 2 + (Math.random() - 0.5) * 0.6;
+    const dist = distance * (0.7 + Math.random() * 0.6);
+    const dx = Math.cos(angle) * dist;
+    const dy = Math.sin(angle) * dist;
+
+    const anim = p.animate(
+      [
+        { transform: "translate(0, 0) scale(1)", opacity: 1 },
+        { transform: `translate(${dx}px, ${dy}px) scale(0.2)`, opacity: 0 },
+      ],
+      {
+        duration: duree * (0.8 + Math.random() * 0.4),
+        easing: "cubic-bezier(0.1, 0.7, 0.3, 1)", // part vite, ralentit
+        fill: "forwards",
+      }
+    );
+    anim.onfinish = () => p.remove();
+  }
+}
+
+
       /**
        * tracerMCourbe(conteneur, annees, valeurs, options)
        *
@@ -37521,6 +37579,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         objectifs: { fr: "Objectifs", en: "Goals" },
         progression: { fr: "Progression", en: "Progress" },
         niveau: { fr: "Niveau", en: "Level" },
+        termine: { fr: "Terminé", en: "Done" },
+
         //langue setting
         reglages: { fr: "Réglages", en: "Setting" },
         apropos: { fr: "À propos", en: "About" },
@@ -45888,13 +45948,18 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function attachXpClickHandler(xpQ, quest) {
         xpQ.addEventListener(
+
           "click",
           () => {
-            if (quest.id !== "XXX") hapticFeedback("medium");
-
+            
             xpQ.classList.remove("active");
             xpQ.classList.add("finish");
-            xpQ.textContent = "Terminé";
+            xpQ.textContent = D_ilg.termine[currentIlg];
+
+             if (quest.id !== "XXX") {
+              hapticFeedback("medium")
+              mBoom(xpQ, {distance : 50,taille :10, couleur : "rgba(20, 162, 117, 1)"})
+            };
 
             L_claimedQ[quest.id] = true; // ← on marque comme réclamée
             if (trueReward) {
@@ -46062,7 +46127,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             // Déjà réclamée : état final, pas de listener
             progIn.classList.add("finish");
             xpBadge.classList.add("finish");
-            xpBadge.textContent = "Terminé";
+            xpBadge.textContent = D_ilg.termine[currentIlg];
           } else if (L_progressQ[quest.id] >= quest.max) {
             // Complète mais pas encore réclamée : cliquable
             nbrReward += 1;
@@ -46117,7 +46182,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           if (L_claimedQ[quest.id]) {
             // Déjà réclamée : état final, pas de listener
             xpBadge.classList.add("finish");
-            xpBadge.textContent = "Terminé";
+            xpBadge.textContent = D_ilg.termine[currentIlg];
           } else if (L_progressQ[quest.id] >= quest.max) {
             // Complète mais pas encore réclamée : cliquable
 
@@ -47472,6 +47537,22 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
       }
 
+
+      function addGel(){
+        btnTrackDays.querySelector('.circleNotif').style.display = "flex"
+
+        btnTrackDays.addEventListener('click',()=>{
+          gelDispo.querySelector('.txtNbrGel').textContent = nbrGel - 1
+          setTimeout(() => {
+        btnTrackDays.querySelector('.circleNotif').style.display = ""
+            
+        gelDispo.querySelector('.txtNbrGel').textContent = nbrGel
+        mBoom(txtNbrGel[0],nbrGel)
+      
+      }, 800);
+        },{ once: true })
+
+      }
       function enregistrerJourTrackDays() {
         appliquerGels();
         const aujourdHui = getTodayKey();
@@ -47488,8 +47569,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         //f3RTrack.style.animation = "fire3 0.5s linear infinite";
         streak += 1;
         totalDays += 1;
-        if (streak % 7 === 0 && streak > 0) {
+        if (streak % 5 === 0 && streak > 0) {
+          if(nbrGel < 2)addGel()
           nbrGel = clamp(0, nbrGel + 1, 2);
+
         }
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
         txtMotivation.textContent =
