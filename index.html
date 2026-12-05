@@ -49214,6 +49214,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   const oldImg = [...box.querySelectorAll("img")].slice(-1)[0]
                     ? [...box.querySelectorAll("img")].slice(-1)[0]
                     : createEl("div");
+                  if(getQNumber() === 1){
+                    oldImg.style.visibility = "hidden"
+                  }
+                  
 
                   const boxImg = oldImg.getBoundingClientRect();
                   const ratioImg = boxImg.width / boxImg.height;
@@ -49234,15 +49238,11 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   newImg.alt = "";
                   newImg.style.transform = "scale(0.92)";
                   newImg.style.opacity = "0";
-                  newImg.style.filter =
-                    "drop-shadow(0rem 0rem 1.5rem rgba(0, 0, 0, 0.3)) blur(8px)";
 
                   box.append(newImg);
 
                   requestAnimationFrame(() => {
                     //Faire disparaître l'ancienne image
-                    oldImg.style.filter =
-                      "blur(8px)";
                     oldImg.style.opacity = "0";
                     oldImg.style.transform = "scale(0.92)";
                     setTimeout(() => {
@@ -49252,7 +49252,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                     requestAnimationFrame(() => {
                       newImg.style.transform = "";
                       newImg.style.opacity = "";
-                      newImg.style.filter = "";
                     });
                   });
                 }
