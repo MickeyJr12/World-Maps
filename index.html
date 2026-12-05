@@ -7119,13 +7119,13 @@
             color: rgb(235, 136, 15);
           }
           #trackGelUser {
-            position : relative;
+            position: relative;
             color: #1330f2;
           }
 
           .trackUser {
             display: flex;
-            position : relative;
+            position: relative;
             align-items: center;
             justify-content: center;
             transition: filter 0.2s ease;
@@ -7489,7 +7489,7 @@
               align-items: flex-end;
               color: rgba(0, 0, 0, 0.5);
               font-weight: 200;
-              margin-bottom : 0.05rem;
+              margin-bottom: 0.05rem;
             }
           }
           .bottomRight {
@@ -11507,6 +11507,12 @@
         max-height: inherit; /* hérite aussi */
         object-fit: contain;
         border-radius: 5px;
+
+        filter: drop-shadow(0rem 0rem 1.5rem rgba(0, 0, 0, 0.3));
+        transition:
+          filter 0.12s ease,
+          transform 0.2s ease,
+          opacity 0.2s ease;
       }
       .contours4Choix {
         width: 100%;
@@ -12982,7 +12988,6 @@
         }
       }
 
- 
       /* Fin CSS pm */
     </style>
     <!--HTML FLemme-->
@@ -46966,8 +46971,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         return out;
       }
 
-     
-
       let rangeTrack = "w";
       let selectTrack = () => {};
       function renderTrack(r = rangeTrack) {
@@ -46997,8 +47000,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const somme = v.reduce((a, b) => a + b, 0),
           max = Math.max(...v, 1);
-        const per = r === "w" ? D_ilg.pw[currentIlg] : r === "m" ? D_ilg.pm[currentIlg] : D_ilg.py[currentIlg];
-        const moyLbl = r === "y" ? D_ilg.month[currentIlg] : D_ilg.day[currentIlg];
+        const per =
+          r === "w"
+            ? D_ilg.pw[currentIlg]
+            : r === "m"
+              ? D_ilg.pm[currentIlg]
+              : D_ilg.py[currentIlg];
+        const moyLbl =
+          r === "y" ? D_ilg.month[currentIlg] : D_ilg.day[currentIlg];
 
         const bars = $("trackBars"),
           axis = $("trackAxis");
@@ -47936,7 +47945,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         pColor_m.forEach((val, key) => clonepColor_m.set(key, { ...val }));
         idVisible_m.forEach((val, key) => cloneVisible_m.set(key, { ...val }));
-        menuContinent.click()
+        menuContinent.click();
         btns4Choix.forEach((b) => {
           b.classList.remove("good", "bad", "none");
         });
@@ -48684,6 +48693,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
 
       const qBox = document.querySelector(".qBox");
+      const cadreQ4Choix = getId("cadreQ4Choix");
 
       cs.forEach((el) =>
         el.addEventListener("click", () => {
@@ -48953,7 +48963,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
 
         //Reset mode4Choix
-        document.getElementById("cadreQ4Choix").classList.remove("modeChoix");
+        cadreQ4Choix.classList.remove("modeChoix");
         // Reset Mode classer
         grid4Choix.classList.remove("modifClasser");
         btns4Choix.forEach((b) => b.classList.remove("modifClasser"));
@@ -49099,7 +49109,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           colorCountry();
           btnCartePm.classList.add("noClick");
 
-          document.getElementById("cadreQ4Choix").classList.add("modeChoix");
+          cadreQ4Choix.classList.add("modeChoix");
           let random = Math.floor(Math.random() * 4);
           cBoxHasard = L_cBoxHasard[random]; // Mettre la bonne réponse sur une case au hasard
           cHasard = L_btn4ChoixHasard[random]; // Bouton contenant la bonne réponse
@@ -49114,18 +49124,31 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             reponseFound = false;
             while (!reponseFound) {
-              const newL_q = L_config.sub ? L_q : Object.fromEntries(
-              Object.entries(L_q).filter(([id, val]) => (P_info[id].region === P_info[idBonneReponse].region))
-            )
+              const newL_q = L_config.sub
+                ? L_q
+                : Object.fromEntries(
+                    Object.entries(L_q).filter(
+                      ([id, val]) =>
+                        P_info[id].region === P_info[idBonneReponse].region,
+                    ),
+                  );
 
               let p_id = Object.keys(L_config.sub ? D_us : newL_q)[
                 Math.floor(
-                  Math.random() * Object.keys(L_config.sub ? D_us : newL_q).length,
+                  Math.random() *
+                    Object.keys(L_config.sub ? D_us : newL_q).length,
                 )
               ]; // identifiant de pays au hasard
-              if(!L_config.sub){
-                const L_borders = P_info[idBonneReponse].borders.filter(id=>!L_reponse.includes(id) && (paysDispos.length < 6 ? paysDispoAll : paysDispos).includes(id))
-                L_borders.length && L_borders ? p_id = L_borders[0]: "";
+              if (!L_config.sub) {
+                const L_borders = P_info[idBonneReponse].borders.filter(
+                  (id) =>
+                    !L_reponse.includes(id) &&
+                    (paysDispos.length < 6
+                      ? paysDispoAll
+                      : paysDispos
+                    ).includes(id),
+                );
+                L_borders.length && L_borders ? (p_id = L_borders[0]) : "";
               }
 
               if (L_exclus.includes(p_id)) {
@@ -49149,11 +49172,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               ) {
                 //Remplir les cbox, les réponses
                 if (L_config.r === "drapeauR") {
-                  c.innerHTML = ` <img class="drapeau4Choix"  src="flag_c/${p_id.toLowerCase()}.svg" draggable="false" alt="">`;
+                  c.innerHTML = ` <img class="drapeau4Choix"  src="flag_c/${(c === cBoxHasard ? idBonneReponse : p_id).toLowerCase()}.svg" draggable="false" alt="">`;
 
-                  if (c === cBoxHasard) {
-                    c.innerHTML = ` <img class="drapeau4Choix"  src="flag_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
-                  }
                   L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
                   reponseFound = true;
                 } else if (L_config.r === "nomR") {
@@ -49179,22 +49199,74 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
                   reponseFound = true;
                 } else if (L_config.r === "contourR") {
-                  c.innerHTML = ` <img class="drapeau4Choix"  src="contours_c/${p_id.toLowerCase()}.svg" draggable="false" alt="">`;
-                  if (c === cBoxHasard) {
-                    c.innerHTML = ` <img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
-                  }
+                  c.innerHTML = ` <img class="drapeau4Choix"  src="contours_c/${(c === cBoxHasard ? idBonneReponse : p_id).toLowerCase()}.svg" draggable="false" alt="">`;
+
                   L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
                   reponseFound = true;
                 }
+              }
+            }
+          });
 
-                // Remplir les Questions
+          // Remplir les Questions
+                function remplaceImg(box, id,link) {
+                  // Si on refait l'opération avant que la première image n'ai été remove(), on prend la dernière en date
+                  const oldImg = [...box.querySelectorAll("img")].slice(-1)[0]
+                    ? [...box.querySelectorAll("img")].slice(-1)[0]
+                    : createEl("div");
+                    console.log(oldImg)
+
+                  const boxImg = oldImg.getBoundingClientRect();
+                  const ratioImg = boxImg.width / boxImg.height;
+
+                  // mettre l'image en position fixed
+                  oldImg.style.top = boxImg.top + "px";
+                  oldImg.style.left = boxImg.left + "px";
+                  oldImg.style.width = boxImg.width + "px";
+                  oldImg.style.aspectRatio = `${ratioImg}`;
+                  oldImg.style.position = "fixed";
+                  oldImg.style.zIndex = "50";
+
+                  // Préparer la nouvelle image
+                  const newImg = createEl("img");
+                  newImg.className = "drapeau4Choix";
+                  newImg.src = `${link}/${id.toLowerCase()}.svg`;
+                  newImg.draggable = false;
+                  newImg.alt = "";
+                  newImg.style.transform = "scale(0.92)";
+                  newImg.style.opacity = "0";
+                  newImg.style.filter =
+                    "drop-shadow(0rem 0rem 1.5rem rgba(0, 0, 0, 0.3)) blur(8px)";
+
+                  box.append(newImg);
+
+                  requestAnimationFrame(() => {
+                    //Faire disparaître l'ancienne image
+                    oldImg.style.filter =
+                      "drop-shadow(0rem 0rem 1.5rem rgba(0, 0, 0, 0.3)) blur(8px)";
+                    oldImg.style.opacity = "0";
+                    oldImg.style.transform = "scale(0.92)";
+                    setTimeout(() => {
+                      oldImg.remove();
+                    }, 500);
+                    // Rempacer olg par new
+                    requestAnimationFrame(() => {
+                      newImg.style.transform = "";
+                      newImg.style.opacity = "";
+                      newImg.style.filter = "";
+                    });
+                  });
+                }
+
                 if (L_config.q === "contourQ") {
-                  qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
+                  remplaceImg(qBox,idBonneReponse, "contours_c")
+                  // qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
                 } else if (L_config.q === "drapeauQ") {
-                  qBox.innerHTML = `<img class="drapeau4Choix"  src="flag_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
+                  remplaceImg(qBox, idBonneReponse,"flag_c");
 
-                  document.getElementById("cadreQ4Choix").style.marginBottom =
-                    "3rem";
+                  // qBox.innerHTML = `<img class="drapeau4Choix"  src="flag_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
+
+                  cadreQ4Choix.style.marginBottom = "3rem";
                 } else if (L_config.q === "nomQ") {
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
                     idBonneReponse
@@ -49203,13 +49275,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
                     idBonneReponse
                   ].c;
-                  document.getElementById("cadreQ4Choix").style.marginBottom =
-                    "3rem";
+                  cadreQ4Choix.style.marginBottom = "3rem";
                 }
-              }
-            }
-          });
-
+                
           infosCboxs_m.set(getQNumber(), {
             idGood: idBonneReponse,
             idBad: null,
@@ -49924,7 +49992,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             document.querySelector(".cadreChrono").style.display = "none";
             label.innerHTML = infinitySVG;
           } else {
-            document.getElementById("cadreQ4Choix").style.marginBottom = "";
+            cadreQ4Choix.style.marginBottom = "";
             document.querySelector(".cadreChrono").style.display = "flex";
             label.textContent = lbl;
           }
@@ -50246,12 +50314,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }, 100);
         //
 
-        if (L_config.q === "drapeauQ") {
-          document.getElementById("cadreQ4Choix").style.boxShadow =
-            "0rem 0rem 1.5rem rgba(0, 0, 0, 0.3)";
-        } else {
-          document.getElementById("cadreQ4Choix").style.boxShadow = "";
-        }
+        // revneir dessus
+        // if (L_config.q === "drapeauQ") {
+        //   cadreQ4Choix.style.boxShadow =
+        //     "0rem 0rem 1.5rem rgba(0, 0, 0, 0.3)";
+        // } else {
+        //   cadreQ4Choix.style.boxShadow = "";
+        // }
 
         if (L_config.m === "modeTrouver") {
           cChooseTrouver = null;
@@ -64274,7 +64343,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         saveProgress();
       }
 
-
       /// Mettre un minuteur pour appeler trrackloading à minuit pile
       let midnightTimer = null;
 
@@ -64301,7 +64369,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           dernierJour = jourLocal();
           trackLoading();
         }
-      }, 60000); 
+      }, 60000);
 
       function trackLoading() {
         appliquerGels();
@@ -64952,10 +65020,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
-
-
-     
-    
     </script>
 
     <script src="ads.js"></script>
