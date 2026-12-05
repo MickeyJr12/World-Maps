@@ -49234,16 +49234,16 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   oldImg.style.left = boxImg.left + "px";
                   oldImg.style.width = boxImg.width + "px";
                   oldImg.style.aspectRatio = `${ratioImg}`;
-
-                  
                   oldImg.style.position = "fixed";
                   oldImg.style.zIndex = "50";
 
                   // Préparer la nouvelle image
                   const boxQ4Choix = createEl('div')
                   boxQ4Choix.className = "boxQ4Choix"
-                  boxQ4Choix.style.transform = "scale(0.92)";
+                  boxQ4Choix.style.transform = "scale(0.9)";
                   boxQ4Choix.style.opacity = "0";
+                  boxQ4Choix.style.filter = "blur(8px)";
+
 
                   const newImg = createEl("img");
                   newImg.className = "drapeau4Choix";
@@ -49258,7 +49258,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   requestAnimationFrame(() => {
                     //Faire disparaître l'ancienne image
                     oldImg.style.opacity = "0";
-                    oldImg.style.transform = "scale(0.92)";
+                    oldImg.style.transform = "scale(0.9)";
+                    oldImg.style.filter= "blur(8px)";
                     setTimeout(() => {
                       oldImg.remove();
                     }, 500);
@@ -49266,6 +49267,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                     requestAnimationFrame(() => {
                       boxQ4Choix.style.transform = "";
                       boxQ4Choix.style.opacity = "";
+                      boxQ4Choix.style.filter = "";
                     });
                   });
                 }
