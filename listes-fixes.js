@@ -42786,56 +42786,6 @@ const D_pic = {
             }
         },
         {
-            "id": "Q4703456",
-            "name": {
-                "fr": "Al Ain Oasis",
-                "en": "Al Ain Oasis"
-            },
-            "city": {
-                "id": "Q187712",
-                "fr": "Abou Dabi",
-                "en": "Emirate of Abu Dhabi"
-            },
-            "country": {
-                "id": "Q878",
-                "iso": "AE",
-                "fr": "Émirats arabes unis",
-                "en": "United Arab Emirates"
-            },
-            "coordinates": {
-                "latitude": 24.217,
-                "longitude": 55.762
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ripe_Dates_in_the_Al_Ain_Oasis.jpg/1280px-Ripe_Dates_in_the_Al_Ain_Oasis.jpg",
-            "file": "Ripe Dates in the Al Ain Oasis.jpg",
-            "author": "Slywire",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ripe_Dates_in_the_Al_Ain_Oasis.jpg",
-            "fame": 9,
-            "description": {
-                "fr": "L'oasis d'Al-Ain est la plus grande oasis de la ville d'Al Ain, dans la région orientale de l'émirat d'Abou Dhabi, aux Émirats arabes unis.",
-                "en": "Al-Ain Oasis is the largest oasis in the city of Al Ain, within the Eastern Region of the Emirate of Abu Dhabi, the United Arab Emirates."
-            },
-            "initIlgDes": "en",
-            "textSource": {
-                "fr": null,
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Al Ain Oasis",
-                    "url": "https://en.wikipedia.org/wiki/Al_Ain_Oasis",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1385633076",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Al_Ain_Oasis?action=history",
-                    "revisionDate": "2026-11-14",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Al Ain Oasis », version du 2026-11-14 (https://en.wikipedia.org/w/index.php?oldid=1385633076). Auteurs : voir https://en.wikipedia.org/wiki/Al_Ain_Oasis?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q4115363",
             "name": {
                 "fr": "Al Badiyah Mosque",
@@ -52231,64 +52181,6 @@ const D_pic = {
             }
         },
         {
-            "id": "Q5276996",
-            "name": {
-                "fr": "Tombes de la culture Dilmun",
-                "en": "Dilmun Burial Mounds"
-            },
-            "city": null,
-            "country": {
-                "id": "Q398",
-                "iso": "BH",
-                "fr": "Bahreïn",
-                "en": "Bahrain"
-            },
-            "coordinates": {
-                "latitude": 26.14972222,
-                "longitude": 50.51277778
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Burial_Mounds_in_Bahrain_1918.jpg/1280px-Burial_Mounds_in_Bahrain_1918.jpg",
-            "file": "Burial Mounds in Bahrain 1918.jpg",
-            "author": "Edwin Aubrey Storrs-Fox",
-            "license": "Public domain",
-            "licenseUrl": null,
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burial_Mounds_in_Bahrain_1918.jpg",
-            "fame": 29,
-            "description": {
-                "fr": "Les tombes de la culture Dilmun sont un ensemble de tumulus édifiés au Bahreïn au début de l'Âge du bronze, relevant de la culture du pays appelé Dilmun. Cet ensemble funéraire a été inscrit au Patrimoine mondial de l'Unesco en 2019.",
-                "en": "The Dilmun Burial Mounds are a UNESCO World Heritage Site comprising necropolis areas on the main island of Bahrain dating back to the Dilmun and the Umm al-Nar culture. Bahrain has been known since ancient times as an island with a very large number of burials, the quite a number of square kilometres of mounds were said to be one of the largest cemeteries in the ancient world."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Tombes de la culture Dilmun",
-                    "url": "https://fr.wikipedia.org/wiki/Tombes_de_la_culture_Dilmun",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=239314371",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Tombes_de_la_culture_Dilmun?action=history",
-                    "revisionDate": "2026-09-07",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Tombes de la culture Dilmun », version du 2026-09-07 (https://fr.wikipedia.org/w/index.php?oldid=239314371). Auteurs : voir https://fr.wikipedia.org/wiki/Tombes_de_la_culture_Dilmun?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Dilmun Burial Mounds",
-                    "url": "https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1366153384",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds?action=history",
-                    "revisionDate": "2026-07-26",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Dilmun Burial Mounds », version du 2026-07-26 (https://en.wikipedia.org/w/index.php?oldid=1366153384). Auteurs : voir https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q511612",
             "name": {
                 "fr": "Bahrain World Trade Center",
@@ -52409,64 +52301,6 @@ const D_pic = {
                     "license": "CC BY-SA 4.0",
                     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
                     "attribution": "Wikipedia (English), article « Bahrain National Museum », version du 2026-07-26 (https://en.wikipedia.org/w/index.php?oldid=1366148270). Auteurs : voir https://en.wikipedia.org/wiki/Bahrain_National_Museum?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
-            "id": "Q93807",
-            "name": {
-                "fr": "Souq de Manama",
-                "en": "Manama Souq"
-            },
-            "city": null,
-            "country": {
-                "id": "Q398",
-                "iso": "BH",
-                "fr": "Bahreïn",
-                "en": "Bahrain"
-            },
-            "coordinates": {
-                "latitude": 26.231252,
-                "longitude": 50.576961
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bahrain_Souk_Sweets1.JPG/1280px-Bahrain_Souk_Sweets1.JPG",
-            "file": "Bahrain Souk Sweets1.JPG",
-            "author": "Beni-Sakur-Six",
-            "license": "Public domain",
-            "licenseUrl": null,
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahrain_Souk_Sweets1.JPG",
-            "fame": 6,
-            "description": {
-                "fr": "Le Souq de Manama, ou Manama Souq,, est l'ancien bazar de Manama, la capitale de Bahreïn. Situé au nord est de la péninsule de Manama, au milieu des vieux quartiers de la ville, entre le Central Business District, Noaim et Ras Rumman, près de la Synagogue de Bahreïn, à proximité de Bab Al Bahreïn.. C'est un marché de centre ville, ancien, préservé, très animé, avec de nombreux commerces traditionnels, mais aussi beaucoup de boutiques modernes: épices, tissus, caftans, thobes, artisanat, souvenirs, fruits secs, noix, etc.",
-                "en": "Manama Souq is the old bazaar of Bahrain's capital, Manama."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Souq de Manama",
-                    "url": "https://fr.wikipedia.org/wiki/Souq_de_Manama",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=239311791",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Souq_de_Manama?action=history",
-                    "revisionDate": "2026-09-07",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Souq de Manama », version du 2026-09-07 (https://fr.wikipedia.org/w/index.php?oldid=239311791). Auteurs : voir https://fr.wikipedia.org/wiki/Souq_de_Manama?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Manama Souq",
-                    "url": "https://en.wikipedia.org/wiki/Manama_Souq",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1274107353",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Manama_Souq?action=history",
-                    "revisionDate": "2025-02-05",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Manama Souq », version du 2025-02-05 (https://en.wikipedia.org/w/index.php?oldid=1274107353). Auteurs : voir https://en.wikipedia.org/wiki/Manama_Souq?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
                 }
             }
         },
