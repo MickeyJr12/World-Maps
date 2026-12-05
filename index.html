@@ -7618,6 +7618,7 @@
       #btnTrackDays {
         /* État normal : partie non jouée */
         display: flex;
+        position : relative;
         align-items: center;
         justify-content: space-around;
         z-index: 1;
@@ -12973,6 +12974,16 @@
         }
       }
 
+      #ephe{
+        display : flex;
+        z-index : 8888;
+        background : var(--backBlueMap);
+        height : 2rem;
+        width : 2rem;
+        position : fixed;
+        bottom : 8rem;
+        right : 1rem;
+      }
       /* Fin CSS pm */
     </style>
     <!--HTML FLemme-->
@@ -17783,6 +17794,7 @@
     <!-- Fin cadreUser -->
 
     <div id="phoneHome">
+      <div id="ephe"></div>
       <div id="wrapperTRHome">
         <div id="btnTrackDays">
           <div id="svgTrackR">
@@ -47446,7 +47458,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         //f3RTrack.style.animation = "fire3 0.5s linear infinite";
         streak += 1;
         totalDays += 1;
-        if (streak % 5 === 0 && streak > 0) {
+        if (streak % nbrEphe === 0 && streak > 0) {
           if(nbrGel < 2)addGel()
           nbrGel = clamp(0, nbrGel + 1, 2);
         }
@@ -65019,6 +65031,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         await InAppReview.requestReview();
       }
 
+      const ephe = getId('ephe')
+      let nbrEphe = streak + 1
+      ephe.addEventListener('click',()=>{
+        lastStreakDate = getDateKey(-1)
+        nbrGel = nbrGel === 2 ? 0 : nbrGel
+        saveProgress()
+        window.location.reload();
+      })
 
     </script>
 
