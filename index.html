@@ -47231,7 +47231,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           // pas de braises si la série est inactive ou si l'app est en arrière-plan
           if (
             document.hidden ||
-            !getId("btnTrackDays").classList.contains("active")
+            !btnTrackDays.classList.contains("active")
           )
             return;
           if (conteneur.querySelectorAll(".etincelle").length >= max) return;
@@ -47558,7 +47558,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         const aujourdHui = getTodayKey();
 
         const ecart = nbJoursEntre(lastStreakDate, aujourdHui);
-        if (ecart <= 0) {
+        if (ecart <= 0 && lastStreakDate) {
           return;
         }
         btnTrackDays.classList.remove("freeze");
@@ -47572,7 +47572,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (streak % 5 === 0 && streak > 0) {
           if(nbrGel < 2)addGel()
           nbrGel = clamp(0, nbrGel + 1, 2);
-
         }
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
         txtMotivation.textContent =
