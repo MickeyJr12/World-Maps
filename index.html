@@ -64524,13 +64524,16 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
 
         if (ecart <= 0) {
-          btnTrackDays.classList.add("active");
-          boxsIconeTrack.forEach((el) => el.classList.add("active"));
+          btnTrackDays.classList.toggle("active",lastStreakDate);
+          boxsIconeTrack.forEach((el) => el.classList.toggle("active",lastStreakDate));
+
           txtMotivation.textContent =
+            lastStreakDate ?
             Object.values(L_motivation)[
               Math.floor(Math.random() * Object.keys(L_motivation).length)
-            ][currentIlg];
-        } else {
+            ][currentIlg] : D_ilg.commencervotreserie[currentIlg] ;
+        } 
+        else {
           ecart1();
         }
 
