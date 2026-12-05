@@ -49214,7 +49214,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   const oldImg = [...box.querySelectorAll("img")].slice(-1)[0]
                     ? [...box.querySelectorAll("img")].slice(-1)[0]
                     : createEl("div");
-                    console.log(oldImg)
 
                   const boxImg = oldImg.getBoundingClientRect();
                   const ratioImg = boxImg.width / boxImg.height;
@@ -49243,7 +49242,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   requestAnimationFrame(() => {
                     //Faire disparaître l'ancienne image
                     oldImg.style.filter =
-                      "drop-shadow(0rem 0rem 1.5rem rgba(0, 0, 0, 0.3)) blur(8px)";
+                      "blur(8px)";
                     oldImg.style.opacity = "0";
                     oldImg.style.transform = "scale(0.92)";
                     setTimeout(() => {
@@ -49277,7 +49276,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   ].c;
                   cadreQ4Choix.style.marginBottom = "3rem";
                 }
-                
+
           infosCboxs_m.set(getQNumber(), {
             idGood: idBonneReponse,
             idBad: null,
