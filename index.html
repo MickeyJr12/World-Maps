@@ -11501,18 +11501,25 @@
         width: 80%;
         border-radius: 5px;
       }
-      .drapeau4Choix {
+      .boxQ4Choix{
+        position: relative;
         width: 100%;
-        height: auto;
-        max-height: inherit; /* hérite aussi */
-        object-fit: contain;
-        border-radius: 5px;
-
-        filter: drop-shadow(0rem 0rem 1.5rem rgba(0, 0, 0, 0.3));
+        max-height: inherit;
+        will-change: opacity, transform;
+        box-shadow: 0rem 0rem 1.5rem rgba(0, 0, 0, 0.3);
         transition:
           filter 0.12s ease,
           transform 0.2s ease,
           opacity 0.2s ease;
+
+      }
+      .drapeau4Choix {
+        display : block;
+        width: 100%;
+        height: auto;
+        max-height: inherit; /* hérite aussi */
+        object-fit: contain;
+        border-radius: 5px;      
       }
       .contours4Choix {
         width: 100%;
@@ -49211,8 +49218,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           // Remplir les Questions
                 function remplaceImg(box, id,link) {
                   // Si on refait l'opération avant que la première image n'ai été remove(), on prend la dernière en date
-                  const oldImg = [...box.querySelectorAll("img")].slice(-1)[0]
-                    ? [...box.querySelectorAll("img")].slice(-1)[0]
+                  const oldImg = [...box.querySelectorAll(".boxQ4Choix")].slice(-1)[0]
+                    ? [...box.querySelectorAll(".boxQ4Choix")].slice(-1)[0]
                     : createEl("div");
                   if(getQNumber() === 1){
                     oldImg.style.visibility = "hidden"
@@ -49227,19 +49234,26 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   oldImg.style.left = boxImg.left + "px";
                   oldImg.style.width = boxImg.width + "px";
                   oldImg.style.aspectRatio = `${ratioImg}`;
+
+                  
                   oldImg.style.position = "fixed";
                   oldImg.style.zIndex = "50";
 
                   // Préparer la nouvelle image
+                  const boxQ4Choix = createEl('div')
+                  boxQ4Choix.className = "boxQ4Choix"
+                  boxQ4Choix.style.transform = "scale(0.92)";
+                  boxQ4Choix.style.opacity = "0";
+
                   const newImg = createEl("img");
                   newImg.className = "drapeau4Choix";
                   newImg.src = `${link}/${id.toLowerCase()}.svg`;
                   newImg.draggable = false;
                   newImg.alt = "";
-                  newImg.style.transform = "scale(0.92)";
-                  newImg.style.opacity = "0";
+                  
+                  boxQ4Choix.append(newImg)
+                  box.append(boxQ4Choix);
 
-                  box.append(newImg);
 
                   requestAnimationFrame(() => {
                     //Faire disparaître l'ancienne image
@@ -49250,8 +49264,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                     }, 500);
                     // Rempacer olg par new
                     requestAnimationFrame(() => {
-                      newImg.style.transform = "";
-                      newImg.style.opacity = "";
+                      boxQ4Choix.style.transform = "";
+                      boxQ4Choix.style.opacity = "";
                     });
                   });
                 }
