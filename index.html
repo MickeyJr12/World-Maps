@@ -49379,7 +49379,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
           if (cChooseTrouver === false) {
             cChooseTrouver = true;
-            toggleC(true);
+            // toggleC(true);
+
             qTrouver.style.pointerEvents = "all";
             cadreNext.classList.remove("good", "bad", "none");
 
@@ -49418,6 +49419,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               fillPm(currentCountry.id, idBonneReponse);
               pColor_m.set(currentCountry, { hover: "", current: "red" });
             }
+
+            zoomCountry(idBonneReponse)
 
             btnNext.textContent = D_ilg.suivant[currentIlg];
             colorCountry();
@@ -64509,7 +64512,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         barreProgLvl.style.width = `${(nbrProgLvl / numPalierLvl) * 100}%`;
 
         window.addEventListener("beforeunload", saveProgress);
-        window.addEventListener("visibilitychange", () => {
+        document.addEventListener("visibilitychange", () => {
           if (document.visibilityState === "hidden") saveProgress();
         });
 
