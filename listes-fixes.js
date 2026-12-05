@@ -86663,68 +86663,6 @@ const D_pic = {
             }
         },
         {
-            "id": "Q1482013",
-            "name": {
-                "fr": "château de Trakai",
-                "en": "Trakai Island Castle"
-            },
-            "city": {
-                "id": "Q191015",
-                "fr": "Trakai",
-                "en": "Trakai"
-            },
-            "country": {
-                "id": "Q37",
-                "iso": "LT",
-                "fr": "Lituanie",
-                "en": "Lithuania"
-            },
-            "coordinates": {
-                "latitude": 54.6525,
-                "longitude": 24.933055555555555
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Trakai_Island_Castle%2C_2007.jpg/1280px-Trakai_Island_Castle%2C_2007.jpg",
-            "file": "Trakai Island Castle, 2007.jpg",
-            "author": "Ana",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trakai_Island_Castle,_2007.jpg",
-            "fame": 37,
-            "description": {
-                "fr": "Le château de l'île de Trakai ou château de Trakai est un château insulaire situé à Trakai, en Lituanie, sur une île du lac Galvé. La construction du château de Trakai fut entreprise au XIVe siècle par Kęstutis, grand-duc de Lituanie, sur la plus grande des trois îles du lac Galvé. Trakai était alors l'un des principaux centres du grand-duché de Lituanie et le château revêtait une grande importance stratégique. Le château subit d'importants dégâts lors d'une attaque des chevaliers teutoniques en 1377.",
-                "en": "Trakai Island Castle is an island castle located in Trakai, Lithuania, on an island in Lake Galvė. The Imperial Archaeological Commission initiated the documentation of the remaining castle in 1888. In 1905, the Imperial Russian authorities decided to partially restore the castle ruins. During World War I, German specialists made several attempts to restore the castle. Between 1935 and 1941, parts of the Ducal Palace walls were strengthened, and the south-eastern castle tower was rebuilt, including sections of its walls."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Château de Trakai",
-                    "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Trakai",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=236691047",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Trakai?action=history",
-                    "revisionDate": "2026-06-01",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Château de Trakai », version du 2026-06-01 (https://fr.wikipedia.org/w/index.php?oldid=236691047). Auteurs : voir https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Trakai?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Trakai Island Castle",
-                    "url": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1381076325",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Trakai_Island_Castle?action=history",
-                    "revisionDate": "2026-10-19",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Trakai Island Castle », version du 2026-10-19 (https://en.wikipedia.org/w/index.php?oldid=1381076325). Auteurs : voir https://en.wikipedia.org/wiki/Trakai_Island_Castle?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q445649",
             "name": {
                 "fr": "Centre historique de Vilnius",
@@ -113193,68 +113131,6 @@ const D_pic = {
             }
         },
         {
-            "id": "Q177549",
-            "name": {
-                "fr": "Krak des Chevaliers",
-                "en": "Krak des Chevaliers"
-            },
-            "city": {
-                "id": "Q15178835",
-                "fr": "al-Hosn",
-                "en": "Al-Husn"
-            },
-            "country": {
-                "id": "Q858",
-                "iso": "SY",
-                "fr": "Syrie",
-                "en": "Syria"
-            },
-            "coordinates": {
-                "latitude": 34.75694444444444,
-                "longitude": 36.29472222222222
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Krak_des_Chevaliers_01.jpg/1280px-Krak_des_Chevaliers_01.jpg",
-            "file": "Krak des Chevaliers 01.jpg",
-            "author": "Bernard Gagnon",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers_01.jpg",
-            "fame": 77,
-            "description": {
-                "fr": "Le krak des Chevaliers, krak de l'Hospital est un château fort, emblématique de la Renaissance du XIIe siècle. En 1157, un important tremblement de terre ébranle le château et Raymond du Puy, le grand maître des Hospitaliers, le fait restaurer et agrandir grâce à un financement du roi de Bohême. Ce fut la première d'une série de quatre phases de travaux qui s'échelonnèrent sur un siècle et demi.",
-                "en": "Krak des Chevaliers is a medieval castle in Syria and one of the most important preserved medieval castles in the world. The Battle of Hattin in 1187 was a disastrous defeat for the Crusaders: Guy of Lusignan, King of Jerusalem, was captured, as was the True Cross, a relic discovered during the First Crusade."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Krak des Chevaliers",
-                    "url": "https://fr.wikipedia.org/wiki/Krak_des_Chevaliers",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=237044363",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Krak_des_Chevaliers?action=history",
-                    "revisionDate": "2026-06-14",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Krak des Chevaliers », version du 2026-06-14 (https://fr.wikipedia.org/w/index.php?oldid=237044363). Auteurs : voir https://fr.wikipedia.org/wiki/Krak_des_Chevaliers?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Krak des Chevaliers",
-                    "url": "https://en.wikipedia.org/wiki/Krak_des_Chevaliers",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1386927438",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Krak_des_Chevaliers?action=history",
-                    "revisionDate": "2026-11-21",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Krak des Chevaliers », version du 2026-11-21 (https://en.wikipedia.org/w/index.php?oldid=1386927438). Auteurs : voir https://en.wikipedia.org/wiki/Krak_des_Chevaliers?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        },
-        {
             "id": "Q272680",
             "name": {
                 "fr": "Bosra",
@@ -136372,9 +136248,5 @@ const desFlag = {
         "en": "the bird represents the long history of the country; white stands for peace, green for agriculture, yellow for mineral wealth, red for the blood shed to achieve independence, and black for the people"
     }
 }
-
-
-
-
 
 
