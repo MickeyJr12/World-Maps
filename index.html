@@ -11299,6 +11299,7 @@
           opacity 0.2s ease;
       }
       .drapeauQ4Choix {
+        outline : 2px solid pink;
       aspect-ratio: var(--ratio);
       width: min(calc(100vw - 6rem), calc(var(--max-h) * var(--ratio)));
       }
@@ -36746,6 +36747,30 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
       }
 
+      const cacheRatio = {} // mettre en "cache" pour ne pas recalculer à chaque fois
+      async function getRatioSvg(url) { // avoir le ratio d'un svg (uttiles pour les drapeaux)
+        if (cacheRatio[url]) return cacheRatio[url];
+        try {
+          const txt = await (await fetch(url)).text();
+          const svg = txt.match(/<svg[^>]*>/i)?.[0] ?? "";
+          let ratio = 0;
+        
+          const vb = svg.match(/viewBox\s*=\s*["']\s*([-\d.eE]+)[\s,]+([-\d.eE]+)[\s,]+([-\d.eE]+)[\s,]+([-\d.eE]+)/i);
+          if (vb && +vb[3] > 0 && +vb[4] > 0) {
+            ratio = +vb[3] / +vb[4];
+          } else {
+            const w = parseFloat(svg.match(/\swidth\s*=\s*["']([\d.]+)/i)?.[1]);
+            const h = parseFloat(svg.match(/\sheight\s*=\s*["']([\d.]+)/i)?.[1]);
+            if (w > 0 && h > 0) ratio = w / h;
+          }
+          if (ratio > 0) cacheRatio[url] = ratio;
+          return ratio;
+        } catch {
+          return 0;
+        }
+      }
+
+
       function mBoom(
         span,
         {
@@ -49268,22 +49293,27 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             const newImg = createEl("img");
             newImg.className = "drapeauQ4Choix";
-            newImg.addEventListener("load", () => {
-              const w = newImg.naturalWidth;
-              const h = newImg.naturalHeight;
-              if (w > 0 && h > 0) {
-                boxQ4Choix.style.setProperty("--ratio", w / h);
-              }
-            });
-            newImg.src = `${link}/${id.toLowerCase()}.svg`;
             newImg.draggable = false;
             newImg.alt = "";
+
+            const url = `${link}/${id.toLowerCase()}.svg`;
+            newImg.src = url;
+
+            const pret = getRatioSvg(url).then((r) => {
+              if (r > 0) {
+                boxQ4Choix.style.setProperty("--ratio", r);
+              } else if (newImg.naturalWidth > 0 && newImg.naturalHeight > 0) {
+                boxQ4Choix.style.setProperty("--ratio", newImg.naturalWidth / newImg.naturalHeight);
+              }
+            });
 
             boxQ4Choix.append(newImg);
             box.append(boxQ4Choix);
 
-            requestAnimationFrame(() => {
-              //Faire disparaître l'ancienne image
+
+            
+            pret.finally(() => {
+  requestAnimationFrame(() => {//Faire disparaître l'ancienne image
               oldImg.style.opacity = "0";
               oldImg.style.transform = "scale(0.9)";
               setTimeout(() => {
@@ -49293,8 +49323,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               requestAnimationFrame(() => {
                 boxQ4Choix.style.transform = "";
                 boxQ4Choix.style.opacity = "";
-              });
-            });
+              });});
+});
+           
+
+            
+              
+            
+           
           }
 
 
