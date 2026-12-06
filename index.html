@@ -11245,7 +11245,9 @@
         width : 100%;
         align-items : center;
         justify-content : center;
+        container-type: size; /* cqw / cqh disponibles pour les descendants */
       }
+
       #cadreQ4Choix {
         display: none;
         justify-content: center;
@@ -11260,10 +11262,10 @@
         border-radius: 8px;
         /* width: clamp(50vw, 55%, 60%); */
         /* max-width: 250px; */
-        max-width  : calc(100% - 6rem);
+        /* max-width  : calc(100% - 6rem); */
+        /* max-height : 100%; */
         width : auto;
         height: auto;
-        max-height : 100%;
         text-decoration: underline;
       }
       #cadreQ4Choix.modeChoix {
@@ -11277,11 +11279,58 @@
         justify-content: center;
         text-align: center;
         align-items: center;
+        /* width: 100%; */
+        width : auto;
+        height: auto;
+        max-height: inherit; 
+        object-fit: contain;
+        border-radius: 5px;
+      }
+      .boxQ4Choix{
+      /*   position: relative;
+        width: 100%;
+        max-height: inherit;
+        will-change: opacity, transform;
+        box-shadow: 0rem 0rem 1.5rem rgba(0, 0, 0, 0.3); */
+
+        --ratio: 1.5; /* valeur par défaut, écrasée en JS */
+        flex: none;
+        position: relative;
+        aspect-ratio: var(--ratio);
+        width: min(
+          100cqw - 6rem,           /* ta marge latérale actuelle */
+          100cqh * var(--ratio),   /* limite par la hauteur dispo */
+          28rem                    /* plafond, pour éviter les drapeaux géants */
+        );
+        border-radius: 5px;
+        box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.3);
+
+        transition:
+          filter 0.12s ease,
+          transform 0.2s ease,
+          opacity 0.2s ease;
+
+      }
+     
+      .drapeau4Choix {
+        /* display : block;
+        width: 100%;
+        height: auto;
+        max-height: inherit; 
+        object-fit: contain;
+        border-radius: 5px;  */     
+
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 5px;
+        object-fit: fill; /* la boîte a déjà le bon ratio */
+      }
+      .contours4Choix {
         width: 100%;
         height: auto;
         max-height: inherit; /* hérite aussi */
         object-fit: contain;
-        border-radius: 5px;
       }
 
       .cadreNext {
@@ -11478,32 +11527,6 @@
         max-height: inherit;
         width: 80%;
         border-radius: 5px;
-      }
-      .boxQ4Choix{
-        position: relative;
-        width: 100%;
-        max-height: inherit;
-        will-change: opacity, transform;
-        box-shadow: 0rem 0rem 1.5rem rgba(0, 0, 0, 0.3);
-        transition:
-          filter 0.12s ease,
-          transform 0.2s ease,
-          opacity 0.2s ease;
-
-      }
-      .drapeau4Choix {
-        display : block;
-        width: 100%;
-        height: auto;
-        max-height: inherit; /* hérite aussi */
-        object-fit: contain;
-        border-radius: 5px;      
-      }
-      .contours4Choix {
-        width: 100%;
-        height: auto;
-        max-height: inherit; /* hérite aussi */
-        object-fit: contain;
       }
 
       .questionBox {
@@ -49262,6 +49285,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
                   const newImg = createEl("img");
                   newImg.className = "drapeau4Choix";
+                  /* Mettre la bonne taille sur la box */
+                  newImg.addEventListener("load", () => {
+                    boxQ4Choix.style.setProperty("--ratio", newImg.naturalWidth / newImg.naturalHeight);
+                  });
                   newImg.src = `${link}/${id.toLowerCase()}.svg`;
                   newImg.draggable = false;
                   newImg.alt = "";
@@ -49285,15 +49312,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   });
                 }
 
-                if (L_config.q === "contourQ") {
-                  remplaceImg(qBox,idBonneReponse, "contours_c")
+                const D_link = {
+                  "drapeauQ" : "flag_c",
+                  "contourQ" : "contours_c"
+                }
+                if (["drapeauQ","contourQ"].includes (L_config.q)) {
+                  remplaceImg(qBox,idBonneReponse, D_link[L_config.q])
                   qBox.style.maxHeight = getBCR(wrapperCadreQ).height + "px"
                   // qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
-                } else if (L_config.q === "drapeauQ") {
-                  remplaceImg(qBox, idBonneReponse,"flag_c");
-                  qBox.style.maxHeight = getBCR(wrapperCadreQ).height + "px"
-                  // qBox.innerHTML = `<img class="drapeau4Choix"  src="flag_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
-                  // cadreQ4Choix.style.marginBottom = "1rem";
 
                 } else if (L_config.q === "nomQ") {
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
