@@ -49068,7 +49068,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             ((onlySouv && !(id in L_nSouv)) || !onlySouv) &&
             (P_info[id].region === L_config.c || L_config.c === "allC"),
         );
-
         if (L_config.sub) {
           paysDispoAll = [
             ...L_pathsSub.find((paths) => paths.id === "ps" + L_config.sub),
@@ -49145,29 +49144,41 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             reponseFound = false;
             while (!reponseFound) {
-              const newL_q = L_config.sub
-                ? L_q
-                : Object.fromEntries(
+
+              let paysDispoToggle =
+                paysDispos.length < 6 ? paysDispoAll : paysDispos;
+
+              let p_id = Object.keys(L_config.sub ? D_us : L_q)[
+                Math.floor(
+                  Math.random() *
+                    Object.keys(L_config.sub ? D_us : L_q).length,
+                )
+              ]; // identifiant de pays au hasard
+
+              if (!L_config.sub) {
+
+                let newL_q = Object.fromEntries(
                     Object.entries(L_q).filter(
                       ([id, val]) =>
-                        P_info[id].region === P_info[idBonneReponse].region,
+                        val.region === P_info[idBonneReponse].region && paysDispoToggle.includes(id) && id!== idBonneReponse &&  !L_reponse.includes(id)
                     ),
                   );
 
-              let p_id = Object.keys(L_config.sub ? D_us : newL_q)[
+                newL_q  = Object.keys(newL_q).length ?  newL_q : L_q
+
+                 p_id = Object.keys(newL_q)[
                 Math.floor(
                   Math.random() *
-                    Object.keys(L_config.sub ? D_us : newL_q).length,
+                    Object.keys(newL_q).length,
                 )
-              ]; // identifiant de pays au hasard
-              if (!L_config.sub) {
+              ];
+
+
                 const L_borders = P_info[idBonneReponse].borders.filter(
                   (id) =>
                     !L_reponse.includes(id) &&
-                    (paysDispos.length < 6
-                      ? paysDispoAll
-                      : paysDispos
-                    ).includes(id),
+                    paysDispoToggle.includes(id) && 
+                    id!== idBonneReponse                    
                 );
                 L_borders.length && L_borders ? (p_id = L_borders[0]) : "";
               }
@@ -49183,20 +49194,20 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                 idProps_m.set(c.parentNode, idBonneReponse);
                 idsCboxs_m.get(getQNumber())[c.parentNode.id] = idBonneReponse;
               }
-              let paysDispoToggle =
-                paysDispos.length < 6 ? paysDispoAll : paysDispos;
+              
               if (
                 // (c.id==="qqTrouver" || c.id!=="qqTrouver" && !L_reponse.includes(p_id))
                 !L_reponse.includes(p_id) &&
                 paysDispoToggle.includes(p_id) &&
                 p_id != idBonneReponse
               ) {
+                L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
+                  reponseFound = true;
                 //Remplir les cbox, les réponses
                 if (L_config.r === "drapeauR") {
                   c.innerHTML = ` <img class="drapeau4Choix"  src="flag_c/${(c === cBoxHasard ? idBonneReponse : p_id).toLowerCase()}.svg" draggable="false" alt="">`;
 
-                  L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
-                  reponseFound = true;
+                  
                 } else if (L_config.r === "nomR") {
                   c.textContent = (L_config.sub ? D_us : L_q)[p_id].n;
                   if (c === cBoxHasard) {
@@ -49204,8 +49215,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                       idBonneReponse
                     ].n;
                   }
-                  L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
-                  reponseFound = true;
                 } else if (
                   L_config.r === "capitaleR" &&
                   (L_config.sub ? D_us : L_q)[p_id].c != null
@@ -49216,14 +49225,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                       idBonneReponse
                     ].c;
                   }
-
-                  L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
-                  reponseFound = true;
                 } else if (L_config.r === "contourR") {
                   c.innerHTML = ` <img class="drapeau4Choix"  src="contours_c/${(c === cBoxHasard ? idBonneReponse : p_id).toLowerCase()}.svg" draggable="false" alt="">`;
-
-                  L_reponse.push(c === cBoxHasard ? idBonneReponse : p_id);
-                  reponseFound = true;
+                  
                 }
               }
             }
@@ -65066,6 +65070,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
+
+
     </script>
 
     <script src="ads.js"></script>
