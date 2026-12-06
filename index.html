@@ -10958,6 +10958,12 @@
         left: 100%;
         top: 0;
       }
+      .wrapperStars{
+        display : flex;
+        align-items : center;
+        justify-content : center;
+        position : relative;
+      }
 
       @keyframes scoredX {
         0% {
@@ -10974,15 +10980,10 @@
       .starScore {
         transition: fill 0.4s ease;
       }
-      #star1.scored path {
+      .starScore.scored path{
         fill: rgb(239, 235, 36);
       }
-      #star2.scored path {
-        fill: rgb(239, 235, 36);
-      }
-      #star3.scored path {
-        fill: rgb(239, 235, 36);
-      }
+     
 
       /* CSS Pm1 */
       /*CSS Message*/
@@ -23309,8 +23310,8 @@
               <div class="qr q" id="capitaleQ" data-ilg="capitale">
                 Capitale
               </div>
-              <div class="qr q lockP" id="contourQ" data-ilg="silhouette">
-                Silhouette
+              <div class="qr q lockP" id="contourQ" >
+                <span data-ilg="silhouette">Silhouette</span>
                 <svg
                   class="mDiamant"
                   viewBox="0 0 332 290"
@@ -23380,9 +23381,8 @@
                 class="qr r lockP"
                 id="contourR"
                 style="display: none"
-                data-ilg="silhouettes"
               >
-                Silhouettes
+                <span data-ilg="silhouettes">Silhouettes</span>
                 <svg
                   class="mDiamant"
                   viewBox="0 0 332 290"
@@ -23806,6 +23806,7 @@
               class="maxQ"
             ></span>
             <div class="cadreStars">
+              <div class="wrapperStars">
               <svg
                 id="star1"
                 class="starScore"
@@ -23819,6 +23820,8 @@
                   d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
                 />
               </svg>
+</div>
+              <div class="wrapperStars">
 
               <svg
                 id="star2"
@@ -23833,6 +23836,8 @@
                   d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
                 />
               </svg>
+            </div>
+              <div class="wrapperStars">
 
               <svg
                 id="star3"
@@ -23847,6 +23852,7 @@
                   d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
                 />
               </svg>
+            </div>
             </div>
           </div>
           <div id="xpPm">+50 XP</div>
@@ -37773,6 +37779,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           fr: "Territoires non indépendants",
           en: "Non-independent territories",
         },
+        continents: {fr : "Continents", en : "Continents"},
         organisationsinternationales: {
           fr: "Organisations internationales",
           en: "International organizations",
@@ -48893,6 +48900,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               setTimeout(() => {
                 el.style.animation = "scoredX 0.5s linear";
                 el.classList.add("scored");
+                mBoom(el.parentNode, {couleur : "rgb(239, 235, 36)", taille : 5})
               }, delayStar);
               delayStar += 200;
             }),
@@ -61197,7 +61205,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const mainLabel = document.createElement("span");
         mainLabel.className = "main-label";
-        mainLabel.textContent = "Continents";
+        mainLabel.textContent =  D_ilg.continents[currentIlg];
 
         mainRow.appendChild(arrowWrap);
         mainRow.appendChild(mainLabel);
@@ -61512,7 +61520,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const mainLabel = document.createElement("span");
         mainLabel.className = "main-label";
-        mainLabel.textContent = "Organisations internationales";
+        mainLabel.textContent = D_ilg.organisationsinternationales[currentIlg];
 
         const mainFilterEye = makeFilterEye("orgaMain");
 
@@ -64425,7 +64433,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           maxTrack = streak;
         }
         if (streak > totalDays) totalDays = streak;
-        txtTrackDays.textContent = streak;
+        txtTrackDays.textContent = fmtN(streak);
         //***
         txtsCadreTrack.forEach(
           (el) =>
