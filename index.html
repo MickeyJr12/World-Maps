@@ -11281,26 +11281,21 @@
         border-radius: 5px;
       }
       .boxQ4Choix {
-        --ratio: 1.5;
-        --max-h: 100%;
+        display: block;
+        width: fit-content;   /* épouse l'image */
+        height: fit-content;
         flex: none;
-        border-radius: 5px;
-        overflow : hidden;
         position: relative;
-        aspect-ratio: var(--ratio);
-        width: min(calc(100vw - 6rem), calc(var(--max-h) * var(--ratio)));
-        
-        max-height : inherit;
+        border-radius: 5px;
+        overflow: hidden;
         box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.3);
         will-change: opacity, transform;
-        transition:
-          filter 0.12s ease,
-          transform 0.2s ease,
-          opacity 0.2s ease;
+        transition: filter 0.12s ease, transform 0.2s ease, opacity 0.2s ease;
       }
       .drapeauQ4Choix {
-      aspect-ratio: var(--ratio);
-      width: min(calc(100vw - 6rem), calc(var(--max-h) * var(--ratio)));
+        display: block;   /* supprime l'espace sous l'image */
+        width: auto;
+        height: auto;
       }
 
       .drapeau4Choix {
@@ -36746,30 +36741,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
       }
 
-      const cacheRatio = {} // mettre en "cache" pour ne pas recalculer à chaque fois
-      async function getRatioSvg(url) { // avoir le ratio d'un svg (uttiles pour les drapeaux)
-        if (cacheRatio[url]) return cacheRatio[url];
-        try {
-          const txt = await (await fetch(url)).text();
-          const svg = txt.match(/<svg[^>]*>/i)?.[0] ?? "";
-          let ratio = 0;
-        
-          const vb = svg.match(/viewBox\s*=\s*["']\s*([-\d.eE]+)[\s,]+([-\d.eE]+)[\s,]+([-\d.eE]+)[\s,]+([-\d.eE]+)/i);
-          if (vb && +vb[3] > 0 && +vb[4] > 0) {
-            ratio = +vb[3] / +vb[4];
-          } else {
-            const w = parseFloat(svg.match(/\swidth\s*=\s*["']([\d.]+)/i)?.[1]);
-            const h = parseFloat(svg.match(/\sheight\s*=\s*["']([\d.]+)/i)?.[1]);
-            if (w > 0 && h > 0) ratio = w / h;
-          }
-          if (ratio > 0) cacheRatio[url] = ratio;
-          return ratio;
-        } catch {
-          return 0;
-        }
-      }
-
-
       function mBoom(
         span,
         {
@@ -49292,27 +49263,37 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             const newImg = createEl("img");
             newImg.className = "drapeauQ4Choix";
-            newImg.draggable = false;
-            newImg.alt = "";
-
-            const url = `${link}/${id.toLowerCase()}.svg`;
-            newImg.src = url;
-
-            const pret = getRatioSvg(url).then((r) => {
-              if (r > 0) {
-                boxQ4Choix.style.setProperty("--ratio", r);
-              } else if (newImg.naturalWidth > 0 && newImg.naturalHeight > 0) {
-                boxQ4Choix.style.setProperty("--ratio", newImg.naturalWidth / newImg.naturalHeight);
-              }
-            });
+            newImg.style.visibility = "hidden";
 
             boxQ4Choix.append(newImg);
             box.append(boxQ4Choix);
 
+            newImg.addEventListener("load", () => {
+            newImg.style.visibility = "visible";
+
+            const maxH = getBCR(wrapperCadreQ).height - 8;
+            const maxW = getBCR(wrapperCadreQ).width - 6 * parseFloat(getComputedStyle(document.documentElement).fontSize);
+                      
+            // 1. on part de la hauteur max : le navigateur déduit la largeur (ratio conservé)
+            newImg.style.height = maxH + "px";
+            newImg.style.width = "auto";
+                      
+            // 2. si c'est trop large, on bascule sur la largeur max
+            if (newImg.getBoundingClientRect().width > maxW) {
+              newImg.style.width = maxW + "px";
+              newImg.style.height = "auto";
+            }
+          });
+          
+
+            newImg.src = `${link}/${id.toLowerCase()}.svg`;
+            newImg.draggable = false;
+            newImg.alt = "";
 
             
-            pret.finally(() => {
-  requestAnimationFrame(() => {//Faire disparaître l'ancienne image
+
+            requestAnimationFrame(() => {
+              //Faire disparaître l'ancienne image
               oldImg.style.opacity = "0";
               oldImg.style.transform = "scale(0.9)";
               setTimeout(() => {
@@ -49322,14 +49303,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               requestAnimationFrame(() => {
                 boxQ4Choix.style.transform = "";
                 boxQ4Choix.style.opacity = "";
-              });});
-});
-           
-
-            
-              
-            
-           
+              });
+            });
           }
 
 
