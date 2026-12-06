@@ -23375,7 +23375,7 @@
               <div class="qr r" id="nomR" style="display: none" data-ilg="noms">
                 Noms
               </div>
-              <div class="qr r" id="mapsR" style="display: none">Carte</div>
+              <div class="qr r" id="mapsR" style="display: none" data-ilg="carte">Carte</div>
               <div
                 class="qr r lockP"
                 id="contourR"
@@ -47189,15 +47189,31 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       });
 
       cadreGel.addEventListener("click", (e) => e.stopPropagation());
+      cadreGel.addEventListener("pointermove", (e) => e.stopPropagation());
+      cadreGel.addEventListener("pointerdown", (e) => e.stopPropagation());
       gelDispo.addEventListener("click", (e) => e.stopPropagation());
+      gelDispo.addEventListener("pointermove", (e) => e.stopPropagation());
 
       gelDispo.addEventListener("click", () => {
         cadreGel.classList.add("active");
-
+        function removeCadreGel(){
+            cadreGel.classList.remove("active");
+        }
         document.addEventListener(
           "click",
           () => {
-            cadreGel.classList.remove("active");
+            removeCadreGel()
+            document.removeEventListener("click",removeCadreGel())
+            document.removeEventListener("pointermove",removeCadreGel())
+          },
+          { once: true },
+        );
+        document.addEventListener(
+          "pointermove",
+          () => {
+            removeCadreGel()
+            document.removeEventListener("click",removeCadreGel())
+            document.removeEventListener("pointermove",removeCadreGel())
           },
           { once: true },
         );
@@ -50717,7 +50733,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       let viewMaps = false;
 
       function zoomCountry(p_id) {
-        currentCountry = pathsId_m.get(p_id);
+        centerBtnTF ? "" : currentCountry = pathsId_m.get(p_id);
 
         if (!viewSub) {
           svgMonde.appendChild(currentCountry);
@@ -55708,7 +55724,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         L_pathsSub.forEach((paths) => {
           paths.forEach((p) => {
             pathsId_m.set(p.id, p);
-
+            p.style.strokeWidth = "0.1px";
             pColor_m.set(p, {
               hovered: "rgb(29, 204, 90)",
               current: `${colorPath}`,
