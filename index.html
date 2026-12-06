@@ -1211,7 +1211,6 @@
         cursor: pointer;
       }
 
-
       .toolCarre {
         display: flex;
         justify-content: center;
@@ -6776,7 +6775,7 @@
         }
         span {
           display: flex;
-          position : relative;
+          position: relative;
           gap: 0.4rem;
           font-size: 0.96rem;
           font-weight: 500;
@@ -7618,7 +7617,7 @@
       #btnTrackDays {
         /* État normal : partie non jouée */
         display: flex;
-        position : relative;
+        position: relative;
         align-items: center;
         justify-content: space-around;
         z-index: 1;
@@ -7638,8 +7637,8 @@
           transform 0.25s ease,
           filter 0.2s ease;
 
-        .circleNotif{
-          transform : translate(40%,-40%);
+        .circleNotif {
+          transform: translate(40%, -40%);
         }
 
         #svgTrackR {
@@ -9821,7 +9820,7 @@
       }
       .xpQ {
         display: flex;
-        position : relative;
+        position: relative;
         align-items: center;
         justify-content: center;
         border-radius: 0.4rem;
@@ -9970,7 +9969,7 @@
       }
       .xp {
         display: flex;
-        position : relative;
+        position: relative;
         justify-content: center;
         align-items: center;
         padding: 0.5rem;
@@ -10958,11 +10957,11 @@
         left: 100%;
         top: 0;
       }
-      .wrapperStars{
-        display : flex;
-        align-items : center;
-        justify-content : center;
-        position : relative;
+      .wrapperStars {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
       }
 
       @keyframes scoredX {
@@ -10980,10 +10979,9 @@
       .starScore {
         transition: fill 0.4s ease;
       }
-      .starScore.scored path{
+      .starScore.scored path {
         fill: rgb(239, 235, 36);
       }
-     
 
       /* CSS Pm1 */
       /*CSS Message*/
@@ -11192,15 +11190,14 @@
       #btnCarte .mDiamant path {
         fill: #1a5fb4;
       }
-      #wrapperTopPhonePlay{
-        display : flex;
-        align-items : center;
-        justify-content : space-between;
-        width : 100%;
-        box-sizing : border-box;
-        padding : 0 2.2rem;
-        padding-top : calc(2.2rem + var(--areaT));
-        
+      #wrapperTopPhonePlay {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0 2.2rem;
+        padding-top: calc(2.2rem + var(--areaT));
       }
       #pause4Choix {
         display: flex;
@@ -11238,16 +11235,14 @@
         filter: brightness(0.9);
       }
 
-      #wrapperCadreQ{
-        display :flex;
-        flex : 1;
-        min-height : 0;
-        width : 100%;
-        align-items : center;
-        justify-content : center;
-        container-type: size; /* cqw / cqh disponibles pour les descendants */
+      #wrapperCadreQ {
+        display: flex;
+        flex: 1;
+        min-height: 0;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
       }
-
       #cadreQ4Choix {
         display: none;
         justify-content: center;
@@ -11262,10 +11257,10 @@
         border-radius: 8px;
         /* width: clamp(50vw, 55%, 60%); */
         /* max-width: 250px; */
-        /* max-width  : calc(100% - 6rem); */
-        /* max-height : 100%; */
-        width : auto;
+        max-width: calc(100% - 6rem);
+        width: auto;
         height: auto;
+        max-height: 100%;
         text-decoration: underline;
       }
       #cadreQ4Choix.modeChoix {
@@ -11275,62 +11270,50 @@
         display: none;
       }
       .qBox {
+         --max-h: 100cqh;
         display: flex;
         justify-content: center;
         text-align: center;
         align-items: center;
-        /* width: 100%; */
-        width : auto;
+        width: 100%;
         height: auto;
-        max-height: inherit; 
+        max-height: inherit;
         object-fit: contain;
         border-radius: 5px;
       }
-      .boxQ4Choix{
-      /*   position: relative;
-        width: 100%;
-        max-height: inherit;
-        will-change: opacity, transform;
-        box-shadow: 0rem 0rem 1.5rem rgba(0, 0, 0, 0.3); */
-
-        --ratio: 1.5; /* valeur par défaut, écrasée en JS */
-        flex: none;
-        position: relative;
-        aspect-ratio: var(--ratio);
-        width: min(
-          100cqw - 6rem,           /* ta marge latérale actuelle */
-          100cqh * var(--ratio),   /* limite par la hauteur dispo */
-          28rem                    /* plafond, pour éviter les drapeaux géants */
-        );
-        border-radius: 5px;
+      .boxQ4Choix {
+      --ratio: 1.5;
+      flex: none;
+      position: relative;
+      aspect-ratio: var(--ratio);
+      width: min(
+        100cqw - 6rem,
+        100cqh * var(--ratio),
+        var(--max-h) * var(--ratio)
+      );
         box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.3);
-
+        will-change: opacity, transform;
         transition:
           filter 0.12s ease,
           transform 0.2s ease,
           opacity 0.2s ease;
-
       }
-     
-      .drapeau4Choix {
-        /* display : block;
-        width: 100%;
-        height: auto;
-        max-height: inherit; 
-        object-fit: contain;
-        border-radius: 5px;  */     
-
-        display: block;
+      .drapeauQ4Choix {
+        position: absolute;
+        inset: 0;
         width: 100%;
         height: 100%;
+        object-fit: fill;
         border-radius: 5px;
-        object-fit: fill; /* la boîte a déjà le bon ratio */
       }
-      .contours4Choix {
+
+      .drapeau4Choix {
+        display: block;
         width: 100%;
         height: auto;
         max-height: inherit; /* hérite aussi */
         object-fit: contain;
+        border-radius: 5px;
       }
 
       .cadreNext {
@@ -17871,8 +17854,7 @@
 
           <span id="txtTrackDays">0</span>
 
-            <div class="circleNotif" id="notifGel">1</div>
-          
+          <div class="circleNotif" id="notifGel">1</div>
         </div>
 
         <div id="btnUser">
@@ -23333,7 +23315,7 @@
               <div class="qr q" id="capitaleQ" data-ilg="capitale">
                 Capitale
               </div>
-              <div class="qr q lockP" id="contourQ" >
+              <div class="qr q lockP" id="contourQ">
                 <span data-ilg="silhouette">Silhouette</span>
                 <svg
                   class="mDiamant"
@@ -23399,12 +23381,15 @@
               <div class="qr r" id="nomR" style="display: none" data-ilg="noms">
                 Noms
               </div>
-              <div class="qr r" id="mapsR" style="display: none" data-ilg="carte">Carte</div>
               <div
-                class="qr r lockP"
-                id="contourR"
+                class="qr r"
+                id="mapsR"
                 style="display: none"
+                data-ilg="carte"
               >
+                Carte
+              </div>
+              <div class="qr r lockP" id="contourR" style="display: none">
                 <span data-ilg="silhouettes">Silhouettes</span>
                 <svg
                   class="mDiamant"
@@ -23830,52 +23815,50 @@
             ></span>
             <div class="cadreStars">
               <div class="wrapperStars">
-              <svg
-                id="star1"
-                class="starScore"
-                viewBox="0 0 314 300"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  fill="rgba(23, 84, 216, 0.5"
-                  )
-                  d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
-                />
-              </svg>
-</div>
+                <svg
+                  id="star1"
+                  class="starScore"
+                  viewBox="0 0 314 300"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill="rgba(23, 84, 216, 0.5"
+                    )
+                    d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
+                  />
+                </svg>
+              </div>
               <div class="wrapperStars">
-
-              <svg
-                id="star2"
-                class="starScore"
-                viewBox="0 0 314 300"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  fill="rgba(23, 84, 216, 0.5"
-                  )
-                  d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
-                />
-              </svg>
-            </div>
+                <svg
+                  id="star2"
+                  class="starScore"
+                  viewBox="0 0 314 300"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill="rgba(23, 84, 216, 0.5"
+                    )
+                    d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
+                  />
+                </svg>
+              </div>
               <div class="wrapperStars">
-
-              <svg
-                id="star3"
-                class="starScore"
-                viewBox="0 0 314 300"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  fill="rgba(23, 84, 216, 0.5"
-                  )
-                  d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
-                />
-              </svg>
-            </div>
+                <svg
+                  id="star3"
+                  class="starScore"
+                  viewBox="0 0 314 300"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill="rgba(23, 84, 216, 0.5"
+                    )
+                    d="M146.454 7.60076C149.747 -2.53366 164.085 -2.53365 167.378 7.60077L196.879 98.3982C198.352 102.93 202.576 105.999 207.341 105.999H302.811C313.467 105.999 317.898 119.635 309.277 125.898L232.04 182.014C228.185 184.815 226.571 189.78 228.044 194.312L257.546 285.11C260.839 295.244 249.239 303.672 240.619 297.408L163.382 241.292C159.526 238.491 154.306 238.491 150.45 241.292L73.2135 297.408C64.5926 303.672 52.9933 295.244 56.2862 285.11L85.7881 194.312C87.2607 189.78 85.6475 184.815 81.7921 182.014L4.55522 125.898C-4.06563 119.635 0.364898 105.999 11.0209 105.999H106.491C111.256 105.999 115.48 102.93 116.953 98.3982L146.454 7.60076Z"
+                  />
+                </svg>
+              </div>
             </div>
           </div>
           <div id="xpPm">+50 XP</div>
@@ -24259,82 +24242,78 @@
 
       <div id="wrapperTopPhonePlay">
         <div id="pause4Choix">
-        <svg
-          width="90%"
-          xmlns="http://www.w3.org/2000/svg"
-          id="Filled"
-          viewBox="0 0 24 24"
+          <svg
+            width="90%"
+            xmlns="http://www.w3.org/2000/svg"
+            id="Filled"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M6.5,0A3.5,3.5,0,0,0,3,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,6.5,0Z"
+            />
+            <path
+              d="M17.5,0A3.5,3.5,0,0,0,14,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,17.5,0Z"
+            />
+          </svg>
+        </div>
+
+        <div id="titleModeClasser" class="modeClasser"></div>
+
+        <button
+          class="btn-carte cliquable"
+          id="btnCarte"
+          onclick="(desactiverCarte(), afficherMaps())"
         >
-          <path
-            d="M6.5,0A3.5,3.5,0,0,0,3,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,6.5,0Z"
-          />
-          <path
-            d="M17.5,0A3.5,3.5,0,0,0,14,3.5v17a3.5,3.5,0,0,0,7,0V3.5A3.5,3.5,0,0,0,17.5,0Z"
-          />
-        </svg>
-      </div>
-
-      <div id="titleModeClasser" class="modeClasser"></div>
-
-
-      <button
-        class="btn-carte cliquable"
-        id="btnCarte"
-        onclick="(desactiverCarte(), afficherMaps())"
-      >
-        <svg
-          class="icone-carte"
-          xmlns="http://www.w3.org/2000/svg"
-          id="Layer_1"
-          data-name="Layer 1"
-          viewBox="0 0 24 24"
-        >
-          <path
-            d="M7,23.894a4.57,4.57,0,0,1-.527-.122l-2.869-.9a5.013,5.013,0,0,1-3.6-4.8V6A5,5,0,0,1,6.92,1.388L7,1.425ZM20.68,1.167l-.021-.007-2.715-.9A4.951,4.951,0,0,0,17,.053V22.315l2.054.592A4,4,0,0,0,24,19.021V5.876A5.01,5.01,0,0,0,20.68,1.167ZM15,.19S9.157,1.863,9,1.88v22c.1-.021,6-1.636,6-1.636Z"
-          />
-        </svg>
-        <span class="texte-carte" data-ilg="voirsur">Voir sur la carte</span>
-        <svg
-          class="mDiamant"
-          viewBox="0 0 332 290"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M63.0798 5.625L1.30762 90H89.9805L124.852 5.625C125.35 3.57955 126.346 0 121.863 0H77.5265C69.5559 0 65.5706 2.04545 63.0798 5.625Z"
-            fill="#2b1a05"
-          />
-          <path
-            d="M269.536 6.5625L331.308 90H242.635L207.764 6.5625C207.266 4.53977 206.269 1 210.753 1H255.089C263.06 1 267.045 3.02273 269.536 6.5625Z"
-            fill="#2b1a05"
-          />
-          <path
-            d="M142.08 289L1.57969 111C-0.946155 107.8 0.0789239 107 1.07913 107H89.5791C107.746 164.833 145.68 283.3 146.08 286.5C146.48 289.7 143.58 290.5 142.08 289Z"
-            fill="#2b1a05"
-          />
-          <path
-            d="M189.117 289L329.617 111C332.143 107.8 331.117 107 330.117 107H241.617C223.451 164.833 185.517 283.3 185.117 286.5C184.717 289.7 187.617 290.5 189.117 289Z"
-            fill="#2b1a05"
-          />
-          <path
-            d="M171.428 284.401C170.33 288.282 164.829 288.282 163.73 284.401L114.893 111.839C114.17 109.286 116.088 106.75 118.742 106.75H216.417C219.07 106.75 220.988 109.286 220.265 111.839L171.428 284.401Z"
-            fill="#2b1a05"
-          />
-          <path
-            d="M218.288 84.4727C219.376 87.1058 217.441 89.9997 214.592 90H116.566C113.718 89.9997 111.782 87.1058 112.87 84.4727L147.766 0H183.393L218.288 84.4727Z"
-            fill="#2b1a05"
-          />
-        </svg>
-      </button>
-
-    
+          <svg
+            class="icone-carte"
+            xmlns="http://www.w3.org/2000/svg"
+            id="Layer_1"
+            data-name="Layer 1"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M7,23.894a4.57,4.57,0,0,1-.527-.122l-2.869-.9a5.013,5.013,0,0,1-3.6-4.8V6A5,5,0,0,1,6.92,1.388L7,1.425ZM20.68,1.167l-.021-.007-2.715-.9A4.951,4.951,0,0,0,17,.053V22.315l2.054.592A4,4,0,0,0,24,19.021V5.876A5.01,5.01,0,0,0,20.68,1.167ZM15,.19S9.157,1.863,9,1.88v22c.1-.021,6-1.636,6-1.636Z"
+            />
+          </svg>
+          <span class="texte-carte" data-ilg="voirsur">Voir sur la carte</span>
+          <svg
+            class="mDiamant"
+            viewBox="0 0 332 290"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M63.0798 5.625L1.30762 90H89.9805L124.852 5.625C125.35 3.57955 126.346 0 121.863 0H77.5265C69.5559 0 65.5706 2.04545 63.0798 5.625Z"
+              fill="#2b1a05"
+            />
+            <path
+              d="M269.536 6.5625L331.308 90H242.635L207.764 6.5625C207.266 4.53977 206.269 1 210.753 1H255.089C263.06 1 267.045 3.02273 269.536 6.5625Z"
+              fill="#2b1a05"
+            />
+            <path
+              d="M142.08 289L1.57969 111C-0.946155 107.8 0.0789239 107 1.07913 107H89.5791C107.746 164.833 145.68 283.3 146.08 286.5C146.48 289.7 143.58 290.5 142.08 289Z"
+              fill="#2b1a05"
+            />
+            <path
+              d="M189.117 289L329.617 111C332.143 107.8 331.117 107 330.117 107H241.617C223.451 164.833 185.517 283.3 185.117 286.5C184.717 289.7 187.617 290.5 189.117 289Z"
+              fill="#2b1a05"
+            />
+            <path
+              d="M171.428 284.401C170.33 288.282 164.829 288.282 163.73 284.401L114.893 111.839C114.17 109.286 116.088 106.75 118.742 106.75H216.417C219.07 106.75 220.988 109.286 220.265 111.839L171.428 284.401Z"
+              fill="#2b1a05"
+            />
+            <path
+              d="M218.288 84.4727C219.376 87.1058 217.441 89.9997 214.592 90H116.566C113.718 89.9997 111.782 87.1058 112.87 84.4727L147.766 0H183.393L218.288 84.4727Z"
+              fill="#2b1a05"
+            />
+          </svg>
+        </button>
       </div>
       <div id="wrapperCadreQ">
-      <div id="cadreQ4Choix">
-        <div class="qBox"></div>
+        <div id="cadreQ4Choix">
+          <div class="qBox"></div>
+        </div>
       </div>
-      </div>
-
 
       <div class="questionBox">
         Question <span style="margin-left: 0.5rem" id="qNumber">0</span>/<span
@@ -25326,19 +25305,18 @@
           </svg>
         </div>
 
-           <div class="toolCarre" id="calque">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              id="Layer_1"
-              data-name="Layer 1"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="m12,18.838c-.572,0-1.143-.153-1.653-.459L.485,12.462c-.474-.284-.627-.898-.343-1.372.283-.475.897-.627,1.372-.343l9.861,5.917c.385.23.864.23,1.249,0l9.861-5.917c.474-.284,1.088-.131,1.372.343s.131,1.088-.343,1.372l-9.861,5.917c-.51.306-1.082.459-1.653.459Zm1.653,3.836l9.861-5.917c.474-.284.627-.898.343-1.372s-.898-.627-1.372-.343l-9.862,5.917c-.384.23-.863.23-1.248,0L1.515,15.042c-.475-.285-1.089-.131-1.372.343-.284.474-.131,1.088.343,1.372l9.861,5.917c.51.307,1.082.459,1.654.459s1.144-.152,1.653-.459Zm-1.653-16.84l5.308-3.185L13.653.456c-1.02-.612-2.287-.612-3.307,0l-3.655,2.193,5.308,3.185Zm11.515.539l-4.263-2.558-5.308,3.185,5.692,3.415,3.879-2.327c.301-.181.485-.506.485-.857s-.184-.677-.485-.857Zm-13.459.627l-5.308-3.185L.485,6.373c-.301.181-.485.506-.485.857s.184.677.485.857l3.879,2.327,5.692-3.415Zm1.944,1.166l-5.692,3.415,4.039,2.423c.51.306,1.081.459,1.653.459s1.143-.153,1.653-.459l4.039-2.423-5.692-3.415Z"
-              />
-            </svg>
-          </div>
-
+        <div class="toolCarre" id="calque">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            id="Layer_1"
+            data-name="Layer 1"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="m12,18.838c-.572,0-1.143-.153-1.653-.459L.485,12.462c-.474-.284-.627-.898-.343-1.372.283-.475.897-.627,1.372-.343l9.861,5.917c.385.23.864.23,1.249,0l9.861-5.917c.474-.284,1.088-.131,1.372.343s.131,1.088-.343,1.372l-9.861,5.917c-.51.306-1.082.459-1.653.459Zm1.653,3.836l9.861-5.917c.474-.284.627-.898.343-1.372s-.898-.627-1.372-.343l-9.862,5.917c-.384.23-.863.23-1.248,0L1.515,15.042c-.475-.285-1.089-.131-1.372.343-.284.474-.131,1.088.343,1.372l9.861,5.917c.51.307,1.082.459,1.654.459s1.144-.152,1.653-.459Zm-1.653-16.84l5.308-3.185L13.653.456c-1.02-.612-2.287-.612-3.307,0l-3.655,2.193,5.308,3.185Zm11.515.539l-4.263-2.558-5.308,3.185,5.692,3.415,3.879-2.327c.301-.181.485-.506.485-.857s-.184-.677-.485-.857Zm-13.459.627l-5.308-3.185L.485,6.373c-.301.181-.485.506-.485.857s.184.677.485.857l3.879,2.327,5.692-3.415Zm1.944,1.166l-5.692,3.415,4.039,2.423c.51.306,1.081.459,1.653.459s1.143-.153,1.653-.459l4.039-2.423-5.692-3.415Z"
+            />
+          </svg>
+        </div>
 
         <div class="toolCarre" id="openTool">
           <svg
@@ -26123,18 +26101,17 @@
                   id="carteChoiceStat"
                   data-statchoice="carte"
                 >
-                    <svg
-              xmlns="http://www.w3.org/2000/svg"
-              id="Layer_1"
-              data-name="Layer 1"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              
-            >
-              <path
-                d="m12,18.838c-.572,0-1.143-.153-1.653-.459L.485,12.462c-.474-.284-.627-.898-.343-1.372.283-.475.897-.627,1.372-.343l9.861,5.917c.385.23.864.23,1.249,0l9.861-5.917c.474-.284,1.088-.131,1.372.343s.131,1.088-.343,1.372l-9.861,5.917c-.51.306-1.082.459-1.653.459Zm1.653,3.836l9.861-5.917c.474-.284.627-.898.343-1.372s-.898-.627-1.372-.343l-9.862,5.917c-.384.23-.863.23-1.248,0L1.515,15.042c-.475-.285-1.089-.131-1.372.343-.284.474-.131,1.088.343,1.372l9.861,5.917c.51.307,1.082.459,1.654.459s1.144-.152,1.653-.459Zm-1.653-16.84l5.308-3.185L13.653.456c-1.02-.612-2.287-.612-3.307,0l-3.655,2.193,5.308,3.185Zm11.515.539l-4.263-2.558-5.308,3.185,5.692,3.415,3.879-2.327c.301-.181.485-.506.485-.857s-.184-.677-.485-.857Zm-13.459.627l-5.308-3.185L.485,6.373c-.301.181-.485.506-.485.857s.184.677.485.857l3.879,2.327,5.692-3.415Zm1.944,1.166l-5.692,3.415,4.039,2.423c.51.306,1.081.459,1.653.459s1.143-.153,1.653-.459l4.039-2.423-5.692-3.415Z"
-              />
-            </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    id="Layer_1"
+                    data-name="Layer 1"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="m12,18.838c-.572,0-1.143-.153-1.653-.459L.485,12.462c-.474-.284-.627-.898-.343-1.372.283-.475.897-.627,1.372-.343l9.861,5.917c.385.23.864.23,1.249,0l9.861-5.917c.474-.284,1.088-.131,1.372.343s.131,1.088-.343,1.372l-9.861,5.917c-.51.306-1.082.459-1.653.459Zm1.653,3.836l9.861-5.917c.474-.284.627-.898.343-1.372s-.898-.627-1.372-.343l-9.862,5.917c-.384.23-.863.23-1.248,0L1.515,15.042c-.475-.285-1.089-.131-1.372.343-.284.474-.131,1.088.343,1.372l9.861,5.917c.51.307,1.082.459,1.654.459s1.144-.152,1.653-.459Zm-1.653-16.84l5.308-3.185L13.653.456c-1.02-.612-2.287-.612-3.307,0l-3.655,2.193,5.308,3.185Zm11.515.539l-4.263-2.558-5.308,3.185,5.692,3.415,3.879-2.327c.301-.181.485-.506.485-.857s-.184-.677-.485-.857Zm-13.459.627l-5.308-3.185L.485,6.373c-.301.181-.485.506-.485.857s.184.677.485.857l3.879,2.327,5.692-3.415Zm1.944,1.166l-5.692,3.415,4.039,2.423c.51.306,1.081.459,1.653.459s1.143-.153,1.653-.459l4.039-2.423-5.692-3.415Z"
+                    />
+                  </svg>
                   <div data-ilg="calques">Calques</div>
                 </span>
               </div>
@@ -36675,7 +36652,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         return Math.min(largeurVisible / e.width, 1); // 1 = entièrement visible
       }
 
-      function getBCR(el){return el.getBoundingClientRect()}
+      function getBCR(el) {
+        return el.getBoundingClientRect();
+      }
 
       function visibleScroll(element, conteneur) {
         // savoir si un élément est partiellement caché ou pas
@@ -36771,18 +36750,21 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
       }
 
-
-      function mBoom(span, { // crée une mini explosion autour d'un élément
-  nombre = 10,          // nombre de particules
-  distance = 26,        // distance moyenne parcourue (px)
-  taille = 4,           // diamètre moyen (px)
-  duree = 900,          // durée (ms)
-  couleur = "rgba(56, 189, 248, 0.9)", // bleu clair
-} = {}) {
-  for (let i = 0; i < nombre; i++) {
-    const p = document.createElement("span");
-    const d = taille * (0.6 + Math.random() * 0.8);
-    p.style.cssText = `
+      function mBoom(
+        span,
+        {
+          // crée une mini explosion autour d'un élément
+          nombre = 10, // nombre de particules
+          distance = 26, // distance moyenne parcourue (px)
+          taille = 4, // diamètre moyen (px)
+          duree = 900, // durée (ms)
+          couleur = "rgba(56, 189, 248, 0.9)", // bleu clair
+        } = {},
+      ) {
+        for (let i = 0; i < nombre; i++) {
+          const p = document.createElement("span");
+          const d = taille * (0.6 + Math.random() * 0.8);
+          p.style.cssText = `
       position: absolute;
       left: 50%;
       top: 50%;
@@ -36795,29 +36777,32 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       pointer-events: none;
       z-index: 5;
     `;
-    span.append(p);
+          span.append(p);
 
-    // Angle réparti sur le cercle, avec un peu de hasard
-    const angle = (i / nombre) * Math.PI * 2 + (Math.random() - 0.5) * 0.6;
-    const dist = distance * (0.7 + Math.random() * 0.6);
-    const dx = Math.cos(angle) * dist;
-    const dy = Math.sin(angle) * dist;
+          // Angle réparti sur le cercle, avec un peu de hasard
+          const angle =
+            (i / nombre) * Math.PI * 2 + (Math.random() - 0.5) * 0.6;
+          const dist = distance * (0.7 + Math.random() * 0.6);
+          const dx = Math.cos(angle) * dist;
+          const dy = Math.sin(angle) * dist;
 
-    const anim = p.animate(
-      [
-        { transform: "translate(0, 0) scale(1)", opacity: 1 },
-        { transform: `translate(${dx}px, ${dy}px) scale(0.2)`, opacity: 0 },
-      ],
-      {
-        duration: duree * (0.8 + Math.random() * 0.4),
-        easing: "cubic-bezier(0.1, 0.7, 0.3, 1)", // part vite, ralentit
-        fill: "forwards",
+          const anim = p.animate(
+            [
+              { transform: "translate(0, 0) scale(1)", opacity: 1 },
+              {
+                transform: `translate(${dx}px, ${dy}px) scale(0.2)`,
+                opacity: 0,
+              },
+            ],
+            {
+              duration: duree * (0.8 + Math.random() * 0.4),
+              easing: "cubic-bezier(0.1, 0.7, 0.3, 1)", // part vite, ralentit
+              fill: "forwards",
+            },
+          );
+          anim.onfinish = () => p.remove();
+        }
       }
-    );
-    anim.onfinish = () => p.remove();
-  }
-}
-
 
       /**
        * tracerMCourbe(conteneur, annees, valeurs, options)
@@ -37802,7 +37787,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           fr: "Territoires non indépendants",
           en: "Non-independent territories",
         },
-        continents: {fr : "Continents", en : "Continents"},
+        continents: { fr: "Continents", en: "Continents" },
         organisationsinternationales: {
           fr: "Organisations internationales",
           en: "International organizations",
@@ -45857,18 +45842,20 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function attachXpClickHandler(xpQ, quest) {
         xpQ.addEventListener(
-
           "click",
           () => {
-            
             xpQ.classList.remove("active");
             xpQ.classList.add("finish");
             xpQ.textContent = D_ilg.termine[currentIlg];
 
-             if (quest.id !== "XXX") {
-              hapticFeedback("medium")
-              mBoom(xpQ, {distance : 50,taille :10, couleur : "rgba(20, 162, 117, 1)"})
-            };
+            if (quest.id !== "XXX") {
+              hapticFeedback("medium");
+              mBoom(xpQ, {
+                distance: 50,
+                taille: 10,
+                couleur: "rgba(20, 162, 117, 1)",
+              });
+            }
 
             L_claimedQ[quest.id] = true; // ← on marque comme réclamée
             if (trueReward) {
@@ -47138,10 +47125,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const creer = () => {
           // pas de braises si la série est inactive ou si l'app est en arrière-plan
-          if (
-            document.hidden ||
-            !btnTrackDays.classList.contains("active")
-          )
+          if (document.hidden || !btnTrackDays.classList.contains("active"))
             return;
           if (conteneur.querySelectorAll(".etincelle").length >= max) return;
 
@@ -47226,24 +47210,24 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       gelDispo.addEventListener("click", () => {
         cadreGel.classList.add("active");
-        function removeCadreGel(){
-            cadreGel.classList.remove("active");
+        function removeCadreGel() {
+          cadreGel.classList.remove("active");
         }
         document.addEventListener(
           "click",
           () => {
-            removeCadreGel()
-            document.removeEventListener("click",removeCadreGel())
-            document.removeEventListener("pointermove",removeCadreGel())
+            removeCadreGel();
+            document.removeEventListener("click", removeCadreGel());
+            document.removeEventListener("pointermove", removeCadreGel());
           },
           { once: true },
         );
         document.addEventListener(
           "pointermove",
           () => {
-            removeCadreGel()
-            document.removeEventListener("click",removeCadreGel())
-            document.removeEventListener("pointermove",removeCadreGel())
+            removeCadreGel();
+            document.removeEventListener("click", removeCadreGel());
+            document.removeEventListener("pointermove", removeCadreGel());
           },
           { once: true },
         );
@@ -47462,22 +47446,22 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         });
       }
 
+      function addGel() {
+        btnTrackDays.querySelector(".circleNotif").style.display = "flex";
 
-      function addGel(){
-        btnTrackDays.querySelector('.circleNotif').style.display = "flex"
+        btnTrackDays.addEventListener(
+          "click",
+          () => {
+            gelDispo.querySelector(".txtNbrGel").textContent = nbrGel - 1;
+            setTimeout(() => {
+              btnTrackDays.querySelector(".circleNotif").style.display = "";
 
-        btnTrackDays.addEventListener('click',()=>{
-          gelDispo.querySelector('.txtNbrGel').textContent = nbrGel - 1
-          setTimeout(() => {
-        btnTrackDays.querySelector('.circleNotif').style.display = ""
-            
-        gelDispo.querySelector('.txtNbrGel').textContent = nbrGel
-        mBoom(txtNbrGel[0], {distance : 50,taille :10})
-
-      
-      }, 800);
-        },{ once: true })
-
+              gelDispo.querySelector(".txtNbrGel").textContent = nbrGel;
+              mBoom(txtNbrGel[0], { distance: 50, taille: 10 });
+            }, 800);
+          },
+          { once: true },
+        );
       }
       function enregistrerJourTrackDays() {
         appliquerGels();
@@ -47495,8 +47479,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         //f3RTrack.style.animation = "fire3 0.5s linear infinite";
         streak += 1;
         totalDays += 1;
-        if ( streak > 0 && streak % 7 === 0) {
-          if(nbrGel < 2)addGel()
+        if (streak > 0 && streak % 7 === 0) {
+          if (nbrGel < 2) addGel();
           nbrGel = clamp(0, nbrGel + 1, 2);
         }
         boxsIconeTrack.forEach((el) => el.classList.remove("active"));
@@ -48923,7 +48907,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               setTimeout(() => {
                 el.style.animation = "scoredX 0.5s linear";
                 el.classList.add("scored");
-                mBoom(el.parentNode, {couleur : "rgb(239, 235, 36)", taille : 5})
+                mBoom(el.parentNode, {
+                  couleur: "rgb(239, 235, 36)",
+                  taille: 5,
+                });
               }, delayStar);
               delayStar += 200;
             }),
@@ -49157,7 +49144,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           cBoxHasard = L_cBoxHasard[random]; // Mettre la bonne réponse sur une case au hasard
           cHasard = L_btn4ChoixHasard[random]; // Bouton contenant la bonne réponse
 
-          qBox.style.maxHeight = ""
+          qBox.style.maxHeight = "";
           // remplir les réponses
 
           btns4Choix.forEach((Btn) => {
@@ -49253,74 +49240,78 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
 
           // Remplir les Questions
-                function remplaceImg(box, id,link) {
-                  // Si on refait l'opération avant que la première image n'ai été remove(), on prend la dernière en date
-                  const oldImg = [...box.querySelectorAll(".boxQ4Choix")].slice(-1)[0]
-                    ? [...box.querySelectorAll(".boxQ4Choix")].slice(-1)[0]
-                    : createEl("div");
-                  if(getQNumber() === 1){
-                    oldImg.style.visibility = "hidden"
-                  }
-                  
+          function remplaceImg(box, id, link) {
+            // Si on refait l'opération avant que la première image n'ai été remove(), on prend la dernière en date
+            const oldImg = [...box.querySelectorAll(".boxQ4Choix")].slice(-1)[0]
+              ? [...box.querySelectorAll(".boxQ4Choix")].slice(-1)[0]
+              : createEl("div");
+            if (getQNumber() === 1) {
+              oldImg.style.visibility = "hidden";
+            }
 
-                  const boxImg = oldImg.getBoundingClientRect();
-                  const ratioImg = boxImg.width / boxImg.height;
+            const boxImg = oldImg.getBoundingClientRect();
+            const ratioImg = boxImg.width / boxImg.height;
 
-                  // mettre l'image en position fixed
-                  oldImg.style.top = boxImg.top + "px";
-                  oldImg.style.left = boxImg.left + "px";
-                  oldImg.style.width = boxImg.width + "px";
-                  oldImg.style.aspectRatio = `${ratioImg}`;
-                  oldImg.style.position = "fixed";
-                  oldImg.style.zIndex = "50";
+            // mettre l'image en position fixed
+            oldImg.style.top = boxImg.top + "px";
+            oldImg.style.left = boxImg.left + "px";
+            oldImg.style.width = boxImg.width + "px";
+            oldImg.style.aspectRatio = `${ratioImg}`;
+            oldImg.style.position = "fixed";
+            oldImg.style.zIndex = "50";
 
-                  // Préparer la nouvelle image
-                  const boxQ4Choix = createEl('div')
-                  boxQ4Choix.className = "boxQ4Choix"
-                  boxQ4Choix.style.transform = "scale(0.9)";
-                  boxQ4Choix.style.opacity = "0";
-                  boxQ4Choix.style.boxShadow = (link === "flag_c" && id !== "NP") ? "" : "none";
+            // Préparer la nouvelle image
+            const boxQ4Choix = createEl("div");
+            boxQ4Choix.className = "boxQ4Choix";
+            boxQ4Choix.style.transform = "scale(0.9)";
+            boxQ4Choix.style.opacity = "0";
+            boxQ4Choix.style.boxShadow =
+              link === "flag_c" && id !== "NP" ? "" : "none";
+
+            const newImg = createEl("img");
+            newImg.className = "drapeauQ4Choix";
+            newImg.addEventListener("load", () => {
+              const w = newImg.naturalWidth;
+              const h = newImg.naturalHeight;
+              if (w > 0 && h > 0) {
+                boxQ4Choix.style.setProperty("--ratio", w / h);
+              }
+            });
+            newImg.src = `${link}/${id.toLowerCase()}.svg`;
+            newImg.draggable = false;
+            newImg.alt = "";
+
+            boxQ4Choix.append(newImg);
+            box.append(boxQ4Choix);
+
+            requestAnimationFrame(() => {
+              //Faire disparaître l'ancienne image
+              oldImg.style.opacity = "0";
+              oldImg.style.transform = "scale(0.9)";
+              setTimeout(() => {
+                oldImg.remove();
+              }, 500);
+              // Rempacer olg par new
+              requestAnimationFrame(() => {
+                boxQ4Choix.style.transform = "";
+                boxQ4Choix.style.opacity = "";
+              });
+            });
+          }
 
 
-
-                  const newImg = createEl("img");
-                  newImg.className = "drapeau4Choix";
-                  /* Mettre la bonne taille sur la box */
-                  newImg.addEventListener("load", () => {
-                    boxQ4Choix.style.setProperty("--ratio", newImg.naturalWidth / newImg.naturalHeight);
-                  });
-                  newImg.src = `${link}/${id.toLowerCase()}.svg`;
-                  newImg.draggable = false;
-                  newImg.alt = "";
-                  
-                  boxQ4Choix.append(newImg)
-                  box.append(boxQ4Choix);
-
-
-                  requestAnimationFrame(() => {
-                    //Faire disparaître l'ancienne image
-                    oldImg.style.opacity = "0";
-                    oldImg.style.transform = "scale(0.9)";
-                    setTimeout(() => {
-                      oldImg.remove();
-                    }, 500);
-                    // Rempacer olg par new
-                    requestAnimationFrame(() => {
-                      boxQ4Choix.style.transform = "";
-                      boxQ4Choix.style.opacity = "";
-                    });
-                  });
-                }
-
-                const D_link = {
+            const D_link = {
                   "drapeauQ" : "flag_c",
                   "contourQ" : "contours_c"
                 }
                 if (["drapeauQ","contourQ"].includes (L_config.q)) {
                   remplaceImg(qBox,idBonneReponse, D_link[L_config.q])
-                  qBox.style.maxHeight = getBCR(wrapperCadreQ).height + "px"
-                  // qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
+                  const maxH = getBCR(wrapperCadreQ).height
+                  qBox.style.maxHeight = maxH  + "px"
+                  qBox.style.setProperty("--max-h", maxH + "px");
 
+                  // qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
+                  
                 } else if (L_config.q === "nomQ") {
                   qBox.textContent = (L_config.sub ? D_us : L_q)[
                     idBonneReponse
@@ -49331,6 +49322,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   ].c;
                   // cadreQ4Choix.style.marginBottom = "3rem";
                 }
+
 
           infosCboxs_m.set(getQNumber(), {
             idGood: idBonneReponse,
@@ -49448,7 +49440,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               fillQuetes();
               score += 1;
               toggleC(true);
-
             } else {
               cadreNext.classList.add("bad");
               playSound("bad");
@@ -49456,10 +49447,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               spanNext.textContent = "✗ " + D_ilg.mauvaisereponse[currentIlg];
               fillPm(currentCountry.id, idBonneReponse);
               pColor_m.set(currentCountry, { hover: "", current: "red" });
-              zoomCountry(idBonneReponse)
-
+              zoomCountry(idBonneReponse);
             }
-
 
             btnNext.textContent = D_ilg.suivant[currentIlg];
             colorCountry();
@@ -50368,7 +50357,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           phonePlay.style.transform = "";
 
           L_reponses = [];
-          qBox.innerHTML = ""
+          qBox.innerHTML = "";
           fillPhonePlay();
           fillPmInit();
         }, 100);
@@ -50767,7 +50756,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       let viewMaps = false;
 
       function zoomCountry(p_id) {
-        centerBtnTF ? "" : currentCountry = pathsId_m.get(p_id);
+        centerBtnTF ? "" : (currentCountry = pathsId_m.get(p_id));
 
         if (!viewSub) {
           svgMonde.appendChild(currentCountry);
@@ -61231,7 +61220,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         const mainLabel = document.createElement("span");
         mainLabel.className = "main-label";
-        mainLabel.textContent =  D_ilg.continents[currentIlg];
+        mainLabel.textContent = D_ilg.continents[currentIlg];
 
         mainRow.appendChild(arrowWrap);
         mainRow.appendChild(mainLabel);
@@ -64443,15 +64432,16 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
 
         if (ecart <= 0) {
-          btnTrackDays.classList.toggle("active",lastStreakDate);
-          boxsIconeTrack.forEach((el) => el.classList.toggle("active",lastStreakDate));
-          txtMotivation.textContent =
-            lastStreakDate ?
-            Object.values(L_motivation)[
-              Math.floor(Math.random() * Object.keys(L_motivation).length)
-            ][currentIlg] : D_ilg.commencervotreserie[currentIlg] ;
-        } 
-        else {
+          btnTrackDays.classList.toggle("active", lastStreakDate);
+          boxsIconeTrack.forEach((el) =>
+            el.classList.toggle("active", lastStreakDate),
+          );
+          txtMotivation.textContent = lastStreakDate
+            ? Object.values(L_motivation)[
+                Math.floor(Math.random() * Object.keys(L_motivation).length)
+              ][currentIlg]
+            : D_ilg.commencervotreserie[currentIlg];
+        } else {
           ecart1();
         }
 
@@ -65071,8 +65061,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
-
-     
     </script>
 
     <script src="ads.js"></script>
