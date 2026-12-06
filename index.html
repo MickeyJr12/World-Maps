@@ -11270,7 +11270,6 @@
         display: none;
       }
       .qBox {
-         --max-h: 100cqh;
         display: flex;
         justify-content: center;
         text-align: center;
@@ -11282,15 +11281,15 @@
         border-radius: 5px;
       }
       .boxQ4Choix {
-      --ratio: 1.5;
-      flex: none;
-      position: relative;
-      aspect-ratio: var(--ratio);
-      width: min(
-        100cqw - 6rem,
-        100cqh * var(--ratio),
-        var(--max-h) * var(--ratio)
-      );
+        --ratio: 1.5;
+        --max-h: 100%;
+        flex: none;
+        border-radius: 5px;
+        overflow : hidden;
+        position: relative;
+        aspect-ratio: var(--ratio);
+        width: min(100%, calc(var(--max-h) * var(--ratio)));
+        max-height : inherit;
         box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.3);
         will-change: opacity, transform;
         transition:
@@ -11299,12 +11298,9 @@
           opacity 0.2s ease;
       }
       .drapeauQ4Choix {
-        position: absolute;
-        inset: 0;
         width: 100%;
         height: 100%;
         object-fit: fill;
-        border-radius: 5px;
       }
 
       .drapeau4Choix {
@@ -49264,6 +49260,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             const boxQ4Choix = createEl("div");
             boxQ4Choix.className = "boxQ4Choix";
             boxQ4Choix.style.transform = "scale(0.9)";
+            boxQ4Choix.style.setProperty("--max-h", getBCR(wrapperCadreQ).height - 8 + "px");
+
             boxQ4Choix.style.opacity = "0";
             boxQ4Choix.style.boxShadow =
               link === "flag_c" && id !== "NP" ? "" : "none";
@@ -49304,12 +49302,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                   "drapeauQ" : "flag_c",
                   "contourQ" : "contours_c"
                 }
+
                 if (["drapeauQ","contourQ"].includes (L_config.q)) {
                   remplaceImg(qBox,idBonneReponse, D_link[L_config.q])
-                  const maxH = getBCR(wrapperCadreQ).height
-                  qBox.style.maxHeight = maxH  + "px"
-                  qBox.style.setProperty("--max-h", maxH + "px");
-
+                  qBox.style.maxHeight = getBCR(wrapperCadreQ).height - 8 + "px";
                   // qBox.innerHTML = `<img class="drapeau4Choix"  src="contours_c/${idBonneReponse.toLowerCase()}.svg" draggable="false" alt="">`;
                   
                 } else if (L_config.q === "nomQ") {
