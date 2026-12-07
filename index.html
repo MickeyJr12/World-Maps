@@ -10934,6 +10934,14 @@
         outline: 1px solid rgba(255, 255, 255, 0.2);
       }
 
+      #txtScore{
+        margin-left: 0.4rem;
+        span{
+          font-size : 1.2rem;
+          font-weight : 500;
+        }
+      }
+
       @keyframes scoredXp {
         0% {
           transform: scale(1);
@@ -11371,6 +11379,11 @@
         font-size: 0.9rem;
         cursor: pointer;
         white-space: wrap;
+        transition : transform 0.2s ease, filter 0.2s ease;
+      }
+      .btn-suivant:active {
+        transform : scale(0.96);
+        filter : brightness(0.8);
       }
 
       #grid4Choix {
@@ -23800,9 +23813,11 @@
             >
               Score :</span
             >
-            <span style="margin-left: 0.4rem" id="spnScore"></span>/<span
+            <span id="txtScore">
+            <span id="spnScore"></span>/<span
               class="maxQ"
             ></span>
+            </span>
             <div class="cadreStars">
               <div class="wrapperStars">
                 <svg
@@ -44171,32 +44186,64 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         }
       }
 
+      // function animateCounter(element, start, end, duration, unity = null) {
+      //   const startTime = performance.now();
+
+      //   // fonction d'easing "ease-out" — démarre vite, ralentit à la fin
+      //   function easeOutQuad(t) {
+      //     return 1 - (1 - t) * (1 - t);
+      //   }
+
+      //   function update(currentTime) {
+      //     const elapsed = currentTime - startTime;
+      //     const progress = Math.min(elapsed / duration, 1); // entre 0 et 1
+      //     const easedProgress = easeOutQuad(progress);
+
+      //     const currentValue = Math.round(
+      //       start + (end - start) * easedProgress,
+      //     );
+      //     element.textContent =
+      //       currentValue.toLocaleString(D_ilg.tolocalestring[currentIlg]) +
+      //       (unity ? unity : "");
+      //     if (progress < 1) {
+      //       requestAnimationFrame(update);
+      //     }
+      //   }
+
+      //   requestAnimationFrame(update);
+      // }
+
+
       function animateCounter(element, start, end, duration, unity = null) {
-        const startTime = performance.now();
+  const format = (v) =>
+    Math.round(v).toLocaleString(D_ilg.tolocalestring[currentIlg]) +
+    (unity ? unity : "");
 
-        // fonction d'easing "ease-out" — démarre vite, ralentit à la fin
-        function easeOutQuad(t) {
-          return 1 - (1 - t) * (1 - t);
-        }
+  // Protection : durée nulle ou valeurs invalides
+  if (!Number.isFinite(duration) || duration <= 0 ||
+      !Number.isFinite(start) || !Number.isFinite(end)) {
+    element.textContent = format(Number.isFinite(end) ? end : 0);
+    return;
+  }
 
-        function update(currentTime) {
-          const elapsed = currentTime - startTime;
-          const progress = Math.min(elapsed / duration, 1); // entre 0 et 1
-          const easedProgress = easeOutQuad(progress);
+  // Annule une animation précédente sur le même élément
+  if (element._rafId) cancelAnimationFrame(element._rafId);
 
-          const currentValue = Math.round(
-            start + (end - start) * easedProgress,
-          );
-          element.textContent =
-            currentValue.toLocaleString(D_ilg.tolocalestring[currentIlg]) +
-            (unity ? unity : "");
-          if (progress < 1) {
-            requestAnimationFrame(update);
-          }
-        }
+  const startTime = performance.now();
+  const easeOutQuad = (t) => 1 - (1 - t) * (1 - t);
 
-        requestAnimationFrame(update);
-      }
+  function update(currentTime) {
+    const progress = Math.min((currentTime - startTime) / duration, 1);
+    element.textContent = format(start + (end - start) * easeOutQuad(progress));
+    if (progress < 1) {
+      element._rafId = requestAnimationFrame(update);
+    } else {
+      element._rafId = null;
+    }
+  }
+
+  element._rafId = requestAnimationFrame(update);
+}
 
       function createEl(s) {
         return document.createElement(s);
@@ -45864,6 +45911,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
                 barreProgLvl.style.transition = `width ${duration1}ms ease`;
                 barreProgLvl.style.width = "100%";
+                
                 animateCounter(
                   txtProgLvl,
                   nbrProgLvl - quest.xp,
