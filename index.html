@@ -9203,6 +9203,20 @@
         aspect-ratio: 1/1;
       }
 
+      #versionApp{
+        display : flex;
+        position : absolute;
+        font-size : 0.92rem;
+        bottom :calc(var(--areaB) + 1.8rem);
+        left : 50%;
+        transform : translateX(-50%);
+        align-items : center;
+        color : rgba(0,0,0,0.5);
+        font-weight : 500;
+        span{
+          margin-left : 0.4rem;
+        }
+      }
       .backS {
         display: flex;
         align-items: center;
@@ -19228,7 +19242,12 @@
                 </svg>
               </div>
             </div>
+            <div id="versionApp" ><span data-ilg="versionapp">Version</span><span>1.0.0</span></div>
+
           </div>
+           <!-- Fin Remerrciement -->
+
+
           <div class="contentSetting" id="contentSettingThank">
             <div class="backS" id="backThank" data-old="titlePropos">
               <svg
@@ -37474,6 +37493,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         termine: { fr: "Terminé", en: "Done" },
 
         //langue setting
+        versionapp: {fr : "Version", en : "Version"},
         reglages: { fr: "Réglages", en: "Setting" },
         apropos: { fr: "À propos", en: "About" },
         langue: { fr: "Langue", en: "Language" },
