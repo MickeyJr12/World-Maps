@@ -23150,7 +23150,7 @@
                 />
               </svg>
 
-              <span data-ilg="afrique">afrique</span>
+              <span data-ilg="afrique">Afrique</span>
             </div>
             <div class="itemChoiceZ" id="Amérique">
               <svg
@@ -49106,7 +49106,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           nbrQOptions.forEach((o) => o.classList.remove("selected"));
           opt.classList.add("selected");
           if (lbl !== "Tout") {
-            maxQ = parseInt(lbl);
+            maxQ = parseInt(opt.dataset.value);
             document
               .querySelectorAll(".maxQ")
               .forEach((spn) => (spn.textContent = maxQ));
@@ -49193,10 +49193,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         //Afficher le menu de fin si modeChoix, ou modeTrouver et cCooseTrouver
 
         if (
-          (getQNumber() >= maxQ && L_config.m === "modeChoix") ||
+          getQNumber() >= maxQ && 
+          ((L_config.m === "modeChoix") ||
           ((L_config.m === "modeTrouver" || L_config.m === "modeClasser") &&
-            getQNumber() >= maxQ &&
-            cChooseTrouver)
+            cChooseTrouver))
         ) {
           affichePm();
           enregistrerJourTrackDays();
@@ -49213,8 +49213,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           }
 
           if (
-            document.getElementById("wrapperScorePm").style.display === "none"
+            wrapperScorePm.style.display === "none"
           ) {
+
             L_stars.forEach((el) => {
               el.style.animation = "";
               el.classList.remove("scored");
@@ -49222,7 +49223,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             getId("xpPm").style.animation = "";
             getId("xpPm").classList.remove("scored");
 
-            document.getElementById("wrapperScorePm").style.display = "flex";
+            wrapperScorePm.style.display = "flex";
 
             let delayStar = 500;
             let nbrStars = Math.floor(score / (Math.floor(maxQ) / 3));
@@ -49794,6 +49795,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               toggleC(true);
             } else {
               cadreNext.classList.add("bad");
+              L_rev.push(idBonneReponse)
               playSound("bad");
               hapticFeedback("error");
               spanNext.textContent = "✗ " + D_ilg.mauvaisereponse[currentIlg];
@@ -49816,7 +49818,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
             if (getQNumber() >= maxQ) {
               btnNext.textContent = D_ilg.fin[currentIlg];
-              document.getElementById("wrapperScorePm").style.display = "flex";
               document.getElementById("pmTitle").textContent =
                 D_ilg.findepartie[currentIlg];
               L_reponses = [];
@@ -50234,7 +50235,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             pause4Choix.style.opacity = "0";
             pause4Choix.style.pointerEvents = "none";
             btnNext.textContent = D_ilg.fin[currentIlg];
-            document.getElementById("wrapperScorePm").style.display = "flex";
             document.getElementById("pmTitle").textContent =
               D_ilg.findepartie[currentIlg];
           }
@@ -50681,7 +50681,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           btnCarte.style.opacity = "";
         }
         pause4Choix.style = "";
-        document.getElementById("wrapperScorePm").style.display = "none";
+        wrapperScorePm.style.display = "none";
         qNumber.textContent = "0";
 
         btnNext.textContent = D_ilg.suivant[currentIlg];
@@ -51010,6 +51010,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       
       const pause4Choix = document.getElementById("pause4Choix");
       const cadrePm = document.getElementById("cadrePm");
+      const wrapperScorePm = getId('wrapperScorePm')
       let viewMapsPm = false; // Décide si oui ou non on réouvre cadrePm après cacherMaps
       let celRest;
       const wrapperGridPm = getId("wrapperGridPm");
@@ -51980,6 +51981,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             m.classList.remove("modeTrouver");
           });
           L_config.m = null;
+          btnReprendre.classList.remove('propRev')
           toggleC(false);
           cChooseTrouver = null;
           revisions = false;
@@ -52063,8 +52065,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           cadrePm.classList.remove("active");
           overlayPmInfo.classList.add("active");
           wrapperCPm.innerHTML = ``;
-          overlayPmInfo.textContent =
-            "Sélectionne une case pour afficher les détails";
+         /*  overlayPmInfo.textContent =
+            "Sélectionne une case pour afficher les détails"; */
 
           document
             .querySelectorAll(".svgPm")
@@ -52106,8 +52108,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         cadrePm.classList.remove("active");
         overlayPmInfo.classList.add("active");
         wrapperCPm.innerHTML = ``;
-        overlayPmInfo.textContent =
-          "Sélectionne une case pour afficher les détails";
+        /* overlayPmInfo.textContent =
+          "Sélectionne une case pour afficher les détails" */;
 
         document
           .querySelectorAll(".svgPm")
@@ -52146,8 +52148,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         cadrePm.classList.remove("active");
         overlayPmInfo.classList.add("active");
         wrapperCPm.innerHTML = ``;
-        overlayPmInfo.textContent =
-          "Sélectionne une case pour afficher les détails";
+        /* overlayPmInfo.textContent =
+          "Sélectionne une case pour afficher les détails" */;
 
         document
           .querySelectorAll(".svgPm")
@@ -52164,10 +52166,12 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         fillPmInit();
 
         setTimeout(() => {
-          document.getElementById("wrapperScorePm").style.display = "none";
+          btnReprendre.classList.remove('propRev')
+          wrapperScorePm.style.display = "none";
           document.getElementById("pmTitle").textContent =
             D_ilg.menupause[currentIlg];
-        }, 220);
+            
+        }, 400);
       });
     </script>
     <!--Fin script play-->
