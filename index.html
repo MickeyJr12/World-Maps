@@ -13046,9 +13046,6 @@
           margin-top  : -0.25rem;
           margin-bottom : 0.1rem;
         }
-        #crossRev{
-
-        }
         #headerRev{
           display : flex;
           align-items : center;
@@ -13059,12 +13056,28 @@
           font-weight :600;
           margin-bottom: 0.1rem;
         }
-        #txtRev{
-          display : flex;
-          align-items : center;
-          align-self : flex-start;
+        #wrapperTxtRev{
           color : rgba(255,255,255,0.6);
           margin-bottom : 1.2rem;
+          #txtOneRev{
+            display : none;
+          }
+          #txtMultipleRev{
+            display : flex;
+          }
+        }
+        #wrapperTxtRev.oneRev{
+          #txtOneRev{
+            display : flex;
+          }
+          #txtMultipleRev{
+            display : none;
+          }
+        }
+
+        .txtRev{
+          align-items : center;
+          align-self : flex-start;
           span{
             margin : 0 0.25rem;
           }
@@ -16932,7 +16945,7 @@
               <span
                 class="btn-label"
                 style="display: flex; width: 100%"
-                data-ils="passerpremium"
+                data-ilg="passerpremium"
                 >Passer premium <span style="flex: 1"></span> 0,89&nbsp;€/<span
                   data-ilg="mois"
                   >mois</span
@@ -23938,7 +23951,7 @@
       </div>
 
         <div id="headerRev">
-          <span>Tour de révisions</span>
+          <span data-ilg="tourrevisions">Tour de révisions</span>
 
            <div id="crossRev" class="crossTD">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -23950,11 +23963,13 @@
         </div>
 
         </div>
-        <div id="txtRev"><div>Répétez les</div>  <span id="txtNbrRev">4</span> <div>questions que vous avez ratées</div> </div>
-
+        <div id="wrapperTxtRev">
+        <div class="txtRev" id="txtMultipleRev"><div data-ilg="repeterles">Répétez les</div>  <span id="txtNbrRev">4</span> <div data-ilg="questionsratees">questions que vous avez ratées</div> </div>
+        <div class="txtRev" id="txtOneRev" data-ilg="repeterquestion">On va revoir la question que vous avez ratée</div>
+        </div>
         <div id="btnRev" class="lockP">
           <div class="shinePremium"></div>
-          <span>Commencer les révisions</span>
+          <span data-ilg="commencerrevisions">Commencer les révisions</span>
             <svg
                       class="mDiamant"
                       viewBox="0 0 332 290"
@@ -23988,7 +24003,7 @@
                     </svg>
 
         </div>
-        <div id="cancelRev">Annuler</div>
+        <div id="cancelRev" data-ilg="annuler">Annuler</div>
       </div>
       
       
@@ -26060,9 +26075,9 @@
           <div class="title">Population totale</div>
 
           <span
-            ><span>Regarder une pub ou passez </span
+            ><span data-ilg="pubdebloquer1">Regardez une pub ou passez </span
             ><span class="important">premium</span
-            ><span> pour débloquer cet indicateur</span>
+            ><span data-ilg="pubdebloquer2"> pour débloquer cet indicateur</span>
           </span>
 
           <div class="btn" id="adPropAd">
@@ -26073,7 +26088,7 @@
 <path d="M20.3958 5.75263C20.2486 3.98854 19.8932 2.82474 19.0355 1.96708C18.4382 1.36975 17.6924 1.01606 16.6987 0.806641L13.4014 5.75263H20.3958Z" fill="" stroke=""/>
 </svg>
 
-            <div id="txtWatchAd">Regarder une pub</div>
+            <div id="txtWatchAd" data-ilg="regarderpub">Regarder une pub</div>
             <div id="txtNohAd">Pub indisponible, réessayez plus tard</div>
             <div class="spinner center">
               <div class="spinner-blade"></div>
@@ -26113,10 +26128,10 @@
                 ></path>
               </g>
             </svg>
-            <div>Passer premium</div>
+            <div data-ilg="passerpremium">Passer premium</div>
           </div>
 
-          <div class="cancel">Annuler</div>
+          <div class="cancel" data-ilg="annuler">Annuler</div>
         </div>
 
         <div class="lineMove" id="lineStat">
@@ -29514,7 +29529,7 @@
           <div id="cadreBlason">
             <p
               style="display: none; color: white; opacity: 0.6"
-              data-ild="nondisponible"
+              data-ilg="nondisponible"
             >
               Non disponible
             </p>
@@ -37952,7 +37967,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         correct: { fr: "Correct", en: "Right" },
         tempsecoulepm: { fr: "Temps écoulé", en: "Time out" },
         presque: { fr: "Presque", en: "Close" },
-        // menu pause langue
+        // langue pm // lague Pause 
         recapitulatif: { fr: "Récapitulatif", en: "Summary" },
         mode: { fr: "Mode ", en: "Mode " },
         menupause: { fr: "Menu pause", en: "Pause menu" },
@@ -37994,6 +38009,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           fr: "Classer les pays par population décroissante",
           en: "Rank the countries by population, from largest to smallest",
         },
+        // Langue révisions // langue rev
+        annuler: {fr : "Annuler",en : "Cancel"},
+        tourrevisions: { fr: "Tour de révisions", en: "Review round" },
+        commencerrevisions: { fr: "Commencer les révisions", en: "Start the review" },
+        repeterquestion: { fr: "On va revoir la question que vous avez ratée", en: "Let's go over the question you missed" },
+        repeterles: { fr: "Répétez les", en: "Repeat the" },
+        questionsratees: { fr: "questions que vous avez ratées", en: "questions you missed" },
+
         conversiondevises: {
           fr: "Conversion de devises",
           en: "Currency conversion",
@@ -38037,6 +38060,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           en: "✓ 40+ countries to explore in detail (states, provinces, länder…)",
         },
         passerpremium: { fr: "Passer premium", en: "Go premium" },
+        
+        regarderpub: { fr: "Regarder une pub", en: "Watch an ad" },
+        pubdebloquer1: { fr: "Regardez une pub ou passez ", en: "Watch an ad or upgrade " },
+        pubdebloquer2: { fr: " pour débloquer cet indicateur", en: " to unlock this hint" },
         mois: { fr: "mois", en: "month" },
         resiliationa: {
           fr: "Résiliable à tout moment sans frais",
@@ -49182,6 +49209,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             btnReprendre.classList.add('propRev')
             badgeNbrRev.textContent = L_rev.length       
             txtNbrRev.textContent = L_rev.length       
+            wrapperTxtRev.classList.toggle('oneRev',L_rev.length === 1)
           }
 
           if (
@@ -50938,6 +50966,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const crossRev = getId('crossRev')
       const cancelRev = getId('cancelRev')
       const badgeNbrRev = getId('badgeNbrRev')
+      const wrapperTxtRev = getId('wrapperTxtRev')
       const txtNbrRev = getId('txtNbrRev')
       crossRev.addEventListener('click',()=>{
         cacheRev.style.opacity = "";
