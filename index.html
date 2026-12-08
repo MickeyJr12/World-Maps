@@ -3236,17 +3236,12 @@
         }
 
         #drapeauCadre {
-          /*  display: block;
-          height: 100%; 
-          width: auto; 
-          max-width: 100%;
-          transition: filter 0.2s ease; */
-
           display: block;
           width: auto;
           height: auto;
           max-width: 100%;
           max-height: 7rem;
+          
           border-radius: 0.4rem;
           transition: filter 0.2s ease;
         }
@@ -37958,7 +37953,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         oceanie: { fr: "Océanie", en: "Oceania" },
         océanie: { fr: "Océanie", en: "Oceania" },
 
-        // Quiz langue
+        // Langue quiz
         bonnereponsecadrenext: { fr: "Bonne réponse", en: "Correct" },
         bonnereponse: { fr: "Bonne réponse", en: "Well done" },
         votrereponse: { fr: "Votre réponse", en: "Your answer" },
@@ -37967,6 +37962,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         correct: { fr: "Correct", en: "Right" },
         tempsecoulepm: { fr: "Temps écoulé", en: "Time out" },
         presque: { fr: "Presque", en: "Close" },
+        icicetait : { fr: "Ici c'était : ", en: "Should be: " },
+
+
+
         // langue pm // lague Pause 
         recapitulatif: { fr: "Récapitulatif", en: "Summary" },
         mode: { fr: "Mode ", en: "Mode " },
@@ -50676,9 +50675,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
         startChronoQ(currentChronoQ);
         spnScore.textContent = score;
-        btnCarte.style.opacity = "0";
+        btnCarte.style.display = "none";
         if (L_config.m === "modeChoix") {
-          btnCarte.style.opacity = "";
+          btnCarte.style.display= "";
         }
         pause4Choix.style = "";
         wrapperScorePm.style.display = "none";
@@ -51907,7 +51906,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               const itemCPmAtt = document.createElement("div");
               itemCPmAtt.className = "itemCPmAtt";
               itemCPmAtt.textContent =
-                "Ici c'était : " + (L_config.sub ? D_us : L_q)[L_good[i]].n;
+                D_ilg.icicetait + (L_config.sub ? D_us : L_q)[L_good[i]].n;
               itemCPmTxt.append(itemCPmAtt);
             }
           }
@@ -60679,7 +60678,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
                 L_lAdd.push(baseLetter); //liste des letterD qui doivent rester
 
                 contentC.append(bandeLetter);
-                delete D_clone[baseLetter];
+                delete D_clone[baseLetter];                
                 break;
               }
             }
@@ -60853,7 +60852,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
         }
 
-        requestAnimationFrame(() => {
+        requestAnimationFrame(() => { // Gérer les lettres qui doivent rester 
           document.querySelectorAll(".letter").forEach((lettre) => {
             lettre.style.display = "flex";
           });
@@ -60868,6 +60867,15 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               lettre.style.display = "none";
             }
           });
+          casesLetter.forEach((c) => {
+            c.style.transform = "";
+            c.style.color = "";
+          });
+
+          // Mettre en évidence la première lettre
+          scrollLetter = L_lAdd2[0].querySelector('.caseLetter')
+          scrollLetter.style.transform = "scale(1.1) translateX(-0.5rem)";
+          scrollLetter.style.color = "white";
         });
       }
 
@@ -62829,8 +62837,10 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             c.style.color = "";
           });
           scrollLetter = document.getElementById("case" + closestLetter);
+          if(scrollLetter){
           scrollLetter.style.transform = "scale(1.1) translateX(-0.5rem)";
           scrollLetter.style.color = "white";
+          }
         }
       });
 
