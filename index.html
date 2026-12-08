@@ -3985,6 +3985,8 @@
         scrollbar-width: none;
         padding: 1rem;
         padding-top: 0.2rem;
+        padding-bottom: calc(var(--areaB) + 1.5rem);
+
         margin-top: 0.5rem;
         width: 100%;
         gap: 0.5rem;
@@ -16940,8 +16942,7 @@
               <span
                 class="btn-label"
                 style="display: flex; width: 100%"
-                data-ilg="passerpremium"
-                >Passer premium <span style="flex: 1"></span> 0,89&nbsp;€/<span
+                ><div data-ilg="passerpremium">Passer premium</div> <span style="flex: 1"></span> 0,89&nbsp;€/<span
                   data-ilg="mois"
                   >mois</span
                 >
@@ -26939,8 +26940,8 @@
                           <div data-ilg="homicidesvolontaires">
                             Homicides volontaires
                           </div>
-                          <span data-ilg="homicidesvolontaires"
-                            >pour 100 000 habitants</span
+                          <span data-ilg="pour100000habitants"
+                            >Pour 100 000 habitants</span
                           >
                         </div>
 
@@ -38304,8 +38305,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           en: "Intentional homicides",
         },
         pour100000habitants: {
-          fr: "pour 100 000 habitants",
-          en: "per 100,000 people",
+          fr: "Pour 100 000 habitants",
+          en: "Per 100,000 people",
         },
         indicedebonheur: { fr: "Indice de bonheur", en: "Happiness index" },
         notedeviemoyenne: {
@@ -49177,7 +49178,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       L_btn4ChoixHasard.forEach((btn) => idProps_m.set(btn, null)); // Clef : DROM, valeur : identifiant
 
-      
+      let paysDispos;
       function fillPhonePlay() {
         spnScore.textContent = score;
         // L_stars.forEach((s) => s.classList.remove("scored"));
@@ -49333,7 +49334,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           ? (btnCarte.classList.add("lockP"), btnCartePm.classList.add("lockP"))
           : ""; */
         //Fonction
-        let paysDispos = Object.keys(L_q).filter(
+        paysDispos = Object.keys(L_q).filter(
           (id) =>
             (L_q[id].d.toLowerCase() === L_config.d ||
               L_config.d === "tout" ||
@@ -52127,8 +52128,14 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         score = 0;
         oneTimeMap = false;
         L_reponses = [];
-        if(!revisions){
+        if(!revisions || revisions && !(
+          getQNumber() >= maxQ && 
+          ((L_config.m === "modeChoix") ||
+          ((L_config.m === "modeTrouver" || L_config.m === "modeClasser") &&
+            cChooseTrouver))
+        )){
           L_rev = []
+          revisions = false;
           maxQ = crtMaxQ
           document
         .querySelectorAll(".maxQ")
