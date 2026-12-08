@@ -49152,7 +49152,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       let L_reponse = []; // Les 4 propositions dans une question 
       let L_reponses = []; // toutes les bonnes réponses d'un quiz
-      let L_rev = [] // Les mauvaises réponses pour la révision
+      let L_rev = [] // Les mauvaises réponses qu'on récolte pour la révision
+      let L_crtRev = [] // Les questions du quiz de révision (il faut deux listes pour gérer et où on pioche dans la révision, et pour predre les futures questions si jamais)
       let revisions = false; // Lorsqu'on fait une révision, c'est vrai, pour pas supprimer les id de L_rev
       let infosCboxs_m = new Map(); // pour revenir sur chaque réponse
       let htmlCBoxs_m = new Map(); //enlever et rétablir le HTML des boutons quand j'active map
@@ -49392,9 +49393,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             paysDispos[Math.floor(Math.random() * paysDispos.length)]; // Choix de la bonne réponse au hasard
             
           if(revisions){
-            const indRev = Math.floor(Math.random()* L_rev.length)
-            idBonneReponse = L_rev[indRev]
-            L_rev.splice(indRev,1)
+            const indRev = Math.floor(Math.random()* L_crtRev.length)
+            idBonneReponse = L_crtRev[indRev]
+            L_crtRev.splice(indRev,1)
           }
         }
 
@@ -50516,6 +50517,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               }
             });
 
+            if(["modeTrouver","modeChoix"].includes(L_config.m))L_rev.push(idBonneReponse)
             cadreNext.classList.remove("good", "bad", "none", "visible");
             cadreNext.classList.add("none");
             spanNext.textContent = "";
@@ -50529,15 +50531,15 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             // spanNext.textContent = "Temps écoulé !";
             cadreNext.classList.add("visible");
             btnNext.textContent = D_ilg.suivant[currentIlg];
+
             if (L_config.m === "modeTrouver") {
+              
               zoomCountry(idBonneReponse);
               cChooseTrouver = true;
               qTrouver.style.pointerEvents = "all";
               pause4Choix.style.opacity = "0";
               pause4Choix.style.pointerEvents = "none";
-            }
 
-            if (L_config.m === "modeTrouver") {
               pColor_m.set(document.getElementById(idBonneReponse), {
                 hover: "",
                 current: "green",
@@ -50988,6 +50990,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
     btnRev.addEventListener('click',()=>{
       revisions = true
       maxQ = L_rev.length
+      L_crtRev = L_rev
       document
         .querySelectorAll(".maxQ")
         .forEach((spn) => (spn.textContent = maxQ));
@@ -52128,13 +52131,13 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         score = 0;
         oneTimeMap = false;
         L_reponses = [];
+        L_rev = []
         if(!revisions || revisions && !(
           getQNumber() >= maxQ && 
           ((L_config.m === "modeChoix") ||
           ((L_config.m === "modeTrouver" || L_config.m === "modeClasser") &&
             cChooseTrouver))
         )){
-          L_rev = []
           revisions = false;
           maxQ = crtMaxQ
           document
