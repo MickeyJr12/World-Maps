@@ -24044,7 +24044,7 @@
               />
             </svg>
 
-            <span data-ilg="menu">Menu</span>
+            <span data-ilg="quitter">Quitter</span>
             <!-- <svg
             style="opacity: 0"
             xmlns="http://www.w3.org/2000/svg"
@@ -37973,6 +37973,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         menupause: { fr: "Menu pause", en: "Pause menu" },
         findepartie: { fr: "Fin de partie !", en: "Quiz complete!" },
         menu: { fr: "Menu", en: "Home" },
+        quitter: { fr: "Quitter", en: "Quit" },
         score: { fr: "Score :", en: "Score:" },
         recommencer: { fr: "Recommencer", en: "Play again" },
         reprendre: { fr: "Reprendre", en: "Resume" },
@@ -51984,7 +51985,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           L_modeTrouver.forEach((m) => {
             m.classList.remove("modeTrouver");
           });
-          L_config.m = null;
+          // L_config.m = null;
           btnReprendre.classList.remove('propRev')
           toggleC(false);
           cChooseTrouver = null;
@@ -52051,10 +52052,9 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
               "translateX(-40%)";
 
             //Réinitialiser les btn Config
-            Object.keys(L_config).forEach((key) => {
+            /* Object.keys(L_config).forEach((key) => {
               L_config[key] = null;
-            });
-            ``;
+            }); */
 
             L_btn.forEach((group) => {
               group.forEach((el) => {
@@ -52081,7 +52081,22 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           document
             .querySelectorAll(".imgPmCadre")
             .forEach((img) => (img.src = ``));
+
+            phoneHome.style.visibility  = "hidden"
+        
+        
+          play.click()
+          setTimeout(()=>{
+            phoneHome.style.visibility  = ""
+          },500)
+      
+
+
         });
+
+
+
+        
       });
 
       btnReprendre.addEventListener("click", () => {
@@ -53212,12 +53227,15 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
           requestAnimationFrame(() => {
             newFlag.style.borderRadius = "0.8rem";
+            const w = `min(calc(100% - 2rem),calc(20rem * ${ratio}))`
+            newFlag.style.width = w;
+
             newFlag.style.top =
               currentCountry.id in desFlag
                 ? "calc(env(safe-area-inset-top) + 2rem)"
-                : "25%";
+                : `calc(50% - ${w} / ${ratio} / 2 )`;
+
             newFlag.style.left = "1rem";
-            newFlag.style.width = `min(calc(100% - 2rem),calc(20rem * ${ratio}))`;
             if (svgEl) {
               newFlag.style.top = "20%";
               newFlag.style.padding = "0.6rem";
@@ -64986,7 +65004,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function loop() {
         requestAnimationFrame(loop);
-        console.log(cadreUser.style.transition, phoneHome.style.transition);
+        console.log(L_config.m);
       }
 
       // Modifier : tfPm.textContent = "✓ Correct" dans fillPm
@@ -65506,7 +65524,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
-
 
     </script>
 
