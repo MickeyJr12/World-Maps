@@ -23953,14 +23953,14 @@
         <div id="headerRev">
           <span data-ilg="tourrevisions">Tour de révisions</span>
 
-           <div id="crossRev" class="crossTD">
+           <!-- <div id="crossRev" class="crossTD">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <path
               fill="currentColor"
               d="M16,8a1,1,0,0,0-1.414,0L12,10.586,9.414,8A1,1,0,0,0,8,9.414L10.586,12,8,14.586A1,1,0,0,0,9.414,16L12,13.414,14.586,16A1,1,0,0,0,16,14.586L13.414,12,16,9.414A1,1,0,0,0,16,8Z"
             />
           </svg>
-        </div>
+        </div> -->
 
         </div>
         <div id="wrapperTxtRev">
@@ -50963,25 +50963,26 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       const cadreRev  = getId('cadreRev')
       const cacheRev  = getId('cacheRev')
       const btnRev = getId('btnRev')
-      const crossRev = getId('crossRev')
+      // const crossRev = getId('crossRev')
       const cancelRev = getId('cancelRev')
       const badgeNbrRev = getId('badgeNbrRev')
       const wrapperTxtRev = getId('wrapperTxtRev')
       const txtNbrRev = getId('txtNbrRev')
-      crossRev.addEventListener('click',()=>{
-        cacheRev.style.opacity = "";
-        cadreRev.classList.remove("active");
-      })
-      crossRev.addEventListener('pointerdown',(e)=>{e.stopPropagation()})
+      // crossRev.addEventListener('click',()=>{
+      //   cacheRev.style.opacity = "";
+      //   cadreRev.classList.remove("active");
+      // })
+      ;[cancelRev,btnRev].forEach(el=>el.addEventListener('pointerdown',(e)=>{e.stopPropagation()}))
 
        draggable(cadreRev, cacheRev, {
-      onClose: () => crossRev.click()
+      onClose: () => cancelRev.click()
     });
     cacheRev.addEventListener('click',()=>{
-      crossRev.click()
+      cancelRev.click()
     })
     cancelRev.addEventListener('click',()=>{
-      crossRev.click()
+        cacheRev.style.opacity = "";
+        cadreRev.classList.remove("active");
     })
 
     btnRev.addEventListener('click',()=>{
@@ -50993,7 +50994,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       
       btnRecommencer.click()
       btnReprendre.classList.remove('propRev')
-      crossRev.click()
+      cancelRev.click()
     })
 
 
