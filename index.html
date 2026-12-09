@@ -59541,18 +59541,40 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           });
         }
       }
-      function setVB({ x, y, w, h }) {
-        let xp = Math.min(
-          Math.max(x, -398 + (1100 - w) / 4),
-          323 + (1100 - w) / 4,
-        );
-        let yp = Math.min(
-          Math.max(y, -268 + (700 - h) / 4),
-          230 + (700 - h) / 4,
-        );
-        isMobile ? ((xp = x), (yp = y)) : "";
-        svg.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
-      }
+      // function setVB({ x, y, w, h }) {
+      //   let xp = Math.min(
+      //     Math.max(x, -398 + (1100 - w) / 4),
+      //     323 + (1100 - w) / 4,
+      //   );
+      //   let yp = Math.min(
+      //     Math.max(y, -268 + (700 - h) / 4),
+      //     230 + (700 - h) / 4,
+      //   );
+      //   isMobile ? ((xp = x), (yp = y)) : "";
+      //   svg.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
+      //   checkBottomCut()
+      // }
+
+      let bottomPath = getId('GS')
+   const MARGE_BAS = 40; // px de vide autorisé sous le path
+
+function setVB({ x, y, w, h }) {
+  svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
+  if (!bottomPath) return;
+
+  const svgBottom = svgMonde.getBoundingClientRect().bottom;
+  const pathBottom = bottomPath.getBoundingClientRect().bottom;
+  const vide = svgBottom - pathBottom; // px de vide sous le path
+
+  if (vide > MARGE_BAS) {
+    const pxParUnite = svgMonde.getScreenCTM().d; // px écran par unité SVG
+    const excedent = vide - MARGE_BAS;
+    svgMonde.setAttribute("viewBox", `${x} ${y - excedent / pxParUnite} ${w} ${h}`);
+  }
+}
+
+
+
       // ── Drag plan ───────────────────────────────────────────────
 
       let isDraggingMouse = false;
@@ -59610,6 +59632,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function animateViewBox(svg, target, duration = 700) {
         // Lire le viewBox actuel
+
         const [x, y, w, h] = svg.viewBox.baseVal
           ? [
               svg.viewBox.baseVal.x,
@@ -59637,7 +59660,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
           // } else {
           //   L_elCircles.forEach((c) => (c.style.display = "none"));
           // }
-
+          majTaillePoints()
+          
           if (p < 1) requestAnimationFrame(frame);
           else {
             if (vb.slice(2)[0] < 80) {
@@ -59653,7 +59677,6 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
             }
           }
         }
-
         requestAnimationFrame(frame);
       }
 
@@ -62395,7 +62418,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       function panBy(dxPx, dyPx) {
         const vb = getVB();
-        const rect = svg.getBoundingClientRect();
+        const rect = svgMonde.getBoundingClientRect();
         setVB({
           x: vb.x - dxPx * (vb.w / rect.width),
           y: vb.y - dyPx * (vb.h / rect.height),
@@ -62457,8 +62480,8 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         )
           draggingMonde = true;
         if (!draggingMonde) return;
-        if (!svg.hasPointerCapture(e.pointerId))
-          svg.setPointerCapture(e.pointerId);
+        if (!svgMonde.hasPointerCapture(e.pointerId))
+          svgMonde.setPointerCapture(e.pointerId);
 
         if (pointers.size === 1) {
           vel = { x: dx, y: dy };
@@ -64718,23 +64741,28 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
 
       //** script ephemere
 let D_cap = {};
+let M_cap = new Map()
 const SVG_NS2 = 'http://www.w3.org/2000/svg';
-const ICONE_TAILLE_PX = 12; // taille de l'icône à l'écran
+const ICONE_TAILLE_PX = 14; // taille de l'icône à l'écran
 
 
 
-const ICONE_CONTENU = `<circle cx="2486" cy="2486" r="2302" fill="#1A237E" stroke-width="50" stroke="white"/>
-<path d="M2398 269.289C2425.54 184.528 2545.46 184.528 2573 269.289L3022.87 1653.87C3035.19 1691.77 3070.51 1717.44 3110.37 1717.44H4566.2C4655.33 1717.44 4692.38 1831.48 4620.28 1883.87L3442.49 2739.58C3410.24 2763.01 3396.75 2804.54 3409.07 2842.44L3858.94 4227.02C3886.48 4311.78 3789.47 4382.27 3717.37 4329.88L2539.58 3474.17C2507.33 3450.74 2463.67 3450.74 2431.42 3474.17L1253.63 4329.88C1181.53 4382.27 1084.52 4311.78 1112.06 4227.02L1561.93 2842.44C1574.25 2804.54 1560.76 2763.01 1528.51 2739.58L350.72 1883.87C278.618 1831.48 315.673 1717.44 404.796 1717.44H1860.63C1900.49 1717.44 1935.81 1691.77 1948.13 1653.87L2398 269.289Z" fill="#FFC107"/>
+const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
+<path d="M2439 310.289C2466.54 225.528 2586.46 225.528 2614 310.289L3063.87 1694.87C3076.19 1732.77 3111.51 1758.44 3151.37 1758.44H4607.2C4696.33 1758.44 4733.38 1872.48 4661.28 1924.87L3483.49 2780.58C3451.24 2804.01 3437.75 2845.54 3450.07 2883.44L3899.94 4268.02C3927.48 4352.78 3830.47 4423.27 3758.37 4370.88L2580.58 3515.17C2548.33 3491.74 2504.67 3491.74 2472.42 3515.17L1294.63 4370.88C1222.53 4423.27 1125.52 4352.78 1153.06 4268.02L1602.93 2883.44C1615.25 2845.54 1601.76 2804.01 1569.51 2780.58L391.72 1924.87C319.618 1872.48 356.673 1758.44 445.796 1758.44H1901.63C1941.49 1758.44 1976.81 1732.77 1989.13 1694.87L2439 310.289Z" fill="#FFC107"/>
 `;
-const ICONE_VIEWBOX = "0 0 4971 4971";
+const ICONE_VIEWBOX = "0 0 5054 5054";
 
 // Crée une icône centrée sur (x, y), en coordonnées du viewBox de la carte
-function creerPoint(x, y, classe) {
+function creerPoint(x, y, classe,id) {
   const s = document.createElementNS(SVG_NS2, 'svg');
+  const tailleInitiale = D_cap[id][2]
+
   s.setAttribute('viewBox', ICONE_VIEWBOX);
   s.setAttribute('class', classe);
   s.dataset.cx = x;
   s.dataset.cy = y;
+  s.dataset.rayon = tailleInitiale
+
   s.style.pointerEvents = 'none';
   s.style.overflow = 'visible';
   s.innerHTML = ICONE_CONTENU;
@@ -64759,9 +64787,13 @@ function placerCapitale(id, e) {
   const y = +p.y.toFixed(2);
 
   svg.querySelectorAll('.point-capitale-debug').forEach(el => el.remove());
-  creerPoint(x, y, 'point-capitale-debug');
+  
+  const vb = getVB();
+  const rect = svgMonde.getBoundingClientRect();
+  const tailleInitiale = ICONE_TAILLE_PX * (vb.w / rect.width);
+  D_cap[id] = [x, y,tailleInitiale];
 
-  D_cap[id] = [x, y];
+  creerPoint(x, y, 'point-capitale-debug',id);
 
   console.log(L_q[id].n, D_cap[id]);
 
@@ -64772,7 +64804,8 @@ function afficherCapitales() {
   svgMonde.querySelectorAll('.capitale').forEach(el => el.remove());
 
   for (const [id, [x, y]] of Object.entries(D_cap)) {
-    const c = creerPoint(x, y, 'capitale');
+    const c = creerPoint(x, y, 'capitale',id);
+    M_cap.set(id,c)
     c.dataset.id = id;
   }
 }
@@ -64782,9 +64815,10 @@ function majTaillePoints() {
   const rect = svgMonde.getBoundingClientRect();
   if (!rect.width) return;
 
-  const taille = ICONE_TAILLE_PX * (vb.w / rect.width); // en unités du viewBox
-
+  const tailleNormale = ICONE_TAILLE_PX * (vb.w / rect.width); // en unités du viewBox
   svgMonde.querySelectorAll('.point-capitale-debug, .capitale').forEach(s => {
+    // const taille = Math.max(tailleNormale, s.dataset.rayon)
+    const taille = tailleNormale
     const cx = parseFloat(s.dataset.cx);
     const cy = parseFloat(s.dataset.cy);
     s.setAttribute('width', taille);
