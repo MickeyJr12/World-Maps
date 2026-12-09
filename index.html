@@ -59514,7 +59514,7 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
         infoName.style.opacity = "0";
       });
 
-      // Grap plan
+      // Drag plan telephone
 
       // ── État global ──────────────────────────────────────────────
       let startVBx, startVBy; // Position du viewBox au début du drag
@@ -59555,75 +59555,212 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       //   checkBottomCut()
       // }
 
-// Bornes de la carte, en unités SVG (voir plus bas pour les trouver)
-const BORNES = { gauche: 0, droite: 0, haut: 0, bas: 0 };
-// Marges en px écran
-const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
-function bboxInSvg(p) {
-  const b = p.getBBox();
-  // matrice : repère local du path -> repère du viewBox
-  const m = svgMonde.getScreenCTM().inverse().multiply(p.getScreenCTM());
+      let bottomPath = getId("GS");
+      let leftPath = getId("US");
+      let rightPath = getId("UM-JQ");
+      let topPath = getId("GL");
 
-  const pts = [
-    [b.x, b.y],
-    [b.x + b.width, b.y],
-    [b.x, b.y + b.height],
-    [b.x + b.width, b.y + b.height],
-  ].map(([px, py]) => new DOMPoint(px, py).matrixTransform(m));
+      // Marges autorisées (px écran) entre le bord du SVG et le path limite
+      const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
 
-  const xs = pts.map((q) => q.x);
-  const ys = pts.map((q) => q.y);
-  return {
-    left: Math.min(...xs),
-    right: Math.max(...xs),
-    top: Math.min(...ys),
-    bottom: Math.max(...ys),
-  };
-}
+      function setVB({ x, y, w, h }) {
+        svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
+        if (!bottomPath || !topPath || !leftPath || !rightPath) return;
 
-function visibleBox() {
-  const f = svgMonde.parentElement.getBoundingClientRect(); // zone réellement visible
-  const inv = svgMonde.getScreenCTM().inverse();
-  const tl = new DOMPoint(f.left, f.top).matrixTransform(inv);
-  const br = new DOMPoint(f.right, f.bottom).matrixTransform(inv);
-  return { x1: tl.x, y1: tl.y, x2: br.x, y2: br.y };
-}
+        const s = svgMonde.getBoundingClientRect();
+        const k = svgMonde.getScreenCTM().a; // px écran par unité SVG
 
-function clampAxe(v1, v2, bMin, bMax) {
-  if (v2 - v1 >= bMax - bMin) return (bMin + bMax) / 2 - (v1 + v2) / 2; // carte plus petite : on centre
-  if (v1 < bMin) return bMin - v1;
-  if (v2 > bMax) return bMax - v2;
-  return 0;
-}
+        const videBas = s.bottom - bottomPath.getBoundingClientRect().bottom;
+        const videHaut = topPath.getBoundingClientRect().top - s.top;
+        const videGauche = leftPath.getBoundingClientRect().left /* - s.left */;
+        // const videDroite = s.right - rightPath.getBoundingClientRect().right;
+        const videDroite = window.innerWidth - getBCR(rightPath).right  ;
+        let nx = x,
+          ny = y;
+        if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
+        if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
+        if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
+        if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
+        if (nx !== x || ny !== y) {
+          svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
+        }
+      }
 
-function setVB({ x, y, w, h }) {
-  svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
+      function getPos(e) {
+        if (e.touches && e.touches.length > 0) {
+          return { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        }
+        return { x: e.clientX, y: e.clientY };
+      }
 
-  const k = svgMonde.getScreenCTM().a;
-  const v = visibleBox();
+      //Drag plan
+      // ── État touch ───────────────────────────────────────────────
 
-  const dx = clampAxe(v.x1, v.x2,
-    BORNES.gauche - MARGES.gauche / k, BORNES.droite + MARGES.droite / k);
-  const dy = clampAxe(v.y1, v.y2,
-    BORNES.haut - MARGES.haut / k, BORNES.bas + MARGES.bas / k);
+      // ── État touch ───────────────────────────────────────────────
+      let lastTouchDist = null;
+      let lastTouchMid = null;
+      let touchVelX = 0,
+      touchVelY = 0;
+      let lastTouchX, lastTouchY;
+      let touchInertiaFrame;
 
-  if (dx || dy) {
-    svgMonde.setAttribute("viewBox", `${x + dx} ${y + dy} ${w} ${h}`);
-    return true;
-  }
-  return false;
-}
-let topPath = getId('GL')
-let bottomPath = getId('GS')
-let leftPath = getId('US')
-let rightPath = getId('UM-JQ')
-const [ix, , iw] = initialViewBox;
-BORNES.gauche = ix;
-BORNES.droite = ix + iw;
-BORNES.haut = bboxInSvg(topPath).top;
-BORNES.bas  = bboxInSvg(bottomPath).bottom;
+      function getTouchDist(touches) {
+        const dx = touches[0].clientX - touches[1].clientX;
+        const dy = touches[0].clientY - touches[1].clientY;
+        return Math.hypot(dx, dy);
+      }
 
-      // ── Drag plan ───────────────────────────────────────────────
+      function getTouchMid(touches) {
+        return {
+          x: (touches[0].clientX + touches[1].clientX) / 2,
+          y: (touches[0].clientY + touches[1].clientY) / 2,
+        };
+      }
+
+      const clamp = (v, lo, hi = Infinity) => Math.min(Math.max(v, lo), hi);
+      const MIN_SIZE = 30; // zoom max : pas plus petit que ça
+      const MAX_SIZE = initialViewBox[2]; // zoom min : pas plus grand que le SVG initial
+
+      const MIN_W = MIN_SIZE; // à unifier : MIN_SIZE (molette) ou initialViewBox[2] / zoomFactorSvg (pinch)
+      const MAX_W = initialViewBox[2];
+      const DRAG_THRESHOLD = 6; // px avant de considérer que c'est un drag
+
+      const pointers = new Map(); // pointerId -> { x, y, sx, sy }
+      let draggingMonde = false,
+        lastDist = 0,
+        vel = { x: 0, y: 0 },
+        inertiaFrame;
+
+      function zoomAt(clientX, clientY, factor) {
+        const vb = getVB();
+        const rect = svgMonde.getBoundingClientRect();
+
+        const px = vb.x + (clientX - rect.left) * (vb.w / rect.width);
+        const py = vb.y + (clientY - rect.top) * (vb.h / rect.height);
+
+        const minW = initialViewBox[2] / zoomFactorSvg;
+        const maxW = initialViewBox[2];
+
+        const newW = Math.min(Math.max(vb.w * factor, minW), maxW);
+        const newH = vb.h * (newW / vb.w);
+
+        const newX = px - (px - vb.x) * (newW / vb.w);
+        const newY = py - (py - vb.y) * (newH / vb.h);
+
+        L_elCircles.forEach(
+          (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
+        );
+        setVB({ x: newX, y: newY, w: newW, h: newH });
+        halosVanish(newW);
+        majTaillePoints(); // <- ajouté
+      }
+
+      function panBy(dxPx, dyPx) {
+        const vb = getVB();
+        const rect = svgMonde.getBoundingClientRect();
+        setVB({
+          x: vb.x - dxPx * (vb.w / rect.width),
+          y: vb.y - dyPx * (vb.h / rect.height),
+          w: vb.w,
+          h: vb.h,
+        });
+      }
+
+      function pinchInfo() {
+        const [a, b] = [...pointers.values()];
+        return {
+          dist: Math.hypot(a.x - b.x, a.y - b.y),
+          mx: (a.x + b.x) / 2,
+          my: (a.y + b.y) / 2,
+        };
+      }
+
+      // Molette : une ligne
+      // svgMonde.addEventListener(
+      //   "wheel",
+      //   (e) => {
+      //     e.preventDefault();
+      //     zoomAt(e.clientX, e.clientY, e.deltaY < 0 ? 1 / 1.1 : 1.1);
+      //   },
+      //   { passive: false },
+      // );
+
+      svgMonde.addEventListener("pointerdown", (e) => {
+        if (e.pointerType === "mouse" || tfNewEl) return; // garde ton drag souris existant
+        cancelAnimationFrame(inertiaFrame);
+        pointers.set(e.pointerId, {
+          x: e.clientX,
+          y: e.clientY,
+          sx: e.clientX,
+          sy: e.clientY,
+        });
+        if (pointers.size === 1) {
+          draggingMonde = false;
+          vel = { x: 0, y: 0 };
+        }
+        if (pointers.size === 2) {
+          draggingMonde = true;
+          lastDist = pinchInfo().dist;
+        }
+      });
+
+      svgMonde.addEventListener("pointermove", (e) => {
+        if (e.pointerType === "mouse") return;
+        const p = pointers.get(e.pointerId);
+        if (!p) return;
+        const dx = e.clientX - p.x,
+          dy = e.clientY - p.y;
+        p.x = e.clientX;
+        p.y = e.clientY;
+
+        if (
+          !draggingMonde &&
+          Math.hypot(p.x - p.sx, p.y - p.sy) > DRAG_THRESHOLD
+        )
+          draggingMonde = true;
+        if (!draggingMonde) return;
+        if (!svgMonde.hasPointerCapture(e.pointerId))
+          svgMonde.setPointerCapture(e.pointerId);
+
+        if (pointers.size === 1) {
+          vel = { x: dx, y: dy };
+          panBy(dx, dy);
+        } else if (pointers.size === 2) {
+          const { dist, mx, my } = pinchInfo();
+          if (lastDist) zoomAt(mx, my, lastDist / dist);
+          lastDist = dist;
+        }
+      });
+
+      function endPointer(e) {
+        if (!pointers.delete(e.pointerId)) return;
+        if (pointers.size < 2) lastDist = 0;
+        if (pointers.size === 0 && draggingMonde) inertia();
+      }
+      svgMonde.addEventListener("pointerup", endPointer);
+      svgMonde.addEventListener("pointercancel", endPointer);
+
+      function inertia() {
+        if (Math.abs(vel.x) < 0.1 && Math.abs(vel.y) < 0.1) return;
+        panBy(vel.x, vel.y);
+        vel.x *= 0.92;
+        vel.y *= 0.92;
+        inertiaFrame = requestAnimationFrame(inertia);
+      }
+
+      // Ignore le clic qui suit un drag/pinch (remplace le pointerEvents = "none")
+      svgMonde.addEventListener(
+        "click",
+        (e) => {
+          if (draggingMonde) {
+            e.stopPropagation();
+            e.preventDefault();
+          }
+        },
+        true,
+      );
+
+      // ── Drag plan ordi ───────────────────────────────────────────────
 
       let isDraggingMouse = false;
       let dragMoved = false;
@@ -59702,15 +59839,15 @@ BORNES.bas  = bboxInSvg(bottomPath).bottom;
           const e = ease(p);
           const vb = start.map((s, i) => s + (target[i] - s) * e);
 
-          setVB({ x: vb[0], y: vb[1], w: vb[2], h: vb[3] })
+          setVB({ x: vb[0], y: vb[1], w: vb[2], h: vb[3] });
           // svg.setAttribute("viewBox", vb.join(" "));
           // if (vb.slice(2)[0] < (isMobile ? 200 : 550)) {
           //   L_elCircles.forEach((c) => (c.style.display = "flex"));
           // } else {
           //   L_elCircles.forEach((c) => (c.style.display = "none"));
           // }
-          majTaillePoints()
-          
+          majTaillePoints();
+
           if (p < 1) requestAnimationFrame(frame);
           else {
             if (vb.slice(2)[0] < 80) {
@@ -59950,8 +60087,8 @@ BORNES.bas  = bboxInSvg(bottomPath).bottom;
 
             L_halos.forEach((id) => {
               svg.append(M_halos.get(id));
-              if (P_info[id].borders.includes(currentCountry.id))svgMonde.append(pathsId_m.get(id))
-
+              if (P_info[id].borders.includes(currentCountry.id))
+                svgMonde.append(pathsId_m.get(id));
             });
           } else if (p !== currentCountryHover) {
             if (p !== currentCountry) {
@@ -60553,9 +60690,7 @@ BORNES.bas  = bboxInSvg(bottomPath).bottom;
             ? colorCountry(id.slice(0, 2).toUpperCase())
             : colorCountry();
         }
-        svgMonde
-          .querySelectorAll("circle")
-          .forEach((c) => svgMonde.append(c));
+        svgMonde.querySelectorAll("circle").forEach((c) => svgMonde.append(c));
       }
 
       //Script tools
@@ -61193,8 +61328,7 @@ BORNES.bas  = bboxInSvg(bottomPath).bottom;
       }
 
       // ── ZOOM (molette) ──────────────────────────────────────────────
-      const MIN_SIZE = 30; // zoom max : pas plus petit que ça
-      const MAX_SIZE = initialViewBox[2]; // zoom min : pas plus grand que le SVG initial
+      
 
       svgMonde.addEventListener(
         "wheel",
@@ -62398,225 +62532,6 @@ BORNES.bas  = bboxInSvg(bottomPath).bottom;
       if (isMobile) {
         infoName.style.display = "none";
       }
-
-      function getPos(e) {
-        if (e.touches && e.touches.length > 0) {
-          return { x: e.touches[0].clientX, y: e.touches[0].clientY };
-        }
-        return { x: e.clientX, y: e.clientY };
-      }
-
-      //Drag plan
-      // ── État touch ───────────────────────────────────────────────
-
-      // ── État touch ───────────────────────────────────────────────
-      let lastTouchDist = null;
-      let lastTouchMid = null;
-      let touchVelX = 0,
-        touchVelY = 0;
-      let lastTouchX, lastTouchY;
-      let touchInertiaFrame;
-
-      function getTouchDist(touches) {
-        const dx = touches[0].clientX - touches[1].clientX;
-        const dy = touches[0].clientY - touches[1].clientY;
-        return Math.hypot(dx, dy);
-      }
-
-      function getTouchMid(touches) {
-        return {
-          x: (touches[0].clientX + touches[1].clientX) / 2,
-          y: (touches[0].clientY + touches[1].clientY) / 2,
-        };
-      }
-
-      const clamp = (v, lo, hi = Infinity) => Math.min(Math.max(v, lo), hi);
-      const MIN_W = MIN_SIZE; // à unifier : MIN_SIZE (molette) ou initialViewBox[2] / zoomFactorSvg (pinch)
-      const MAX_W = initialViewBox[2];
-      const DRAG_THRESHOLD = 6; // px avant de considérer que c'est un drag
-
-      const pointers = new Map(); // pointerId -> { x, y, sx, sy }
-      let draggingMonde = false,
-        lastDist = 0,
-        vel = { x: 0, y: 0 },
-        inertiaFrame;
-
-      // function zoomAt(clientX, clientY, factor) {
-      //   const vb = getVB();
-      //   const rect = svgMonde.getBoundingClientRect();
-
-      //   const px = vb.x + (clientX - rect.left) * (vb.w / rect.width);
-      //   const py = vb.y + (clientY - rect.top) * (vb.h / rect.height);
-
-      //   const minW = initialViewBox[2] / zoomFactorSvg;
-      //   const maxW = initialViewBox[2];
-
-      //   const newW = Math.min(Math.max(vb.w * factor, minW), maxW);
-      //   const newH = vb.h * (newW / vb.w);
-
-      //   const newX = px - (px - vb.x) * (newW / vb.w);
-      //   const newY = py - (py - vb.y) * (newH / vb.h);
-
-      //   L_elCircles.forEach(
-      //     (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
-      //   );
-      //   setVB({ x: newX, y: newY, w: newW, h: newH });
-      //   halosVanish(newW);
-      //   majTaillePoints(); // <- ajouté
-      // }
-      function zoomAt(clientX, clientY, factor) {
-  const vb = getVB();
-
-  // Point sous le doigt, en unités SVG (tient compte des bandes et du décalage)
-  const pt = new DOMPoint(clientX, clientY).matrixTransform(
-    svgMonde.getScreenCTM().inverse()
-  );
-  const px = pt.x, py = pt.y;
-
-  const minW = initialViewBox[2] / zoomFactorSvg;
-  const maxW = initialViewBox[2];
-
-  const newW = Math.min(Math.max(vb.w * factor, minW), maxW);
-  const s = newW / vb.w;   // facteur réellement appliqué (après clamp)
-  const newH = vb.h * s;
-
-  // Avec xMidYMid meet, le centre du viewBox reste au centre de l'élément.
-  // On cherche le nouveau centre pour que (px, py) reste sous le doigt.
-  const cx = vb.x + vb.w / 2, cy = vb.y + vb.h / 2;
-  const ncx = px - (px - cx) * s;
-  const ncy = py - (py - cy) * s;
-
-  const newX = ncx - newW / 2;
-  const newY = ncy - newH / 2;
-
-  L_elCircles.forEach(
-    (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
-  );
-  setVB({ x: newX, y: newY, w: newW, h: newH });
-  halosVanish(newW);
-  majTaillePoints();
-}
-
-      // function panBy(dxPx, dyPx) {
-      //   const vb = getVB();
-      //   const rect = svgMonde.getBoundingClientRect();
-      //   setVB({
-      //     x: vb.x - dxPx * (vb.w / rect.width),
-      //     y: vb.y - dyPx * (vb.h / rect.height),
-      //     w: vb.w,
-      //     h: vb.h,
-      //   });
-      // }
-
-   function panBy(dxPx, dyPx) {
-  const vb = getVB();
-  const k = svgMonde.getScreenCTM().a;
-  return setVB({
-    x: vb.x - dxPx / k,
-    y: vb.y - dyPx / k,
-    w: vb.w,
-    h: vb.h,
-  });
-}
-      function pinchInfo() {
-        const [a, b] = [...pointers.values()];
-        return {
-          dist: Math.hypot(a.x - b.x, a.y - b.y),
-          mx: (a.x + b.x) / 2,
-          my: (a.y + b.y) / 2,
-        };
-      }
-
-      // Molette : une ligne
-      // svgMonde.addEventListener(
-      //   "wheel",
-      //   (e) => {
-      //     e.preventDefault();
-      //     zoomAt(e.clientX, e.clientY, e.deltaY < 0 ? 1 / 1.1 : 1.1);
-      //   },
-      //   { passive: false },
-      // );
-
-      svgMonde.addEventListener("pointerdown", (e) => {
-        if (e.pointerType === "mouse" || tfNewEl) return; // garde ton drag souris existant
-        cancelAnimationFrame(inertiaFrame);
-        pointers.set(e.pointerId, {
-          x: e.clientX,
-          y: e.clientY,
-          sx: e.clientX,
-          sy: e.clientY,
-        });
-        if (pointers.size === 1) {
-          draggingMonde = false;
-          vel = { x: 0, y: 0 };
-        }
-        if (pointers.size === 2) {
-          draggingMonde = true;
-          lastDist = pinchInfo().dist;
-        }
-      });
-
-      svgMonde.addEventListener("pointermove", (e) => {
-        if (e.pointerType === "mouse") return;
-        const p = pointers.get(e.pointerId);
-        if (!p) return;
-        const dx = e.clientX - p.x,
-          dy = e.clientY - p.y;
-        p.x = e.clientX;
-        p.y = e.clientY;
-
-        if (
-          !draggingMonde &&
-          Math.hypot(p.x - p.sx, p.y - p.sy) > DRAG_THRESHOLD
-        )
-          draggingMonde = true;
-        if (!draggingMonde) return;
-        if (!svgMonde.hasPointerCapture(e.pointerId))
-          svgMonde.setPointerCapture(e.pointerId);
-
-        if (pointers.size === 1) {
-          vel = { x: dx, y: dy };
-          panBy(dx, dy);
-        } else if (pointers.size === 2) {
-          const { dist, mx, my } = pinchInfo();
-          if (lastDist) zoomAt(mx, my, lastDist / dist);
-          lastDist = dist;
-        }
-      });
-
-      function endPointer(e) {
-        if (!pointers.delete(e.pointerId)) return;
-        if (pointers.size < 2) lastDist = 0;
-        if (pointers.size === 0 && draggingMonde) inertia();
-      }
-      svgMonde.addEventListener("pointerup", endPointer);
-      svgMonde.addEventListener("pointercancel", endPointer);
-
-      // function inertia() {
-      //   if (Math.abs(vel.x) < 0.1 && Math.abs(vel.y) < 0.1) return;
-      //   panBy(vel.x, vel.y);
-      //   vel.x *= 0.92;
-      //   vel.y *= 0.92;
-      //   inertiaFrame = requestAnimationFrame(inertia);
-      // }
-      function inertia() {
-  if (Math.abs(vel.x) < 0.1 && Math.abs(vel.y) < 0.1) return;
-  if (panBy(vel.x, vel.y)) vel = { x: 0, y: 0 };
-  else { vel.x *= 0.92; vel.y *= 0.92; }
-  inertiaFrame = requestAnimationFrame(inertia);
-}
-
-      // Ignore le clic qui suit un drag/pinch (remplace le pointerEvents = "none")
-      svgMonde.addEventListener(
-        "click",
-        (e) => {
-          if (draggingMonde) {
-            e.stopPropagation();
-            e.preventDefault();
-          }
-        },
-        true,
-      );
 
       // ── STYLES listBox ────────────────────────────────────────────
       const listBoxStyle = document.createElement("style");
@@ -64837,93 +64752,98 @@ BORNES.bas  = bboxInSvg(bottomPath).bottom;
       });
 
       //** script ephemere
-let D_cap = {};
-let M_cap = new Map()
-const SVG_NS2 = 'http://www.w3.org/2000/svg';
-const ICONE_TAILLE_PX = 14; // taille de l'icône à l'écran
+      let D_cap = {};
+      let M_cap = new Map();
+      const SVG_NS2 = "http://www.w3.org/2000/svg";
+      const ICONE_TAILLE_PX = 14; // taille de l'icône à l'écran
 
-
-
-const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
+      const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
 <path d="M2439 310.289C2466.54 225.528 2586.46 225.528 2614 310.289L3063.87 1694.87C3076.19 1732.77 3111.51 1758.44 3151.37 1758.44H4607.2C4696.33 1758.44 4733.38 1872.48 4661.28 1924.87L3483.49 2780.58C3451.24 2804.01 3437.75 2845.54 3450.07 2883.44L3899.94 4268.02C3927.48 4352.78 3830.47 4423.27 3758.37 4370.88L2580.58 3515.17C2548.33 3491.74 2504.67 3491.74 2472.42 3515.17L1294.63 4370.88C1222.53 4423.27 1125.52 4352.78 1153.06 4268.02L1602.93 2883.44C1615.25 2845.54 1601.76 2804.01 1569.51 2780.58L391.72 1924.87C319.618 1872.48 356.673 1758.44 445.796 1758.44H1901.63C1941.49 1758.44 1976.81 1732.77 1989.13 1694.87L2439 310.289Z" fill="#FFC107"/>
 `;
-const ICONE_VIEWBOX = "0 0 5054 5054";
+      const ICONE_VIEWBOX = "0 0 5054 5054";
 
-// Crée une icône centrée sur (x, y), en coordonnées du viewBox de la carte
-function creerPoint(x, y, classe,id) {
-  const s = document.createElementNS(SVG_NS2, 'svg');
-  const tailleInitiale = D_cap[id][2]
+      // Crée une icône centrée sur (x, y), en coordonnées du viewBox de la carte
+      function creerPoint(x, y, classe, id) {
+        const s = document.createElementNS(SVG_NS2, "svg");
+        const tailleInitiale = D_cap[id][2];
 
-  s.setAttribute('viewBox', ICONE_VIEWBOX);
-  s.setAttribute('class', classe);
-  s.dataset.cx = x;
-  s.dataset.cy = y;
-  s.dataset.rayon = tailleInitiale
+        s.setAttribute("viewBox", ICONE_VIEWBOX);
+        s.setAttribute("class", classe);
+        s.dataset.cx = x;
+        s.dataset.cy = y;
+        s.dataset.rayon = tailleInitiale;
 
-  s.style.pointerEvents = 'none';
-  s.style.overflow = 'visible';
-  s.innerHTML = ICONE_CONTENU;
-  setTimeout(()=>{svgMonde.appendChild(s)
-  majTaillePoints()},40)
-  return s;
-}
+        s.style.pointerEvents = "none";
+        s.style.overflow = "visible";
+        s.innerHTML = ICONE_CONTENU;
+        setTimeout(() => {
+          svgMonde.appendChild(s);
+          majTaillePoints();
+        }, 40);
+        return s;
+      }
 
-function placerCapitale(id, e) {
-  const svg = svgMonde instanceof SVGSVGElement
-    ? svgMonde
-    : svgMonde.ownerSVGElement || svgMonde;
+      function placerCapitale(id, e) {
+        const svg =
+          svgMonde instanceof SVGSVGElement
+            ? svgMonde
+            : svgMonde.ownerSVGElement || svgMonde;
 
-  const pt = svg.createSVGPoint();
-  pt.x = e.clientX;
-  pt.y = e.clientY;
-  const ctm = svg.getScreenCTM();
-  if (!ctm) return;
-  const p = pt.matrixTransform(ctm.inverse());
+        const pt = svg.createSVGPoint();
+        pt.x = e.clientX;
+        pt.y = e.clientY;
+        const ctm = svg.getScreenCTM();
+        if (!ctm) return;
+        const p = pt.matrixTransform(ctm.inverse());
 
-  const x = +p.x.toFixed(2);
-  const y = +p.y.toFixed(2);
+        const x = +p.x.toFixed(2);
+        const y = +p.y.toFixed(2);
 
-  svg.querySelectorAll('.point-capitale-debug').forEach(el => el.remove());
-  
-  const vb = getVB();
-  const rect = svgMonde.getBoundingClientRect();
-  const tailleInitiale = ICONE_TAILLE_PX * (vb.w / rect.width);
-  D_cap[id] = [x, y,tailleInitiale];
+        svg
+          .querySelectorAll(".point-capitale-debug")
+          .forEach((el) => el.remove());
 
-  creerPoint(x, y, 'point-capitale-debug',id);
+        const vb = getVB();
+        const rect = svgMonde.getBoundingClientRect();
+        const tailleInitiale = ICONE_TAILLE_PX * (vb.w / rect.width);
+        D_cap[id] = [x, y, tailleInitiale];
 
-  console.log(L_q[id].n, D_cap[id]);
+        creerPoint(x, y, "point-capitale-debug", id);
 
-  saveProgress();
-}
+        console.log(L_q[id].n, D_cap[id]);
 
-function afficherCapitales() {
-  svgMonde.querySelectorAll('.capitale').forEach(el => el.remove());
+        saveProgress();
+      }
 
-  for (const [id, [x, y]] of Object.entries(D_cap)) {
-    const c = creerPoint(x, y, 'capitale',id);
-    M_cap.set(id,c)
-    c.dataset.id = id;
-  }
-}
+      function afficherCapitales() {
+        svgMonde.querySelectorAll(".capitale").forEach((el) => el.remove());
 
-function majTaillePoints() {
-  const vb = getVB();
-  const rect = svgMonde.getBoundingClientRect();
-  if (!rect.width) return;
+        for (const [id, [x, y]] of Object.entries(D_cap)) {
+          const c = creerPoint(x, y, "capitale", id);
+          M_cap.set(id, c);
+          c.dataset.id = id;
+        }
+      }
 
-  const tailleNormale = ICONE_TAILLE_PX * (vb.w / rect.width); // en unités du viewBox
-  svgMonde.querySelectorAll('.point-capitale-debug, .capitale').forEach(s => {
-    // const taille = Math.max(tailleNormale, s.dataset.rayon)
-    const taille = tailleNormale
-    const cx = parseFloat(s.dataset.cx);
-    const cy = parseFloat(s.dataset.cy);
-    s.setAttribute('width', taille);
-    s.setAttribute('height', taille);
-    s.setAttribute('x', cx - taille / 2);
-    s.setAttribute('y', cy - taille / 2);
-  });
-}
+      function majTaillePoints() {
+        const vb = getVB();
+        const rect = svgMonde.getBoundingClientRect();
+        if (!rect.width) return;
+
+        const tailleNormale = ICONE_TAILLE_PX * (vb.w / rect.width); // en unités du viewBox
+        svgMonde
+          .querySelectorAll(".point-capitale-debug, .capitale")
+          .forEach((s) => {
+            // const taille = Math.max(tailleNormale, s.dataset.rayon)
+            const taille = tailleNormale;
+            const cx = parseFloat(s.dataset.cx);
+            const cy = parseFloat(s.dataset.cy);
+            s.setAttribute("width", taille);
+            s.setAttribute("height", taille);
+            s.setAttribute("x", cx - taille / 2);
+            s.setAttribute("y", cy - taille / 2);
+          });
+      }
       //**** fin script ephemère
     </script>
 
@@ -65772,11 +65692,6 @@ function majTaillePoints() {
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
-
-
-
-     
-
     </script>
 
     <script src="ads.js"></script>
