@@ -59555,25 +59555,73 @@ M0.617653 1.9298C0.616677 1.93292 0.615309 1.9337 0.611403 1.93292C0.605544 1.93
       //   checkBottomCut()
       // }
 
-      let bottomPath = getId('GS')
-   const MARGE_BAS = 40; // px de vide autorisé sous le path
+// Bornes de la carte, en unités SVG (voir plus bas pour les trouver)
+const BORNES = { gauche: 0, droite: 0, haut: 0, bas: 0 };
+// Marges en px écran
+const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
+function bboxInSvg(p) {
+  const b = p.getBBox();
+  // matrice : repère local du path -> repère du viewBox
+  const m = svgMonde.getScreenCTM().inverse().multiply(p.getScreenCTM());
+
+  const pts = [
+    [b.x, b.y],
+    [b.x + b.width, b.y],
+    [b.x, b.y + b.height],
+    [b.x + b.width, b.y + b.height],
+  ].map(([px, py]) => new DOMPoint(px, py).matrixTransform(m));
+
+  const xs = pts.map((q) => q.x);
+  const ys = pts.map((q) => q.y);
+  return {
+    left: Math.min(...xs),
+    right: Math.max(...xs),
+    top: Math.min(...ys),
+    bottom: Math.max(...ys),
+  };
+}
+
+function visibleBox() {
+  const f = svgMonde.parentElement.getBoundingClientRect(); // zone réellement visible
+  const inv = svgMonde.getScreenCTM().inverse();
+  const tl = new DOMPoint(f.left, f.top).matrixTransform(inv);
+  const br = new DOMPoint(f.right, f.bottom).matrixTransform(inv);
+  return { x1: tl.x, y1: tl.y, x2: br.x, y2: br.y };
+}
+
+function clampAxe(v1, v2, bMin, bMax) {
+  if (v2 - v1 >= bMax - bMin) return (bMin + bMax) / 2 - (v1 + v2) / 2; // carte plus petite : on centre
+  if (v1 < bMin) return bMin - v1;
+  if (v2 > bMax) return bMax - v2;
+  return 0;
+}
 
 function setVB({ x, y, w, h }) {
   svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
-  if (!bottomPath) return;
 
-  const svgBottom = svgMonde.getBoundingClientRect().bottom;
-  const pathBottom = bottomPath.getBoundingClientRect().bottom;
-  const vide = svgBottom - pathBottom; // px de vide sous le path
+  const k = svgMonde.getScreenCTM().a;
+  const v = visibleBox();
 
-  if (vide > MARGE_BAS) {
-    const pxParUnite = svgMonde.getScreenCTM().d; // px écran par unité SVG
-    const excedent = vide - MARGE_BAS;
-    svgMonde.setAttribute("viewBox", `${x} ${y - excedent / pxParUnite} ${w} ${h}`);
+  const dx = clampAxe(v.x1, v.x2,
+    BORNES.gauche - MARGES.gauche / k, BORNES.droite + MARGES.droite / k);
+  const dy = clampAxe(v.y1, v.y2,
+    BORNES.haut - MARGES.haut / k, BORNES.bas + MARGES.bas / k);
+
+  if (dx || dy) {
+    svgMonde.setAttribute("viewBox", `${x + dx} ${y + dy} ${w} ${h}`);
+    return true;
   }
+  return false;
 }
-
-
+let topPath = getId('GL')
+let bottomPath = getId('GS')
+let leftPath = getId('US')
+let rightPath = getId('UM-JQ')
+const [ix, , iw] = initialViewBox;
+BORNES.gauche = ix;
+BORNES.droite = ix + iw;
+BORNES.haut = bboxInSvg(topPath).top;
+BORNES.bas  = bboxInSvg(bottomPath).bottom;
 
       // ── Drag plan ───────────────────────────────────────────────
 
@@ -59654,7 +59702,8 @@ function setVB({ x, y, w, h }) {
           const e = ease(p);
           const vb = start.map((s, i) => s + (target[i] - s) * e);
 
-          svg.setAttribute("viewBox", vb.join(" "));
+          setVB({ x: vb[0], y: vb[1], w: vb[2], h: vb[3] })
+          // svg.setAttribute("viewBox", vb.join(" "));
           // if (vb.slice(2)[0] < (isMobile ? 200 : 550)) {
           //   L_elCircles.forEach((c) => (c.style.display = "flex"));
           // } else {
@@ -59835,7 +59884,7 @@ function setVB({ x, y, w, h }) {
         const overlay = overlay_m.get(p_id);
 
         //resetoverlay, colorcountry
-        if (!viewSub && pathsId_m.get(p_id)?.parentNode.id !== "svgMonde") {
+        if (!viewSub && pathsId_m.get(p_id)?.parentNode?.id !== "svgMonde") {
           return;
         }
         if (!pathsId_m.get(p_id)) return;
@@ -62392,41 +62441,83 @@ function setVB({ x, y, w, h }) {
         vel = { x: 0, y: 0 },
         inertiaFrame;
 
+      // function zoomAt(clientX, clientY, factor) {
+      //   const vb = getVB();
+      //   const rect = svgMonde.getBoundingClientRect();
+
+      //   const px = vb.x + (clientX - rect.left) * (vb.w / rect.width);
+      //   const py = vb.y + (clientY - rect.top) * (vb.h / rect.height);
+
+      //   const minW = initialViewBox[2] / zoomFactorSvg;
+      //   const maxW = initialViewBox[2];
+
+      //   const newW = Math.min(Math.max(vb.w * factor, minW), maxW);
+      //   const newH = vb.h * (newW / vb.w);
+
+      //   const newX = px - (px - vb.x) * (newW / vb.w);
+      //   const newY = py - (py - vb.y) * (newH / vb.h);
+
+      //   L_elCircles.forEach(
+      //     (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
+      //   );
+      //   setVB({ x: newX, y: newY, w: newW, h: newH });
+      //   halosVanish(newW);
+      //   majTaillePoints(); // <- ajouté
+      // }
       function zoomAt(clientX, clientY, factor) {
-        const vb = getVB();
-        const rect = svgMonde.getBoundingClientRect();
+  const vb = getVB();
 
-        const px = vb.x + (clientX - rect.left) * (vb.w / rect.width);
-        const py = vb.y + (clientY - rect.top) * (vb.h / rect.height);
+  // Point sous le doigt, en unités SVG (tient compte des bandes et du décalage)
+  const pt = new DOMPoint(clientX, clientY).matrixTransform(
+    svgMonde.getScreenCTM().inverse()
+  );
+  const px = pt.x, py = pt.y;
 
-        const minW = initialViewBox[2] / zoomFactorSvg;
-        const maxW = initialViewBox[2];
+  const minW = initialViewBox[2] / zoomFactorSvg;
+  const maxW = initialViewBox[2];
 
-        const newW = Math.min(Math.max(vb.w * factor, minW), maxW);
-        const newH = vb.h * (newW / vb.w);
+  const newW = Math.min(Math.max(vb.w * factor, minW), maxW);
+  const s = newW / vb.w;   // facteur réellement appliqué (après clamp)
+  const newH = vb.h * s;
 
-        const newX = px - (px - vb.x) * (newW / vb.w);
-        const newY = py - (py - vb.y) * (newH / vb.h);
+  // Avec xMidYMid meet, le centre du viewBox reste au centre de l'élément.
+  // On cherche le nouveau centre pour que (px, py) reste sous le doigt.
+  const cx = vb.x + vb.w / 2, cy = vb.y + vb.h / 2;
+  const ncx = px - (px - cx) * s;
+  const ncy = py - (py - cy) * s;
 
-        L_elCircles.forEach(
-          (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
-        );
-        setVB({ x: newX, y: newY, w: newW, h: newH });
-        halosVanish(newW);
-        majTaillePoints(); // <- ajouté
-      }
+  const newX = ncx - newW / 2;
+  const newY = ncy - newH / 2;
 
-      function panBy(dxPx, dyPx) {
-        const vb = getVB();
-        const rect = svgMonde.getBoundingClientRect();
-        setVB({
-          x: vb.x - dxPx * (vb.w / rect.width),
-          y: vb.y - dyPx * (vb.h / rect.height),
-          w: vb.w,
-          h: vb.h,
-        });
-      }
+  L_elCircles.forEach(
+    (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
+  );
+  setVB({ x: newX, y: newY, w: newW, h: newH });
+  halosVanish(newW);
+  majTaillePoints();
+}
 
+      // function panBy(dxPx, dyPx) {
+      //   const vb = getVB();
+      //   const rect = svgMonde.getBoundingClientRect();
+      //   setVB({
+      //     x: vb.x - dxPx * (vb.w / rect.width),
+      //     y: vb.y - dyPx * (vb.h / rect.height),
+      //     w: vb.w,
+      //     h: vb.h,
+      //   });
+      // }
+
+   function panBy(dxPx, dyPx) {
+  const vb = getVB();
+  const k = svgMonde.getScreenCTM().a;
+  return setVB({
+    x: vb.x - dxPx / k,
+    y: vb.y - dyPx / k,
+    w: vb.w,
+    h: vb.h,
+  });
+}
       function pinchInfo() {
         const [a, b] = [...pointers.values()];
         return {
@@ -62501,13 +62592,19 @@ function setVB({ x, y, w, h }) {
       svgMonde.addEventListener("pointerup", endPointer);
       svgMonde.addEventListener("pointercancel", endPointer);
 
+      // function inertia() {
+      //   if (Math.abs(vel.x) < 0.1 && Math.abs(vel.y) < 0.1) return;
+      //   panBy(vel.x, vel.y);
+      //   vel.x *= 0.92;
+      //   vel.y *= 0.92;
+      //   inertiaFrame = requestAnimationFrame(inertia);
+      // }
       function inertia() {
-        if (Math.abs(vel.x) < 0.1 && Math.abs(vel.y) < 0.1) return;
-        panBy(vel.x, vel.y);
-        vel.x *= 0.92;
-        vel.y *= 0.92;
-        inertiaFrame = requestAnimationFrame(inertia);
-      }
+  if (Math.abs(vel.x) < 0.1 && Math.abs(vel.y) < 0.1) return;
+  if (panBy(vel.x, vel.y)) vel = { x: 0, y: 0 };
+  else { vel.x *= 0.92; vel.y *= 0.92; }
+  inertiaFrame = requestAnimationFrame(inertia);
+}
 
       // Ignore le clic qui suit un drag/pinch (remplace le pointerEvents = "none")
       svgMonde.addEventListener(
@@ -65675,6 +65772,11 @@ function majTaillePoints() {
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
+
+
+
+     
+
     </script>
 
     <script src="ads.js"></script>
