@@ -54381,44 +54381,83 @@ Object.keys(P_info).forEach(id=>{
       //   checkBottomCut()
       // }
 
-      let bottomPath = getId('AQ')
-      let leftPath = getId('UM-HQ')
-      let rightPath = getId('TV')
-      let topPath = getId("GL");
+      // let bottomPath = getId('AQ')
+      // let leftPath = getId('UM-HQ')
+      // let rightPath = getId('TV')
+      // let topPath = getId("GL");
 
-      let bottomPathProjM = getId('AQ')
-      let leftPathProjM = getId('UM-HQ')
-      let rightPathProjM = getId('TV')
-      let topPathProjM = getId("GL");
+      // let bottomPathProjM = getId('AQ')
+      // let leftPathProjM = getId('UM-HQ')
+      // let rightPathProjM = getId('TV')
+      // let topPathProjM = getId("GL");
 
 
 
-      // Marges autorisées (px écran) entre le bord du SVG et le path limite
-      // const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
-      const MARGES = { haut: 120, bas: 0, gauche: 50, droite: 50 };
+      // // Marges autorisées (px écran) entre le bord du SVG et le path limite
+      // // const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
+      // const MARGES = { haut: 120, bas: 0, gauche: 50, droite: 50 };
 
-      function setVB({ x, y, w, h }) {
-        svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
-        if (!bottomPath || !topPath || !leftPath || !rightPath) return;
+      // function setVB({ x, y, w, h }) {
+      //   svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
+      //   if (!bottomPath || !topPath || !leftPath || !rightPath) return;
 
-        const s = svgMonde.getBoundingClientRect();
-        const k = svgMonde.getScreenCTM().a; // px écran par unité SVG
+      //   const s = svgMonde.getBoundingClientRect();
+      //   const k = svgMonde.getScreenCTM().a; // px écran par unité SVG
 
-        const videBas = s.bottom - bottomPath.getBoundingClientRect().bottom;
-        const videHaut = topPath.getBoundingClientRect().top - s.top;
-        const videGauche = leftPath.getBoundingClientRect().left; /* - s.left */
-        // const videDroite = s.right - rightPath.getBoundingClientRect().right;
-        const videDroite = window.innerWidth - getBCR(rightPath).right;
-        let nx = x,
-          ny = y;
-        if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
-        if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
-        if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
-        if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
-        if (nx !== x || ny !== y) {
-          svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
-        }
-      }
+      //   const videBas = s.bottom - bottomPath.getBoundingClientRect().bottom;
+      //   const videHaut = topPath.getBoundingClientRect().top - s.top;
+      //   const videGauche = leftPath.getBoundingClientRect().left; /* - s.left */
+      //   // const videDroite = s.right - rightPath.getBoundingClientRect().right;
+      //   const videDroite = window.innerWidth - getBCR(rightPath).right;
+      //   let nx = x,
+      //     ny = y;
+      //   if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
+      //   if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
+      //   if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
+      //   if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
+      //   if (nx !== x || ny !== y) {
+      //     svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
+      //   }
+      // }
+
+      const bas = getId('AQ').getBBox();
+const gauche = getId('UM-HQ').getBBox();
+const droite = getId('TV').getBBox();
+const haut = getId('GL').getBBox();
+
+const LIMITES = {
+  bas: bas.y + bas.height,
+  haut: haut.y,
+  gauche: gauche.x,
+  droite: droite.x + droite.width,
+};
+
+const MARGES = { haut: 120, bas: 0, gauche: 50, droite: 50 };
+
+let s = svgMonde.getBoundingClientRect();
+const majRect = () => { s = svgMonde.getBoundingClientRect(); };
+window.addEventListener('resize', majRect);
+svgMonde.addEventListener('pointerdown', majRect);
+
+function setVB({ x, y, w, h }) {
+  // même cadrage que preserveAspectRatio="xMidYMid meet" (par défaut)
+  const k = Math.min(s.width / w, s.height / h);
+  const ox = (s.width - w * k) / 2;
+  const oy = (s.height - h * k) / 2;
+
+  const videBas = s.height - oy - (LIMITES.bas - y) * k;
+  const videHaut = oy + (LIMITES.haut - y) * k;
+  const videGauche = s.left + ox + (LIMITES.gauche - x) * k;
+  const videDroite = window.innerWidth - s.left - ox - (LIMITES.droite - x) * k;
+
+  let nx = x, ny = y;
+  if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
+  if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
+  if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
+  if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
+
+  svgMonde.setAttribute('viewBox', `${nx} ${ny} ${w} ${h}`);
+}
 
       function getPos(e) {
         if (e.touches && e.touches.length > 0) {
@@ -54480,7 +54519,7 @@ Object.keys(P_info).forEach(id=>{
 
         const newX = px - (px - vb.x) * (newW / vb.w);
         const newY = py - (py - vb.y) * (newH / vb.h);
-
+        console.log(newW)
         L_elCircles.forEach(
           (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
         );
