@@ -53,7 +53,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 42.5,
+            "lng": 1.52
+        }
     },
     "AE": {
         "region": "Asie",
@@ -108,7 +112,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 24.47,
+            "lng": 54.37
+        }
     },
     "AF": {
         "region": "Asie",
@@ -169,7 +177,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 34.52,
+            "lng": 69.18
+        }
     },
     "AG": {
         "region": "Amérique",
@@ -221,7 +233,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 17.12,
+            "lng": -61.85
+        }
     },
     "AI": {
         "region": "Amérique",
@@ -273,7 +289,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.22,
+            "lng": -63.05
+        }
     },
     "AL": {
         "region": "Europe",
@@ -323,14 +343,18 @@ const P_info = {
             "ME",
             "GR",
             "MK",
-            "XK",
+            "XK"
         ],
         "mapLink": "https://goo.gl/maps/BzN9cTuj68ZA8SyZ8",
         "brics": false,
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 41.32,
+            "lng": 19.82
+        }
     },
     "AM": {
         "region": "Asie",
@@ -387,7 +411,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 40.17,
+            "lng": 44.5
+        }
     },
     "AO": {
         "region": "Afrique",
@@ -444,7 +472,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -8.83,
+            "lng": 13.22
+        }
     },
     "AR": {
         "region": "Amérique",
@@ -503,7 +535,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -34.58,
+            "lng": -58.67
+        }
     },
     "AS": {
         "region": "Océanie",
@@ -556,7 +592,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -14.27,
+            "lng": -170.7
+        }
     },
     "AT": {
         "region": "Europe",
@@ -617,7 +657,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 48.2,
+            "lng": 16.37
+        }
     },
     "AU": {
         "region": "Océanie",
@@ -673,7 +717,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -35.27,
+            "lng": 149.13
+        }
     },
     "AW": {
         "region": "Amérique",
@@ -726,7 +774,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.52,
+            "lng": -70.03
+        }
     },
     "AX": {
         "region": "Europe",
@@ -778,7 +830,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 60.12,
+            "lng": 19.9
+        }
     },
     "AZ": {
         "region": "Asie",
@@ -836,7 +892,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 40.38,
+            "lng": 49.87
+        }
     },
     "BA": {
         "region": "Europe",
@@ -894,7 +954,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 43.87,
+            "lng": 18.42
+        }
     },
     "BB": {
         "region": "Amérique",
@@ -946,7 +1010,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.1,
+            "lng": -59.62
+        }
     },
     "BD": {
         "region": "Asie",
@@ -1001,7 +1069,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 23.72,
+            "lng": 90.4
+        }
     },
     "BE": {
         "region": "Europe",
@@ -1060,7 +1132,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 50.83,
+            "lng": 4.33
+        }
     },
     "BF": {
         "region": "Afrique",
@@ -1119,7 +1195,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.37,
+            "lng": -1.52
+        }
     },
     "BG": {
         "region": "Europe",
@@ -1177,7 +1257,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 42.68,
+            "lng": 23.32
+        }
     },
     "BH": {
         "region": "Asie",
@@ -1229,7 +1313,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 26.23,
+            "lng": 50.57
+        }
     },
     "BI": {
         "region": "Afrique",
@@ -1286,7 +1374,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -3.43,
+            "lng": 29.93
+        }
     },
     "BJ": {
         "region": "Afrique",
@@ -1343,7 +1435,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.48,
+            "lng": 2.62
+        }
     },
     "BL": {
         "region": "Amérique",
@@ -1395,7 +1491,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 17.88,
+            "lng": -62.85
+        }
     },
     "BM": {
         "region": "Amérique",
@@ -1447,7 +1547,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 32.28,
+            "lng": -64.78
+        }
     },
     "BN": {
         "region": "Asie",
@@ -1501,7 +1605,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 4.88,
+            "lng": 114.93
+        }
     },
     "BO": {
         "region": "Amérique",
@@ -1562,7 +1670,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -19.04,
+            "lng": -65.26
+        }
     },
     "BR": {
         "region": "Amérique",
@@ -1627,7 +1739,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -15.79,
+            "lng": -47.88
+        }
     },
     "BS": {
         "region": "Amérique",
@@ -1679,7 +1795,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 25.08,
+            "lng": -77.35
+        }
     },
     "BT": {
         "region": "Asie",
@@ -1734,7 +1854,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 27.47,
+            "lng": 89.63
+        }
     },
     "BV": {
         "region": "Antarctic",
@@ -1786,7 +1910,8 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": null
     },
     "BW": {
         "region": "Afrique",
@@ -1844,7 +1969,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -24.63,
+            "lng": 25.9
+        }
     },
     "BY": {
         "region": "Europe",
@@ -1903,7 +2032,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 53.9,
+            "lng": 27.57
+        }
     },
     "BZ": {
         "region": "Amérique",
@@ -1960,7 +2093,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 17.25,
+            "lng": -88.77
+        }
     },
     "CA": {
         "region": "Amérique",
@@ -2020,7 +2157,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 45.42,
+            "lng": -75.7
+        }
     },
     "CC": {
         "region": "Océanie",
@@ -2072,7 +2213,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -12.17,
+            "lng": 96.83
+        }
     },
     "CD": {
         "region": "Afrique",
@@ -2139,7 +2284,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -4.32,
+            "lng": 15.3
+        }
     },
     "CF": {
         "region": "Afrique",
@@ -2199,7 +2348,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 4.37,
+            "lng": 18.58
+        }
     },
     "CG": {
         "region": "Afrique",
@@ -2259,7 +2412,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -4.25,
+            "lng": 15.28
+        }
     },
     "CH": {
         "region": "Europe",
@@ -2320,7 +2477,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 46.92,
+            "lng": 7.47
+        }
     },
     "CI": {
         "region": "Afrique",
@@ -2378,7 +2539,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.82,
+            "lng": -5.27
+        }
     },
     "CK": {
         "region": "Océanie",
@@ -2431,7 +2596,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -21.2,
+            "lng": -159.77
+        }
     },
     "CL": {
         "region": "Amérique",
@@ -2488,7 +2657,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -33.45,
+            "lng": -70.67
+        }
     },
     "CM": {
         "region": "Afrique",
@@ -2548,7 +2721,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 3.85,
+            "lng": 11.5
+        }
     },
     "CN": {
         "region": "Asie",
@@ -2617,7 +2794,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 39.92,
+            "lng": 116.38
+        }
     },
     "CO": {
         "region": "Amérique",
@@ -2675,7 +2856,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 4.71,
+            "lng": -74.07
+        }
     },
     "CR": {
         "region": "Amérique",
@@ -2730,7 +2915,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 9.93,
+            "lng": -84.09
+        }
     },
     "CU": {
         "region": "Amérique",
@@ -2782,7 +2971,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 23.12,
+            "lng": -82.35
+        }
     },
     "CV": {
         "region": "Afrique",
@@ -2834,7 +3027,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 14.92,
+            "lng": -23.52
+        }
     },
     "CW": {
         "region": "Amérique",
@@ -2888,7 +3085,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.1,
+            "lng": -68.92
+        }
     },
     "CX": {
         "region": "Océanie",
@@ -2940,7 +3141,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -10.42,
+            "lng": 105.68
+        }
     },
     "CY": {
         "region": "Europe",
@@ -2993,7 +3198,11 @@ const P_info = {
         "eurozone": true,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 35.17,
+            "lng": 33.37
+        }
     },
     "CZ": {
         "region": "Europe",
@@ -3051,7 +3260,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 50.08,
+            "lng": 14.47
+        }
     },
     "DE": {
         "region": "Europe",
@@ -3113,7 +3326,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 52.52,
+            "lng": 13.4
+        }
     },
     "DJ": {
         "region": "Afrique",
@@ -3170,7 +3387,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 11.58,
+            "lng": 43.15
+        }
     },
     "DK": {
         "region": "Europe",
@@ -3224,7 +3445,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 55.67,
+            "lng": 12.58
+        }
     },
     "DM": {
         "region": "Amérique",
@@ -3276,7 +3501,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 15.301,
+            "lng": -61.3881
+        }
     },
     "DO": {
         "region": "Amérique",
@@ -3330,7 +3559,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.47,
+            "lng": -69.9
+        }
     },
     "DZ": {
         "region": "Afrique",
@@ -3390,7 +3623,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 36.75,
+            "lng": 3.05
+        }
     },
     "EC": {
         "region": "Amérique",
@@ -3446,7 +3683,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -0.22,
+            "lng": -78.5
+        }
     },
     "EE": {
         "region": "Europe",
@@ -3501,7 +3742,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 59.43,
+            "lng": 24.72
+        }
     },
     "EG": {
         "region": "Afrique",
@@ -3558,7 +3803,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 30.05,
+            "lng": 31.25
+        }
     },
     "EH": {
         "region": "Afrique",
@@ -3615,7 +3864,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 27.1253,
+            "lng": -13.1625
+        }
     },
     "ER": {
         "region": "Afrique",
@@ -3673,7 +3926,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 15.33,
+            "lng": 38.93
+        }
     },
     "ES": {
         "region": "Europe",
@@ -3735,7 +3992,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 40.4,
+            "lng": -3.68
+        }
     },
     "ET": {
         "region": "Afrique",
@@ -3794,7 +4055,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 9.03,
+            "lng": 38.7
+        }
     },
     "FI": {
         "region": "Europe",
@@ -3851,7 +4116,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 60.17,
+            "lng": 24.93
+        }
     },
     "FJ": {
         "region": "Océanie",
@@ -3905,7 +4174,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -18.13,
+            "lng": 178.42
+        }
     },
     "FK": {
         "region": "Amérique",
@@ -3957,7 +4230,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -51.7,
+            "lng": -57.85
+        }
     },
     "FM": {
         "region": "Océanie",
@@ -4010,7 +4287,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.92,
+            "lng": 158.15
+        }
     },
     "FO": {
         "region": "Europe",
@@ -4063,7 +4344,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 62.01,
+            "lng": -6.77
+        }
     },
     "FR": {
         "region": "Europe",
@@ -4124,7 +4409,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 48.87,
+            "lng": 2.33
+        }
     },
     "GA": {
         "region": "Afrique",
@@ -4180,7 +4469,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 0.38,
+            "lng": 9.45
+        }
     },
     "GB": {
         "region": "Europe",
@@ -4234,7 +4527,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 51.5,
+            "lng": -0.08
+        }
     },
     "GD": {
         "region": "Amérique",
@@ -4286,7 +4583,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.0529,
+            "lng": -61.7523
+        }
     },
     "GE": {
         "region": "Europe",
@@ -4343,7 +4644,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 41.68,
+            "lng": 44.83
+        }
     },
     "GF": {
         "region": "Amérique",
@@ -4398,7 +4703,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 4.94,
+            "lng": -52.33
+        }
     },
     "GG": {
         "region": "Europe",
@@ -4452,7 +4761,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 49.45,
+            "lng": -2.54
+        }
     },
     "GH": {
         "region": "Afrique",
@@ -4508,7 +4821,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 5.55,
+            "lng": -0.22
+        }
     },
     "GI": {
         "region": "Europe",
@@ -4562,7 +4879,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 36.13,
+            "lng": -5.35
+        }
     },
     "GL": {
         "region": "Amérique",
@@ -4617,7 +4938,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 64.18,
+            "lng": -51.75
+        }
     },
     "GM": {
         "region": "Afrique",
@@ -4671,7 +4996,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.45,
+            "lng": -16.57
+        }
     },
     "GN": {
         "region": "Afrique",
@@ -4730,7 +5059,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 9.6412,
+            "lng": -13.5784
+        }
     },
     "GO": {
         "region": "Afrique",
@@ -4780,7 +5113,8 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": null
     },
     "GP": {
         "region": "Amérique",
@@ -4832,7 +5166,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 16.03,
+            "lng": -61.73
+        }
     },
     "GQ": {
         "region": "Afrique",
@@ -4889,7 +5227,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 3.75,
+            "lng": 8.78
+        }
     },
     "GR": {
         "region": "Europe",
@@ -4946,7 +5288,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 37.98,
+            "lng": 23.73
+        }
     },
     "GS": {
         "region": "Antarctic",
@@ -4998,7 +5344,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -54.28,
+            "lng": -36.5
+        }
     },
     "GT": {
         "region": "Amérique",
@@ -5055,7 +5405,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 14.62,
+            "lng": -90.52
+        }
     },
     "GU": {
         "region": "Océanie",
@@ -5109,7 +5463,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.48,
+            "lng": 144.75
+        }
     },
     "GW": {
         "region": "Afrique",
@@ -5165,7 +5523,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 11.85,
+            "lng": -15.58
+        }
     },
     "GY": {
         "region": "Amérique",
@@ -5221,7 +5583,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.8,
+            "lng": -58.15
+        }
     },
     "HK": {
         "region": "Asie",
@@ -5276,7 +5642,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 22.267,
+            "lng": 114.188
+        }
     },
     "HM": {
         "region": "Antarctic",
@@ -5328,7 +5698,8 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": null
     },
     "HN": {
         "region": "Amérique",
@@ -5384,7 +5755,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 14.1,
+            "lng": -87.22
+        }
     },
     "HR": {
         "region": "Europe",
@@ -5442,7 +5817,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 45.815,
+            "lng": 15.9819
+        }
     },
     "HT": {
         "region": "Amérique",
@@ -5497,7 +5876,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.53,
+            "lng": -72.33
+        }
     },
     "HU": {
         "region": "Europe",
@@ -5557,7 +5940,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 47.5,
+            "lng": 19.08
+        }
     },
     "ID": {
         "region": "Asie",
@@ -5615,7 +6002,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": -6.17,
+            "lng": 106.82
+        }
     },
     "IE": {
         "region": "Europe",
@@ -5670,7 +6061,11 @@ const P_info = {
         "eurozone": true,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 53.32,
+            "lng": -6.23
+        }
     },
     "IL": {
         "region": "Asie",
@@ -5729,7 +6124,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 31.77,
+            "lng": 35.23
+        }
     },
     "IM": {
         "region": "Europe",
@@ -5782,7 +6181,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 54.15,
+            "lng": -4.48
+        }
     },
     "IN": {
         "region": "Asie",
@@ -5843,7 +6246,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 28.6139,
+            "lng": 77.209
+        }
     },
     "IO": {
         "region": "Afrique",
@@ -5895,7 +6302,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -7.3133,
+            "lng": 72.4111
+        }
     },
     "IQ": {
         "region": "Asie",
@@ -5956,7 +6367,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 33.33,
+            "lng": 44.4
+        }
     },
     "IR": {
         "region": "Asie",
@@ -6016,7 +6431,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 35.7,
+            "lng": 51.42
+        }
     },
     "IS": {
         "region": "Europe",
@@ -6068,7 +6487,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 64.15,
+            "lng": -21.95
+        }
     },
     "IT": {
         "region": "Europe",
@@ -6128,7 +6551,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 41.9,
+            "lng": 12.48
+        }
     },
     "JE": {
         "region": "Europe",
@@ -6182,7 +6609,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 49.18,
+            "lng": -2.1
+        }
     },
     "JM": {
         "region": "Amérique",
@@ -6235,7 +6666,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 17.99702,
+            "lng": -76.79358
+        }
     },
     "JO": {
         "region": "Asie",
@@ -6293,7 +6728,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 31.95,
+            "lng": 35.93
+        }
     },
     "JP": {
         "region": "Asie",
@@ -6345,7 +6784,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 35.68,
+            "lng": 139.75
+        }
     },
     "KE": {
         "region": "Afrique",
@@ -6404,7 +6847,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -1.28,
+            "lng": 36.82
+        }
     },
     "KG": {
         "region": "Asie",
@@ -6462,7 +6909,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 42.87,
+            "lng": 74.6
+        }
     },
     "KH": {
         "region": "Asie",
@@ -6518,7 +6969,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 11.55,
+            "lng": 104.92
+        }
     },
     "KI": {
         "region": "Océanie",
@@ -6573,7 +7028,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 1.33,
+            "lng": 172.98
+        }
     },
     "KM": {
         "region": "Afrique",
@@ -6627,7 +7086,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -11.7,
+            "lng": 43.23
+        }
     },
     "KN": {
         "region": "Amérique",
@@ -6679,7 +7142,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 17.3,
+            "lng": -62.72
+        }
     },
     "KP": {
         "region": "Asie",
@@ -6735,7 +7202,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 39.02,
+            "lng": 125.75
+        }
     },
     "KR": {
         "region": "Asie",
@@ -6789,7 +7260,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 37.55,
+            "lng": 126.98
+        }
     },
     "KW": {
         "region": "Asie",
@@ -6844,7 +7319,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 29.37,
+            "lng": 47.97
+        }
     },
     "KY": {
         "region": "Amérique",
@@ -6896,7 +7375,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 19.3,
+            "lng": -81.38
+        }
     },
     "KZ": {
         "region": "Asie",
@@ -6956,7 +7439,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 51.16,
+            "lng": 71.45
+        }
     },
     "LA": {
         "region": "Asie",
@@ -7014,7 +7501,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 17.97,
+            "lng": 102.6
+        }
     },
     "LB": {
         "region": "Asie",
@@ -7070,7 +7561,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 33.87,
+            "lng": 35.5
+        }
     },
     "LC": {
         "region": "Amérique",
@@ -7122,7 +7617,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.9957,
+            "lng": -61.0061
+        }
     },
     "LI": {
         "region": "Europe",
@@ -7177,7 +7676,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 47.13,
+            "lng": 9.52
+        }
     },
     "LK": {
         "region": "Asie",
@@ -7230,7 +7733,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.89,
+            "lng": 79.9
+        }
     },
     "LR": {
         "region": "Afrique",
@@ -7286,7 +7793,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.3156,
+            "lng": -10.8074
+        }
     },
     "LS": {
         "region": "Afrique",
@@ -7341,7 +7852,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -29.32,
+            "lng": 27.48
+        }
     },
     "LT": {
         "region": "Europe",
@@ -7398,7 +7913,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 54.68,
+            "lng": 25.32
+        }
     },
     "LU": {
         "region": "Europe",
@@ -7456,7 +7975,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 49.6,
+            "lng": 6.12
+        }
     },
     "LV": {
         "region": "Europe",
@@ -7513,7 +8036,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 56.95,
+            "lng": 24.1
+        }
     },
     "LY": {
         "region": "Afrique",
@@ -7572,7 +8099,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 32.88,
+            "lng": 13.17
+        }
     },
     "MA": {
         "region": "Afrique",
@@ -7629,7 +8160,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 34.02,
+            "lng": -6.82
+        }
     },
     "MC": {
         "region": "Europe",
@@ -7683,7 +8218,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 43.73,
+            "lng": 7.42
+        }
     },
     "MD": {
         "region": "Europe",
@@ -7738,7 +8277,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 47.01,
+            "lng": 28.9
+        }
     },
     "ME": {
         "region": "Europe",
@@ -7796,7 +8339,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 42.43,
+            "lng": 19.27
+        }
     },
     "MF": {
         "region": "Amérique",
@@ -7850,7 +8397,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.07,
+            "lng": -63.08
+        }
     },
     "MG": {
         "region": "Afrique",
@@ -7903,7 +8454,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -18.92,
+            "lng": 47.52
+        }
     },
     "MH": {
         "region": "Océanie",
@@ -7956,7 +8511,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 7.1,
+            "lng": 171.38
+        }
     },
     "MK": {
         "region": "Europe",
@@ -8014,7 +8573,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 42,
+            "lng": 21.43
+        }
     },
     "ML": {
         "region": "Afrique",
@@ -8074,7 +8637,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.65,
+            "lng": -8
+        }
     },
     "MM": {
         "region": "Asie",
@@ -8132,7 +8699,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 19.76,
+            "lng": 96.07
+        }
     },
     "MN": {
         "region": "Asie",
@@ -8188,7 +8759,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 47.92,
+            "lng": 106.91
+        }
     },
     "MO": {
         "region": "Asie",
@@ -8243,7 +8818,8 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": null
     },
     "MP": {
         "region": "Océanie",
@@ -8297,7 +8873,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 15.2,
+            "lng": 145.75
+        }
     },
     "MQ": {
         "region": "Amérique",
@@ -8349,7 +8929,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 14.6,
+            "lng": -61.08
+        }
     },
     "MR": {
         "region": "Afrique",
@@ -8406,7 +8990,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.07,
+            "lng": -15.97
+        }
     },
     "MS": {
         "region": "Amérique",
@@ -8458,7 +9046,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 16.7,
+            "lng": -62.22
+        }
     },
     "MT": {
         "region": "Europe",
@@ -8511,7 +9103,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 35.88,
+            "lng": 14.5
+        }
     },
     "MU": {
         "region": "Afrique",
@@ -8565,7 +9161,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -20.15,
+            "lng": 57.48
+        }
     },
     "MV": {
         "region": "Asie",
@@ -8617,7 +9217,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 4.17,
+            "lng": 73.51
+        }
     },
     "MW": {
         "region": "Afrique",
@@ -8674,7 +9278,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -13.97,
+            "lng": 33.78
+        }
     },
     "MX": {
         "region": "Amérique",
@@ -8732,7 +9340,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 19.43,
+            "lng": -99.13
+        }
     },
     "MY": {
         "region": "Asie",
@@ -8789,7 +9401,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 3.17,
+            "lng": 101.7
+        }
     },
     "MZ": {
         "region": "Afrique",
@@ -8848,7 +9464,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -25.95,
+            "lng": 32.58
+        }
     },
     "NA": {
         "region": "Afrique",
@@ -8913,7 +9533,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -22.57,
+            "lng": 17.08
+        }
     },
     "NC": {
         "region": "Océanie",
@@ -8965,7 +9589,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -22.27,
+            "lng": 166.45
+        }
     },
     "NE": {
         "region": "Afrique",
@@ -9025,7 +9653,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.52,
+            "lng": 2.12
+        }
     },
     "NF": {
         "region": "Océanie",
@@ -9078,7 +9710,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -29.05,
+            "lng": 167.97
+        }
     },
     "NG": {
         "region": "Afrique",
@@ -9135,7 +9771,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 9.08,
+            "lng": 7.53
+        }
     },
     "NI": {
         "region": "Amérique",
@@ -9190,7 +9830,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.13,
+            "lng": -86.25
+        }
     },
     "NL": {
         "region": "Europe",
@@ -9245,7 +9889,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 52.35,
+            "lng": 4.92
+        }
     },
     "NO": {
         "region": "Europe",
@@ -9305,7 +9953,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 59.92,
+            "lng": 10.75
+        }
     },
     "NP": {
         "region": "Asie",
@@ -9360,7 +10012,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 27.72,
+            "lng": 85.32
+        }
     },
     "NR": {
         "region": "Océanie",
@@ -9413,7 +10069,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -0.55,
+            "lng": 166.92
+        }
     },
     "NU": {
         "region": "Océanie",
@@ -9466,7 +10126,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -19.02,
+            "lng": -169.92
+        }
     },
     "NZ": {
         "region": "Océanie",
@@ -9522,7 +10186,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -41.3,
+            "lng": 174.78
+        }
     },
     "OM": {
         "region": "Asie",
@@ -9578,7 +10246,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 23.62,
+            "lng": 58.58
+        }
     },
     "PA": {
         "region": "Amérique",
@@ -9633,7 +10305,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 8.97,
+            "lng": -79.53
+        }
     },
     "PE": {
         "region": "Amérique",
@@ -9693,7 +10369,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -12.05,
+            "lng": -77.05
+        }
     },
     "PF": {
         "region": "Océanie",
@@ -9747,7 +10427,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -17.53,
+            "lng": -149.56
+        }
     },
     "PG": {
         "region": "Océanie",
@@ -9803,7 +10487,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -9.45,
+            "lng": 147.18
+        }
     },
     "PH": {
         "region": "Asie",
@@ -9856,7 +10544,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 14.6,
+            "lng": 120.97
+        }
     },
     "PK": {
         "region": "Asie",
@@ -9914,7 +10606,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 33.68,
+            "lng": 73.05
+        }
     },
     "PL": {
         "region": "Europe",
@@ -9974,7 +10670,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 52.25,
+            "lng": 21
+        }
     },
     "PM": {
         "region": "Amérique",
@@ -10026,7 +10726,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 46.77,
+            "lng": -56.18
+        }
     },
     "PN": {
         "region": "Océanie",
@@ -10078,7 +10782,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -25.07,
+            "lng": -130.08
+        }
     },
     "PR": {
         "region": "Amérique",
@@ -10131,7 +10839,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.47,
+            "lng": -66.12
+        }
     },
     "PS": {
         "region": "Asie",
@@ -10187,7 +10899,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 31.9038,
+            "lng": 35.2034
+        }
     },
     "PT": {
         "region": "Europe",
@@ -10242,7 +10958,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 38.72,
+            "lng": -9.13
+        }
     },
     "PW": {
         "region": "Océanie",
@@ -10295,7 +11015,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 7.5,
+            "lng": 134.62
+        }
     },
     "PY": {
         "region": "Amérique",
@@ -10352,7 +11076,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -25.28,
+            "lng": -57.57
+        }
     },
     "QA": {
         "region": "Asie",
@@ -10406,7 +11134,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 25.28,
+            "lng": 51.53
+        }
     },
     "RE": {
         "region": "Afrique",
@@ -10458,7 +11190,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -20.88,
+            "lng": 55.45
+        }
     },
     "RO": {
         "region": "Europe",
@@ -10516,7 +11252,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 44.43,
+            "lng": 26.1
+        }
     },
     "RS": {
         "region": "Europe",
@@ -10577,7 +11317,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 44.83,
+            "lng": 20.5
+        }
     },
     "RU": {
         "region": "Europe",
@@ -10646,7 +11390,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 55.75,
+            "lng": 37.6
+        }
     },
     "RW": {
         "region": "Afrique",
@@ -10705,7 +11453,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -1.95,
+            "lng": 30.05
+        }
     },
     "SA": {
         "region": "Asie",
@@ -10765,7 +11517,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 24.65,
+            "lng": 46.7
+        }
     },
     "SB": {
         "region": "Océanie",
@@ -10817,7 +11573,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -9.43,
+            "lng": 159.95
+        }
     },
     "SC": {
         "region": "Afrique",
@@ -10871,7 +11631,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -4.62,
+            "lng": 55.45
+        }
     },
     "SD": {
         "region": "Afrique",
@@ -10932,7 +11696,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 15.6,
+            "lng": 32.53
+        }
     },
     "SE": {
         "region": "Europe",
@@ -10987,7 +11755,11 @@ const P_info = {
         "eurozone": false,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 59.33,
+            "lng": 18.05
+        }
     },
     "SG": {
         "region": "Asie",
@@ -11042,7 +11814,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 1.28,
+            "lng": 103.85
+        }
     },
     "SH": {
         "region": "Afrique",
@@ -11094,7 +11870,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -15.93,
+            "lng": -5.72
+        }
     },
     "SI": {
         "region": "Europe",
@@ -11151,7 +11931,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 46.05,
+            "lng": 14.52
+        }
     },
     "SJ": {
         "region": "Europe",
@@ -11203,7 +11987,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 78.22,
+            "lng": 15.63
+        }
     },
     "SK": {
         "region": "Europe",
@@ -11261,7 +12049,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 48.15,
+            "lng": 17.12
+        }
     },
     "SL": {
         "region": "Afrique",
@@ -11316,7 +12108,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 8.48,
+            "lng": -13.23
+        }
     },
     "SM": {
         "region": "Europe",
@@ -11370,7 +12166,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 43.94,
+            "lng": 12.45
+        }
     },
     "SN": {
         "region": "Afrique",
@@ -11428,7 +12228,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 14.73,
+            "lng": -17.63
+        }
     },
     "SO": {
         "region": "Afrique",
@@ -11485,7 +12289,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 2.07,
+            "lng": 45.33
+        }
     },
     "SR": {
         "region": "Amérique",
@@ -11541,7 +12349,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 5.85,
+            "lng": -55.17
+        }
     },
     "SS": {
         "region": "Afrique",
@@ -11600,7 +12412,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 4.85,
+            "lng": 31.62
+        }
     },
     "ST": {
         "region": "Afrique",
@@ -11652,7 +12468,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 0.34,
+            "lng": 6.73
+        }
     },
     "SV": {
         "region": "Amérique",
@@ -11707,7 +12527,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.6929,
+            "lng": -89.2182
+        }
     },
     "SX": {
         "region": "Amérique",
@@ -11763,7 +12587,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.02,
+            "lng": -63.03
+        }
     },
     "SY": {
         "region": "Asie",
@@ -11821,7 +12649,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 33.5138,
+            "lng": 36.2765
+        }
     },
     "SZ": {
         "region": "Afrique",
@@ -11877,7 +12709,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -26.31,
+            "lng": 31.13
+        }
     },
     "TC": {
         "region": "Amérique",
@@ -11929,7 +12765,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 21.46,
+            "lng": -71.14
+        }
     },
     "TD": {
         "region": "Afrique",
@@ -11989,7 +12829,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 12.1,
+            "lng": 15.03
+        }
     },
     "TF": {
         "region": "Antarctic",
@@ -12041,7 +12885,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -49.35,
+            "lng": 70.2167
+        }
     },
     "TG": {
         "region": "Afrique",
@@ -12097,7 +12945,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 6.14,
+            "lng": 1.21
+        }
     },
     "TH": {
         "region": "Asie",
@@ -12154,7 +13006,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 13.75,
+            "lng": 100.52
+        }
     },
     "TJ": {
         "region": "Asie",
@@ -12212,7 +13068,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 38.55,
+            "lng": 68.77
+        }
     },
     "TK": {
         "region": "Océanie",
@@ -12266,7 +13126,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -9.38,
+            "lng": -171.22
+        }
     },
     "TL": {
         "region": "Asie",
@@ -12321,7 +13185,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -8.58,
+            "lng": 125.6
+        }
     },
     "TM": {
         "region": "Asie",
@@ -12379,7 +13247,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 37.95,
+            "lng": 58.38
+        }
     },
     "TN": {
         "region": "Afrique",
@@ -12434,7 +13306,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 36.8,
+            "lng": 10.18
+        }
     },
     "TO": {
         "region": "Océanie",
@@ -12487,7 +13363,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -21.13,
+            "lng": -175.2
+        }
     },
     "TR": {
         "region": "Asie",
@@ -12548,7 +13428,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 39.93,
+            "lng": 32.87
+        }
     },
     "TT": {
         "region": "Amérique",
@@ -12600,7 +13484,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 10.65,
+            "lng": -61.52
+        }
     },
     "TV": {
         "region": "Océanie",
@@ -12653,7 +13541,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -8.52,
+            "lng": 179.22
+        }
     },
     "TW": {
         "region": "Asie",
@@ -12705,7 +13597,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 25.03,
+            "lng": 121.52
+        }
     },
     "TZ": {
         "region": "Afrique",
@@ -12767,7 +13663,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -6.16,
+            "lng": 35.75
+        }
     },
     "UA": {
         "region": "Europe",
@@ -12827,7 +13727,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 50.43,
+            "lng": 30.52
+        }
     },
     "UG": {
         "region": "Afrique",
@@ -12886,7 +13790,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 0.32,
+            "lng": 32.55
+        }
     },
     "US": {
         "region": "Amérique",
@@ -12947,7 +13855,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": true,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 38.89,
+            "lng": -77.05
+        }
     },
     "UY": {
         "region": "Amérique",
@@ -13002,7 +13914,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -34.85,
+            "lng": -56.17
+        }
     },
     "UZ": {
         "region": "Asie",
@@ -13061,7 +13977,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 41.32,
+            "lng": 69.25
+        }
     },
     "VA": {
         "region": "Europe",
@@ -13116,7 +14036,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 41.9,
+            "lng": 12.45
+        }
     },
     "VC": {
         "region": "Amérique",
@@ -13168,7 +14092,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 13.13,
+            "lng": -61.22
+        }
     },
     "VE": {
         "region": "Amérique",
@@ -13224,7 +14152,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 10.48,
+            "lng": -66.87
+        }
     },
     "VG": {
         "region": "Amérique",
@@ -13276,7 +14208,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.42,
+            "lng": -64.62
+        }
     },
     "VI": {
         "region": "Amérique",
@@ -13328,7 +14264,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 18.35,
+            "lng": -64.93
+        }
     },
     "VN": {
         "region": "Asie",
@@ -13384,7 +14324,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": true
+        "asean": true,
+        "cordCap": {
+            "lat": 21.03,
+            "lng": 105.85
+        }
     },
     "VU": {
         "region": "Océanie",
@@ -13438,7 +14382,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -17.73,
+            "lng": 168.32
+        }
     },
     "WF": {
         "region": "Océanie",
@@ -13490,7 +14438,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -13.95,
+            "lng": -171.93
+        }
     },
     "WS": {
         "region": "Océanie",
@@ -13543,7 +14495,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -13.82,
+            "lng": -171.77
+        }
     },
     "XK": {
         "region": "Europe",
@@ -13601,7 +14557,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 42.67,
+            "lng": 21.17
+        }
     },
     "YE": {
         "region": "Asie",
@@ -13656,7 +14616,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": 15.37,
+            "lng": 44.19
+        }
     },
     "YT": {
         "region": "Afrique",
@@ -13708,7 +14672,11 @@ const P_info = {
         "eurozone": true,
         "schengen": true,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -12.78,
+            "lng": 45.22
+        }
     },
     "ZA": {
         "region": "Afrique",
@@ -13777,7 +14745,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -25.74,
+            "lng": 28.19
+        }
     },
     "ZM": {
         "region": "Afrique",
@@ -13838,7 +14810,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -15.42,
+            "lng": 28.28
+        }
     },
     "ZW": {
         "region": "Afrique",
@@ -13909,7 +14885,11 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": {
+            "lat": -17.82,
+            "lng": 31.03
+        }
     },
     "UM-DQ": {
         "region": "Océanie",
@@ -14265,7 +15245,8 @@ const P_info = {
         "eurozone": false,
         "schengen": false,
         "ocde": false,
-        "asean": false
+        "asean": false,
+        "cordCap": null
     },
     "BQSA": {
         "region": "Amérique",
@@ -136248,5 +137229,4 @@ const desFlag = {
         "en": "the bird represents the long history of the country; white stands for peace, green for agriculture, yellow for mineral wealth, red for the blood shed to achieve independence, and black for the people"
     }
 }
-
 

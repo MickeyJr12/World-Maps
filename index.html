@@ -44572,7 +44572,7 @@
               zoomCountry(L_config.sub);
               viewSub = true;
               setTimeout(() => {
-                getId("svgMonde").append(svgSub2);
+                svgMonde.append(svgSub2);
               }, 30);
 
               //**********
@@ -44596,7 +44596,7 @@
               );
               setTimeout(() => {
                 animateViewBox(
-                  document.getElementById("svgMonde"),
+                  svgMonde,
                   initialViewBox,
                   700,
                 );
@@ -46197,7 +46197,7 @@
           // zoomCountry(L_config.sub);
           viewSub = true;
           setTimeout(() => {
-            getId("svgMonde").append(svgSub2);
+            svgMonde.append(svgSub2);
           }, 30);
 
           //**********
@@ -47159,7 +47159,7 @@
           transitVb,
         );
         animateViewBox(
-          document.getElementById("svgMonde"),
+          svgMonde,
           initialViewBox,
           700,
         );
@@ -47209,7 +47209,7 @@
         if (viewSub && !L_config.m)
           return; /* Si on regarde un pays dans la Map, btnSub s'occupe du listener */
         if (calquing) {
-          getId("svgMonde").removeEventListener("click", fillInfosCalque);
+          svgMonde.removeEventListener("click", fillInfosCalque);
           calquing = false;
           /* currentCountry = lastPCalque  
           voirPlus.click()
@@ -47316,7 +47316,8 @@
           ]
         : svgMonde.getAttribute("viewBox").split(" ").map(Number);
 
-      const initialViewBox = isMobile ? [235.59298706054688,-52.882286071777344, 1026.3162841796875,1026.3162841796875] : svgMonde.getAttribute("viewBox").split(" ").map(Number);
+
+      const initialViewBox = isMobile ? [454.9060363769531,-21.830163955688477,848.1953125,848.1953125] : svgMonde.getAttribute("viewBox").split(" ").map(Number);
       const paths = [...svgMonde.querySelectorAll("path")].filter(
         (p) => p.parentNode?.id === "svgMonde" && p.id !== "AQ",
       ); // spread → vrai tableau
@@ -47608,6 +47609,87 @@
       };
       const L_elCircles = [];
 
+      // Coordonnés des capitales 
+      let M_cap = new Map()
+const SVG_NS2 = 'http://www.w3.org/2000/svg';
+const ICONE_TAILLE_PX = 14; // taille de l'icône à l'écran
+
+
+
+const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
+<path d="M2439 310.289C2466.54 225.528 2586.46 225.528 2614 310.289L3063.87 1694.87C3076.19 1732.77 3111.51 1758.44 3151.37 1758.44H4607.2C4696.33 1758.44 4733.38 1872.48 4661.28 1924.87L3483.49 2780.58C3451.24 2804.01 3437.75 2845.54 3450.07 2883.44L3899.94 4268.02C3927.48 4352.78 3830.47 4423.27 3758.37 4370.88L2580.58 3515.17C2548.33 3491.74 2504.67 3491.74 2472.42 3515.17L1294.63 4370.88C1222.53 4423.27 1125.52 4352.78 1153.06 4268.02L1602.93 2883.44C1615.25 2845.54 1601.76 2804.01 1569.51 2780.58L391.72 1924.87C319.618 1872.48 356.673 1758.44 445.796 1758.44H1901.63C1941.49 1758.44 1976.81 1732.77 1989.13 1694.87L2439 310.289Z" fill="#FFC107"/>
+`;
+const ICONE_VIEWBOX = "0 0 5054 5054";
+
+// Crée l'étoile d'une capitale et la range dans M_cap (sans l'afficher)
+function creerCapitale(id, lat, lon, tailleMin = 1) {
+  const [x, y] = projeter(lat, lon);
+  const s = document.createElementNS(SVG_NS2, "svg");
+
+  s.setAttribute("viewBox", ICONE_VIEWBOX);
+  s.setAttribute("class", "capitale");
+  s.dataset.id = id;
+  s.dataset.cx = x;
+  s.dataset.cy = y;
+  s.dataset.rayon = tailleMin; // taille minimale, en unités de la carte
+  s.dataset.country = id
+
+  // taille de départ, sinon un <svg> imbriqué prend toute la carte
+  s.setAttribute("width", tailleMin);
+  s.setAttribute("height", tailleMin);
+  s.setAttribute("x", x - tailleMin / 2);
+  s.setAttribute("y", y - tailleMin / 2);
+
+  s.style.pointerEvents = "none";
+  s.style.overflow = "visible";
+  s.innerHTML = ICONE_CONTENU;
+
+  M_cap.set(id, s);
+  return s;
+}
+
+
+
+ function projeter(lat, lon) {
+  const rad = Math.PI / 180, M = Math.sqrt(3) / 2;
+  const t = Math.asin(M * Math.sin(lat * rad)), t2 = t * t, t6 = t2 * t2 * t2;
+  const x = lon * rad * Math.cos(t) /
+    (M * (1.340264 - 0.243318 * t2 + t6 * (0.006251 + 0.034164 * t2)));
+  const y = t * (1.340264 - 0.081106 * t2 + t6 * (0.000893 + 0.003796 * t2));
+  const S = 369.4631353467963;
+  return [1000 + S * x, 486.7169753874045 - S * y];
+}
+
+function majTaillePoints() { // met à jojurs la taille des étoiles des capitales
+  const vb = getVB();
+  const rect = svgMonde.getBoundingClientRect();
+  if (!rect.width) return;
+
+  const tailleNormale = ICONE_TAILLE_PX * (vb.w / rect.width); // en unités du viewBox
+  svgMonde.querySelectorAll('.point-capitale-debug, .capitale').forEach(s => {
+    const taille = Math.max(tailleNormale, s.dataset.rayon)
+    const cx = parseFloat(s.dataset.cx);
+    const cy = parseFloat(s.dataset.cy);
+    s.setAttribute('width', taille);
+    s.setAttribute('height', taille);
+    s.setAttribute('x', cx - taille / 2);
+    s.setAttribute('y', cy - taille / 2);
+  });
+}
+
+
+// [latitude, longitude] par code pays
+
+Object.keys(P_info).forEach(id=>{
+  const cap = P_info[id].cordCap
+  if(cap)creerCapitale(id,cap.lat,cap.lng)
+})
+
+// Pour afficher un: 
+// svgMonde.appendChild(M_cap.get("FR"));
+// majTaillePoints(); // ajuste la taille au zoom actuel
+      // fin coordonnées des capitales
+
       // createHalo
 
       const SVG_NS = "http://www.w3.org/2000/svg";
@@ -47639,55 +47721,6 @@
         return subs;
       }
 
-      /* function addIslandHalos(path, {
-  margin = 3,          // écart du contour, en unités du SVG
-  maxSize = Infinity,  // ignore les sous-chemins plus grands (ex. l'île principale)
-  stroke = "#fff",
-  width = 1.5,         // épaisseur en pixels écran
-  strokeWidth = 2,
-} = {}) {
-  const parent = path.parentNode;
-  const g = document.createElementNS(SVG_NS, "g");
-  g.setAttribute("class", "halo");
-  // g.setAttribute("pointer-events", "none");
-  if (path.hasAttribute("transform"))
-    g.setAttribute("transform", path.getAttribute("transform"));
-
-  // path temporaire pour mesurer chaque sous-chemin
-  const tmp = document.createElementNS(SVG_NS, "path");
-  path.ownerSVGElement.append(tmp);
-
-  for (const d of splitSubpaths(path.getAttribute("d"))) {
-    tmp.setAttribute("d", d);
-    const b = tmp.getBBox();
-    const r = Math.max(b.width, b.height) / 2;
-    if (r === 0 || r * 2 > maxSize) continue;
-
-    const cx = b.x + b.width / 2, cy = b.y + b.height / 2;
-    const s = 1 + margin / r; // facteur pour gagner "margin" de chaque côté
-
-    const halo = document.createElementNS(SVG_NS, "path");
-    halo.setAttribute("d", d);
-    halo.setAttribute("transform", `translate(${cx} ${cy}) scale(${s}) translate(${-cx} ${-cy})`);
-    halo.setAttribute("fill", "transparent");
-    halo.setAttribute("pointer-events", "all");
-    halo.style.cursor = "pointer";
-    halo.setAttribute("stroke", stroke);
-    halo.setAttribute("stroke-width", width);
-    halo.setAttribute("vector-effect", "non-scaling-stroke"); // l'épaisseur ne grossit pas avec le scale
-    g.append(halo);
-  }
-
-  tmp.remove();
-  g.querySelector('path').style.strokeWidth = strokeWidth
-  parent.append(g);
-  return g;
-} */
-
-      // Utilisation
-      // addIslandHalos(document.querySelector("#MV"), { margin: 1, stroke: "#ffd54a",strokeWidth = 1, });
-      // Pour tout retirer
-      // document.querySelectorAll(".halo").forEach((el) => el.remove());
 
       function addIslandHalos(
         path,
@@ -48911,8 +48944,8 @@
 
         barreLegCalque.style.background = legendGradient();
 
-        getId("svgMonde").removeEventListener("click", fillInfosCalque);
-        getId("svgMonde").addEventListener("click", fillInfosCalque);
+        svgMonde.removeEventListener("click", fillInfosCalque);
+        svgMonde.addEventListener("click", fillInfosCalque);
         calqueAllC(ySupItem);
       }
 
@@ -50922,7 +50955,7 @@
             () => {
               zoomFactorSvg = initZoomFactorSvg;
               if (getVB().w < zoomFactorSvg) {
-                zoomToMax(getId("svgMonde"), 700);
+                zoomToMax(svgMonde, 700);
               }
 
               viewSub = false;
@@ -50935,9 +50968,9 @@
               btnListSub.remove();
               subName.remove();
               getId("crossSub").click();
-              getId("svgMonde")
+              /* svgMonde
                 .querySelectorAll("circle")
-                .forEach((c) => getId("svgMonde").append(c));
+                .forEach((c) => svgMonde.append(c)); */
               paths.forEach((p) => {
                 svgSub.contains(p) ? "" : p.classList.remove("viewSub");
               });
@@ -54353,9 +54386,16 @@
       let rightPath = getId('TV')
       let topPath = getId("GL");
 
+      let bottomPathProjM = getId('AQ')
+      let leftPathProjM = getId('UM-HQ')
+      let rightPathProjM = getId('TV')
+      let topPathProjM = getId("GL");
+
+
+
       // Marges autorisées (px écran) entre le bord du SVG et le path limite
       // const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
-      const MARGES = { haut: 80, bas: 0, gauche: 50, droite: 50 };
+      const MARGES = { haut: 120, bas: 0, gauche: 50, droite: 50 };
 
       function setVB({ x, y, w, h }) {
         svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
@@ -54446,7 +54486,7 @@
         );
         setVB({ x: newX, y: newY, w: newW, h: newH });
         halosVanish(newW);
-        // majTaillePoints();
+        majTaillePoints();
       }
 
       function panBy(dxPx, dyPx) {
@@ -54633,14 +54673,14 @@
           const e = ease(p);
           const vb = start.map((s, i) => s + (target[i] - s) * e);
 
-          setVB({ x: vb[0], y: vb[1], w: vb[2], h: vb[3] });
           // svg.setAttribute("viewBox", vb.join(" "));
           // if (vb.slice(2)[0] < (isMobile ? 200 : 550)) {
           //   L_elCircles.forEach((c) => (c.style.display = "flex"));
           // } else {
           //   L_elCircles.forEach((c) => (c.style.display = "none"));
           // }
-          // majTaillePoints();
+          setVB({ x: vb[0], y: vb[1], w: vb[2], h: vb[3] });
+          majTaillePoints();
 
           if (p < 1) requestAnimationFrame(frame);
           else {
@@ -54805,6 +54845,8 @@
         if (!viewSub) {
           original.parentNode.append(original);
           overlay.parentNode.append(overlay);
+          svgMonde.append(M_cap.get(pathId));
+          majTaillePoints(); // ajuste la taille au zoom actuel
           setTimeout(() => {
             overlay.style.opacity = "0.3";
           }, 20);
@@ -54813,7 +54855,7 @@
 
       function resetOverlay(p_id) {
         const overlay = overlay_m.get(p_id);
-
+        if(M_cap.get(p_id))M_cap.get(p_id).remove()
         //resetoverlay, colorcountry
         if (!viewSub && pathsId_m.get(p_id)?.parentNode?.id !== "svgMonde") {
           return;
@@ -54866,7 +54908,6 @@
         ).forEach((p) => {
           const status = idVisible_m.get(p.id);
           const visible = status && Object.values(status).every(Boolean);
-
           !calquing
             ? ((p.style.fill = visible ? pColor_m.get(p).current : ""),
               visible
@@ -54876,11 +54917,11 @@
 
           if (p === currentCountry && currentCountry != null) {
             const overlay = overlay_m.get(p.id);
-            svg.append(overlay);
+            svgMonde.append(overlay);
             darkenCountry(p.id, overlay);
 
             L_halos.forEach((id) => {
-              svg.append(M_halos.get(id));
+              svgMonde.append(M_halos.get(id));
               if (P_info[id].borders.includes(currentCountry.id))
                 svgMonde.append(pathsId_m.get(id));
             });
@@ -55484,7 +55525,7 @@
             ? colorCountry(id.slice(0, 2).toUpperCase())
             : colorCountry();
         }
-        svgMonde.querySelectorAll("circle").forEach((c) => svgMonde.append(c));
+        // svgMonde.querySelectorAll("circle").forEach((c) => svgMonde.append(c)); // c'était pour les anciens circle halos
       }
 
       //Script tools
@@ -55493,7 +55534,7 @@
         viewSub
           ? ((centerBtnTF = true), zoomCountry(currentCSub.id))
           : animateViewBox(
-              document.getElementById("svgMonde"),
+              svgMonde,
               initialViewBox,
               700,
             );
@@ -59543,28 +59584,7 @@
 
         fillContentD(Ld);
       });
-
-     
-
-      function majTaillePoints() {
-        const vb = getVB();
-        const rect = svgMonde.getBoundingClientRect();
-        if (!rect.width) return;
-
-        const tailleNormale = ICONE_TAILLE_PX * (vb.w / rect.width); // en unités du viewBox
-        svgMonde
-          .querySelectorAll(".point-capitale-debug, .capitale")
-          .forEach((s) => {
-            // const taille = Math.max(tailleNormale, s.dataset.rayon)
-            const taille = tailleNormale;
-            const cx = parseFloat(s.dataset.cx);
-            const cy = parseFloat(s.dataset.cy);
-            s.setAttribute("width", taille);
-            s.setAttribute("height", taille);
-            s.setAttribute("x", cx - taille / 2);
-            s.setAttribute("y", cy - taille / 2);
-          });
-      }
+       
       //**** fin script ephemère
     </script>
 
@@ -60411,6 +60431,16 @@
         if (!window.Capacitor?.isNativePlatform()) return;
         await InAppReview.requestReview();
       }
+
+
+
+
+     
+  //** script ephemere
+ /*Appeler TaillePoint quand on resize le svg, et placerPoint quand on clique sur le svg*/
+
+
+
     </script>
 
     <script src="ads.js"></script>
