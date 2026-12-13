@@ -3167,8 +3167,9 @@
 
       .Maps:has(#cadreStat.onlyMap) {
         #cadreStat {
-          top: calc(18vh + 1rem);
-          top: calc(env(safe-area-inset-top) + 1rem);
+            /* top: calc(18vh + 1rem);
+            top: calc(env(safe-area-inset-top) + 1rem); */
+            transform  : none;
           .arrowItmStat {
             display: none;
           }
@@ -3205,8 +3206,9 @@
         z-index: 140;
         color: white;
         gap: 0.8rem;
+        top: calc(env(safe-area-inset-top) + 1rem);
         bottom: 0;
-        top: 105%;
+        transform : translateY(calc(100% + 1rem));
         border-top-left-radius: 2rem;
         border-top-right-radius: 2rem;
         padding-top: 1rem;
@@ -3214,7 +3216,7 @@
         box-shadow: 0 0 2.5px rgba(0, 0, 0, 0.35);
         width: 100%;
         transition:
-          top 0.3s ease,
+          transform 0.4s ease,
           border-radius 0.3s ease,
           padding-top 0.3s ease;
 
@@ -3234,13 +3236,7 @@
         }
       }
       #cadreStat.active {
-        top: calc(18vh + 1rem);
-        top: calc(env(safe-area-inset-top) + 1rem);
-      }
-      #cadreStat.fullScreen {
-        top: 0;
-        border-radius: 0;
-        padding-top: calc(env(safe-area-inset-top) + 1rem);
+        transform : none;
       }
       #cadreStat:has(.bilan) {
         .lineInStat {
@@ -43563,7 +43559,9 @@
         cadre,
         cache,
         { onClose, seuil = 0.35, vitesseMin = 0.5 } = {},
+        content = null
       ) {
+        const newContent = content ? content : createEl('div')
         let drag = false,
           startY = 0,
           dy = 0,
@@ -43579,6 +43577,7 @@
           cadre.setPointerCapture(e.pointerId);
           cadre.style.transition = "none";
           cache.style.transition = "none";
+          newContent.style.transition = "none";
         };
 
         const move = (e) => {
@@ -43592,7 +43591,10 @@
           lastT = now;
 
           // 0 = ouvert, 1 = descendu de toute sa hauteur
-          cache.style.opacity = 1 - Math.min(1, dy / cadre.offsetHeight);
+           const p = clamp(0, dy / cadre.offsetHeight, 1);
+          cache.style.opacity = 1 - p;
+          newContent.style.transform = `scale(${0.95 + 0.05 * p})`;
+
         };
 
         const fin = () => {
@@ -43602,8 +43604,10 @@
           // on rend la main au CSS
           cadre.style.transition = "";
           cache.style.transition = "";
+          newContent.style.transition = "";
           cadre.style.transform = "";
           cache.style.opacity = "";
+          newContent.style.transform = "";
 
           if (dy > cadre.offsetHeight * seuil || vy > vitesseMin) onClose?.();
         };
@@ -60574,60 +60578,9 @@ svgMonde
 
       // Move stat
 
-      let moveStat;
-      let difYStat;
-      let startMoveStat;
-
-      cadreStat.addEventListener("pointerdown", (e) => {
-        if (tfNewEl) return;
-        cadreStat.setPointerCapture(e.pointerId);
-        startMoveStat = cadreStat.getBoundingClientRect().top;
-        cadreStat.style.top = startMoveStat + "px";
-        cadreStat.classList.remove("active");
-
-        moveStat = true;
-        const CY = e.clientY;
-        difYStat = CY - parseInt(cadreStat.style.top);
-        if (CY > query(".wrapperStatChoice").getBoundingClientRect().top)
-          moveStat = false;
-      });
-      document.addEventListener("pointermove", (e) => {
-        if (moveStat) {
-          cadreStat.style.transition = "none";
-          cadreStat.style.top = Math.max(0, e.clientY - difYStat) + "px";
-          contentCadre.style.transition = "none";
-          cacheStat.style.transition = "none";
-
-          contentCadre.style.transform = `scale(${0.95 + 0.05 * Math.min(1, Math.max(0, (cadreStat.getBoundingClientRect().top - window.innerHeight * 0.2) / (window.innerHeight * 0.5)))})`;
-          cacheStat.style.opacity =
-            1 -
-            Math.max(
-              0,
-              Math.min(
-                cadreStat.getBoundingClientRect().top /
-                  (window.innerHeight * 0.5),
-                1,
-              ),
-            );
-        }
-      });
-
-      document.addEventListener("pointerup", () => {
-        if (!moveStat) return;
-        cadreStat.style.transition = "";
-        moveStat = false;
-        if (
-          cadreStat.getBoundingClientRect().top < window.innerHeight * 0.25 &&
-          cadreStat.getBoundingClientRect().top - startMoveStat <= 20
-        ) {
-          cadreStat.style.top = "";
-          contentCadre.style.transition = "";
-          cacheStat.style.opacity = "1";
-          cadreStat.classList.add("active");
-        } else {
-          crossStat.click();
-        }
-      });
+     draggable(cadreStat, cacheStat, {
+        onClose: () => crossStat.click(),
+      }, contentCadre);
       //Fin move Stat
 
       const yearsSorted_m = new Map(); // années triées
@@ -62047,73 +62000,10 @@ svgMonde
       }
 
       // Move Pic
-      let movePic = false;
-      let startYPic = 0; // clientY au pointerdown
-      let dyPic = 0; // décalage actuel en px (>= 0)
+       draggable(cadrePic, cachePic, {
+        onClose: () => crossPic.click(),
+      },contentCadre);
 
-      cadrePic.addEventListener("pointerdown", (e) => {
-        if (tfNewEl) return;
-        // on ne démarre le drag que si le doigt est au-dessus du carousel
-        if (e.clientY > carouselPic.getBoundingClientRect().top) return;
-
-        cadrePic.setPointerCapture(e.pointerId);
-        movePic = true;
-        startYPic = e.clientY;
-        dyPic = 0;
-
-        // on fige la position ouverte en inline, sans transition
-        const topPic = cadrePic.getBoundingClientRect().top;
-        cadrePic.style.transition = "none";
-        cadrePic.style.transform = "translateY(0px)";
-        cadrePic.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
-        cachePic.classList.remove("active"); // sinon .active { transform: none } est écrasé de toute façon par l'inline, mais on retire pointer-events: all
-
-        cachePic.style.opacity =
-          1 - Math.max(0, Math.min(topPic / (window.innerHeight * 0.5), 1));
-        contentCadre.style.transition = "none";
-        cachePic.style.transition = "none";
-      });
-
-      document.addEventListener("pointermove", (e) => {
-        if (!movePic) return;
-
-        dyPic = Math.max(0, e.clientY - startYPic); // on ne peut pas monter au-dessus de la position ouverte
-        cadrePic.style.transform = `translateY(${dyPic}px)`;
-
-        const top = cadrePic.getBoundingClientRect().top; // inclut le transform
-        contentCadre.style.transform = `scale(${
-          0.95 +
-          0.05 *
-            Math.min(
-              1,
-              Math.max(
-                0,
-                (top - window.innerHeight * 0.2) / (window.innerHeight * 0.5),
-              ),
-            )
-        })`;
-        cachePic.style.opacity =
-          1 - Math.max(0, Math.min(top / (window.innerHeight * 0.5), 1));
-      });
-
-      document.addEventListener("pointerup", () => {
-        if (!movePic) return;
-        movePic = false;
-
-        cadrePic.style.transition = ""; // réactive la transition CSS
-        const top = cadrePic.getBoundingClientRect().top;
-
-        if (top < window.innerHeight * 0.25 && dyPic <= 20) {
-          // retour à la position ouverte
-          cadrePic.style.transform = ""; // laisse .active { transform: none } reprendre la main
-          contentCadre.style.transition = "";
-          cachePic.style.opacity = "1";
-          cadrePic.classList.add("active");
-          cachePic.classList.add("active");
-        } else {
-          crossPic.click();
-        }
-      });
 
       // Fin Move Pic
 
