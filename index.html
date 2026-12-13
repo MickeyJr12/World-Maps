@@ -59118,21 +59118,16 @@
         );
         M_dMaps.get(mapViewD).style.opacity = "0";
         setTimeout(() => {
-          L_couches.forEach((el) =>
-            M_dMaps.has(el.key) ? M_dMaps.get(el.key).remove() : "",
-          );
+          M_dMaps.get(mapViewD).remove()
+          mapViewD = null;
         }, 500);
-        mapViewD = null;
       }
       function setViewMaps(view, TF) {
         if (!TF) {
           resetViewMaps();
           return;
         }
-        resetVisibleP();
-        L_couches.forEach((el) =>
-          M_dMaps.has(el.key) ? M_dMaps.get(el.key).remove() : "",
-        );
+        resetVisibleP();      
         gPays.style.opacity = "0.25";
         if (currentCountry) {
           resetOverlay(currentCountry.id);
