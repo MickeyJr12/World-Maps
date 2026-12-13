@@ -52278,6 +52278,7 @@ function setFuseaux(e){
       }
       function setViewMaps(view, TF) {
         if(!TF){resetViewMaps(); return}
+        resetVisibleP()
         L_couches.forEach(el=>M_dMaps.has(el.key) ? (M_dMaps.get(el.key).remove(),S_couchesActives.delete(el.key)) : "")
         gPays.style.opacity = "0.25"
         if (currentCountry) {
@@ -59244,7 +59245,7 @@ function setFuseaux(e){
           e.stopPropagation();
           e.preventDefault();
         }
-        if(["fuseaux","lacs"].includes(mapViewD)){
+        if(["fuseaux","lacs","fleuves"].includes(mapViewD)){
           setFuseaux(event)
           return
         }
