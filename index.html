@@ -814,6 +814,10 @@
           opacity 0.2s ease;
       }
 
+      .gCouche {
+        transition: opacity 0.5s ease;
+      }
+
       #gPays {
         transition: opacity 0.5s ease;
       }
@@ -823,9 +827,12 @@
         }
       }
 
-      .gCouche {
-        transition: opacity 0.5s ease;
+      #gAirports{
+        path{
+          fill : white;
+        }
       }
+      
 
       #gFuseaux {
         pointer-events: none;
@@ -837,6 +844,11 @@
         }
       }
 
+      #gDeserts{
+        path {
+          fill : #e6b95a;
+        }
+      }
       #gZonesMontagnes{
         path{
         fill : rgba(245, 180, 80, 0.45);
@@ -29757,7 +29769,7 @@
                   </div>
                 </div>
 
-                <div class="itmCouche" data-view="aeroports">
+                <div class="itmCouche" data-view="airports">
                   <div class="divLeft">
                     <div class="boxIconeCouche">
                    <svg viewBox="0 0 512 470" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -29775,7 +29787,7 @@
 </svg>
 
                     </div>
-                    <span data-ilg="aeroports">Aéroports</span>
+                    <span data-ilg="airports">Aéroports</span>
                   </div>
 
                   <div class="divRight">
@@ -29830,116 +29842,8 @@
                 <div class="itmCouche" data-view="reliefs">
                   <div class="divLeft">
                     <div class="boxIconeCouche">
-                      <svg
-                        version="1.1"
-                        id="Layer_1"
-                        xmlns="http://www.w3.org/2000/svg"
-                        xmlns:xlink="http://www.w3.org/1999/xlink"
-                        viewBox="0 0 511.985 511.985"
-                        xml:space="preserve"
-                        fill="#000000"
-                      >
-                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                        <g
-                          id="SVGRepo_tracerCarrier"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        ></g>
-                        <g id="SVGRepo_iconCarrier">
-                          <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-                          <path
-                            style="fill: #9b5c5c"
-                            d="M445.201,492.047c4.172,10.969-2.03,19.938-13.764,19.938H80.542 c-11.734,0-17.921-8.969-13.765-19.938l110.778-292.053c4.156-10.968,17.031-18.374,28.608-16.437l28.78,4.796 c11.578,1.922,30.515,1.922,42.093,0l28.78-4.796c11.578-1.938,24.452,5.468,28.608,16.437L445.201,492.047z"
-                          ></path>
-                          <g>
-                            <path
-                              style="fill: #e8563f"
-                              d="M255.99,362.66c-5.891,0-10.672-4.765-10.672-10.671V245.336c0-5.891,4.781-10.671,10.672-10.671 c5.89,0,10.671,4.781,10.671,10.671v106.653C266.661,357.895,261.88,362.66,255.99,362.66z"
-                            ></path>
-                            <path
-                              style="fill: #e8563f"
-                              d="M202.663,298.663c-5.89,0-10.671-4.766-10.671-10.672v-53.327c0-5.891,4.781-10.671,10.671-10.671 c5.891,0,10.656,4.781,10.656,10.671v53.327C213.319,293.897,208.554,298.663,202.663,298.663z"
-                            ></path>
-                            <path
-                              style="fill: #e8563f"
-                              d="M309.316,277.335c-5.891,0-10.656-4.78-10.656-10.671v-35.203c0-5.89,4.766-10.655,10.656-10.655 s10.672,4.765,10.672,10.655v35.203C319.988,272.555,315.207,277.335,309.316,277.335z"
-                            ></path>
-                          </g>
-                          <path
-                            style="fill: #cbd0d8"
-                            d="M317.629,131.98c-0.344-0.422-8.281-10.469-0.75-18.031c16.749-16.812,7.796-37.436,0.688-46.045 c0,0-0.016-0.016-0.031-0.031l0,0l0,0c-1.953-2.359-4.906-3.875-8.219-3.875c-5.891,0-10.656,4.781-10.656,10.671 c0,2.594,0.922,4.968,2.453,6.812l0,0c0.016,0.016,2.266,2.938,3.359,6.656c1.281,4.359,0.469,7.578-2.703,10.765 c-16.703,16.765-7.797,37.718-0.75,46.468v-0.016c1.953,2.421,4.953,3.984,8.297,3.984c5.891,0,10.672-4.781,10.672-10.671 C319.988,136.137,319.097,133.808,317.629,131.98L317.629,131.98z"
-                          ></path>
-                          <path
-                            style="fill: #a9b1bc"
-                            d="M273.911,36.921C271.114,21,265.739,8.156,265.067,6.563c-0.016-0.031-0.031-0.063-0.047-0.094 c0-0.016-0.016-0.047-0.031-0.063l0,0C263.348,2.64,259.599,0,255.224,0c-5.891,0-10.672,4.781-10.672,10.672 c0,1.516,0.328,2.953,0.891,4.266l0,0c0.047,0.109,4.969,11.5,7.453,25.655c2.078,11.906,2.781,28.125-5.672,37.687 c-11.171,12.641-14.734,31.858-10.281,55.608c2.921,15.609,8.343,28.264,9.218,30.249c0,0.016,0,0.031,0.016,0.047 c0.047,0.109,0.078,0.188,0.094,0.203l0,0c1.672,3.703,5.391,6.281,9.719,6.281c5.89,0,10.671-4.766,10.671-10.671 c0-1.547-0.344-3.031-0.953-4.375h0.016c-5.469-12.187-16.578-47.296-2.516-63.217C274.348,79.81,278.052,60.623,273.911,36.921z"
-                          ></path>
-                          <path
-                            style="fill: #cbd0d8"
-                            d="M210.897,67.904c0-0.016-0.016-0.016-0.016-0.016c0-0.016,0-0.016,0-0.016h-0.016 c-1.953-2.359-4.906-3.875-8.203-3.875c-5.89,0-10.671,4.781-10.671,10.671c0,2.594,0.922,4.968,2.453,6.812l0,0 c0.031,0.016,2.281,2.938,3.359,6.656c1.281,4.359,0.469,7.578-2.703,10.765c-16.703,16.765-7.797,37.718-0.75,46.468v-0.016 c1.969,2.421,4.953,3.984,8.312,3.984c5.891,0,10.656-4.781,10.656-10.671c0-2.531-0.875-4.859-2.359-6.688l0,0 c-0.344-0.422-8.281-10.469-0.75-18.031C226.974,97.138,218.007,76.498,210.897,67.904z"
-                          ></path>
-                          <path
-                            style="fill: #fb6d51"
-                            d="M255.99,245.336c63.999,0,88.684-18.327,88.684-18.327l-10.249-27.015 c-4.156-10.968-17.03-18.374-28.608-16.437l-28.78,4.796c-11.578,1.922-30.515,1.922-42.093,0l-28.78-4.796 c-11.578-1.938-24.453,5.468-28.608,16.437l-11.766,31.015C165.789,231.008,191.992,245.336,255.99,245.336z"
-                          ></path>
-                        </g>
-                      </svg>
-                    </div>
-                    <span data-ilg="reliefs">Reliefs</span>
-                  </div>
 
-                  <div class="divRight">
-                    <div class="iconeCouche">
-                      <svg
-                        stroke="#86efac"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <path
-                          d="M9 20L3 17V4L9 7M9 20L15 17M9 20V7M15 17L21 20V7L15 4M15 17V4M9 7L15 4"
-                          stroke="#86efac"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        ></path>
-                      </svg>
-                    </div>
-                    <div class="infoBulle">
-                      <svg
-                        viewBox="0 -0.5 25 25"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                      >
-                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                        <g
-                          id="SVGRepo_tracerCarrier"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                        ></g>
-                        <g id="SVGRepo_iconCarrier">
-                          <path
-                            fill-rule="evenodd"
-                            clip-rule="evenodd"
-                            d="M5.5 11V13C5.5 16.3137 8.18629 19 11.5 19H13.5C16.8137 19 19.5 16.3137 19.5 13V11C19.5 7.68629 16.8137 5 13.5 5H11.5C8.18629 5 5.5 7.68629 5.5 11Z"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          ></path>
-                          <path
-                            d="M11.75 16C11.75 16.4142 12.0858 16.75 12.5 16.75C12.9142 16.75 13.25 16.4142 13.25 16H11.75ZM12.5 11H13.25C13.25 10.5858 12.9142 10.25 12.5 10.25V11ZM11.5 10.25C11.0858 10.25 10.75 10.5858 10.75 11C10.75 11.4142 11.0858 11.75 11.5 11.75V10.25ZM12.5 16.75C12.9142 16.75 13.25 16.4142 13.25 16C13.25 15.5858 12.9142 15.25 12.5 15.25V16.75ZM11.5 15.25C11.0858 15.25 10.75 15.5858 10.75 16C10.75 16.4142 11.0858 16.75 11.5 16.75V15.25ZM12.5 15.25C12.0858 15.25 11.75 15.5858 11.75 16C11.75 16.4142 12.0858 16.75 12.5 16.75V15.25ZM13.5 16.75C13.9142 16.75 14.25 16.4142 14.25 16C14.25 15.5858 13.9142 15.25 13.5 15.25V16.75ZM13.25 8C13.25 7.58579 12.9142 7.25 12.5 7.25C12.0858 7.25 11.75 7.58579 11.75 8H13.25ZM11.75 9C11.75 9.41421 12.0858 9.75 12.5 9.75C12.9142 9.75 13.25 9.41421 13.25 9H11.75ZM13.25 16V11H11.75V16H13.25ZM12.5 10.25H11.5V11.75H12.5V10.25ZM12.5 15.25H11.5V16.75H12.5V15.25ZM12.5 16.75H13.5V15.25H12.5V16.75ZM11.75 8V9H13.25V8H11.75Z"
-                            fill="currentColor"
-                          ></path>
-                        </g>
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="itmCouche" data-view="sommets">
-                  <div class="divLeft">
-                    <div class="boxIconeCouche">
-                      <svg
+                       <svg
                         version="1.1"
                         id="Layer_1"
                         xmlns="http://www.w3.org/2000/svg"
@@ -30025,7 +29929,116 @@
                         </g>
                       </svg>
                     </div>
-                    <span data-ilg="sommets">Sommets</span>
+                    <span data-ilg="reliefs">Reliefs</span>
+                  </div>
+
+                  <div class="divRight">
+                    <div class="iconeCouche">
+                      <svg
+                        stroke="#86efac"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M9 20L3 17V4L9 7M9 20L15 17M9 20V7M15 17L21 20V7L15 4M15 17V4M9 7L15 4"
+                          stroke="#86efac"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div class="infoBulle">
+                      <svg
+                        viewBox="0 -0.5 25 25"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                        <g
+                          id="SVGRepo_tracerCarrier"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></g>
+                        <g id="SVGRepo_iconCarrier">
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M5.5 11V13C5.5 16.3137 8.18629 19 11.5 19H13.5C16.8137 19 19.5 16.3137 19.5 13V11C19.5 7.68629 16.8137 5 13.5 5H11.5C8.18629 5 5.5 7.68629 5.5 11Z"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          ></path>
+                          <path
+                            d="M11.75 16C11.75 16.4142 12.0858 16.75 12.5 16.75C12.9142 16.75 13.25 16.4142 13.25 16H11.75ZM12.5 11H13.25C13.25 10.5858 12.9142 10.25 12.5 10.25V11ZM11.5 10.25C11.0858 10.25 10.75 10.5858 10.75 11C10.75 11.4142 11.0858 11.75 11.5 11.75V10.25ZM12.5 16.75C12.9142 16.75 13.25 16.4142 13.25 16C13.25 15.5858 12.9142 15.25 12.5 15.25V16.75ZM11.5 15.25C11.0858 15.25 10.75 15.5858 10.75 16C10.75 16.4142 11.0858 16.75 11.5 16.75V15.25ZM12.5 15.25C12.0858 15.25 11.75 15.5858 11.75 16C11.75 16.4142 12.0858 16.75 12.5 16.75V15.25ZM13.5 16.75C13.9142 16.75 14.25 16.4142 14.25 16C14.25 15.5858 13.9142 15.25 13.5 15.25V16.75ZM13.25 8C13.25 7.58579 12.9142 7.25 12.5 7.25C12.0858 7.25 11.75 7.58579 11.75 8H13.25ZM11.75 9C11.75 9.41421 12.0858 9.75 12.5 9.75C12.9142 9.75 13.25 9.41421 13.25 9H11.75ZM13.25 16V11H11.75V16H13.25ZM12.5 10.25H11.5V11.75H12.5V10.25ZM12.5 15.25H11.5V16.75H12.5V15.25ZM12.5 16.75H13.5V15.25H12.5V16.75ZM11.75 8V9H13.25V8H11.75Z"
+                            fill="currentColor"
+                          ></path>
+                        </g>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="itmCouche" data-view="volcans">
+                  <div class="divLeft">
+                    <div class="boxIconeCouche">
+                       <svg
+                        version="1.1"
+                        id="Layer_1"
+                        xmlns="http://www.w3.org/2000/svg"
+                        xmlns:xlink="http://www.w3.org/1999/xlink"
+                        viewBox="0 0 511.985 511.985"
+                        xml:space="preserve"
+                        fill="#000000"
+                      >
+                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                        <g
+                          id="SVGRepo_tracerCarrier"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></g>
+                        <g id="SVGRepo_iconCarrier">
+                          <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                          <path
+                            style="fill: #9b5c5c"
+                            d="M445.201,492.047c4.172,10.969-2.03,19.938-13.764,19.938H80.542 c-11.734,0-17.921-8.969-13.765-19.938l110.778-292.053c4.156-10.968,17.031-18.374,28.608-16.437l28.78,4.796 c11.578,1.922,30.515,1.922,42.093,0l28.78-4.796c11.578-1.938,24.452,5.468,28.608,16.437L445.201,492.047z"
+                          ></path>
+                          <g>
+                            <path
+                              style="fill: #e8563f"
+                              d="M255.99,362.66c-5.891,0-10.672-4.765-10.672-10.671V245.336c0-5.891,4.781-10.671,10.672-10.671 c5.89,0,10.671,4.781,10.671,10.671v106.653C266.661,357.895,261.88,362.66,255.99,362.66z"
+                            ></path>
+                            <path
+                              style="fill: #e8563f"
+                              d="M202.663,298.663c-5.89,0-10.671-4.766-10.671-10.672v-53.327c0-5.891,4.781-10.671,10.671-10.671 c5.891,0,10.656,4.781,10.656,10.671v53.327C213.319,293.897,208.554,298.663,202.663,298.663z"
+                            ></path>
+                            <path
+                              style="fill: #e8563f"
+                              d="M309.316,277.335c-5.891,0-10.656-4.78-10.656-10.671v-35.203c0-5.89,4.766-10.655,10.656-10.655 s10.672,4.765,10.672,10.655v35.203C319.988,272.555,315.207,277.335,309.316,277.335z"
+                            ></path>
+                          </g>
+                          <path
+                            style="fill: #cbd0d8"
+                            d="M317.629,131.98c-0.344-0.422-8.281-10.469-0.75-18.031c16.749-16.812,7.796-37.436,0.688-46.045 c0,0-0.016-0.016-0.031-0.031l0,0l0,0c-1.953-2.359-4.906-3.875-8.219-3.875c-5.891,0-10.656,4.781-10.656,10.671 c0,2.594,0.922,4.968,2.453,6.812l0,0c0.016,0.016,2.266,2.938,3.359,6.656c1.281,4.359,0.469,7.578-2.703,10.765 c-16.703,16.765-7.797,37.718-0.75,46.468v-0.016c1.953,2.421,4.953,3.984,8.297,3.984c5.891,0,10.672-4.781,10.672-10.671 C319.988,136.137,319.097,133.808,317.629,131.98L317.629,131.98z"
+                          ></path>
+                          <path
+                            style="fill: #a9b1bc"
+                            d="M273.911,36.921C271.114,21,265.739,8.156,265.067,6.563c-0.016-0.031-0.031-0.063-0.047-0.094 c0-0.016-0.016-0.047-0.031-0.063l0,0C263.348,2.64,259.599,0,255.224,0c-5.891,0-10.672,4.781-10.672,10.672 c0,1.516,0.328,2.953,0.891,4.266l0,0c0.047,0.109,4.969,11.5,7.453,25.655c2.078,11.906,2.781,28.125-5.672,37.687 c-11.171,12.641-14.734,31.858-10.281,55.608c2.921,15.609,8.343,28.264,9.218,30.249c0,0.016,0,0.031,0.016,0.047 c0.047,0.109,0.078,0.188,0.094,0.203l0,0c1.672,3.703,5.391,6.281,9.719,6.281c5.89,0,10.671-4.766,10.671-10.671 c0-1.547-0.344-3.031-0.953-4.375h0.016c-5.469-12.187-16.578-47.296-2.516-63.217C274.348,79.81,278.052,60.623,273.911,36.921z"
+                          ></path>
+                          <path
+                            style="fill: #cbd0d8"
+                            d="M210.897,67.904c0-0.016-0.016-0.016-0.016-0.016c0-0.016,0-0.016,0-0.016h-0.016 c-1.953-2.359-4.906-3.875-8.203-3.875c-5.89,0-10.671,4.781-10.671,10.671c0,2.594,0.922,4.968,2.453,6.812l0,0 c0.031,0.016,2.281,2.938,3.359,6.656c1.281,4.359,0.469,7.578-2.703,10.765c-16.703,16.765-7.797,37.718-0.75,46.468v-0.016 c1.969,2.421,4.953,3.984,8.312,3.984c5.891,0,10.656-4.781,10.656-10.671c0-2.531-0.875-4.859-2.359-6.688l0,0 c-0.344-0.422-8.281-10.469-0.75-18.031C226.974,97.138,218.007,76.498,210.897,67.904z"
+                          ></path>
+                          <path
+                            style="fill: #fb6d51"
+                            d="M255.99,245.336c63.999,0,88.684-18.327,88.684-18.327l-10.249-27.015 c-4.156-10.968-17.03-18.374-28.608-16.437l-28.78,4.796c-11.578,1.922-30.515,1.922-42.093,0l-28.78-4.796 c-11.578-1.938-24.453,5.468-28.608,16.437l-11.766,31.015C165.789,231.008,191.992,245.336,255.99,245.336z"
+                          ></path>
+                        </g>
+                      </svg>
+                    </div>
+                    <span data-ilg="volcans">Volcans</span>
                   </div>
 
                   <div class="divRight">
@@ -41326,9 +41339,41 @@
             />
           </g>
 
-          <g id="gReliefs">
-          
+          <g id="gDeserts">
+<path id="ds-sahara" data-nom="Sahara" d="M1093 271L1100 271L1115 266L1161 267L1167 264L1169 267L1168 271L1171 275L1176 283L1187 307L1191 311L1189 310L1191 318L1198 324L1210 374L1207 378L1208 384L1207 387L1203 383L1202 376L1200 374L1197 375L1193 391L1186 397L1184 402L1185 413L1177 416L1164 415L1163 417L1147 414L1145 410L1142 412L1129 410L1122 412L1117 408L1114 409L1116 411L1110 413L1109 410L1111 405L1109 404L1099 401L1094 401L1099 409L1097 411L1089 401L1086 404L1087 412L1081 413L1079 411L1073 394L1069 391L1061 391L1055 388L1046 382L1029 382L1026 383L1017 382L998 384L990 382L984 374L979 376L981 371L985 370L989 367L984 367L984 364L993 361L999 363L999 361L993 360L983 363L973 371L975 371L973 377L955 374L931 377L924 376L910 370L910 363L913 356L913 348L911 344L913 337L908 331L921 305L924 295L928 291L934 282L944 281L957 276L1029 236L1044 239L1062 255L1077 261Z"/>
+<path id="ds-desert-libyque" data-nom="Désert libyque" d="M1130 257L1134 257L1141 259L1159 265L1162 269L1160 278L1161 286L1170 297L1172 297L1171 300L1175 315L1173 320L1172 319L1169 320L1163 333L1165 347L1167 352L1170 353L1178 343L1181 345L1185 356L1183 362L1178 365L1177 375L1176 379L1180 390L1180 405L1177 409L1178 412L1174 417L1165 415L1162 417L1157 415L1148 414L1145 411L1139 413L1129 410L1122 412L1117 408L1114 408L1113 359L1104 334L1107 316L1106 310L1100 309L1097 303L1096 295L1099 287L1095 279L1099 266L1102 265L1104 261L1103 255L1105 251L1108 249L1114 248L1118 250L1120 253L1129 255Z"/>
+<path id="ds-desert-de-gobi" data-nom="Désert de Gobi" d="M1562 172L1566 182L1565 185L1549 187L1545 194L1542 195L1524 192L1524 197L1520 201L1521 212L1519 214L1514 215L1502 211L1492 204L1472 200L1467 198L1460 189L1460 181L1456 171L1459 170L1477 173L1488 171L1495 167L1515 167L1528 153L1531 152L1550 155Z"/>
+<path id="ds-desert-du-kalahari" data-nom="Désert du Kalahari" d="M1103 643L1119 648L1129 648L1131 657L1134 661L1135 666L1132 710L1123 700L1119 704L1113 695L1108 697L1098 688L1102 681L1099 677L1099 671L1093 665L1090 652L1083 641L1084 633L1076 618L1072 600L1075 600L1079 605L1088 609L1094 622L1096 637Z"/>
+<path id="ds-rub-al-khali" data-nom="Rub al-Khali" d="M1279 320L1285 319L1293 311L1296 313L1301 320L1302 328L1300 337L1297 342L1288 352L1275 355L1257 364L1252 364L1247 362L1243 357L1244 345L1258 325L1264 313L1265 308L1270 311L1275 319Z"/>
+<path id="ds-tenere" data-nom="Ténéré" d="M1087 381L1084 384L1065 377L1059 373L1056 367L1052 344L1048 341L1048 336L1051 329L1044 305L1047 304L1050 306L1055 312L1059 321L1074 329L1082 330L1086 336L1088 340L1088 347L1086 363L1089 375Z"/>
+<path id="ds-desert-de-chihuahua" data-nom="Désert de Chihuahua" d="M458 239L457 244L459 243L457 250L457 252L460 252L461 256L463 253L460 249L462 245L468 240L467 257L472 258L475 262L477 267L475 271L474 272L471 270L464 273L464 280L469 289L471 288L468 297L464 301L454 299L448 308L446 308L442 299L446 296L443 290L443 288L440 289L444 278L445 272L439 267L437 263L434 263L432 265L432 260L427 259L434 248L434 244L437 244L443 251L445 248L448 250L450 246L456 239Z"/>
+<path id="ds-kyzylkoum" data-nom="Kyzylkoum" d="M1307 161L1333 181L1335 186L1335 192L1332 203L1328 201L1320 200L1315 204L1316 205L1315 207L1308 201L1303 194L1299 193L1286 183L1283 176L1286 173L1283 166L1284 158L1285 155L1293 154Z"/>
+<path id="ds-karakoum" data-nom="Karakoum" d="M1285 172L1283 176L1287 184L1303 194L1308 201L1315 207L1316 205L1315 204L1320 200L1328 201L1332 203L1322 222L1318 226L1313 225L1303 222L1281 207L1277 202L1273 192L1280 179L1283 166Z"/>
+<path id="ds-desert-occidental" data-nom="Désert occidental" d="M1131 266L1162 267L1163 273L1161 280L1162 286L1169 294L1171 296L1173 295L1172 300L1174 303L1134 305Z"/>
+<path id="ds-el-djouf" data-nom="El Djouf" d="M975 336L960 349L953 349L943 341L941 337L941 334L953 320L961 313L970 309L981 310L986 318L985 325Z"/>
+<path id="ds-grand-desert-de-sable" data-nom="Grand désert de sable" d="M1662 654L1653 652L1652 645L1654 639L1661 629L1673 625L1692 627L1693 631L1692 639L1687 648L1680 652Z"/>
+<path id="ds-desert-du-thar" data-nom="Désert du Thar" d="M1368 307L1364 305L1360 287L1370 275L1384 266L1386 265L1390 265L1393 268L1395 275L1392 285L1385 293L1380 303Z"/>
+<path id="ds-grand-desert-de-victoria" data-nom="Grand désert de Victoria" d="M1660 682L1689 685L1693 688L1693 693L1689 701L1682 703L1672 704L1651 703L1647 701L1648 694L1655 685Z"/>
+<path id="ds-desert-de-nubie" data-nom="Désert de Nubie" d="M1194 344L1185 355L1181 344L1179 342L1173 348L1171 353L1167 352L1164 337L1164 332L1169 324L1198 324L1201 340Z"/>
+<path id="ds-desert-de-sonora" data-nom="Désert de Sonora" d="M427 237L427 239L434 248L425 260L426 266L425 272L423 276L423 284L421 285L420 283L417 282L415 275L414 264L416 260L408 255L405 268L404 267L403 264L405 251L404 247L406 244L405 241L408 243L411 242L413 239L424 234Z"/>
+<path id="ds-desert-du-taklamakan" data-nom="Désert du Taklamakan" d="M1420 218L1409 218L1397 215L1390 211L1388 207L1392 205L1396 200L1416 197L1426 198L1431 202L1433 207Z"/>
+<path id="ds-desert-de-syrie" data-nom="Désert de Syrie" d="M1210 265L1203 264L1197 261L1192 257L1189 248L1191 242L1207 240L1216 243L1222 249L1224 254L1222 260Z"/>
+<path id="ds-desert-d-atacama" data-nom="Désert d&#x27;Atacama" d="M622 620L634 651L637 657L638 665L636 667L636 675L633 682L633 692L630 688L627 687L627 673L623 657L624 655L624 645L619 623L620 623Z"/>
+<path id="ds-erg-chech" data-nom="Erg Chech" d="M985 317L980 319L977 317L969 316L968 310L982 300L985 294L986 289L993 281L998 282L998 287L1000 292L996 294L990 307L990 311Z"/>
+<path id="ds-desert-du-namib" data-nom="Désert du Namib" d="M1088 685L1086 682L1079 680L1079 672L1077 664L1078 653L1064 621L1064 605L1067 597L1069 587L1073 581L1070 590L1066 614L1068 620L1071 625L1075 637L1079 644L1082 655L1083 668L1091 683L1091 685Z"/>
+<path id="ds-tassili-n-ajjer" data-nom="Tassili n&#x27;Ajjer" d="M1035 285L1039 291L1044 293L1050 292L1049 295L1054 300L1056 297L1058 308L1062 315L1060 320L1057 318L1055 312L1047 304L1045 303L1044 305L1040 306L1037 306L1037 300L1035 298L1034 298L1033 301L1032 302L1030 301L1026 289L1029 287L1030 289L1032 286L1032 288L1034 291L1034 288Z"/>
+<path id="ds-grand-erg-oriental" data-nom="Grand Erg oriental" d="M1037 276L1025 278L1025 275L1021 274L1023 270L1034 262L1044 248L1047 249L1051 265Z"/>
+<path id="ds-desert-de-gibson" data-nom="Désert de Gibson" d="M1664 677L1654 675L1652 673L1653 669L1655 664L1658 661L1663 658L1668 657L1675 661L1676 666L1671 674Z"/>
+<path id="ds-grand-erg-occidental" data-nom="Grand Erg occidental" d="M1017 255L1015 265L1009 269L1001 270L998 274L995 273L989 267L988 264L989 263L1004 261L1007 258L1007 254L1009 254L1011 252L1015 252Z"/>
+<path id="ds-dasht-e-lut" data-nom="Dasht-e Lut" d="M1310 269L1304 268L1294 260L1289 251L1289 243L1295 246L1310 262L1311 267Z"/>
+<path id="ds-mourzouq" data-nom="Mourzouq" d="M1075 313L1070 315L1066 314L1064 311L1062 308L1065 297L1072 295L1078 297Z"/>
+<path id="ds-great-salt-lake-desert" data-nom="Great Salt Lake Desert" d="M442 201L440 201L441 196L447 191L448 193Z"/>
+</g>
 
+
+<g id="gAirports" class="gCouche"></g>
+<g id="gVolcans" class="gCouche"></g>
+          <g id="gReliefs" class="gCouche">
   <image id="relief-img" href="relief-equal-earth.webp" x="0" y="0" width="2000" height="974"/>
 <g id="gZonesMontagnes">
 <path id="mt-andes" data-nom="Andes" d="M623 403L624 409L636 409L637 411L621 414L602 432L603 439L592 457L590 470L574 482L570 497L571 521L582 534L584 555L597 571L627 591L645 613L656 619L660 636L659 678L655 687L659 695L653 702L652 718L648 724L649 744L651 747L654 747L655 784L657 792L662 802L667 833L676 847L683 851L685 856L684 857L677 854L681 855L681 851L677 853L677 855L674 853L674 851L679 850L674 849L673 852L670 851L672 849L670 850L668 847L670 847L672 846L674 849L673 845L669 843L672 845L669 847L667 845L661 838L664 840L664 839L663 840L660 837L659 835L661 835L658 833L661 833L659 829L658 832L658 831L655 827L657 826L655 826L654 823L659 824L656 821L654 823L653 821L651 808L654 808L651 805L653 802L650 800L647 787L649 788L644 778L637 739L628 709L628 678L623 659L624 646L619 624L611 615L597 606L583 593L582 587L568 559L557 531L555 521L557 506L557 502L556 506L556 505L554 507L553 505L554 489L565 477L572 458L575 445L576 423L578 422L581 430L594 418L592 402L601 403L605 406L602 414L604 419L607 419L608 415L606 407L616 402ZM689 856L706 860L713 862L697 863L685 860L690 860L686 858L687 856L688 858L695 861Z"/>
@@ -41418,8 +41463,8 @@
 <path id="mt-cordillere-cantabrique" data-nom="Cordillère Cantabrique" d="M967 179L990 180L990 182L968 184L964 182Z"/>
 <path id="mt-torngat" data-nom="Torngat" d="M731 85L731 88L732 89L730 90L733 90L733 92L728 92L728 91L726 90L729 85Z"/>
 </g>
-<g id="gSommets">
 
+<g id="gSommets">
 <path class="sommet" data-taillenormale="14" data-nom="Everest" data-alt="8848" d="M1455.5 275.0L1461.5 286.0L1449.5 286.0Z" fill="#6A563D"/>
 <path class="sommet" data-taillenormale="14" data-nom="K2" data-alt="8611" d="M1386.0 220.9L1392.0 231.9L1380.0 231.9Z"/>
 <path class="sommet" data-taillenormale="14" data-nom="Dhaulagiri" data-alt="8172" d="M1436.4 270.0L1442.4 281.0L1430.4 281.0Z"/>
@@ -43489,6 +43534,24 @@
           D_crtStreak[mode] = 0;
         }
       }
+
+
+       function projeter(lat, lon) { // projeter dans coordonnée sur la map
+        const rad = Math.PI / 180,
+          M = Math.sqrt(3) / 2;
+        const t = Math.asin(M * Math.sin(lat * rad)),
+          t2 = t * t,
+          t6 = t2 * t2 * t2;
+        const x =
+          (lon * rad * Math.cos(t)) /
+          (M * (1.340264 - 0.243318 * t2 + t6 * (0.006251 + 0.034164 * t2)));
+        const y =
+          t * (1.340264 - 0.081106 * t2 + t6 * (0.000893 + 0.003796 * t2));
+        const S = 369.4631353467963;
+        return [1000 + S * x, 486.7169753874045 - S * y];
+      }
+
+
 
       // Plus le seuil est grand plus il faut baisser le cadre
       function draggable(
@@ -59084,7 +59147,10 @@
         }, 150);
       });
       // script svgMonde
+      
 
+      // Étapes : 1) Déclarer le g; 2) Rajouter sa clefs dans L_couche et setViewMaps 3) Rajouter dans M_dMaps;
+      const SVG_NS = "http://www.w3.org/2000/svg";
       const svgMonde = document.querySelector("svg.monde");
       const gGrid = getId("gGrid");
       const gSubs = getId("gSubs");
@@ -59094,6 +59160,9 @@
       const gFleuves = getId("gFleuves");
       const gBandesH = getId("gBandesH");
       const gFuseaux = getId("gFuseaux");
+      const gDeserts = getId("gDeserts");
+      const gVolcans = getId("gVolcans");
+      const gAirports = getId("gAirports");
       const M_dMaps = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
       const L_pfl = []; // stock les paths des fleuves
       const L_pl = []; // stock les paths des lacs/réservoirs
@@ -59101,27 +59170,33 @@
         "fleuves",
         "lacs",
         "fuseaux",
-        "aeroports",
-        "volcans",
         "reliefs",
+        "volcans",
         "deserts",
+        "airports",
       ];
       let mapViewD = null; // true si on active les fleuves/lacs
       let colorBandeH = "#8e44ad"; // couleurs de la bande du fuseaux horaire sélectionné
 
       M_dMaps.set("fleuves", gFleuves);
+      M_dMaps.set("deserts", gDeserts);
       M_dMaps.set("lacs", gLacs);
       M_dMaps.set("grid", gGrid);
       M_dMaps.set("fuseaux", gFuseaux);
       M_dMaps.set("reliefs", gReliefs);
+      M_dMaps.set("airports", gAirports);
+      M_dMaps.set("volcans", gVolcans);
       gFleuves.querySelectorAll("path").forEach((p) => L_pfl.push(p));
       gLacs.querySelectorAll("path").forEach((p) => L_pl.push(p));
 
       gFleuves.remove();
       gLacs.remove();
+      gAirports.remove();
+      gVolcans.remove();
       gReliefs.remove();
       gGrid.remove();
       gFuseaux.remove();
+      gDeserts.remove();
 
       const itmsCouche = queryAll(".itmCouche");
 
@@ -59134,6 +59209,55 @@
           e.stopPropagation();
         });
       });
+
+  
+
+        const D_land = {
+          "volcans" :{g: gVolcans,class:"volcan", vb : "0 0 221 152", icone : `<path d="M160.19 17.838L217.939 123.244C221.666 130.049 221.909 137.15 218.605 142.726C215.486 147.991 209.73 151.011 202.814 151.011H18.1056C11.1896 151.011 5.43464 147.992 2.31464 142.726C-0.98936 137.15 -0.74636 130.05 2.98064 123.245L60.7276 17.839C65.1656 9.735 73.8566 3.211 82.7226 0.750999L134.777 0C144.756 1.544 155.179 8.692 160.19 17.838Z" fill="black"/>
+<path d="M79.959 18.5117L67.459 37.5117L34.459 131.512L201.459 137.012L134.459 18.5117H79.959Z" fill="#FD8300" stroke="black"/>
+<path d="M209.167 128.049L151.419 22.6427C147.513 15.5127 138.263 9.67969 130.862 9.67969H90.0539C82.6539 9.67969 73.4029 15.5127 69.4969 22.6427L11.7509 128.049C7.8449 135.18 10.7049 141.012 18.1049 141.012H202.813C210.214 141.012 213.073 135.18 209.167 128.049ZM172.955 126.643L131.552 66.1287C127.015 59.4987 120.08 59.8857 116.141 66.9897L113.543 71.6757C109.604 78.7797 104.1 78.2327 101.312 70.4577L94.1219 50.4047C91.3339 42.6297 85.9279 42.0497 82.1089 49.1147C78.2899 56.1797 74.8239 55.1037 74.4069 46.7247L73.9079 36.7057C73.4909 28.3257 79.2039 21.3377 86.6029 21.1767L123.509 20.3747C130.907 20.2137 139.322 26.4057 142.203 34.1367L175.962 124.644C178.845 132.375 177.492 133.274 172.955 126.643Z" fill="#6A563D"/>
+`},
+          "airports": {g: gAirports,class:"airport" ,vb:"0 0 122.88 122.88", icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <style type="text/css"> .st0{fill-rule:evenodd;clip-rule:evenodd;} </style> <g> <path class="st0" d="M16.63,105.75c0.01-4.03,2.3-7.97,6.03-12.38L1.09,79.73c-1.36-0.59-1.33-1.42-0.54-2.4l4.57-3.9 c0.83-0.51,1.71-0.73,2.66-0.47l26.62,4.5l22.18-24.02L4.8,18.41c-1.31-0.77-1.42-1.64-0.07-2.65l7.47-5.96l67.5,18.97L99.64,7.45 c6.69-5.79,13.19-8.38,18.18-7.15c2.75,0.68,3.72,1.5,4.57,4.08c1.65,5.06-0.91,11.86-6.96,18.86L94.11,43.18l18.97,67.5 l-5.96,7.47c-1.01,1.34-1.88,1.23-2.65-0.07L69.43,66.31L45.41,88.48l4.5,26.62c0.26,0.94,0.05,1.82-0.47,2.66l-3.9,4.57 c-0.97,0.79-1.81,0.82-2.4-0.54l-13.64-21.57c-4.43,3.74-8.37,6.03-12.42,6.03C16.71,106.24,16.63,106.11,16.63,105.75 L16.63,105.75z"></path> </g> </g>`}
+
+        }
+         function creerReperes(id, lat, lon, tailleMin = 1,taillenormale,vb,icone,classe,g, map = null) {
+        const [x, y] = projeter(lat, lon);
+        const s = document.createElementNS(SVG_NS, "svg");
+
+        s.setAttribute("viewBox", vb);
+        s.setAttribute("class", classe);
+        s.dataset.id = id;
+        s.dataset.cx = x;
+        s.dataset.cy = y;
+        s.dataset.rayon = tailleMin; // taille minimale, en unités de la carte
+        s.dataset.taillenormale = taillenormale; // taille que ça doit faire normalement
+        s.dataset.country = id;
+
+        // taille de départ, sinon un <svg> imbriqué prend toute la carte
+        s.setAttribute("width", tailleMin);
+        s.setAttribute("height", tailleMin);
+        s.setAttribute("x", x - tailleMin / 2);
+        s.setAttribute("y", y - tailleMin / 2);
+
+        s.style.pointerEvents = "none";
+        s.style.overflow = "visible";
+        s.innerHTML = icone;
+        if(map)map.set(id, s);
+        if(g)g.append(s)
+        return s;
+      }
+
+      L_airports.forEach(el=>{
+        const d = D_land.airports
+        creerReperes(el.id,el.lat,el.lng,1.4,14,d.vb,d.icone,d.class,d.g)
+      })
+    
+      L_volcans.forEach(el=>{
+        const d = D_land.volcans
+        creerReperes(el.id,el.lat,el.lng,1.4,14,d.vb,d.icone,d.class,d.g)
+      })
+
+
 
       //  Script fuseaux
       // Fuseaux horaires : style des paths uniquement.
@@ -59199,7 +59323,7 @@
         }
         ;[wrapperTool, openSearch].forEach((el) => el.classList.add("viewMaps"));
         requestAnimationFrame(() => {
-          if (["fleuves", "lacs", "fuseaux","reliefs"].includes(view)) {
+          if (["fleuves", "lacs", "fuseaux","reliefs","deserts","volcans","airports"].includes(view)) {
             const couche = M_dMaps.get(view);
             couche.style.opacity = "0";
             svgMonde.append(couche);
@@ -59210,6 +59334,7 @@
               });
               colorerBandeFH(gBandesH, 0, colorBandeH);
             }
+            majTaillePoints()
             requestAnimationFrame(() => (couche.style.opacity = ""));
           }
         });
@@ -59530,7 +59655,6 @@
 
       // Coordonnés des capitales
       let M_cap = new Map();
-      const SVG_NS2 = "http://www.w3.org/2000/svg";
       const ICONE_TAILLE_PX = 12.5; // taille de l'icône à l'écran
 
       const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
@@ -59541,7 +59665,7 @@
       // Crée l'étoile d'une capitale et la range dans M_cap (sans l'afficher)
       function creerCapitale(id, lat, lon, tailleMin = 1) {
         const [x, y] = projeter(lat, lon);
-        const s = document.createElementNS(SVG_NS2, "svg");
+        const s = document.createElementNS(SVG_NS, "svg");
 
         s.setAttribute("viewBox", ICONE_VIEWBOX);
         s.setAttribute("class", "capitale");
@@ -59566,20 +59690,7 @@
         return s;
       }
 
-      function projeter(lat, lon) {
-        const rad = Math.PI / 180,
-          M = Math.sqrt(3) / 2;
-        const t = Math.asin(M * Math.sin(lat * rad)),
-          t2 = t * t,
-          t6 = t2 * t2 * t2;
-        const x =
-          (lon * rad * Math.cos(t)) /
-          (M * (1.340264 - 0.243318 * t2 + t6 * (0.006251 + 0.034164 * t2)));
-        const y =
-          t * (1.340264 - 0.081106 * t2 + t6 * (0.000893 + 0.003796 * t2));
-        const S = 369.4631353467963;
-        return [1000 + S * x, 486.7169753874045 - S * y];
-      }
+     
 
       function majTaillePoints() {
         // met à jour la taille des étoiles des capitales
@@ -59587,7 +59698,7 @@
         const rect = svgMonde.getBoundingClientRect();
         if (!rect.width) return;
 svgMonde
-  .querySelectorAll(".point-capitale-debug, .capitale, .sommet")
+  .querySelectorAll(".point-capitale-debug, .capitale, .sommet, .airport, .volcan")
   .forEach((s) => {
     const tailleNormale = s.dataset.taillenormale * (vb.w / rect.width);
     const taille = clamp(s.dataset.rayon ?? 5, tailleNormale);
@@ -59629,7 +59740,7 @@ svgMonde
 
       // createHalo
 
-      const SVG_NS = "http://www.w3.org/2000/svg";
+      
       const NUM = /-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/gi;
 
       // Découpe "M…z M…z" en sous-chemins autonomes (un par île)
