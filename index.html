@@ -798,7 +798,8 @@
         /* stroke-width: 0; */
       }
 
-      svg.monde path.viewSub {
+      #gPays.viewSub {
+        transition: opacity 0.3s ease;
         pointer-events: none;
         opacity: 0;
       }
@@ -56428,9 +56429,10 @@
 
             if (L_config.sub) {
               const svgSub2 = L_gSub.get(L_cSub[L_config.sub].svgSub); // svgUs
-              paths.forEach((p) => {
+              /* paths.forEach((p) => {
                 svgSub2.contains(p) ? "" : p.classList.add("viewSub");
-              });
+              }); */
+              gPays.classList.add('viewSub')
               const pathsSub = svgSub2.querySelectorAll("path").forEach((p) => {
                 pColor_m.set(p, { hover: "", current: colorPath });
                 idVisible_m.get(p.id).continent = true;
@@ -56439,11 +56441,18 @@
               colorCountry();
 
               svgSub2.classList.add("viewSub");
+              currentCSub = getId(L_config.sub)
               zoomCountry(L_config.sub);
               viewSub = true;
               setTimeout(() => {
                 gSubs.append(svgSub2);
               }, 30);
+              
+              setTimeout(() => {
+            if(viewSub){
+              limiteSubs = true
+            }
+          }, 700);
 
               //**********
               const celsCadre = document.querySelectorAll(".celCadre");
@@ -58051,16 +58060,26 @@
         colorCountry();
         if (L_config.sub) {
           const svgSub2 = L_gSub.get(L_cSub[L_config.sub].svgSub); // svgUs
-          paths.forEach((p) => {
+          /* paths.forEach((p) => {
             svgSub2.contains(p) ? "" : p.classList.add("viewSub");
-          });
+          }); */
+          gPays.classList.add('viewSub')
+
 
           svgSub2.classList.add("viewSub");
           // zoomCountry(L_config.sub);
           viewSub = true;
+          currentCSub = getId(L_config.sub)
           setTimeout(() => {
             gSubs.append(svgSub2);
           }, 30);
+
+          setTimeout(() => {
+            if(viewSub){
+              limiteSubs = true
+            }
+          }, 700);
+          
 
           //**********
           const celsCadre = document.querySelectorAll(".celCadre");
@@ -58131,11 +58150,15 @@
 
         if (L_config.sub) {
           const svgSub2 = L_gSub.get(L_cSub[L_config.sub].svgSub); // svgUs
-          paths.forEach((p) => {
+          /* paths.forEach((p) => {
             svgSub2.contains(p) ? "" : p.classList.remove("viewSub");
-          });
+          }); */
+          gPays.classList.remove('viewSub')
+
           svgSub2.classList.remove("viewSub");
           viewSub = false;
+          limiteSubs = false;
+          currentCSub = null;
           svgSub2.remove();
 
           //**********
@@ -58646,6 +58669,7 @@
           });
           svgSub2.classList.remove("viewSub");
           viewSub = false;
+          currentCSub = null;
           svgSub2.remove();
 
           //**********
@@ -59967,6 +59991,8 @@ svgMonde
       const voirPlus = document.getElementById("viewMore");
       const btnSub = document.getElementById("btnSub");
       let viewSub = false;
+      let limiteSubs = false; // On attend un peu qu'on zoom sur le pays pour mettre les limites de drag
+      
 
       function setBadge(el, svgHTML, text) {
         el.innerHTML = svgHTML; // le svg
@@ -62946,9 +62972,11 @@ svgMonde
             cloneVisible_m.set(key, { ...val }),
           );
 
-          paths.forEach((p) => {
+          let timeLim = setTimeout(()=>{limiteSubs = true},700)
+          /* paths.forEach((p) => {
             svgSub.contains(p) ? "" : p.classList.add("viewSub");
-          }); // à retirer
+          }); */ // à retirer
+          gPays.classList.add('viewSub')
           svgSub.style.fill = colorPath;
 
           toggleC(false);
@@ -63025,6 +63053,10 @@ svgMonde
                 zoomToMax(svgMonde, 700);
               }
 
+              clearTimeout(timeLim)
+              limiteSubs = false;
+              currentCSub = null;
+
               viewSub = false;
               cloneVisible_m.forEach((val, key) =>
                 idVisible_m.set(key, { ...val }),
@@ -63038,9 +63070,10 @@ svgMonde
               /* svgMonde
                 .querySelectorAll("circle")
                 .forEach((c) => svgMonde.append(c)); */
-              paths.forEach((p) => {
+             /*  paths.forEach((p) => {
                 svgSub.contains(p) ? "" : p.classList.remove("viewSub");
-              });
+              }); */
+              gPays.classList.remove('viewSub')
 
               toggleC(false);
 
@@ -66510,28 +66543,78 @@ svgMonde
       };
       window.addEventListener("resize", majRect);
       svgMonde.addEventListener("pointerdown", majRect);
+      // Derniere vesion ↓
+     // function setVB({ x, y, w, h }) {
+     //   // même cadrage que preserveAspectRatio="xMidYMid meet" (par défaut)
+     //   const k = Math.min(s.width / w, s.height / h);
+     //   const ox = (s.width - w * k) / 2;
+     //   const oy = (s.height - h * k) / 2;
+//
+     //   const videBas = s.height - oy - (LIMITES.bas - y) * k;
+     //   const videHaut = oy + (LIMITES.haut - y) * k;
+     //   const videGauche = s.left + ox + (LIMITES.gauche - x) * k;
+     //   const videDroite =
+     //     window.innerWidth - s.left - ox - (LIMITES.droite - x) * k;
+//
+     //   let nx = x,
+     //     ny = y;
+     //   if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
+     //   if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
+     //   if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
+     //   if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
+//
+     //   svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
+     // }
 
-      function setVB({ x, y, w, h }) {
-        // même cadrage que preserveAspectRatio="xMidYMid meet" (par défaut)
-        const k = Math.min(s.width / w, s.height / h);
-        const ox = (s.width - w * k) / 2;
-        const oy = (s.height - h * k) / 2;
+     function setVB({ x, y, w, h }) {
+  // même cadrage que preserveAspectRatio="xMidYMid meet" (par défaut)
+  const k = Math.min(s.width / w, s.height / h);
+  const ox = (s.width - w * k) / 2;
+  const oy = (s.height - h * k) / 2;
 
-        const videBas = s.height - oy - (LIMITES.bas - y) * k;
-        const videHaut = oy + (LIMITES.haut - y) * k;
-        const videGauche = s.left + ox + (LIMITES.gauche - x) * k;
-        const videDroite =
-          window.innerWidth - s.left - ox - (LIMITES.droite - x) * k;
+  let nx = x,
+    ny = y;
 
-        let nx = x,
-          ny = y;
-        if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
-        if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
-        if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
-        if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
+  const r = viewSub && currentCSub && limiteSubs ? currentCSub.getBoundingClientRect() : null;
 
-        svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
-      }
+  if (r && r.width) {
+    // cadrage actuel (celui sur lequel r a été mesuré)
+    const v = svgMonde.viewBox.baseVal;
+    const k0 = Math.min(s.width / v.width, s.height / v.height);
+    const ox0 = (s.width - v.width * k0) / 2;
+    const oy0 = (s.height - v.height * k0) / 2;
+
+    // position et taille du pays avec le NOUVEAU viewBox, en pixels écran
+    const gauche = s.left + ox + (v.x + (r.left - s.left - ox0) / k0 - x) * k;
+    const haut = s.top + oy + (v.y + (r.top - s.top - oy0) / k0 - y) * k;
+    const largeur = (r.width / k0) * k;
+    const hauteur = (r.height / k0) * k;
+
+    // au moins la moitié du pays (ou un demi-écran s'il est très zoomé)
+    const visX = Math.min(largeur, window.innerWidth) / 2;
+    const visY = Math.min(hauteur, window.innerHeight) / 2;
+
+    const gaucheOK = clamp(visX - largeur, gauche, window.innerWidth - visX);
+    const hautOK = clamp(visY - hauteur, haut, window.innerHeight - visY);
+
+    nx += (gauche - gaucheOK) / k;
+    ny += (haut - hautOK) / k;
+  }
+  // limites du monde : toujours appliquées, à partir de nx / ny
+  const videBas = s.height - oy - (LIMITES.bas - ny) * k;
+  const videHaut = oy + (LIMITES.haut - ny) * k;
+  const videGauche = s.left + ox + (LIMITES.gauche - nx) * k;
+  const videDroite = window.innerWidth - s.left - ox - (LIMITES.droite - nx) * k;
+
+  if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
+  if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
+  if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
+  if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
+
+  svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
+}
+
+
 
       function getPos(e) {
         if (e.touches && e.touches.length > 0) {
