@@ -59334,13 +59334,13 @@
           resetViewMaps();
           return;
         }
-        resetVisibleP();      
         gPays.style.opacity = "0.25";
         if (currentCountry) {
           resetOverlay(currentCountry.id);
           toggleC(false);
           currentCountry = null;
         }
+        resetVisibleP();      
         ;[wrapperTool, openSearch].forEach((el) => el.classList.add("viewMaps"));
         requestAnimationFrame(() => {
           if (["fleuves", "lacs", "fuseaux","reliefs","deserts","volcans","airports"].includes(view)) {
