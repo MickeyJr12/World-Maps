@@ -2,13 +2,7 @@
 // 1) COLLE TA LISTE ICI (remplace le contenu de l'objet)
 // ============================================================
 var monuments = {
-    // "AD" : [{
-    //         "id": "Q3688",
-    //         "name": {
-    //             "fr": "vallée du Madriu-Perafita-Claror",
-    //             "en": "Madriu-Perafita-Claror Valley"
-    //         }}
-    //     ]
+    
 }
 
 
