@@ -66632,7 +66632,7 @@ svgMonde
 
       const MIN_W = MIN_SIZE; // à unifier : MIN_SIZE (molette) ou initialViewBox[2] / zoomFactorSvg (pinch)
       const MAX_W = initialViewBox[2];
-      const DRAG_THRESHOLD = 6; // px avant de considérer que c'est un drag
+      const DRAG_THRESHOLD = 2; // px avant de considérer que c'est un drag
 
       const pointers = new Map(); // pointerId -> { x, y, sx, sy }
       let draggingMonde = false,
