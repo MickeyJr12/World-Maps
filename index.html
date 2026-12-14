@@ -41664,7 +41664,7 @@
 <g id="gAirports" class="gCouche"></g>
 <g id="gCity" class="gCouche"></g>
 <g id="gVolcans" class="gCouche"></g>
-<g id="gBoat" class="gCouche"></g>
+<g id="gBoats" class="gCouche"></g>
 
 <!-- Plaques : PB2002 (Bird, 2003), via github.com/fraxen/tectonicplates, licence ODC-By 1.0. Reprojetees en Equal Earth, simplifiees, noms francais ajoutes. -->
 <g id="gPlaques" class="gCouche" stroke-linejoin="round" >
@@ -59492,7 +59492,7 @@
       const gPlaques = getId('gPlaques');
       const gGrid = getId("gGrid");
       const gCity = getId("gCity");
-      const gBoats = getId("gBoat");
+      const gBoats = getId("gBoats");
       const gSubs = getId("gSubs");
       const gReliefs = getId("gReliefs");
       const gProfondeurs = getId("gProfondeurs");
@@ -59654,7 +59654,6 @@
       }
 
       function setFuseaux(e) {
-        console.log(event.target.closest("path"))
         if (mapViewD !== "fuseaux") return;
         const utc = fuseauSous(svgMonde, e);
         if (utc === null) return;
