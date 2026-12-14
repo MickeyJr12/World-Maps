@@ -59327,7 +59327,7 @@
       itmsCouche.forEach((el) => {
         el.addEventListener("click", () => {
           crossStat.click();
-          requestAnimationFrame(() => setViewMaps(el.dataset.view, true));
+          requestAnimationFrame(() => setViewMaps(el.dataset.view, true,el.dataset.remove));
         });
         el.querySelector(".infoBulle").addEventListener("click", (e) => {
           e.stopPropagation();
@@ -59429,11 +59429,11 @@
         );
         M_dMaps.get(mapViewD).style.opacity = "0";
         let crtView = mapViewD
-        if(query(`[data-view = ${mapViewD}]`)).dataset.remove{
+        if(query(`[data-view = ${mapViewD}]`).dataset.remove){
           const pays = M_dMaps.get('pays')
           pays.style.opacity= "0"
           svgMonde.append(pays)
-          requestAnimationframe(()=>{
+          requestAnimationFrame(()=>{
             pays.style.opacity= ""
           })
         }
