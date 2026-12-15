@@ -60258,7 +60258,7 @@
         const vb = getVB();
         const rect = svgMonde.getBoundingClientRect();
         if (!rect.width) return;
-M_reperes.get('reperes')
+M_reperes.get('reperes').filter(el=>svgMonde.contains(el))
   .forEach((s) => {
     const tailleNormale = s.dataset.taillenormale * (vb.w / rect.width);
     const taille = clamp(s.dataset.rayon ?? 5, tailleNormale);
@@ -73222,7 +73222,7 @@ function buildLayer(svg, cities, userOpts, tryPlace, refresh) {
       }
     },
     refresh,
-    setVisible(v) { layer.hidden = !v; g.style.display = v ? '' : 'none'; refresh(); },
+    setVisible(v) { layer.hidden = !v;  v ? svg.append(g) : g.remove(); refresh(); },
     destroy() { g.remove(); }
   };
   return layer;
