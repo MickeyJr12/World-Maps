@@ -58965,11 +58965,10 @@
       btnMenu.addEventListener("click", () => {
         if (L_config.sub && L_config.m === "modeTrouver") {
           const svgSub2 = L_gSub.get(L_cSub[L_config.sub].svgSub); // svgUs
-          paths.forEach((p) => {
-            p.classList.remove("viewSub");
-          });
+          gPays.classList.remove('viewSub')
           svgSub2.classList.remove("viewSub");
           viewSub = false;
+          limiteSubs = false;
           currentCSub = null;
           svgSub2.remove();
 
