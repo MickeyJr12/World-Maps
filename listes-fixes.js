@@ -142488,7 +142488,7 @@ const L_city = [
 {"nom":"Riyadh","pays":"SA","population":4465000,"capitale":true,"lon":46.7205,"lat":24.6345,"x":1248.2,"y":305.6},
 {"nom":"Houston","pays":"US","population":4459000,"capitale":false,"lon":-95.3484,"lat":29.7413,"x":503.9,"y":269.7},
 {"nom":"Hanoi","pays":"VN","population":4378000,"capitale":true,"lon":105.8481,"lat":21.0353,"x":1569.2,"y":331.4},
-{"nom":"Washington,  D.C.","pays":"US","population":4338000,"capitale":true,"lon":-77.0114,"lat":38.9015,"x":618.2,"y":207.9},
+{"nom":"Washington, D.C.","pays":"US","population":4338000,"capitale":true,"lon":-77.0114,"lat":38.9015,"x":618.2,"y":207.9},
 {"nom":"Guadalajara","pays":"MX","population":4198000,"capitale":false,"lon":-103.332,"lat":20.672,"x":443.7,"y":334},
 {"nom":"Melbourne","pays":"AU","population":4170000,"capitale":false,"lon":144.9731,"lat":-37.8181,"x":1723.3,"y":759},
 {"nom":"Alexandria","pays":"EG","population":4165000,"capitale":false,"lon":29.948,"lat":31.202,"x":1154.8,"y":259.6},
@@ -142698,7 +142698,7 @@ const L_city = [
 {"nom":"Kuala Lumpur","pays":"MY","population":1448000,"capitale":true,"lon":101.6887,"lat":3.1398,"x":1564.5,"y":463.5},
 {"nom":"Maputo","pays":"MZ","population":1446000,"capitale":true,"lon":32.5872,"lat":-25.9533,"x":1172.3,"y":677.7},
 {"nom":"Kaduna","pays":"NG","population":1442000,"capitale":false,"lon":7.4381,"lat":10.522,"x":1041,"y":408.5},
-{"nom":"Ft.  Worth","pays":"US","population":1440454,"capitale":false,"lon":-97.34,"lat":32.74,"x":500.7,"y":249.1},
+{"nom":"Ft. Worth","pays":"US","population":1440454,"capitale":false,"lon":-97.34,"lat":32.74,"x":500.7,"y":249.1},
 {"nom":"Gwangju","pays":"KR","population":1440000,"capitale":false,"lon":126.9085,"lat":35.1729,"x":1642.7,"y":232.6},
 {"nom":"Indianapolis","pays":"US","population":1436000,"capitale":false,"lon":-86.172,"lat":39.7519,"x":575,"y":202.4},
 {"nom":"San Salvador","pays":"SV","population":1433000,"capitale":true,"lon":-89.2156,"lat":13.7033,"x":511.1,"y":384.9},
@@ -142819,3 +142819,216 @@ const L_city = [
 ]
 
 
+function createCityLabels(svg, cities, opts = {}) {
+  const o = Object.assign({
+    nameKey: 'nom', xKey: 'x', yKey: 'y',
+    criterionKey: 'population', capitalKey: 'capitale',criterionOrder: 'desc',
+    sizes: [13, 11.5, 9.5],   // px écran : [capitale, palier 1, palier 2]
+    offset: 5,                // px entre le point et le bas du texte
+    pad: 3,                   // marge anti-chevauchement (px)
+    scale: 'log',             // 'log' | 'linear' pour définir les paliers
+    minInterval: 90,          // ms mini entre deux recalculs de collisions
+    fontFamily: null,         // null = hérite du SVG
+    fontWeight: 600,
+    parent: null              // <g> d'insertion (par défaut : svg)
+  }, opts);
+
+  // ---------- style (une seule fois) ----------
+  if (!document.getElementById('city-labels-css')) {
+    const st = document.createElement('style');
+    st.id = 'city-labels-css';
+    st.textContent = `
+.city-labels{pointer-events:none;user-select:none;-webkit-user-select:none}
+.city-labels text{
+  text-anchor:middle;
+  fill:var(--city-fill,#1b1b1b);
+  stroke:var(--city-halo,rgba(255,255,255,.9));
+  stroke-width:calc(3px / var(--k));
+  stroke-linejoin:round;paint-order:stroke fill;
+  transform:translateY(calc(-1 * var(--off) / var(--k)));
+  opacity:0;visibility:hidden;
+  transition:opacity .25s ease,visibility 0s linear .25s}
+.city-labels text.on{opacity:1;visibility:visible;transition:opacity .25s ease,visibility 0s}
+.city-labels .t0{font-size:calc(var(--fs0) / var(--k))}
+.city-labels .t1{font-size:calc(var(--fs1) / var(--k))}
+.city-labels .t2{font-size:calc(var(--fs2) / var(--k))}`;
+    document.head.appendChild(st);
+  }
+
+   // ---------- accès aux champs : clé, liste de clés (1re définie) ou fonction ----------
+  const getter = s =>
+    s == null ? () => undefined
+    : typeof s === 'function' ? s
+    : Array.isArray(s) ? c => { for (const k of s) if (c[k] != null && c[k] !== '') return c[k]; }
+    : c => c[s];
+
+  const gName = getter(o.nameKey), gX = getter(o.xKey), gY = getter(o.yKey);
+  const gCrit = getter(o.criterionKey), gCap = getter(o.capitalKey);
+
+  const num = v => (v == null || v === '' || !Number.isFinite(+v)) ? null : +v;   // 0 et négatifs OK
+  const truthy = v => v === true || v === 1 || v === 'true' || v === '1';
+
+  const asc = o.criterionOrder === 'asc';   // 'asc' : la plus petite valeur est prioritaire
+
+  const items = cities.map(c => {
+    const crit = num(gCrit(c));
+    return {
+      x: +gX(c), y: +gY(c),
+      name: String(gName(c)).replace(/\s+/g, ' ').trim(),
+      crit,
+      score: crit === null ? -Infinity : (asc ? -crit : crit),   // priorité de placement
+      cap: truthy(gCap(c)),                                      // clé absente -> false
+      rnd: Math.random(),
+      tier: 1, wEm: 0, on: false, el: null
+    };
+  }).filter(it => Number.isFinite(it.x) && Number.isFinite(it.y));
+
+  // paliers : capitales/"mis en avant" = 0 ; autres = 1 (gros) ou 2 (petit)
+  let cMin = Infinity, cMax = -Infinity;
+  for (const it of items) if (!it.cap && it.crit !== null) {
+    if (it.crit < cMin) cMin = it.crit;
+    if (it.crit > cMax) cMax = it.crit;
+  }
+  const useLog = o.scale === 'log' && cMin > 0;          // log impossible avec valeurs ≤ 0 -> linéaire
+  const f = useLog ? Math.log : v => v;
+  for (const it of items) {
+    if (it.cap) { it.tier = 0; continue; }
+    if (it.crit === null || !(cMax > cMin)) { it.tier = 1; continue; }   // pas de critère -> palier le plus gros
+    let t = (f(it.crit) - f(cMin)) / (f(cMax) - f(cMin));
+    if (asc) t = 1 - t;
+    it.tier = t >= 0.5 ? 1 : 2;
+  }
+
+  // priorité : meilleur score d'abord, sans critère à la fin, égalité -> aléatoire
+  const order = items.slice().sort((a, b) =>
+    a.score === b.score ? a.rnd - b.rnd : (b.score > a.score ? 1 : -1));
+
+
+  // ---------- DOM ----------
+  const NS = 'http://www.w3.org/2000/svg';
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('class', 'city-labels');
+  g.style.setProperty('--k', 1);
+  g.style.setProperty('--off', o.offset + 'px');
+  o.sizes.forEach((s, i) => g.style.setProperty('--fs' + i, s + 'px'));
+  g.style.fontWeight = o.fontWeight;
+  if (o.fontFamily) g.style.fontFamily = o.fontFamily;
+
+  const frag = document.createDocumentFragment();
+  for (const it of items) {
+    const t = document.createElementNS(NS, 'text');
+    t.setAttribute('x', it.x);
+    t.setAttribute('y', it.y);
+    t.setAttribute('class', 't' + it.tier);
+    t.textContent = it.name;
+    it.el = t;
+    frag.appendChild(t);
+  }
+  g.appendChild(frag);
+  (o.parent || svg).appendChild(g);
+
+  // ---------- mesure du texte (canvas : pas de layout DOM) ----------
+  const ctx = document.createElement('canvas').getContext('2d');
+  function measure() {
+    ctx.font = `${o.fontWeight} 100px ${getComputedStyle(g).fontFamily}`;
+    for (const it of items) it.wEm = ctx.measureText(it.name).width / 100;
+  }
+  measure();
+
+  // ---------- échelle courante (sans lecture de layout) ----------
+  let W = svg.clientWidth, H = svg.clientHeight;
+  const ro = new ResizeObserver(e => {
+    W = e[0].contentRect.width; H = e[0].contentRect.height; kLay = 0; schedule();
+  });
+  ro.observe(svg);
+  function getK() {
+    const vb = svg.viewBox.baseVal;
+    if (!vb || !vb.width) return 0;
+    const slice = svg.preserveAspectRatio.baseVal.meetOrSlice === 2;
+    const a = W / vb.width, b = H / vb.height;
+    return slice ? Math.max(a, b) : Math.min(a, b);
+  }
+
+  // ---------- placement (en pixels écran, indépendant du pan) ----------
+  const CELL = 80;
+  function layout(k) {
+    const grid = new Map();
+    for (const it of order) {
+      const px = o.sizes[it.tier];
+      const hw = it.wEm * px / 2 + o.pad;
+      const cx = it.x * k, cy = it.y * k - o.offset;
+      const x0 = cx - hw, x1 = cx + hw;
+      const y0 = cy - px * 0.95 - o.pad, y1 = cy + px * 0.25 + o.pad;
+      const gx0 = Math.floor(x0 / CELL), gx1 = Math.floor(x1 / CELL);
+      const gy0 = Math.floor(y0 / CELL), gy1 = Math.floor(y1 / CELL);
+
+      let ok = true;
+      outer:
+      for (let gx = gx0; gx <= gx1; gx++)
+        for (let gy = gy0; gy <= gy1; gy++) {
+          const cell = grid.get(gx * 8192 + gy);
+          if (!cell) continue;
+          for (const b of cell)
+            if (x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]) { ok = false; break outer; }
+        }
+
+      if (ok) {
+        const box = [x0, y0, x1, y1];
+        for (let gx = gx0; gx <= gx1; gx++)
+          for (let gy = gy0; gy <= gy1; gy++) {
+            const key = gx * 8192 + gy;
+            (grid.get(key) || grid.set(key, []).get(key)).push(box);
+          }
+      }
+      if (ok !== it.on) { it.on = ok; it.el.classList.toggle('on', ok); }
+    }
+  }
+
+  // ---------- planification ----------
+  let raf = 0, timer = 0, kCss = 0, kLay = 0, tLay = 0, hidden = false;
+  function schedule() { if (!raf) raf = requestAnimationFrame(tick); }
+  function tick() {
+    raf = 0;
+    if (hidden) return;
+    const k = getK();
+    if (!(k > 0)) return;
+    if (k !== kCss) { kCss = k; g.style.setProperty('--k', k); }       // taille constante à l'écran
+    if (Math.abs(k - kLay) <= kLay * 0.003) return;                    // simple pan : rien à faire
+    const wait = o.minInterval - (performance.now() - tLay);
+    if (wait > 0) { clearTimeout(timer); timer = setTimeout(schedule, wait); return; }
+    kLay = k; tLay = performance.now();
+    layout(k);
+  }
+
+  // détecte automatiquement les changements de viewBox (setAttribute)
+  const mo = new MutationObserver(schedule);
+  mo.observe(svg, { attributes: true, attributeFilter: ['viewBox'] });
+  if (document.fonts) document.fonts.ready.then(() => { measure(); kLay = 0; schedule(); });
+  schedule();
+
+  return {
+    g,
+    update: schedule,                                   // à appeler après un changement de viewBox "manuel"
+    refresh() { kLay = 0; schedule(); },
+    setVisible(v) { hidden = !v; g.style.display = v ? '' : 'none'; if (v) { kLay = 0; schedule(); } },
+    destroy() { mo.disconnect(); ro.disconnect(); cancelAnimationFrame(raf); clearTimeout(timer); g.remove(); }
+  };
+}
+
+/* // liste actuelle
+createCityLabels(svg, VILLES);
+
+// sommets : critère alt_m, aucune clé "capitale" (rien n'est mis en gros)
+createCityLabels(svg, SOMMETS, { criterionKey: 'alt_m', capitalKey: null });
+
+// autre liste où le champ s'appelle tantôt alt_m, tantôt alt
+createCityLabels(svg, VOLCANS, { criterionKey: ['alt_m', 'alt'], capitalKey: null });
+
+// mise en avant sur un champ vrai/faux nommé autrement (ou une condition calculée)
+createCityLabels(svg, PORTS, { criterionKey: 'trafic', capitalKey: p => p.type === 'majeur' });
+
+// aucun critère : taille palier 1 pour tous, ordre aléatoire stable
+createCityLabels(svg, LIEUX, { criterionKey: null, capitalKey: null });
+
+// plus petit = plus important (ex. rang, profondeur à minimiser)
+createCityLabels(svg, LISTE, { criterionKey: 'rang', criterionOrder: 'asc' }); */
