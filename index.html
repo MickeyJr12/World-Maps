@@ -59682,6 +59682,8 @@
 };
 
       const M_dMaps = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
+      const M_reperes = new Map() // les repères, pour ne pas faire de query quand on maj la taille
+      M_reperes.set("reperes",[])
       const L_pfl = []; // stock les paths des fleuves
       const L_pl = []; // stock les paths des lacs/réservoirs
       let mapViewD = null; // true si on active les fleuves/lacs
@@ -59771,6 +59773,7 @@
         s.style.pointerEvents = "none";
         s.style.overflow = "visible";
         s.innerHTML = icone;
+        M_reperes.get("reperes").push(s)
         if(map)map.set(id, s);
         if(g)g.append(s)
         return s;
@@ -59798,7 +59801,7 @@
         const d = P_info[id].cordCap
         if(!d)return
         const el = D_land.capitale
-        creerReperes(id,d.lat,d.lng,1.4,3.2,el.vb,el.icone,d.class + " repere",el.g)
+        creerReperes(id,d.lat,d.lng,2,5,el.vb,el.icone,d.class + " repere",el.g)
       })
 
 
@@ -60243,7 +60246,7 @@
         s.style.pointerEvents = "none";
         s.style.overflow = "visible";
         s.innerHTML = ICONE_CONTENU;
-
+        M_reperes.get('reperes').push(s)
         M_cap.set(id, s);
         return s;
       }
@@ -60255,8 +60258,7 @@
         const vb = getVB();
         const rect = svgMonde.getBoundingClientRect();
         if (!rect.width) return;
-svgMonde
-  .querySelectorAll(".point-capitale-debug, .capitale, .repere")
+M_reperes.get('reperes')
   .forEach((s) => {
     const tailleNormale = s.dataset.taillenormale * (vb.w / rect.width);
     const taille = clamp(s.dataset.rayon ?? 5, tailleNormale);
