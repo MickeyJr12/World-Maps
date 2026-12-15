@@ -142817,3 +142817,5 @@ const L_city = [
 {"nom":"Baoshan","pays":"CN","population":1000000,"capitale":false,"lon":99.15,"lat":25.12,"x":1525.8,"y":302.2},
 {"nom":"Aden","pays":"YE","population":1000000,"capitale":false,"lon":45.0095,"lat":12.7797,"x":1247.1,"y":391.8}
 ]
+
+
