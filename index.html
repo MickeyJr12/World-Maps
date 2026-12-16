@@ -60059,8 +60059,13 @@ function setTailleRepere(s, taille) {
     }
 
   desactiver();
-  p.parentNode.append(p)
+  if(e.target.closest('g[data-id]')){
+    p.parentNode.append(p)
   requestAnimationFrame(()=>p.classList.add('active'))
+  }
+  else {
+    p.classList.add('active')
+  }
   changeTaille(p,true)
   majTaillePoints()
   fillInfoCouches(p)
