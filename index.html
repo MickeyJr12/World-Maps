@@ -67074,7 +67074,9 @@ M_reperes.get('reperes').filter(el=>svgMonde.contains(el))
         const newX = px - (px - vb.x) * (newW / vb.w);
         const newY = py - (py - vb.y) * (newH / vb.h);
         L_elCircles.forEach(
-          (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
+          // à retirer
+          (c) => (c.style.display = newW <= 550 ? "flex" : "flex"),
+          // (c) => (c.style.display = newW <= 550 ? "flex" : "none"),
         );
         setVB({ x: newX, y: newY, w: newW, h: newH });
         halosVanish(newW);
