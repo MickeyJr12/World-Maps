@@ -842,20 +842,26 @@
       }
       
 
+
       #gAirports{
+        .mgRepere {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition: transform .2s cubic-bezier(0.58, 0, 0, 1.39);
+}
         path{
-          transform-box: fill-box;        /* indispensable pour un élément SVG */
           stroke : black;
           stroke-width : 0.8px;
           fill : white;
-          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
         }
         svg {
           transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
         }
-           path.active,svg.active path {
+           svg.active .mgRepere {
           transform : scale(2);
-          stroke-width : 5px
+          path{
+            stroke-width : 5px
+          }
       }      
       }
 
@@ -903,20 +909,30 @@
      
     }
     #gBoats {
-      path{
-        transform-box: fill-box;        /* indispensable pour un élément SVG */
-        stroke : black;
-        stroke-width : 0.8px;
-        fill : #0f85fa;
-          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
-      }
-      
-        svg {
-          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
-        }
-           path.active,svg.active path {
-          transform : scale(2);
+          
+            .mgRepere {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      transition: transform .2s cubic-bezier(0.58, 0, 0, 1.39);
+    }
+     path{
+            stroke : black;
+            stroke-width : 0.8px;
+            fill : #0f85fa;
+          } 
+            
+            svg {
+              transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
+            }
+               svg.active .mgRepere {
+              transform : scale(2);
+              path{
+            stroke-width : 1px
+          }
       }      
+      
+
+             
     }
 
     
@@ -59833,10 +59849,12 @@
         // zone de clic invisible couvrant tout le viewBox (sinon seuls les traits dessinés répondent)
         const [vx, vy, vw, vh] = vb.split(/[\s,]+/).map(Number);
         const marge = 0.5;   // 50 % de chaque côté -> zone = 2× la taille de l'icône
-        s.innerHTML =
-        `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
+       s.innerHTML =
+  `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
          width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}"
-         fill="transparent"/>` + icone;
+         fill="transparent"/>` +
+  `<g class="mgRepere">${icone}</g>`;
+
         M_reperes.get("reperes").push(s)
         if(map)map.set(id, s);
         if(g)g.append(s)
@@ -59865,7 +59883,7 @@
         const d = P_info[id].cordCap
         if(!d)return
         const el = D_land.capitale
-        creerReperes(id,d.lat,d.lng,2,5,el.vb,el.icone,d.class + " repere",el.g)
+        creerReperes(id,d.lat,d.lng,2,6.5,el.vb,el.icone,d.class + " repere",el.g)
       })
 
 
