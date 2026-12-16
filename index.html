@@ -13636,7 +13636,7 @@ g[data-id].active .halo { opacity: 1; }
         width : 2rem;
         bottom : 4rem;
         left : 2rem;
-        background: red;
+        background: green;
       }
 
       /* Fin CSS pm */
@@ -60054,6 +60054,7 @@ function setTailleRepere(s, taille) {
     desactiver();
     cadreBCouches.classList.remove('active')
     majTaillePoints()
+  if(crtCouche === "mers")forcerRendu()
     return;
   }
 
