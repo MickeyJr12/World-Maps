@@ -815,8 +815,8 @@
           opacity 0.2s ease;
       }
       /* CSS gCouches */
-     g[data-id] .halo { display : none; transition: opacity .2s; pointer-events: none; }
-g[data-id].active .halo { display : flex; }
+     g[data-id] .halo { opacity: 0; transition: opacity .2s; pointer-events: none; }
+g[data-id].active .halo { opacity: 1; }
 
 .halo .ping, .halo .spin { transform-box: fill-box; transform-origin: center; }
 .halo .ping { animation: ping 1.8s ease-out infinite; }
@@ -59761,7 +59761,6 @@ g[data-id].active .halo { display : flex; }
       const M_dMaps = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
       const M_cTarget = new Map() // les zones de clics associées au path
       const M_reperes = new Map() // les repères, pour ne pas faire de query quand on maj la taille
-      const M_gTarget = new Map() // les halos pulses des repères
       M_reperes.set("reperes",[])
       const L_pfl = []; // stock les paths des fleuves
       const L_pl = []; // stock les paths des lacs/réservoirs
@@ -59926,18 +59925,12 @@ const HALO_ACTIF = "pulse";
      width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}" fill="transparent"/>` +
   `<g class="halo">${HALOS[HALO_ACTIF](cxv, cyv, R)}</g>` +
   icone;
-  
 
   setTailleRepere(s, tailleMin);
 
   M_reperes.get("reperes").push(s);
   if (map) map.set(id, s);
-  if (g) {
-    g.append(s)
-    const mG = s.querySelector('g')
-    M_gTarget.set(s,mG)
-    // mG.remove()
-  };
+  if (g) g.append(s);
   return s;
 }
 
@@ -59997,10 +59990,7 @@ function setTailleRepere(s, taille) {
   const crtG = M_dMaps.get(mapViewD);
 
   const desactiver = () =>
-    crtG.querySelectorAll('.active').forEach(el => {
-      el.classList.remove('active')
-      // if(M_gTarget.get(el))M_gTarget.get(el).remove()
-    });
+    crtG.querySelectorAll('.active').forEach(el => el.classList.remove('active'));
 
   if (!p || !crtG.contains(p) || p.classList.contains('active')) {
     desactiver();
@@ -60009,8 +59999,6 @@ function setTailleRepere(s, taille) {
 
   desactiver();
   p.classList.add('active');
-  const halo = M_gTarget.get(p)
-  // if(halo)p.append(halo)
 }
 
       function fuseauSous(svg, ev) {
