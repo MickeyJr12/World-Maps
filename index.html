@@ -814,7 +814,7 @@
           filter 0.3s ease,
           opacity 0.2s ease;
       }
-
+      /* CSS gCouches */
       .gCouche {
         transition: opacity 0.5s ease;
       }
@@ -822,20 +822,45 @@
       #gPays {
         transition: opacity 0.5s ease;
       }
+      #gPays.viewCouche{
+        opacity : 0.25;
+        pointer-events : none;
+      }
       #gSubs {
         path {
           stroke-width: 0.03px;
         }
       }
+      
+      @keyframes icone-balancement {
+        0%   { transform: scale(1)    rotate(0deg); }
+        20%  { transform: scale(1.25) rotate(-12deg); }
+        40%  { transform: scale(1.25) rotate(10deg); }
+        60%  { transform: scale(1.2)  rotate(-6deg); }
+        80%  { transform: scale(1.1)  rotate(3deg); }
+        100% { transform: scale(1)    rotate(0deg); }
+      }
+      
 
       #gAirports{
         path{
+          transform-box: fill-box;        /* indispensable pour un élément SVG */
           stroke : black;
           stroke-width : 0.8px;
           fill : white;
+          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
         }
+        svg {
+          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
+        }
+           path.active,svg.active path {
+          transform : scale(2);
+          stroke-width : 5px
+      }      
       }
-      
+
+   
+
 
       #gFuseaux {
         pointer-events: none;
@@ -851,15 +876,22 @@
         path {
           fill : #e6b95a;
         }
+        path.active{
+          fill: #c57020
+        }
       }
-      #gZonesMontagnes{
-        path{
-        fill : rgba(245, 180, 80, 0.45);
-      }
-    }
+   
     #gDeserts{
       path{
         stroke-width : 0.4px;
+      }
+    }
+       #gZonesMontagnes{
+        path{
+        fill : rgba(245, 180, 80, 0.45);
+      }
+       path.active{
+        fill : rgba(106, 86, 61,0.8)
       }
     }
     #gSommets{
@@ -868,22 +900,43 @@
         stroke : black;
         stroke-width : 1px;
       }
+     
     }
-    #gBoats path{
-      stroke : black;
-      stroke-width : 0.8px;
-      fill : #0f85fa;
+    #gBoats {
+      path{
+        transform-box: fill-box;        /* indispensable pour un élément SVG */
+        stroke : black;
+        stroke-width : 0.8px;
+        fill : #0f85fa;
+          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
+      }
+      
+        svg {
+          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
+        }
+           path.active,svg.active path {
+          transform : scale(2);
+      }      
     }
 
+    
       
-      #gMers path{
+      #gMers {
+        path{
         fill:#1d5a85;
         stroke:#7fc4e8;
         stroke-width:.6;
         stroke-opacity:.6;
         stroke-linejoin:round;
-        fill-rule:evenodd}
-      #gMers path.actif{fill:#3a8fc0}
+        fill-rule:evenodd
+      }
+      path.active{
+        fill:#3a8fc0
+      }
+      }
+
+      
+
 
       #gPlaques {
         path.active{
@@ -893,17 +946,22 @@
          path{
            fill-opacity : 0.4;
            fill:transparent;
-          stroke:#e4572e;
+           stroke:#e4572e;
            transition : fill 0.2s ease;
-        stroke-width: 1.5;
+           stroke-width: 1.5;
         }
         
       }
-
-      #gFleuves path {
-        stroke-width: 1px;
-        stroke: blue;
+      #gFleuves {
+        path{  
+          stroke-width: 1px;
+          stroke: blue;
+        }
+        path.active{
+        stroke : red;
       }
+      }
+
       #gGrid {
         path {
           stroke-width: 0.5px;
@@ -39927,7 +39985,6 @@
             stroke-width="0.5"
             stroke-linejoin="round"
             stroke-linecap="round"
-            pointer-events="none"
           >
             <path
               data-nom="Kama"
@@ -42112,7 +42169,7 @@
 </g>
 
 <g id="gSommets">
-<path class="sommet repere" data-taillenormale="14" data-nom="Everest" data-alt="8848" d="M1455.5 275.0L1461.5 286.0L1449.5 286.0Z" fill="#6A563D"/>
+<path class="sommet repere" data-taillenormale="14" data-nom="Everest" data-alt="8848" d="M1455.5 275.0L1461.5 286.0L1449.5 286.0Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="K2" data-alt="8611" d="M1386.0 220.9L1392.0 231.9L1380.0 231.9Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="Dhaulagiri" data-alt="8172" d="M1436.4 270.0L1442.4 281.0L1430.4 281.0Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="Nanda Devi" data-alt="7817" d="M1414.5 257.2L1420.5 268.2L1408.5 268.2Z"/>
@@ -42148,7 +42205,6 @@
             stroke="#4a90d9"
             stroke-width="0.3"
             fill-rule="evenodd"
-            pointer-events="none"
           >
             <path
               data-nom="Mälar"
@@ -59682,6 +59738,7 @@
 };
 
       const M_dMaps = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
+      const M_cTarget = new Map() // les zones de clics associées au path
       const M_reperes = new Map() // les repères, pour ne pas faire de query quand on maj la taille
       M_reperes.set("reperes",[])
       const L_pfl = []; // stock les paths des fleuves
@@ -59770,9 +59827,16 @@
         s.setAttribute("x", x - tailleMin / 2);
         s.setAttribute("y", y - tailleMin / 2);
 
-        s.style.pointerEvents = "none";
+        s.style.pointerEvents = "auto";
         s.style.overflow = "visible";
-        s.innerHTML = icone;
+        
+        // zone de clic invisible couvrant tout le viewBox (sinon seuls les traits dessinés répondent)
+        const [vx, vy, vw, vh] = vb.split(/[\s,]+/).map(Number);
+        const marge = 0.5;   // 50 % de chaque côté -> zone = 2× la taille de l'icône
+        s.innerHTML =
+        `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
+         width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}"
+         fill="transparent"/>` + icone;
         M_reperes.get("reperes").push(s)
         if(map)map.set(id, s);
         if(g)g.append(s)
@@ -59811,6 +59875,23 @@
       // Rien n'est mémorisé au chargement : fonctionne aussi si la carte est recréée.
 
       // Renvoie le décalage UTC sous le pointeur (ex. 1, -3, 5.5), ou null.
+      function clickInView(e){
+        if (mapViewD === "fuseaux"){
+          setFuseaux(e)
+        }
+        else {
+          const p = e.target.closest('svg[data-id]') ?? e.target.closest('path')
+          const crtG = M_dMaps.get(mapViewD)
+          if(!p || !crtG.contains(p) || p?.classList.contains('active')){
+          crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
+            return
+          }
+          crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
+          p.classList.add('active')
+        }
+
+      }
+
       function fuseauSous(svg, ev) {
         const point = svg.createSVGPoint();
         point.x = ev.clientX;
@@ -59836,7 +59917,6 @@
       }
 
       function setFuseaux(e) {
-        if (mapViewD !== "fuseaux") return;
         const utc = fuseauSous(svgMonde, e);
         if (utc === null) return;
         console.log(utc);
@@ -59846,7 +59926,7 @@
       function resetViewMaps() {
         const couche = query(".couche-toggle.active");
         if (couche) couche.classList.remove("active");
-        gPays.style.opacity = "";
+        gPays.classList.remove('viewCouche');        
         [wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
         );
@@ -59862,7 +59942,10 @@
         }
         mapViewD = null;
         setTimeout(() => {
-          M_dMaps.get(crtView).remove()
+          const crtG = M_dMaps.get(crtView)
+          const crtP= crtG.querySelector('.active')
+          if(crtP)crtP.classList.remove('active')          
+          crtG.remove()
         }, 500);
       }
       function setViewMaps(view, TF,remove = null) {
@@ -59870,7 +59953,7 @@
           resetViewMaps();
           return;
         }
-        gPays.style.opacity = "0.25";
+        gPays.classList.add('viewCouche');
         if(remove){
           setTimeout(()=>{
             if(mapViewD)gPays.remove()
@@ -59895,6 +59978,7 @@
               });
               colorerBandeFH(gBandesH, 0, colorBandeH);
             }
+
             majTaillePoints()
             requestAnimationFrame(() => (couche.style.opacity = ""));
           // }
@@ -66733,7 +66817,7 @@ M_reperes.get('reperes').filter(el=>svgMonde.contains(el))
           e.preventDefault();
         }
         if (mapViewD) {
-          setFuseaux(event);
+          clickInView(event);
           return;
         }
 
