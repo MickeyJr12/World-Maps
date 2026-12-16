@@ -59908,6 +59908,7 @@ const HALO_ACTIF = "pointille";
   s.dataset.cy = y;
   s.dataset.rayon = tailleMin;
   s.dataset.taillenormale = taillenormale;
+  s.dataset.tailleinit = taillenormale; // taille normale à l'initiale, pour la retrouver
   s.dataset.country = id;
   s.dataset.vbcx = vx + vw / 2;      // centre du viewBox
   s.dataset.vbcy = vy + vh / 2;
@@ -59988,17 +59989,21 @@ function setTailleRepere(s, taille) {
 
   const p = e.target.closest('g[data-id]') ?? e.target.closest('path');
   const crtG = M_dMaps.get(mapViewD);
-
+  const changeTaille = (p,TF)=>{p.dataset.taillenormale = TF ? Number(p.dataset.tailleinit)*1.5 : p.dataset.tailleinit}
   const desactiver = () =>
-    crtG.querySelectorAll('.active').forEach(el => el.classList.remove('active'));
+    crtG.querySelectorAll('.active').forEach(el => {changeTaille(el,false),el.classList.remove('active')});
 
   if (!p || !crtG.contains(p) || p.classList.contains('active')) {
     desactiver();
+    majTaillePoints()
     return;
   }
 
   desactiver();
   p.classList.add('active');
+  changeTaille(p,true)
+  majTaillePoints()
+
 }
 
       function fuseauSous(svg, ev) {
