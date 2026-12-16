@@ -141375,8 +141375,7 @@ createCityLabels(svg, LISTE, { criterionKey: 'rang', criterionOrder: 'asc' }); *
 
 const D_groupesMers = {
   "mr-ocean-pacifique": [
-    "mr-mer-de-bering", "mr-golfe-d-alaska", "mr-golfe-de-californie", "mr-golfe-de-panama",
-    "mr-fleuve-columbia", "mr-mer-d-okhotsk", "mr-mer-du-japon", "mr-mer-jaune",
+    "mr-mer-de-bering", "mr-golfe-d-alaska", "mr-golfe-de-californie", "mr-golfe-de-panama", "mr-mer-d-okhotsk", "mr-mer-du-japon", "mr-mer-jaune",
     "mr-mer-de-chine-orientale", "mr-mer-de-chine-meridionale", "mr-mer-des-philippines",
     "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse", "mr-mer-de-sulu",
     "mr-mer-de-celebes", "mr-detroit-de-macassar", "mr-mer-de-java", "mr-mer-des-moluques",
@@ -141402,7 +141401,7 @@ const D_groupesMers = {
   ],
   "mr-ocean-austral": [
     "mr-mer-de-weddell", "mr-mer-de-ross", "mr-mer-d-amundsen",
-    "mr-mer-de-bellingshausen", "mr-mer-de-la-scotia"
+    "mr-mer-de-bellingshausen"
   ],
 
   "mr-mer-mediterranee": [
