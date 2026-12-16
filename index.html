@@ -844,22 +844,13 @@
 
 
       #gAirports{
-        .mgRepere {
-  transform-box: fill-box;
-  transform-origin: 50% 100%;
-  transition: transform .2s cubic-bezier(0.58, 0, 0, 1.39);
-}
         path{
           stroke : black;
           stroke-width : 0.8px;
           fill : white;
         }
-        svg {
-          transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
-        }
-           svg.active .mgRepere {
-          transform : scale(2);
-          path{
+           g.active {
+             path{
             stroke-width : 5px
           }
       }      
@@ -912,11 +903,6 @@
     }
     #gBoats {
           
-            .mgRepere {
-      transform-box: fill-box;
-      transform-origin: 50% 100%;
-      transition: transform .2s cubic-bezier(0.58, 0, 0, 1.39);
-    }
      path{
             stroke : black;
             stroke-width : 0.8px;
@@ -926,10 +912,10 @@
             svg {
               transition : transform 0.2s cubic-bezier(0.58, 0, 0, 1.39), stroke-width 0.2s ease;
             }
-               svg.active .mgRepere {
-              transform : scale(2);
-              path{
-            stroke-width : 1px
+               svg.active {
+                 path{
+                transform : scale(2);
+                stroke-width : 1px
           }
       }      
       
@@ -59826,42 +59812,85 @@
 `},
 
         }
-         function creerReperes(id, lat, lon, tailleMin = 1,taillenormale,vb,icone,classe,g, map = null) {
-        const [x, y] = projeter(lat, lon);
-        const s = document.createElementNS(SVG_NS, "svg");
+      //    function creerReperes(id, lat, lon, tailleMin = 1,taillenormale,vb,icone,classe,g, map = null) {
+      //   const [x, y] = projeter(lat, lon);
+      //   const s = document.createElementNS(SVG_NS, "svg");
 
-        s.setAttribute("viewBox", vb);
-        s.setAttribute("class", classe);
-        s.dataset.id = id;
-        s.dataset.cx = x;
-        s.dataset.cy = y;
-        s.dataset.rayon = tailleMin; // taille minimale, en unités de la carte
-        s.dataset.taillenormale = taillenormale; // taille que ça doit faire normalement
-        s.dataset.country = id;
+      //   s.setAttribute("viewBox", vb);
+      //   s.setAttribute("class", classe);
+      //   s.dataset.id = id;
+      //   s.dataset.cx = x;
+      //   s.dataset.cy = y;
+      //   s.dataset.rayon = tailleMin; // taille minimale, en unités de la carte
+      //   s.dataset.taillenormale = taillenormale; // taille que ça doit faire normalement
+      //   s.dataset.country = id;
 
-        // taille de départ, sinon un <svg> imbriqué prend toute la carte
-        s.setAttribute("width", tailleMin);
-        s.setAttribute("height", tailleMin);
-        s.setAttribute("x", x - tailleMin / 2);
-        s.setAttribute("y", y - tailleMin / 2);
+      //   // taille de départ, sinon un <svg> imbriqué prend toute la carte
+      //   s.setAttribute("width", tailleMin);
+      //   s.setAttribute("height", tailleMin);
+      //   s.setAttribute("x", x - tailleMin / 2);
+      //   s.setAttribute("y", y - tailleMin / 2);
 
-        s.style.pointerEvents = "auto";
-        s.style.overflow = "visible";
+      //   s.style.pointerEvents = "auto";
+      //   s.style.overflow = "visible";
         
-        // zone de clic invisible couvrant tout le viewBox (sinon seuls les traits dessinés répondent)
-        const [vx, vy, vw, vh] = vb.split(/[\s,]+/).map(Number);
-        const marge = 0.5;   // 50 % de chaque côté -> zone = 2× la taille de l'icône
-       s.innerHTML =
-  `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
-         width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}"
-         fill="transparent"/>` +
-  `<g class="mgRepere">${icone}</g>`;
+      //   // zone de clic invisible couvrant tout le viewBox (sinon seuls les traits dessinés répondent)
+      //  const [vx, vy, vw, vh] = vb.split(/[\s,]+/).map(Number);
+      // const marge = 0.5;   // 0.5 = la zone fait 2× l'icône ; 1 = 3× ; 0.25 = 1,5×
 
-        M_reperes.get("reperes").push(s)
-        if(map)map.set(id, s);
-        if(g)g.append(s)
-        return s;
-      }
+      // s.innerHTML =
+      // `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
+      //    width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}"
+      //    fill="transparent"/>` + icone;
+
+      //   M_reperes.get("reperes").push(s)
+      //   if(map)map.set(id, s);
+      //   if(g)g.append(s)
+      //   return s;
+      // }
+
+
+      function creerReperes(id, lat, lon, tailleMin = 1, taillenormale, vb, icone, classe, g, map = null) {
+  const [x, y] = projeter(lat, lon);
+  const [vx, vy, vw, vh] = vb.split(/[\s,]+/).map(Number);
+
+  const s = document.createElementNS(SVG_NS, "g");
+  s.setAttribute("class", classe);
+  s.dataset.id = id;
+  s.dataset.cx = x;
+  s.dataset.cy = y;
+  s.dataset.rayon = tailleMin;
+  s.dataset.taillenormale = taillenormale;
+  s.dataset.country = id;
+  s.dataset.vbcx = vx + vw / 2;      // centre du viewBox
+  s.dataset.vbcy = vy + vh / 2;
+  s.dataset.vbmax = Math.max(vw, vh);
+
+  s.style.pointerEvents = "auto";
+
+  // zone de clic invisible
+  const marge = 0.5;
+  s.innerHTML =
+    `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
+       width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}"
+       fill="transparent"/>` + icone;
+
+  setTailleRepere(s, tailleMin);
+
+  M_reperes.get("reperes").push(s);
+  if (map) map.set(id, s);
+  if (g) g.append(s);
+  return s;
+}
+
+// à appeler à la place de setAttribute("width"/"height"/"x"/"y")
+function setTailleRepere(s, taille) {
+  const k = taille / Number(s.dataset.vbmax);
+  s.setAttribute(
+    "transform",
+    `translate(${s.dataset.cx} ${s.dataset.cy}) scale(${k}) translate(${-s.dataset.vbcx} ${-s.dataset.vbcy})`
+  );
+}
 
       L_airports.forEach(el=>{
         const d = D_land.airports
@@ -59894,57 +59923,46 @@
       // Fuseaux horaires : style des paths uniquement.
       // Rien n'est mémorisé au chargement : fonctionne aussi si la carte est recréée.
 
-      // // Renvoie le décalage UTC sous le pointeur (ex. 1, -3, 5.5), ou null.
-      // function clickInView(e){
-      //   if (mapViewD === "fuseaux"){
-      //     setFuseaux(e)
-      //   }
-      //   else {
-      //     const p = e.target.closest('svg[data-id]') ?? e.target.closest('path')
-      //     const crtG = M_dMaps.get(mapViewD)
-      //     if(!p || !crtG.contains(p) || p?.classList.contains('active')){
-      //     crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
-      //       return
-      //     }
-      //     crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
-      //     p.classList.add('active')
-      //   }
+     function animerFacteur(s, vers, duree = 200) {
+  const de = s._facteur ?? 1;
+  const t0 = performance.now();
+  cancelAnimationFrame(s._anim);
 
-      // }
-
-
-      function clickInView(e) {
-  if (mapViewD === "fuseaux") return setFuseaux(e);
-
-  const g  = M_dMaps.get(mapViewD);
-  // l'ordre compte : un <path> à l'intérieur d'une icône doit renvoyer l'icône
-  const el = e.target.closest('svg[data-id]') ?? e.target.closest('path');
-  const etaitActif = el?.classList.contains('active');
-
-  g.querySelectorAll('.active').forEach(x => activer(x, false));
-  if (el && g.contains(el) && !etaitActif) activer(el, true);
+  function frame(t) {
+    const p = Math.min((t - t0) / duree, 1);
+    s._facteur = de + (vers - de) * p;
+    majRepere(s, getVB(), svgMonde.getBoundingClientRect());
+    if (p < 1) s._anim = requestAnimationFrame(frame);
+  }
+  s._anim = requestAnimationFrame(frame);
 }
+      // Renvoie le décalage UTC sous le pointeur (ex. 1, -3, 5.5), ou null.
+      function clickInView(e){
+  if (mapViewD === "fuseaux"){
+    setFuseaux(e);
+    return;
+  }
 
-function activer(el, actif) {
-  el.classList.toggle('active', actif);
-  const echelle = +el.dataset.scale;                      // pas de data-scale => pas de zoom
-  if (echelle) animerScale(el.matches('svg') ? el.querySelector('.ico') : el,
-                           actif ? echelle : 1);
+  const repere = e.target.closest('g[data-id]');            // le repère (icône)
+  const p = repere ?? e.target.closest('path');             // sinon un pays
+  const crtG = M_dMaps.get(mapViewD);
+
+  if (!p || !crtG.contains(p) || p.classList.contains('active')) {
+    crtG.querySelectorAll('.active').forEach(el => {
+      el.classList.remove('active')
+      animerFacteur(el,1)
+    });
+    return;
+  }
+
+  crtG.querySelectorAll('.active').forEach(el => {
+    el.classList.remove('active')
+     animerFacteur(el,1)
+  });
+  p.classList.add('active');
+
+  if (repere) animerFacteur(repere, (repere._facteur ?? 1) > 1.01 ? 1 : 2);
 }
-
-function animerScale(t, cible, duree = 200) {
-  if (!t._pivot) { const b = t.getBBox(); t._pivot = [b.x + b.width / 2, b.y + b.height]; }  // centre bas
-  const [px, py] = t._pivot, depart = t._s ?? 1, t0 = performance.now();
-  cancelAnimationFrame(t._raf);
-  (function pas(now) {
-    const p = Math.min(1, (now - t0) / duree);
-    const s = t._s = depart + (cible - depart) * (1 - (1 - p) ** 3);   // ease-out
-    t.setAttribute('transform', `translate(${px} ${py}) scale(${s}) translate(${-px} ${-py})`);
-    if (p < 1) t._raf = requestAnimationFrame(pas);
-  })(t0);
-}
-
-
 
       function fuseauSous(svg, ev) {
         const point = svg.createSVGPoint();
@@ -60002,10 +60020,6 @@ function animerScale(t, cible, duree = 200) {
           crtG.remove()
         }, 500);
       }
-
-   
-
-
       function setViewMaps(view, TF,remove = null) {
         if (!TF) {
           resetViewMaps();
@@ -60395,36 +60409,35 @@ function animerScale(t, cible, duree = 200) {
 
      
 
-      function majTaillePoints() {
-        // met à jour la taille des étoiles des capitales
-        const vb = getVB();
-        const rect = svgMonde.getBoundingClientRect();
-        if (!rect.width) return;
-M_reperes.get('reperes').filter(el=>svgMonde.contains(el))
-  .forEach((s) => {
-    const tailleNormale = s.dataset.taillenormale * (vb.w / rect.width);
-    const taille = clamp(s.dataset.rayon ?? 5, tailleNormale);
+     // met à jour UN repère (utilisé au zoom et pendant l'animation de clic)
+function majRepere(s, vb, rect) {
+  const tailleNormale = s.dataset.taillenormale * (vb.w / rect.width);
+  const base = clamp(s.dataset.rayon ?? 5, tailleNormale);
+  const taille = base * (s._facteur ?? 1);   // <-- facteur de grossissement
 
-    if (s.tagName === "path") {
-      const b = s.getBBox(); // forme d'origine, sans son transform
-      const cx = b.x + b.width / 2;
-      const cy = b.y + b.height / 2;
-      const echelle = taille / b.width;
+  if (s.tagName === "path") {
+    const b = s.getBBox();
+    const cx = b.x + b.width / 2;
+    const cy = b.y + b.height / 2;
+    const echelle = taille / b.width;
+    s.setAttribute(
+      "transform",
+      `translate(${cx} ${cy}) scale(${echelle}) translate(${-cx} ${-cy})`
+    );
+  } else {
+    // <g> avec transform, plus de width/height/x/y
+    setTailleRepere(s, taille);
+  }
+}
 
-      s.setAttribute(
-        "transform",
-        `translate(${cx} ${cy}) scale(${echelle}) translate(${-cx} ${-cy})`
-      );
-    } else {
-      const cx = parseFloat(s.dataset.cx);
-      const cy = parseFloat(s.dataset.cy);
-      s.setAttribute("width", taille);
-      s.setAttribute("height", taille);
-      s.setAttribute("x", cx - taille / 2);
-      s.setAttribute("y", cy - taille / 2);
-    }
-  });
-      }
+function majTaillePoints() {
+  const vb = getVB();
+  const rect = svgMonde.getBoundingClientRect();
+  if (!rect.width) return;
+  M_reperes.get("reperes")
+    .filter((el) => svgMonde.contains(el))
+    .forEach((s) => majRepere(s, vb, rect));
+}
 
 
 
