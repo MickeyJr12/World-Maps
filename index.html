@@ -9474,19 +9474,14 @@ g[data-id].active .halo { opacity: 1; }
         flex-direction: column;
         pointer-events: none;
         opacity: 0;
-        position: absolute;
+        position: fixed;
         align-items: flex-start;
         justify-content: center;
         justify-self: center;
         overflow: hidden;
         color: black;
         z-index: 110;
-        left: 50%;
-        top: 50%;
-        /* width: calc(100% - 2.2rem); */
-        /* height: auto; */
         inset: 0;
-        /* max-height : calc(100vh - env(safe-area-inset-top) -  env(safe-area-inset-bottom) - 1.6rem); */
         max-width: 30rem;
         padding: 0 0.6rem;
         padding-top: env(safe-area-inset-top);
@@ -9499,9 +9494,7 @@ g[data-id].active .halo { opacity: 1; }
         background: #f5f6fa;
         backdrop-filter: blur(4px);
         box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
-        transform-origin: right bottom;
-        transform: scale(0.92) translateX(-50%) translateY(-50%);
-        transform: scale(0.92);
+        transform : translateY(calc(100% + 1rem));
         transition:
           transform 0.2s ease,
           opacity 0.2s ease;
@@ -9706,8 +9699,7 @@ g[data-id].active .halo { opacity: 1; }
         min-width: 100vw;
         min-height: 100vh;
         z-index: 109;
-        background: rgba(0, 0, 0, 0.2);
-        backdrop-filter: blur(10px);
+        background: rgba(0, 0, 0, 0.6);
       }
       #overallHome.active {
         opacity: 1;
