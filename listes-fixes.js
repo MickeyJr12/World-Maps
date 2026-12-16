@@ -137503,18 +137503,6 @@ const L_volcans = [
         "region": ""
     },
     {
-        "id": "cerro-nicholson",
-        "nom_en": "Cerro Nicholson",
-        "nom_fr": "Cerro Nicholson",
-        "alt_m": 8282,
-        "lat": -16.26056,
-        "lng": -71.73,
-        "x": 609.1,
-        "y": 607.8,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "isanotski-peaks",
         "nom_en": "Isanotski Peaks",
         "nom_fr": "Isanotski Peaks",
@@ -137671,18 +137659,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "llullaillaco",
-        "nom_en": "Llullaillaco",
-        "nom_fr": "Llullaillaco",
-        "alt_m": 6723,
-        "lat": -24.71972,
-        "lng": -68.53667,
-        "x": 636,
-        "y": 669,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-kukak",
         "nom_en": "Mount Kukak",
         "nom_fr": "Mount Kukak",
@@ -137695,18 +137671,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "tipas",
-        "nom_en": "Tipas",
-        "nom_fr": "Nacimientos",
-        "alt_m": 6658,
-        "lat": -27.2,
-        "lng": -68.55,
-        "x": 639.4,
-        "y": 686.5,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "tupungato-volcano",
         "nom_en": "Tupungato Volcano",
         "nom_fr": "Tupungato",
@@ -137716,18 +137680,6 @@ const L_volcans = [
         "x": 643.3,
         "y": 729.1,
         "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "nevado-tres-cruces-central",
-        "nom_en": "Nevado Tres Cruces Central",
-        "nom_fr": "Nevado Tres Cruces Central",
-        "alt_m": 6629,
-        "lat": -27.06864,
-        "lng": -68.78647,
-        "x": 638,
-        "y": 685.6,
-        "pays": "Chili",
         "region": "Amérique du Sud"
     },
     {
@@ -137755,18 +137707,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "cerro-el-muerto",
-        "nom_en": "Cerro El Muerto",
-        "nom_fr": "El Muerto",
-        "alt_m": 6542,
-        "lat": -27.0575,
-        "lng": -68.48389,
-        "x": 639.6,
-        "y": 685.5,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "pogromni-volcano",
         "nom_en": "Pogromni Volcano",
         "nom_fr": "Pogromni Volcano",
@@ -137777,18 +137717,6 @@ const L_volcans = [
         "y": 113.3,
         "pays": "États-Unis",
         "region": "Amérique du Nord"
-    },
-    {
-        "id": "ata-volcano",
-        "nom_en": "Ata volcano",
-        "nom_fr": "Ata",
-        "alt_m": 6501,
-        "lat": -27.1819,
-        "lng": -68.5762,
-        "x": 639.3,
-        "y": 686.4,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
     },
     {
         "id": "cerro-del-nacimiento",
@@ -137803,18 +137731,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "coropuna",
-        "nom_en": "Coropuna",
-        "nom_fr": "Nevado Coropuna",
-        "alt_m": 6425,
-        "lat": -15.52028,
-        "lng": -72.65722,
-        "x": 603.4,
-        "y": 602.4,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "antofalla",
         "nom_en": "Antofalla",
         "nom_fr": "Antofalla",
@@ -137823,18 +137739,6 @@ const L_volcans = [
         "lng": -67.88083,
         "x": 640.6,
         "y": 675,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-el-condor",
-        "nom_en": "Cerro El Cóndor",
-        "nom_fr": "El Cóndor",
-        "alt_m": 6373,
-        "lat": -26.6309,
-        "lng": -68.3614,
-        "x": 639.6,
-        "y": 682.5,
         "pays": "Argentine",
         "region": "Amérique du Sud"
     },
@@ -137863,18 +137767,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "ampato",
-        "nom_en": "Ampato",
-        "nom_fr": "Ampato",
-        "alt_m": 6288,
-        "lat": -15.82056,
-        "lng": -71.88,
-        "x": 607.9,
-        "y": 604.6,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "pomerape",
         "nom_en": "Pomerape",
         "nom_fr": "Pomerape",
@@ -137887,18 +137779,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "chimborazo",
-        "nom_en": "Chimborazo",
-        "nom_fr": "Chimborazo",
-        "alt_m": 6263,
-        "lat": -1.46917,
-        "lng": -78.8175,
-        "x": 562.2,
-        "y": 498,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "los-patos",
         "nom_en": "Los Patos",
         "nom_fr": "Los Patos",
@@ -137907,18 +137787,6 @@ const L_volcans = [
         "lng": -68.80889,
         "x": 638.2,
         "y": 687.2,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "pular",
-        "nom_en": "Pular",
-        "nom_fr": "Pular",
-        "alt_m": 6233,
-        "lat": -24.2005,
-        "lng": -68.0665,
-        "x": 637.8,
-        "y": 665.3,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138151,18 +138019,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "tacora",
-        "nom_en": "Tacora",
-        "nom_fr": "Tacora",
-        "alt_m": 5988,
-        "lat": -17.71667,
-        "lng": -69.76667,
-        "x": 621.2,
-        "y": 618.5,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "sairecabur",
         "nom_en": "Sairecabur",
         "nom_fr": "Sairecabur",
@@ -138172,18 +138028,6 @@ const L_volcans = [
         "x": 636.9,
         "y": 654.7,
         "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "sabancaya",
-        "nom_en": "Sabancaya",
-        "nom_fr": "Sabancaya",
-        "alt_m": 5976,
-        "lat": -15.78667,
-        "lng": -71.8575,
-        "x": 608,
-        "y": 604.4,
-        "pays": "Pérou",
         "region": "Amérique du Sud"
     },
     {
@@ -138211,18 +138055,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "aguas-calientes",
-        "nom_en": "Aguas Calientes",
-        "nom_fr": "Aguas Calientes",
-        "alt_m": 5924,
-        "lat": -23.36833,
-        "lng": -67.685,
-        "x": 638.8,
-        "y": 659.3,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "licancabur",
         "nom_en": "Licancabur",
         "nom_fr": "Licancabur",
@@ -138231,18 +138063,6 @@ const L_volcans = [
         "lng": -67.88278,
         "x": 637.1,
         "y": 655.5,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "miniques-volcano",
-        "nom_en": "Miñiques Volcano",
-        "nom_fr": "Miñiques",
-        "alt_m": 5910,
-        "lat": -23.81667,
-        "lng": -67.76667,
-        "x": 638.9,
-        "y": 662.5,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138256,18 +138076,6 @@ const L_volcans = [
         "x": 639.8,
         "y": 683.7,
         "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cotopaxi",
-        "nom_en": "Cotopaxi",
-        "nom_fr": "Cotopaxi",
-        "alt_m": 5897,
-        "lat": -0.68056,
-        "lng": -78.43778,
-        "x": 564.2,
-        "y": 492.1,
-        "pays": "Équateur",
         "region": "Amérique du Sud"
     },
     {
@@ -138295,18 +138103,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "putana",
-        "nom_en": "Putana",
-        "nom_fr": "Putana",
-        "alt_m": 5890,
-        "lat": -22.5573,
-        "lng": -67.85283,
-        "x": 636.9,
-        "y": 653.5,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "volcan-puntas-negras",
         "nom_en": "Volcan Puntas Negras",
         "nom_fr": "Volcan Puntas Negras",
@@ -138315,18 +138111,6 @@ const L_volcans = [
         "lng": -67.5401,
         "x": 640,
         "y": 662,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "ollague",
-        "nom_en": "Ollagüe",
-        "nom_fr": "Ollagüe",
-        "alt_m": 5870,
-        "lat": -21.3025,
-        "lng": -68.17917,
-        "x": 633.7,
-        "y": 644.5,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138343,18 +138127,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "taapaca",
-        "nom_en": "Taapaca",
-        "nom_fr": "Taapaca",
-        "alt_m": 5860,
-        "lat": -18.11278,
-        "lng": -69.5075,
-        "x": 623,
-        "y": 621.4,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "san-jose",
         "nom_en": "San José",
         "nom_fr": "San José",
@@ -138363,18 +138135,6 @@ const L_volcans = [
         "lng": -69.89722,
         "x": 643.4,
         "y": 732,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cordon-de-puntas-negras",
-        "nom_en": "Cordón de Puntas Negras",
-        "nom_fr": "Cordón de Puntas Negras",
-        "alt_m": 5852,
-        "lat": -23.74278,
-        "lng": -67.53417,
-        "x": 640.1,
-        "y": 662,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138391,18 +138151,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "misti",
-        "nom_en": "Misti",
-        "nom_fr": "Misti",
-        "alt_m": 5825,
-        "lat": -16.29639,
-        "lng": -71.41056,
-        "x": 610.9,
-        "y": 608.1,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "tutupaca",
         "nom_en": "Tutupaca",
         "nom_fr": "Tutupaca",
@@ -138415,18 +138163,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "tocorpuri",
-        "nom_en": "Tocorpuri",
-        "nom_fr": "Tocorpuri",
-        "alt_m": 5808,
-        "lat": -22.43889,
-        "lng": -67.8875,
-        "x": 636.6,
-        "y": 652.7,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "pastos-grandes",
         "nom_en": "Pastos Grandes",
         "nom_fr": "Pastos Grandes",
@@ -138436,18 +138172,6 @@ const L_volcans = [
         "x": 636,
         "y": 647.7,
         "pays": "Bolivie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cayambe",
-        "nom_en": "Cayambe",
-        "nom_fr": "Cayambe",
-        "alt_m": 5790,
-        "lat": 0.0239,
-        "lng": -77.9888,
-        "x": 566.7,
-        "y": 486.8,
-        "pays": "Équateur",
         "region": "Amérique du Sud"
     },
     {
@@ -138475,18 +138199,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "chiliques",
-        "nom_en": "Chiliques",
-        "nom_fr": "Chiliques",
-        "alt_m": 5778,
-        "lat": -23.58333,
-        "lng": -67.7,
-        "x": 639,
-        "y": 660.9,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "olca-paruma",
         "nom_en": "Olca-Paruma",
         "nom_fr": "Olca-Paruma",
@@ -138495,18 +138207,6 @@ const L_volcans = [
         "lng": -68.48333,
         "x": 631.6,
         "y": 641.8,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-del-leon",
-        "nom_en": "Cerro del León",
-        "nom_fr": "Cerro del León",
-        "alt_m": 5760,
-        "lat": -22.15,
-        "lng": -68.11667,
-        "x": 635,
-        "y": 650.6,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138520,18 +138220,6 @@ const L_volcans = [
         "x": 565.9,
         "y": 490.6,
         "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "arizaro",
-        "nom_en": "Arizaro",
-        "nom_fr": "Arizaro",
-        "alt_m": 5754,
-        "lat": -24.41694,
-        "lng": -67.9875,
-        "x": 638.5,
-        "y": 666.8,
-        "pays": "Argentine",
         "region": "Amérique du Sud"
     },
     {
@@ -138559,18 +138247,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "quetena-volcano",
-        "nom_en": "Quetena Volcano",
-        "nom_fr": "Quetena",
-        "alt_m": 5730,
-        "lat": -22.26083,
-        "lng": -67.41556,
-        "x": 638.9,
-        "y": 651.4,
-        "pays": "Bolivie",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "juriques",
         "nom_en": "Juriques",
         "nom_fr": "Juriques",
@@ -138579,18 +138255,6 @@ const L_volcans = [
         "lng": -67.82444,
         "x": 637.4,
         "y": 655.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "lastarria",
-        "nom_en": "Lastarria",
-        "nom_fr": "Lastarria",
-        "alt_m": 5697,
-        "lat": -25.16667,
-        "lng": -68.5,
-        "x": 636.8,
-        "y": 672.2,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138607,18 +138271,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "cerro-silala",
-        "nom_en": "Cerro Silala",
-        "nom_fr": "Cerro Silala",
-        "alt_m": 5685,
-        "lat": -22.05417,
-        "lng": -67.96444,
-        "x": 635.7,
-        "y": 649.9,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "linzor",
         "nom_en": "Linzor",
         "nom_fr": "Linzor",
@@ -138628,18 +138280,6 @@ const L_volcans = [
         "x": 635.8,
         "y": 650.6,
         "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "ubinas",
-        "nom_en": "Ubinas",
-        "nom_fr": "Ubinas",
-        "alt_m": 5672,
-        "lat": -16.34861,
-        "lng": -70.90222,
-        "x": 613.7,
-        "y": 608.5,
-        "pays": "Pérou",
         "region": "Amérique du Sud"
     },
     {
@@ -138655,18 +138295,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "mino-volcano",
-        "nom_en": "Miño Volcano",
-        "nom_fr": "Miño Volcano",
-        "alt_m": 5661,
-        "lat": -21.18333,
-        "lng": -68.6,
-        "x": 631.3,
-        "y": 643.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "cerro-tumisa",
         "nom_en": "Cerro Tumisa",
         "nom_fr": "Cerro Tumisa",
@@ -138675,18 +138303,6 @@ const L_volcans = [
         "lng": -67.81361,
         "x": 638.2,
         "y": 660,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "tupungatito",
-        "nom_en": "Tupungatito",
-        "nom_fr": "Tupungatito",
-        "alt_m": 5650,
-        "lat": -33.42389,
-        "lng": -69.79806,
-        "x": 643.2,
-        "y": 729.6,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138703,18 +138319,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "colachi",
-        "nom_en": "Colachi",
-        "nom_fr": "Colachi",
-        "alt_m": 5631,
-        "lat": -23.24192,
-        "lng": -67.64605,
-        "x": 638.8,
-        "y": 658.4,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-damavand",
         "nom_en": "Mount Damavand",
         "nom_fr": "mont Damavand",
@@ -138725,18 +138329,6 @@ const L_volcans = [
         "y": 227.4,
         "pays": "Iran",
         "region": "Asie"
-    },
-    {
-        "id": "inacaliri",
-        "nom_en": "Inacaliri",
-        "nom_fr": "Inacaliri",
-        "alt_m": 5618,
-        "lat": -21.98,
-        "lng": -68.07,
-        "x": 635,
-        "y": 649.4,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
     },
     {
         "id": "arintica",
@@ -138751,18 +138343,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "nevado-mismi",
-        "nom_en": "Nevado Mismi",
-        "nom_fr": "Nevado Mismi",
-        "alt_m": 5597,
-        "lat": -15.52528,
-        "lng": -71.69083,
-        "x": 608.7,
-        "y": 602.5,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "lascar",
         "nom_en": "Lascar",
         "nom_fr": "Láscar",
@@ -138771,18 +138351,6 @@ const L_volcans = [
         "lng": -67.74639,
         "x": 638.5,
         "y": 659.3,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "isluga",
-        "nom_en": "Isluga",
-        "nom_fr": "Isluga",
-        "alt_m": 5577,
-        "lat": -19.15,
-        "lng": -68.83333,
-        "x": 627.7,
-        "y": 628.9,
         "pays": "Chili",
         "region": "Amérique du Sud"
     },
@@ -138799,18 +138367,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "sara-sara",
-        "nom_en": "Sara Sara",
-        "nom_fr": "Sara Sara",
-        "alt_m": 5505,
-        "lat": -15.32353,
-        "lng": -73.44936,
-        "x": 598.9,
-        "y": 601,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-kialagvik",
         "nom_en": "Mount Kialagvik",
         "nom_fr": "Mount Kialagvik",
@@ -138819,54 +138375,6 @@ const L_volcans = [
         "lng": -156.745,
         "x": 325.9,
         "y": 99.2,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "cerro-tuzgle",
-        "nom_en": "Cerro Tuzgle",
-        "nom_fr": "Cerro Tuzgle",
-        "alt_m": 5486,
-        "lat": -24.056,
-        "lng": -66.479,
-        "x": 646.1,
-        "y": 664.3,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "laguna-verde",
-        "nom_en": "Laguna Verde",
-        "nom_fr": "Laguna Verde",
-        "alt_m": 5464,
-        "lat": -23.254,
-        "lng": -67.71267,
-        "x": 638.5,
-        "y": 658.5,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "nuevo-mundo-volcano",
-        "nom_en": "Nuevo Mundo volcano",
-        "nom_fr": "Nuevo Mundo",
-        "alt_m": 5462,
-        "lat": -19.77417,
-        "lng": -66.47833,
-        "x": 641.1,
-        "y": 633.5,
-        "pays": "Bolivie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "roden-crater",
-        "nom_en": "Roden Crater",
-        "nom_fr": "cratère Roden",
-        "alt_m": 5443,
-        "lat": 35.4256,
-        "lng": -111.259,
-        "x": 437.3,
-        "y": 230.9,
         "pays": "États-Unis",
         "region": "Amérique du Nord"
     },
@@ -138883,66 +138391,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "mount-westdahl",
-        "nom_en": "Mount Westdahl",
-        "nom_fr": "Mount Westdahl",
-        "alt_m": 5426,
-        "lat": 54.518,
-        "lng": -164.65,
-        "x": 274.1,
-        "y": 113.6,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-negro",
-        "nom_en": "Volcán Negro",
-        "nom_fr": "Volcán Negro",
-        "alt_m": 5411,
-        "lat": -27.09972,
-        "lng": -68.38,
-        "x": 640.2,
-        "y": 685.8,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "ticsani",
-        "nom_en": "Ticsani",
-        "nom_fr": "Ticsani",
-        "alt_m": 5408,
-        "lat": -16.7675,
-        "lng": -70.5997,
-        "x": 615.8,
-        "y": 611.6,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-bayo-complex",
-        "nom_en": "Cerro Bayo Complex",
-        "nom_fr": "Cerro Bayo",
-        "alt_m": 5401,
-        "lat": -25.41667,
-        "lng": -68.58333,
-        "x": 636.7,
-        "y": 673.9,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "popocatepetl",
-        "nom_en": "Popocatépetl",
-        "nom_fr": "Popocatepetl",
-        "alt_m": 5393,
-        "lat": 19.02339,
-        "lng": -98.62343,
-        "x": 466.4,
-        "y": 346,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "nevado-del-ruiz",
         "nom_en": "Nevado del Ruiz",
         "nom_fr": "Nevado del Ruiz",
@@ -138952,42 +138400,6 @@ const L_volcans = [
         "x": 582.3,
         "y": 450.4,
         "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "lexone",
-        "nom_en": "Lexone",
-        "nom_fr": "Lexone",
-        "alt_m": 5340,
-        "lat": -17.87,
-        "lng": -69.48,
-        "x": 622.9,
-        "y": 619.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "el-altar-volcano",
-        "nom_en": "El Altar volcano",
-        "nom_fr": "Altar",
-        "alt_m": 5319,
-        "lat": -1.66417,
-        "lng": -78.41111,
-        "x": 564.5,
-        "y": 499.5,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "purupuruni",
-        "nom_en": "Purupuruni",
-        "nom_fr": "Purupuruni",
-        "alt_m": 5315,
-        "lat": -17.31672,
-        "lng": -69.89313,
-        "x": 620.1,
-        "y": 615.6,
-        "pays": "Pérou",
         "region": "Amérique du Sud"
     },
     {
@@ -139001,54 +138413,6 @@ const L_volcans = [
         "y": 635.1,
         "pays": "Chili",
         "region": "Amérique du Sud"
-    },
-    {
-        "id": "sangay",
-        "nom_en": "Sangay",
-        "nom_fr": "Sangay",
-        "alt_m": 5286,
-        "lat": -2.0025,
-        "lng": -78.34083,
-        "x": 564.9,
-        "y": 502,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-tatajachura",
-        "nom_en": "Cerro Tatajachura",
-        "nom_fr": "Tata Jachura",
-        "alt_m": 5269,
-        "lat": -19.49645,
-        "lng": -69.10246,
-        "x": 626.7,
-        "y": 631.4,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-maipo",
-        "nom_en": "Volcán Maipo",
-        "nom_fr": "Maipo",
-        "alt_m": 5264,
-        "lat": -34.16392,
-        "lng": -69.83217,
-        "x": 644.4,
-        "y": 734.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "fumarole-butte",
-        "nom_en": "Fumarole Butte",
-        "nom_fr": "Fumarole Butte",
-        "alt_m": 5259,
-        "lat": 39.61,
-        "lng": -112.79,
-        "x": 443.3,
-        "y": 203.3,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
     },
     {
         "id": "iztaccihuatl",
@@ -139075,18 +138439,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "irruputuncu",
-        "nom_en": "Irruputuncu",
-        "nom_fr": "Irruputuncu",
-        "alt_m": 5163,
-        "lat": -20.73333,
-        "lng": -68.56667,
-        "x": 630.9,
-        "y": 640.4,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mawenzi",
         "nom_en": "Mawenzi",
         "nom_fr": "Mawenzi",
@@ -139097,18 +138449,6 @@ const L_volcans = [
         "y": 510.2,
         "pays": "Tanzanie",
         "region": "Afrique"
-    },
-    {
-        "id": "lauca",
-        "nom_en": "Lauca",
-        "nom_fr": "Lauca",
-        "alt_m": 5140,
-        "lat": -18.33333,
-        "lng": -69.38333,
-        "x": 623.9,
-        "y": 623,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
     },
     {
         "id": "mount-ararat",
@@ -139123,42 +138463,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "ccarhuarazo",
-        "nom_en": "Ccarhuarazo",
-        "nom_fr": "Ccarhuarazo",
-        "alt_m": 5112,
-        "lat": -14.33194,
-        "lng": -73.75694,
-        "x": 596.3,
-        "y": 593.7,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-negro",
-        "nom_en": "Cerro Negro",
-        "nom_fr": "Cerro Negro",
-        "alt_m": 5062,
-        "lat": -25.01667,
-        "lng": -68.4,
-        "x": 637.1,
-        "y": 671.1,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mount-bona",
-        "nom_en": "Mount Bona",
-        "nom_fr": "mont Bona",
-        "alt_m": 5040,
-        "lat": 61.3856,
-        "lng": -141.749,
-        "x": 414.9,
-        "y": 78.1,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-kazbek",
         "nom_en": "Mount Kazbek",
         "nom_fr": "mont Kazbek",
@@ -139169,78 +138473,6 @@ const L_volcans = [
         "y": 183.6,
         "pays": "Russie",
         "region": "Europe"
-    },
-    {
-        "id": "korovin-volcano",
-        "nom_en": "Korovin Volcano",
-        "nom_fr": "Korovin",
-        "alt_m": 5030,
-        "lat": 52.38167,
-        "lng": -174.16583,
-        "x": 217.6,
-        "y": 125.5,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "carihuairazo-volcano",
-        "nom_en": "Carihuairazo volcano",
-        "nom_fr": "Volcan Carihuairazo",
-        "alt_m": 5018,
-        "lat": -1.40694,
-        "lng": -78.75,
-        "x": 562.6,
-        "y": 497.5,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "tungurahua",
-        "nom_en": "Tungurahua",
-        "nom_fr": "Tungurahua",
-        "alt_m": 5016,
-        "lat": -1.46694,
-        "lng": -78.44167,
-        "x": 564.3,
-        "y": 498,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "santa-isabel",
-        "nom_en": "Santa Isabel",
-        "nom_fr": "Santa Isabel",
-        "alt_m": 4945,
-        "lat": 4.81667,
-        "lng": -75.36667,
-        "x": 582,
-        "y": 451,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cotacachi",
-        "nom_en": "Cotacachi",
-        "nom_fr": "Cotacachi",
-        "alt_m": 4935,
-        "lat": 0.36083,
-        "lng": -78.34917,
-        "x": 564.7,
-        "y": 484.3,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "sincholagua-volcano",
-        "nom_en": "Sincholagua Volcano",
-        "nom_fr": "Sincholagua",
-        "alt_m": 4899,
-        "lat": -0.54579,
-        "lng": -78.36658,
-        "x": 564.6,
-        "y": 491.1,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
     },
     {
         "id": "cerro-alto-del-volcan",
@@ -139255,18 +138487,6 @@ const L_volcans = [
         "region": "Amérique du Sud"
     },
     {
-        "id": "black-rock-butte",
-        "nom_en": "Black Rock Butte",
-        "nom_fr": "Black Rock Butte",
-        "alt_m": 4869,
-        "lat": 43.48207,
-        "lng": -121.81253,
-        "x": 413.8,
-        "y": 178.6,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "uranius-mons",
         "nom_en": "Uranius Mons",
         "nom_fr": "Uranius Mons",
@@ -139277,18 +138497,6 @@ const L_volcans = [
         "y": 289.6,
         "pays": "",
         "region": ""
-    },
-    {
-        "id": "huaynaputina",
-        "nom_en": "Huaynaputina",
-        "nom_fr": "Huaynaputina",
-        "alt_m": 4850,
-        "lat": -16.61556,
-        "lng": -70.84972,
-        "x": 614.3,
-        "y": 610.4,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
     },
     {
         "id": "klyuchevskaya-sopka",
@@ -139303,102 +138511,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "corazon-volcano",
-        "nom_en": "Corazón volcano",
-        "nom_fr": "Volcan Corazón",
-        "alt_m": 4790,
-        "lat": -0.53333,
-        "lng": -78.66667,
-        "x": 563,
-        "y": 491,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "choquelimpie",
-        "nom_en": "Choquelimpie",
-        "nom_fr": "Choquelimpie",
-        "alt_m": 4777,
-        "lat": -18.30528,
-        "lng": -69.27833,
-        "x": 624.5,
-        "y": 622.8,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "pichincha-volcano",
-        "nom_en": "Pichincha Volcano",
-        "nom_fr": "Guagua Pichincha",
-        "alt_m": 4776,
-        "lat": -0.17722,
-        "lng": -78.59889,
-        "x": 563.3,
-        "y": 488.3,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mount-churchill",
-        "nom_en": "Mount Churchill",
-        "nom_fr": "mont Churchill",
-        "alt_m": 4766,
-        "lat": 61.41917,
-        "lng": -141.71528,
-        "x": 415.3,
-        "y": 78,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "cumbal",
-        "nom_en": "Cumbal",
-        "nom_fr": "Cumbal",
-        "alt_m": 4764,
-        "lat": 0.95583,
-        "lng": -77.88333,
-        "x": 567.3,
-        "y": 479.8,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "purace",
-        "nom_en": "Puracé",
-        "nom_fr": "Puracé",
-        "alt_m": 4756,
-        "lat": 2.31417,
-        "lng": -76.39417,
-        "x": 575.8,
-        "y": 469.7,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-del-manantial",
-        "nom_en": "Volcán del Manantial",
-        "nom_fr": "Volcán del Manantial",
-        "alt_m": 4740,
-        "lat": -26.7167,
-        "lng": -67.9967,
-        "x": 641.7,
-        "y": 683.1,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-volcan",
-        "nom_en": "Cerro Volcán",
-        "nom_fr": "Cerro Volcán",
-        "alt_m": 4724,
-        "lat": -27.7945,
-        "lng": -68.4348,
-        "x": 640.9,
-        "y": 690.7,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "chiles-volcano",
         "nom_en": "Chiles volcano",
         "nom_fr": "Chiles",
@@ -139408,18 +138520,6 @@ const L_volcans = [
         "x": 567,
         "y": 480.9,
         "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "ruminahui",
-        "nom_en": "Rumiñahui",
-        "nom_fr": "Volcan Rumiñahui",
-        "alt_m": 4721,
-        "lat": -0.58972,
-        "lng": -78.50889,
-        "x": 563.9,
-        "y": 491.4,
-        "pays": "Équateur",
         "region": "Amérique du Sud"
     },
     {
@@ -139435,42 +138535,6 @@ const L_volcans = [
         "region": ""
     },
     {
-        "id": "mount-emmons",
-        "nom_en": "Mount Emmons",
-        "nom_fr": "Mount Emmons",
-        "alt_m": 4711,
-        "lat": 55.3409,
-        "lng": -162.073,
-        "x": 290.8,
-        "y": 109.1,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "domuyo",
-        "nom_en": "Domuyo",
-        "nom_fr": "volcan Domuyo",
-        "alt_m": 4709,
-        "lat": -36.6397,
-        "lng": -70.433,
-        "x": 646.2,
-        "y": 751.2,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "fort-rock",
-        "nom_en": "Fort Rock",
-        "nom_fr": "Fort Rock",
-        "alt_m": 4699,
-        "lat": 43.37208,
-        "lng": -121.074,
-        "x": 416.9,
-        "y": 179.3,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "kyatwa",
         "nom_en": "Kyatwa",
         "nom_fr": "Kyatwa",
@@ -139483,78 +138547,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "volcan-rojo",
-        "nom_en": "Volcán Rojo",
-        "nom_fr": "Volcán Rojo",
-        "alt_m": 4687,
-        "lat": -27.1498,
-        "lng": -68.3237,
-        "x": 640.6,
-        "y": 686.2,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "nevado-de-toluca",
-        "nom_en": "Nevado de Toluca",
-        "nom_fr": "Nevado de Toluca",
-        "alt_m": 4680,
-        "lat": 19.10876,
-        "lng": -99.75561,
-        "x": 460.4,
-        "y": 345.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "imbabura-volcano",
-        "nom_en": "Imbabura Volcano",
-        "nom_fr": "Imbabura",
-        "alt_m": 4610,
-        "lat": 0.2667,
-        "lng": -78.1667,
-        "x": 565.7,
-        "y": 485,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "olokui",
-        "nom_en": "Olokui",
-        "nom_fr": "Olokui",
-        "alt_m": 4602,
-        "lat": 21.1325,
-        "lng": -156.84972,
-        "x": 156.7,
-        "y": 330.7,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "cerro-tolar",
-        "nom_en": "Cerro Tolar",
-        "nom_fr": "Cerro Tolar",
-        "alt_m": 4601,
-        "lat": -27.35917,
-        "lng": -67.29278,
-        "x": 646.3,
-        "y": 687.6,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-morado",
-        "nom_en": "Cerro Morado",
-        "nom_fr": "Cerro Morado",
-        "alt_m": 4582,
-        "lat": -27.34722,
-        "lng": -67.25806,
-        "x": 646.5,
-        "y": 687.6,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "kamen",
         "nom_en": "Kamen",
         "nom_fr": "Kamen",
@@ -139565,54 +138557,6 @@ const L_volcans = [
         "y": 105.5,
         "pays": "Russie",
         "region": "Europe"
-    },
-    {
-        "id": "volcan-misahuana-mauras",
-        "nom_en": "Volcán Misahuana Mauras",
-        "nom_fr": "Volcán Misahuana Mauras",
-        "alt_m": 4561,
-        "lat": -15.26056,
-        "lng": -72.48472,
-        "x": 604.1,
-        "y": 600.5,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-volcan-overo",
-        "nom_en": "Cerro Volcán Overo",
-        "nom_fr": "Cerro Volcán Overo",
-        "alt_m": 4553,
-        "lat": -34.5734,
-        "lng": -70.0202,
-        "x": 644.2,
-        "y": 737.3,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "huambo",
-        "nom_en": "Huambo",
-        "nom_fr": "Huambo",
-        "alt_m": 4550,
-        "lat": -15.8333,
-        "lng": -72.13333,
-        "x": 606.5,
-        "y": 604.7,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-negro-2",
-        "nom_en": "Cerro Negro",
-        "nom_fr": "Cerro Negro",
-        "alt_m": 4518,
-        "lat": -27.31417,
-        "lng": -67.29,
-        "x": 646.2,
-        "y": 687.3,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
     },
     {
         "id": "mount-karisimbi",
@@ -139639,78 +138583,6 @@ const L_volcans = [
         "region": ""
     },
     {
-        "id": "volcan-marhuas",
-        "nom_en": "Volcán Marhuas",
-        "nom_fr": "Volcán Marhuas",
-        "alt_m": 4478,
-        "lat": -15.48056,
-        "lng": -72.01694,
-        "x": 606.9,
-        "y": 602.1,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-yana-mauras",
-        "nom_en": "Volcán Yana Mauras",
-        "nom_fr": "Volcán Yana Mauras",
-        "alt_m": 4465,
-        "lat": -15.31833,
-        "lng": -72.43333,
-        "x": 604.4,
-        "y": 600.9,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcano-atacazo",
-        "nom_en": "volcano Atacazo",
-        "nom_fr": "Atacazo",
-        "alt_m": 4463,
-        "lat": -0.35722,
-        "lng": -78.61917,
-        "x": 563.2,
-        "y": 489.7,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-chaxas",
-        "nom_en": "Cerro Chaxas",
-        "nom_fr": "Cerro Chaxas",
-        "alt_m": 4460,
-        "lat": -22.75,
-        "lng": -68,
-        "x": 636.3,
-        "y": 654.9,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "caichinque",
-        "nom_en": "Caichinque",
-        "nom_fr": "Caichinque",
-        "alt_m": 4450,
-        "lat": -23.95,
-        "lng": -67.73333,
-        "x": 639.3,
-        "y": 663.5,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-negro-de-mayasquer",
-        "nom_en": "Cerro Negro de Mayasquer",
-        "nom_fr": "Cerro Negro de Mayasquer",
-        "alt_m": 4445,
-        "lat": 0.8275,
-        "lng": -77.96444,
-        "x": 566.9,
-        "y": 480.8,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-mikeno",
         "nom_en": "Mount Mikeno",
         "nom_fr": "mont Mikeno",
@@ -139723,66 +138595,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "volcan-pabellon-mauras",
-        "nom_en": "Volcán Pabellón Mauras",
-        "nom_fr": "Volcán Pabellón Mauras",
-        "alt_m": 4437,
-        "lat": -15.29,
-        "lng": -72.46139,
-        "x": 604.3,
-        "y": 600.7,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "malinche",
-        "nom_en": "Malinche",
-        "nom_fr": "La Malinche",
-        "alt_m": 4420,
-        "lat": 19.23083,
-        "lng": -98.03194,
-        "x": 470,
-        "y": 344.5,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "robledo",
-        "nom_en": "Robledo",
-        "nom_fr": "Robledo",
-        "alt_m": 4400,
-        "lat": -26.77,
-        "lng": -67.72,
-        "x": 643.2,
-        "y": 683.5,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "sotara",
-        "nom_en": "Sotará",
-        "nom_fr": "Sotará",
-        "alt_m": 4400,
-        "lat": 2.10806,
-        "lng": -76.59194,
-        "x": 574.6,
-        "y": 471.2,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mount-rainier",
-        "nom_en": "Mount Rainier",
-        "nom_fr": "mont Rainier",
-        "alt_m": 4389,
-        "lat": 46.85167,
-        "lng": -121.76028,
-        "x": 428.1,
-        "y": 157.9,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "yantarni-volcano",
         "nom_en": "Yantarni Volcano",
         "nom_fr": "Yantarni Volcano",
@@ -139791,18 +138603,6 @@ const L_volcans = [
         "lng": -157.183,
         "x": 322.8,
         "y": 100.2,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "mount-shasta",
-        "nom_en": "Mount Shasta",
-        "nom_fr": "mont Shasta",
-        "alt_m": 4322,
-        "lat": 41.4092,
-        "lng": -122.19489,
-        "x": 403.7,
-        "y": 191.7,
         "pays": "États-Unis",
         "region": "Amérique du Nord"
     },
@@ -139819,18 +138619,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "mount-wrangell",
-        "nom_en": "Mount Wrangell",
-        "nom_fr": "mont Wrangell",
-        "alt_m": 4317,
-        "lat": 62.00694,
-        "lng": -144.01583,
-        "x": 409.3,
-        "y": 75.2,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "uranius-tholus",
         "nom_en": "Uranius Tholus",
         "nom_fr": "Uranius Tholus",
@@ -139843,78 +138631,6 @@ const L_volcans = [
         "region": ""
     },
     {
-        "id": "cofre-de-peru-en-tanga",
-        "nom_en": "Cofre de Peru en tanga",
-        "nom_fr": "Cofre de Perote",
-        "alt_m": 4282,
-        "lat": 19.49194,
-        "lng": -97.15,
-        "x": 475.1,
-        "y": 342.6,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "tinguiririca-volcano",
-        "nom_en": "Tinguiririca Volcano",
-        "nom_fr": "Tinguiririca",
-        "alt_m": 4280,
-        "lat": -34.81816,
-        "lng": -70.35031,
-        "x": 643,
-        "y": 739,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "galeras",
-        "nom_en": "Galeras",
-        "nom_fr": "Galeras",
-        "alt_m": 4276,
-        "lat": 1.21667,
-        "lng": -77.36667,
-        "x": 570.2,
-        "y": 477.9,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mojanda",
-        "nom_en": "Mojanda",
-        "nom_fr": "Mojanda",
-        "alt_m": 4263,
-        "lat": 0.13937,
-        "lng": -78.26478,
-        "x": 565.2,
-        "y": 486,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "sacabaya",
-        "nom_en": "Sacabaya",
-        "nom_fr": "Sacabaya",
-        "alt_m": 4215,
-        "lat": -18.61667,
-        "lng": -68.75,
-        "x": 627.6,
-        "y": 625,
-        "pays": "Bolivie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mauna-kea",
-        "nom_en": "Mauna Kea",
-        "nom_fr": "Mauna Kea",
-        "alt_m": 4207,
-        "lat": 19.82056,
-        "lng": -155.46806,
-        "x": 160.8,
-        "y": 340.2,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-tajumulco",
         "nom_en": "Volcán Tajumulco",
         "nom_fr": "Tajumulco",
@@ -139923,138 +138639,6 @@ const L_volcans = [
         "lng": -91.9,
         "x": 497.8,
         "y": 375.2,
-        "pays": "Guatemala",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-challhue-mauras",
-        "nom_en": "Volcán Challhue Mauras",
-        "nom_fr": "Volcán Challhue Mauras",
-        "alt_m": 4194,
-        "lat": -15.37222,
-        "lng": -72.3375,
-        "x": 605,
-        "y": 601.3,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-juncal",
-        "nom_en": "Volcán Juncal",
-        "nom_fr": "Volcán Juncal",
-        "alt_m": 4177,
-        "lat": -24.7675,
-        "lng": -66.805,
-        "x": 645.3,
-        "y": 669.3,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mauna-loa",
-        "nom_en": "Mauna Loa",
-        "nom_fr": "Mauna Loa",
-        "alt_m": 4169,
-        "lat": 19.48333,
-        "lng": -155.6,
-        "x": 159.3,
-        "y": 342.7,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "dona-juana",
-        "nom_en": "Doña Juana",
-        "nom_fr": "Doña Juana",
-        "alt_m": 4150,
-        "lat": 1.47075,
-        "lng": -76.9249,
-        "x": 572.7,
-        "y": 476,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "pilot-butte",
-        "nom_en": "Pilot Butte",
-        "nom_fr": "Pilot Butte",
-        "alt_m": 4142,
-        "lat": 44.0605,
-        "lng": -121.283,
-        "x": 418.7,
-        "y": 175,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "tromen",
-        "nom_en": "Tromen",
-        "nom_fr": "volcan Tromen",
-        "alt_m": 4114,
-        "lat": -37.142,
-        "lng": -70.03,
-        "x": 649.2,
-        "y": 754.5,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "la-negrillar",
-        "nom_en": "La Negrillar",
-        "nom_fr": "La Negrillar",
-        "alt_m": 4109,
-        "lat": -24.435,
-        "lng": -68.409,
-        "x": 636.3,
-        "y": 667,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "planchon-peteroa",
-        "nom_en": "Planchón-Peteroa",
-        "nom_fr": "Planchón-Peteroa",
-        "alt_m": 4107,
-        "lat": -35.24,
-        "lng": -70.57,
-        "x": 642.7,
-        "y": 741.8,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "mount-jarvis",
-        "nom_en": "Mount Jarvis",
-        "nom_fr": "Mount Jarvis",
-        "alt_m": 4091,
-        "lat": 62.02345,
-        "lng": -143.62006,
-        "x": 411.1,
-        "y": 75.1,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-azufral",
-        "nom_en": "Volcán Azufral",
-        "nom_fr": "Azufral",
-        "alt_m": 4070,
-        "lat": 1.08526,
-        "lng": -77.71876,
-        "x": 568.3,
-        "y": 478.9,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-tacana",
-        "nom_en": "Volcán Tacaná",
-        "nom_fr": "Tacaná",
-        "alt_m": 4064,
-        "lat": 15.1334,
-        "lng": -92.1058,
-        "x": 496.8,
-        "y": 374.4,
         "pays": "Guatemala",
         "region": "Amérique du Nord"
     },
@@ -140083,54 +138667,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "antofagasta-de-la-sierra",
-        "nom_en": "Antofagasta de la Sierra",
-        "nom_fr": "volcan Antofagasta",
-        "alt_m": 4000,
-        "lat": -25.96806,
-        "lng": -67.53583,
-        "x": 643,
-        "y": 677.8,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "sumaco",
-        "nom_en": "Sumaco",
-        "nom_fr": "Sumaco",
-        "alt_m": 3990,
-        "lat": -0.5404,
-        "lng": -77.6266,
-        "x": 568.8,
-        "y": 491,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cerro-bravo",
-        "nom_en": "Cerro Bravo",
-        "nom_fr": "Cerro Bravo",
-        "alt_m": 3985,
-        "lat": 5.08917,
-        "lng": -75.29222,
-        "x": 582.5,
-        "y": 448.9,
-        "pays": "Colombie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "acatenango",
-        "nom_en": "Acatenango",
-        "nom_fr": "Acatenango",
-        "alt_m": 3976,
-        "lat": 14.50083,
-        "lng": -90.87583,
-        "x": 502.8,
-        "y": 379.1,
-        "pays": "Guatemala",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "shira",
         "nom_en": "Shira",
         "nom_fr": "mont Shira",
@@ -140141,30 +138677,6 @@ const L_volcans = [
         "y": 509.7,
         "pays": "Tanzanie",
         "region": "Afrique"
-    },
-    {
-        "id": "descabezado-grande",
-        "nom_en": "Descabezado Grande",
-        "nom_fr": "Descabezado Grande",
-        "alt_m": 3953,
-        "lat": -35.58333,
-        "lng": -70.75,
-        "x": 642.5,
-        "y": 744.1,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "crater-jiskha-phia",
-        "nom_en": "Crater Jiskha Phia",
-        "nom_fr": "Crater Jiskha Phia",
-        "alt_m": 3946,
-        "lat": -18.61528,
-        "lng": -68.75361,
-        "x": 627.6,
-        "y": 625,
-        "pays": "Bolivie",
-        "region": "Amérique du Sud"
     },
     {
         "id": "mount-taftan",
@@ -140179,30 +138691,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "ajusco",
-        "nom_en": "Ajusco",
-        "nom_fr": "Ajusco",
-        "alt_m": 3936,
-        "lat": 19.2075,
-        "lng": -99.25806,
-        "x": 463.3,
-        "y": 344.7,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "quimsachata",
-        "nom_en": "Quimsachata",
-        "nom_fr": "Quimsachata",
-        "alt_m": 3923,
-        "lat": -14.16556,
-        "lng": -71.35583,
-        "x": 609.3,
-        "y": 592.5,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-erciyes",
         "nom_en": "Mount Erciyes",
         "nom_fr": "mont Erciyes",
@@ -140213,54 +138701,6 @@ const L_volcans = [
         "y": 210.4,
         "pays": "Turquie",
         "region": "Europe"
-    },
-    {
-        "id": "jocotitlan",
-        "nom_en": "Jocotitlán",
-        "nom_fr": "Jocotitlán",
-        "alt_m": 3910,
-        "lat": 19.74169,
-        "lng": -99.7603,
-        "x": 461.4,
-        "y": 340.8,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-el-planchon",
-        "nom_en": "Volcán El Planchon",
-        "nom_fr": "Volcán El Planchon",
-        "alt_m": 3900,
-        "lat": -35.22,
-        "lng": -70.5717,
-        "x": 642.7,
-        "y": 741.7,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "crater-jachcha-phia",
-        "nom_en": "Crater Jachcha Phia",
-        "nom_fr": "Crater Jachcha Phia",
-        "alt_m": 3884,
-        "lat": -18.60472,
-        "lng": -68.75306,
-        "x": 627.6,
-        "y": 625,
-        "pays": "Bolivie",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "michoacan-guanajuato-volcanic-field",
-        "nom_en": "Michoacán-Guanajuato volcanic field",
-        "nom_fr": "champ volcanique de Michoacán-Guanajuato",
-        "alt_m": 3860,
-        "lat": 19.85,
-        "lng": -101.75,
-        "x": 450.8,
-        "y": 340,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "mount-kerinci",
@@ -140275,18 +138715,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "quilotoa",
-        "nom_en": "Quilotoa",
-        "nom_fr": "Quilotoa",
-        "alt_m": 3800,
-        "lat": -0.86119,
-        "lng": -78.89729,
-        "x": 561.7,
-        "y": 493.4,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-erebus",
         "nom_en": "Mount Erebus",
         "nom_fr": "mont Erebus",
@@ -140297,18 +138725,6 @@ const L_volcans = [
         "y": 957.2,
         "pays": "",
         "region": ""
-    },
-    {
-        "id": "cerro-azul",
-        "nom_en": "Cerro Azul",
-        "nom_fr": "Cerro Azul",
-        "alt_m": 3788,
-        "lat": -35.65333,
-        "lng": -70.76083,
-        "x": 642.6,
-        "y": 744.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
     },
     {
         "id": "mount-hagen",
@@ -140335,30 +138751,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "lanin",
-        "nom_en": "Lanín",
-        "nom_fr": "Lanín",
-        "alt_m": 3776,
-        "lat": -39.63718,
-        "lng": -71.50306,
-        "x": 647.1,
-        "y": 770.8,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "santa-maria",
-        "nom_en": "Santa María",
-        "nom_fr": "Santa María",
-        "alt_m": 3772,
-        "lat": 14.75583,
-        "lng": -91.55194,
-        "x": 499.4,
-        "y": 377.2,
-        "pays": "Guatemala",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-de-fuego",
         "nom_en": "Volcán de Fuego",
         "nom_fr": "Volcán de Fuego",
@@ -140366,18 +138758,6 @@ const L_volcans = [
         "lat": 14.47472,
         "lng": -90.88083,
         "x": 502.8,
-        "y": 379.3,
-        "pays": "Guatemala",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-de-agua",
-        "nom_en": "Volcán de Agua",
-        "nom_fr": "Volcán de Agua",
-        "alt_m": 3760,
-        "lat": 14.465,
-        "lng": -90.74278,
-        "x": 503.5,
         "y": 379.3,
         "pays": "Guatemala",
         "region": "Amérique du Nord"
@@ -140392,18 +138772,6 @@ const L_volcans = [
         "x": 426.6,
         "y": 161.8,
         "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-jumento",
-        "nom_en": "Volcán Jumento",
-        "nom_fr": "Volcán Jumento",
-        "alt_m": 3738,
-        "lat": 19.20944,
-        "lng": -99.31361,
-        "x": 463,
-        "y": 344.6,
-        "pays": "Mexique",
         "region": "Amérique du Nord"
     },
     {
@@ -140455,18 +138823,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "volcan-tungurahua",
-        "nom_en": "Volcán Tungurahua",
-        "nom_fr": "Volcán Tungurahua",
-        "alt_m": 3687,
-        "lat": -1.46667,
-        "lng": -78.42444,
-        "x": 564.4,
-        "y": 498,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "tolbachik",
         "nom_en": "Tolbachik",
         "nom_fr": "Tolbatchik",
@@ -140477,18 +138833,6 @@ const L_volcans = [
         "y": 106.5,
         "pays": "Russie",
         "region": "Europe"
-    },
-    {
-        "id": "payun-matru",
-        "nom_en": "Payun Matru",
-        "nom_fr": "Payún Matrú",
-        "alt_m": 3680,
-        "lat": -36.42,
-        "lng": -69.2,
-        "x": 651.9,
-        "y": 749.7,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
     },
     {
         "id": "semeru",
@@ -140515,42 +138859,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "volcan-jenchana",
-        "nom_en": "Volcán Jenchaña",
-        "nom_fr": "Volcán Jenchaña",
-        "alt_m": 3629,
-        "lat": -15.52,
-        "lng": -72.3475,
-        "x": 605.1,
-        "y": 602.4,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-quinsachata",
-        "nom_en": "Volcán Quinsachata",
-        "nom_fr": "Volcán Quinsachata",
-        "alt_m": 3626,
-        "lat": -14.1626,
-        "lng": -71.3566,
-        "x": 609.3,
-        "y": 592.4,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "san-pedro-de-tarara",
-        "nom_en": "San Pedro de Tarara",
-        "nom_fr": "San Pedro",
-        "alt_m": 3621,
-        "lat": -35.99339,
-        "lng": -70.85156,
-        "x": 642.8,
-        "y": 746.9,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "ichinsky",
         "nom_en": "Ichinsky",
         "nom_fr": "Itchinski",
@@ -140561,30 +138869,6 @@ const L_volcans = [
         "y": 107.3,
         "pays": "Russie",
         "region": "Europe"
-    },
-    {
-        "id": "lautaro",
-        "nom_en": "Lautaro",
-        "nom_fr": "Lautaro",
-        "alt_m": 3607,
-        "lat": -49.019,
-        "lng": -73.504,
-        "x": 660.5,
-        "y": 829.1,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "papayo",
-        "nom_en": "Papayo",
-        "nom_fr": "Papayo",
-        "alt_m": 3600,
-        "lat": 19.308,
-        "lng": -98.7,
-        "x": 466.5,
-        "y": 343.9,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "azhdahak",
@@ -140599,42 +138883,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "sierra-velluda",
-        "nom_en": "Sierra Velluda",
-        "nom_fr": "Sierra Velluda",
-        "alt_m": 3585,
-        "lat": -37.46667,
-        "lng": -71.43333,
-        "x": 642.9,
-        "y": 756.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "reventador",
-        "nom_en": "Reventador",
-        "nom_fr": "Reventador",
-        "alt_m": 3562,
-        "lat": -0.07694,
-        "lng": -77.65611,
-        "x": 568.6,
-        "y": 487.6,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-reventador",
-        "nom_en": "Volcán Reventador",
-        "nom_fr": "Volcán Reventador",
-        "alt_m": 3562,
-        "lat": -0.67556,
-        "lng": -77.67,
-        "x": 568.5,
-        "y": 492.1,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mets-ishkhanasar",
         "nom_en": "Mets Ishkhanasar",
         "nom_fr": "Mets Ishkhanasar",
@@ -140647,30 +138895,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "cerro-tujle",
-        "nom_en": "Cerro Tujle",
-        "nom_fr": "Cerro Tujle",
-        "alt_m": 3550,
-        "lat": -23.8354,
-        "lng": -67.9515,
-        "x": 638,
-        "y": 662.7,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-santo-tomas",
-        "nom_en": "Volcán Santo Tomás",
-        "nom_fr": "Volcán Santo Tomás",
-        "alt_m": 3542,
-        "lat": 14.71028,
-        "lng": -91.47861,
-        "x": 499.8,
-        "y": 377.5,
-        "pays": "Guatemala",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-tendurek",
         "nom_en": "Mount Tendürek",
         "nom_fr": "Mount Tendürek",
@@ -140681,18 +138905,6 @@ const L_volcans = [
         "y": 205,
         "pays": "Turquie",
         "region": "Europe"
-    },
-    {
-        "id": "casitahua",
-        "nom_en": "Casitahua",
-        "nom_fr": "Casitahua",
-        "alt_m": 3501,
-        "lat": -0.03404,
-        "lng": -78.47872,
-        "x": 564,
-        "y": 487.3,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
     },
     {
         "id": "harras-of-dhamar",
@@ -140717,18 +138929,6 @@ const L_volcans = [
         "y": 112.3,
         "pays": "Russie",
         "region": "Europe"
-    },
-    {
-        "id": "las-derrumbadas",
-        "nom_en": "Las Derrumbadas",
-        "nom_fr": "Las Derrumbadas",
-        "alt_m": 3480,
-        "lat": 19.28806,
-        "lng": -97.4575,
-        "x": 473.1,
-        "y": 344.1,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "volcan-baru",
@@ -140767,18 +138967,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "mount-seguam",
-        "nom_en": "Mount Seguam",
-        "nom_fr": "Mount Seguam",
-        "alt_m": 3458,
-        "lat": 52.315,
-        "lng": -172.51,
-        "x": 224.6,
-        "y": 125.8,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "koryaksky",
         "nom_en": "Koryaksky",
         "nom_fr": "Koriakski",
@@ -140815,18 +139003,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "valles-caldera",
-        "nom_en": "Valles Caldera",
-        "nom_fr": "caldeira des vallées",
-        "alt_m": 3441,
-        "lat": 35.86667,
-        "lng": -106.56667,
-        "x": 462.3,
-        "y": 228,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-taylor",
         "nom_en": "Mount Taylor",
         "nom_fr": "mont Taylor",
@@ -140851,18 +139027,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "irazu-volcano",
-        "nom_en": "Irazú Volcano",
-        "nom_fr": "Irazú",
-        "alt_m": 3432,
-        "lat": 9.97917,
-        "lng": -83.8525,
-        "x": 537.5,
-        "y": 412.5,
-        "pays": "Costa Rica",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-hood",
         "nom_en": "Mount Hood",
         "nom_fr": "mont Hood",
@@ -140873,18 +139037,6 @@ const L_volcans = [
         "y": 166.9,
         "pays": "États-Unis",
         "region": "Amérique du Nord"
-    },
-    {
-        "id": "cerro-alumbrera",
-        "nom_en": "Cerro Alumbrera",
-        "nom_fr": "Cerro Alumbrera",
-        "alt_m": 3411,
-        "lat": -26.1425,
-        "lng": -67.42417,
-        "x": 643.9,
-        "y": 679.1,
-        "pays": "Argentine",
-        "region": "Amérique du Sud"
     },
     {
         "id": "mount-etna",
@@ -140909,18 +139061,6 @@ const L_volcans = [
         "y": 944.3,
         "pays": "",
         "region": ""
-    },
-    {
-        "id": "volcan-texoxocol",
-        "nom_en": "Volcán Texoxocol",
-        "nom_fr": "Volcán Texoxocol",
-        "alt_m": 3385,
-        "lat": 19.15278,
-        "lng": -99.23083,
-        "x": 463.4,
-        "y": 345.1,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "mount-spurr",
@@ -140959,18 +139099,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "mammoth-mountain",
-        "nom_en": "Mammoth Mountain",
-        "nom_fr": "Mammoth Mountain",
-        "alt_m": 3371,
-        "lat": 37.6306,
-        "lng": -119.033,
-        "x": 405.4,
-        "y": 216.3,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "vulkan-ushkovskiy",
         "nom_en": "Vulkan Ushkovskiy",
         "nom_fr": "Vulkan Ushkovskiy",
@@ -140993,18 +139121,6 @@ const L_volcans = [
         "y": 545,
         "pays": "Indonésie",
         "region": "Asie"
-    },
-    {
-        "id": "turrialba",
-        "nom_en": "Turrialba",
-        "nom_fr": "Turrialba",
-        "alt_m": 3325,
-        "lat": 10.03333,
-        "lng": -83.76667,
-        "x": 538,
-        "y": 412.1,
-        "pays": "Costa Rica",
-        "region": "Amérique du Nord"
     },
     {
         "id": "volcan-tulmiac",
@@ -141043,18 +139159,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "mount-baker",
-        "nom_en": "Mount Baker",
-        "nom_fr": "mont Baker",
-        "alt_m": 3286,
-        "lat": 48.77734,
-        "lng": -121.8132,
-        "x": 436.3,
-        "y": 146.3,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "shiveluch",
         "nom_en": "Shiveluch",
         "nom_fr": "Chiveloutch",
@@ -141065,18 +139169,6 @@ const L_volcans = [
         "y": 102.1,
         "pays": "Russie",
         "region": "Europe"
-    },
-    {
-        "id": "volcanes-chilcayoc",
-        "nom_en": "Volcanes Chilcayoc",
-        "nom_fr": "Volcanes Chilcayoc",
-        "alt_m": 3275,
-        "lat": -15.52333,
-        "lng": -72.31278,
-        "x": 605.3,
-        "y": 602.4,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
     },
     {
         "id": "mount-hasan",
@@ -141127,54 +139219,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-jechapita",
-        "nom_en": "Volcán Jechapita",
-        "nom_fr": "Volcán Jechapita",
-        "alt_m": 3254,
-        "lat": -15.53444,
-        "lng": -72.31111,
-        "x": 605.3,
-        "y": 602.5,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "cuicocha",
-        "nom_en": "Cuicocha",
-        "nom_fr": "Cuicocha",
-        "alt_m": 3246,
-        "lat": 0.30056,
-        "lng": -78.36278,
-        "x": 564.7,
-        "y": 484.8,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "nevado-de-longavi",
-        "nom_en": "Nevado de Longaví",
-        "nom_fr": "Nevado de Longaví",
-        "alt_m": 3242,
-        "lat": -36.19306,
-        "lng": -71.16083,
-        "x": 641.6,
-        "y": 748.2,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-malacatepetl",
-        "nom_en": "Volcán Malacatepetl",
-        "nom_fr": "Volcán Malacatepetl",
-        "alt_m": 3235,
-        "lat": 19.16444,
-        "lng": -99.25639,
-        "x": 463.2,
-        "y": 345,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-manteca",
         "nom_en": "Volcán Manteca",
         "nom_fr": "Volcán Manteca",
@@ -141199,30 +139243,6 @@ const L_volcans = [
         "region": ""
     },
     {
-        "id": "volcan-pajonal",
-        "nom_en": "Volcán Pajonal",
-        "nom_fr": "Volcán Pajonal",
-        "alt_m": 3225,
-        "lat": 19.07822,
-        "lng": -99.04183,
-        "x": 464.3,
-        "y": 345.6,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "nevados-de-chillan",
-        "nom_en": "Nevados de Chillán",
-        "nom_fr": "Nevados de Chillán",
-        "alt_m": 3212,
-        "lat": -36.86333,
-        "lng": -71.37667,
-        "x": 641.9,
-        "y": 752.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "cerro-blanco",
         "nom_en": "Cerro Blanco",
         "nom_fr": "Cerro Blanco",
@@ -141235,18 +139255,6 @@ const L_volcans = [
         "region": ""
     },
     {
-        "id": "volcan-el-caballito",
-        "nom_en": "Volcán El Caballito",
-        "nom_fr": "Volcán El Caballito",
-        "alt_m": 3209,
-        "lat": 19.08917,
-        "lng": -99.1825,
-        "x": 463.5,
-        "y": 345.5,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-tetzacoatl",
         "nom_en": "Volcán Tetzacoatl",
         "nom_fr": "Volcán Tetzacoatl",
@@ -141256,18 +139264,6 @@ const L_volcans = [
         "x": 463.9,
         "y": 345.2,
         "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "mount-edgecumbe",
-        "nom_en": "Mount Edgecumbe",
-        "nom_fr": "mont Edgecumbe",
-        "alt_m": 3201,
-        "lat": 57.05,
-        "lng": -135.75,
-        "x": 415.3,
-        "y": 100,
-        "pays": "États-Unis",
         "region": "Amérique du Nord"
     },
     {
@@ -141283,18 +139279,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "volcan-nuevo",
-        "nom_en": "Volcán Nuevo",
-        "nom_fr": "Volcán Nuevo",
-        "alt_m": 3186,
-        "lat": -36.8667,
-        "lng": -71.3667,
-        "x": 642,
-        "y": 752.7,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "dempo",
         "nom_en": "Dempo",
         "nom_fr": "Dempo",
@@ -141307,42 +139291,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "ilalo",
-        "nom_en": "Ilaló",
-        "nom_fr": "Ilaló",
-        "alt_m": 3169,
-        "lat": -0.26667,
-        "lng": -78.4,
-        "x": 564.4,
-        "y": 489,
-        "pays": "Équateur",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "callaqui",
-        "nom_en": "Callaqui",
-        "nom_fr": "Callaqui",
-        "alt_m": 3164,
-        "lat": -37.91667,
-        "lng": -71.45,
-        "x": 643.7,
-        "y": 759.6,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "three-sisters",
-        "nom_en": "Three Sisters",
-        "nom_fr": "Three Sisters",
-        "alt_m": 3159,
-        "lat": 44.1035,
-        "lng": -121.769,
-        "x": 416.5,
-        "y": 174.7,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-chalchihuites",
         "nom_en": "Volcán Chalchihuites",
         "nom_fr": "Volcán Chalchihuites",
@@ -141352,18 +139300,6 @@ const L_volcans = [
         "x": 462.9,
         "y": 345.4,
         "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-toliman",
-        "nom_en": "Volcán Tolimán",
-        "nom_fr": "Tolimán",
-        "alt_m": 3158,
-        "lat": 14.6125,
-        "lng": -91.18917,
-        "x": 501.2,
-        "y": 378.3,
-        "pays": "Guatemala",
         "region": "Amérique du Nord"
     },
     {
@@ -141379,18 +139315,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-quimixtepec",
-        "nom_en": "Volcán Quimixtepec",
-        "nom_fr": "Volcán Quimixtepec",
-        "alt_m": 3155,
-        "lat": 19.06159,
-        "lng": -99.12615,
-        "x": 463.8,
-        "y": 345.7,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-san-bartolo",
         "nom_en": "Volcán San Bartolo",
         "nom_fr": "Volcán San Bartolo",
@@ -141399,18 +139323,6 @@ const L_volcans = [
         "lng": -99.09193,
         "x": 464,
         "y": 345.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcanes-los-otates",
-        "nom_en": "Volcanes los Otates",
-        "nom_fr": "Volcanes los Otates",
-        "alt_m": 3144,
-        "lat": 19.06444,
-        "lng": -99.11861,
-        "x": 463.8,
-        "y": 345.7,
         "pays": "Mexique",
         "region": "Amérique du Nord"
     },
@@ -141487,42 +139399,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "volcan-yecahuazac",
-        "nom_en": "Volcán Yecahuazac",
-        "nom_fr": "Volcán Yecahuazac",
-        "alt_m": 3131,
-        "lat": 19.07611,
-        "lng": -99.09778,
-        "x": 464,
-        "y": 345.6,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "llaima",
-        "nom_en": "Llaima",
-        "nom_fr": "Llaima",
-        "alt_m": 3125,
-        "lat": -38.69741,
-        "lng": -71.73045,
-        "x": 644,
-        "y": 764.7,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-teconto",
-        "nom_en": "Volcán Teconto",
-        "nom_fr": "Volcán Teconto",
-        "alt_m": 3121,
-        "lat": 19.1966,
-        "lng": -99.37651,
-        "x": 462.6,
-        "y": 344.7,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-redoubt",
         "nom_en": "Mount Redoubt",
         "nom_fr": "mont Redoubt",
@@ -141535,18 +139411,6 @@ const L_volcans = [
         "region": "Amérique du Nord"
     },
     {
-        "id": "volcan-la-silva",
-        "nom_en": "Volcán La Silva",
-        "nom_fr": "Volcán La Silva",
-        "alt_m": 3107,
-        "lat": 19.18056,
-        "lng": -99.37583,
-        "x": 462.6,
-        "y": 344.9,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-el-hoyo",
         "nom_en": "Volcán El Hoyo",
         "nom_fr": "Volcán El Hoyo",
@@ -141555,30 +139419,6 @@ const L_volcans = [
         "lng": -99.1688,
         "x": 463.6,
         "y": 345.5,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-chilcayoc-grande",
-        "nom_en": "Volcán Chilcayoc Grande",
-        "nom_fr": "Volcán Chilcayoc Grande",
-        "alt_m": 3105,
-        "lat": -15.53639,
-        "lng": -72.28833,
-        "x": 605.4,
-        "y": 602.5,
-        "pays": "Pérou",
-        "region": "Amérique du Sud"
-    },
-    {
-        "id": "volcan-piripitillo",
-        "nom_en": "Volcán Piripitillo",
-        "nom_fr": "Volcán Piripitillo",
-        "alt_m": 3105,
-        "lat": 19.1182,
-        "lng": -99.11933,
-        "x": 463.9,
-        "y": 345.3,
         "pays": "Mexique",
         "region": "Amérique du Nord"
     },
@@ -141607,18 +139447,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-xistune",
-        "nom_en": "Volcán Xistune",
-        "nom_fr": "Volcán Xistune",
-        "alt_m": 3089,
-        "lat": 19.14583,
-        "lng": -99.00694,
-        "x": 464.6,
-        "y": 345.1,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "iyang-argapura",
         "nom_en": "Iyang-Argapura",
         "nom_fr": "Iyang-Argapura",
@@ -141641,18 +139469,6 @@ const L_volcans = [
         "y": 59.5,
         "pays": "Islande",
         "region": "Europe"
-    },
-    {
-        "id": "volcan-tuxtepec",
-        "nom_en": "Volcán Tuxtepec",
-        "nom_fr": "Volcán Tuxtepec",
-        "alt_m": 3081,
-        "lat": 19.12153,
-        "lng": -99.10068,
-        "x": 464,
-        "y": 345.3,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "volcan-ocusacayo",
@@ -141679,18 +139495,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-emerenciano",
-        "nom_en": "Volcán Emerenciano",
-        "nom_fr": "Volcán Emerenciano",
-        "alt_m": 3074,
-        "lat": 19.24718,
-        "lng": -99.38012,
-        "x": 462.7,
-        "y": 344.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "north-sister",
         "nom_en": "North Sister",
         "nom_fr": "North Sister",
@@ -141700,18 +139504,6 @@ const L_volcans = [
         "x": 416.8,
         "y": 174.3,
         "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-man-nal",
-        "nom_en": "Volcán Man Nal",
-        "nom_fr": "Volcán Man Nal",
-        "alt_m": 3071,
-        "lat": 19.2232,
-        "lng": -99.2199,
-        "x": 463.5,
-        "y": 344.5,
-        "pays": "Mexique",
         "region": "Amérique du Nord"
     },
     {
@@ -141751,18 +139543,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "haleakala",
-        "nom_en": "Haleakalā",
-        "nom_fr": "Haleakalā",
-        "alt_m": 3055,
-        "lat": 20.718,
-        "lng": -156.25,
-        "x": 158.9,
-        "y": 333.7,
-        "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-iliamna",
         "nom_en": "Mount Iliamna",
         "nom_fr": "mont Iliamna",
@@ -141772,18 +139552,6 @@ const L_volcans = [
         "x": 359.5,
         "y": 84.8,
         "pays": "États-Unis",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-cajete",
-        "nom_en": "Volcán Cajete",
-        "nom_fr": "Volcán Cajete",
-        "alt_m": 3051,
-        "lat": 19.1063,
-        "lng": -99.246,
-        "x": 463.2,
-        "y": 345.4,
-        "pays": "Mexique",
         "region": "Amérique du Nord"
     },
     {
@@ -141811,18 +139579,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "volcan-xictle",
-        "nom_en": "Volcán Xictle",
-        "nom_fr": "Volcán Xictle",
-        "alt_m": 3049,
-        "lat": 19.2475,
-        "lng": -99.22194,
-        "x": 463.5,
-        "y": 344.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-xictontle",
         "nom_en": "Volcán Xictontle",
         "nom_fr": "Volcán Xictontle",
@@ -141831,18 +139587,6 @@ const L_volcans = [
         "lng": -99.22742,
         "x": 463.5,
         "y": 344.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "volcan-yololica",
-        "nom_en": "Volcán Yololica",
-        "nom_fr": "Volcán Yololica",
-        "alt_m": 3029,
-        "lat": 19.2203,
-        "lng": -99.1802,
-        "x": 463.7,
-        "y": 344.6,
         "pays": "Mexique",
         "region": "Amérique du Nord"
     },
@@ -141869,18 +139613,6 @@ const L_volcans = [
         "y": 537.6,
         "pays": "Indonésie",
         "region": "Asie"
-    },
-    {
-        "id": "volcan-san-pedro",
-        "nom_en": "Volcán San Pedro",
-        "nom_fr": "San Pedro",
-        "alt_m": 3018,
-        "lat": 14.6559,
-        "lng": -91.2659,
-        "x": 500.9,
-        "y": 377.9,
-        "pays": "Guatemala",
-        "region": "Amérique du Nord"
     },
     {
         "id": "volcan-tomasquillo",
@@ -141931,18 +139663,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "copahue",
-        "nom_en": "Copahue",
-        "nom_fr": "Copahue",
-        "alt_m": 2997,
-        "lat": -37.85222,
-        "lng": -71.1675,
-        "x": 645,
-        "y": 759.2,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "jovis-tholus",
         "nom_en": "Jovis Tholus",
         "nom_fr": "Jovis Tholus",
@@ -141979,18 +139699,6 @@ const L_volcans = [
         "region": "Afrique"
     },
     {
-        "id": "antuco",
-        "nom_en": "Antuco",
-        "nom_fr": "Antuco",
-        "alt_m": 2969,
-        "lat": -37.41,
-        "lng": -71.35111,
-        "x": 643.1,
-        "y": 756.3,
-        "pays": "Chili",
-        "region": "Amérique du Sud"
-    },
-    {
         "id": "mount-merapi",
         "nom_en": "Mount Merapi",
         "nom_fr": "Merapi",
@@ -142001,18 +139709,6 @@ const L_volcans = [
         "y": 543.4,
         "pays": "Indonésie",
         "region": "Asie"
-    },
-    {
-        "id": "volcan-texontepec",
-        "nom_en": "Volcán Texontepec",
-        "nom_fr": "Volcán Texontepec",
-        "alt_m": 2960,
-        "lat": 19.24361,
-        "lng": -99.41444,
-        "x": 462.5,
-        "y": 344.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "mount-gede",
@@ -142027,18 +139723,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-huehuelcon",
-        "nom_en": "Volcán Huehuelcon",
-        "nom_fr": "Volcán Huehuelcon",
-        "alt_m": 2955,
-        "lat": 19.08387,
-        "lng": -98.93765,
-        "x": 464.8,
-        "y": 345.6,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-apo",
         "nom_en": "Mount Apo",
         "nom_fr": "mont Apo",
@@ -142051,18 +139735,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-huehuel",
-        "nom_en": "Volcán Huehuel",
-        "nom_fr": "Volcán Huehuel",
-        "alt_m": 2946,
-        "lat": 19.08305,
-        "lng": -98.94704,
-        "x": 464.8,
-        "y": 345.6,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "tyrrhenus-mons",
         "nom_en": "Tyrrhenus Mons",
         "nom_fr": "Tyrrhenus Mons",
@@ -142073,18 +139745,6 @@ const L_volcans = [
         "y": 646.9,
         "pays": "",
         "region": ""
-    },
-    {
-        "id": "volcan-cuatzontle",
-        "nom_en": "Volcán Cuatzontle",
-        "nom_fr": "Volcán Cuatzontle",
-        "alt_m": 2928,
-        "lat": 19.24089,
-        "lng": -99.21235,
-        "x": 463.6,
-        "y": 344.4,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "washiba-kumonotaira",
@@ -142123,18 +139783,6 @@ const L_volcans = [
         "region": "Europe"
     },
     {
-        "id": "volcan-ahuazatepel",
-        "nom_en": "Volcán Ahuazatepel",
-        "nom_fr": "Volcán Ahuazatepel",
-        "alt_m": 2920,
-        "lat": 19.09752,
-        "lng": -98.91987,
-        "x": 465,
-        "y": 345.5,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "mount-talamau",
         "nom_en": "Mount Talamau",
         "nom_fr": "Talakmau",
@@ -142147,18 +139795,6 @@ const L_volcans = [
         "region": "Asie"
     },
     {
-        "id": "volcan-tres-cruces",
-        "nom_en": "Volcán Tres Cruces",
-        "nom_fr": "Volcán Tres Cruces",
-        "alt_m": 2915,
-        "lat": 19.09476,
-        "lng": -99.47784,
-        "x": 461.9,
-        "y": 345.5,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
         "id": "volcan-toxtepec",
         "nom_en": "Volcán Toxtepec",
         "nom_fr": "Volcán Toxtepec",
@@ -142168,18 +139804,6 @@ const L_volcans = [
         "x": 463.8,
         "y": 345,
         "pays": "Mexique",
-        "region": "Amérique du Nord"
-    },
-    {
-        "id": "jackson-volcano",
-        "nom_en": "Jackson Volcano",
-        "nom_fr": "Jackson Volcano",
-        "alt_m": 2900,
-        "lat": 32.3001,
-        "lng": -90.1721,
-        "x": 536.5,
-        "y": 252.1,
-        "pays": "États-Unis",
         "region": "Amérique du Nord"
     },
     {
@@ -142205,18 +139829,6 @@ const L_volcans = [
         "y": 451,
         "pays": "Indonésie",
         "region": "Asie"
-    },
-    {
-        "id": "volcan-tehualtepec",
-        "nom_en": "Volcán Tehualtepec",
-        "nom_fr": "Volcán Tehualtepec",
-        "alt_m": 2880,
-        "lat": 19.2186,
-        "lng": -99.4001,
-        "x": 462.5,
-        "y": 344.6,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "singgalang",
@@ -142253,18 +139865,6 @@ const L_volcans = [
         "y": 546.2,
         "pays": "Indonésie",
         "region": "Asie"
-    },
-    {
-        "id": "volcan-san-miguel",
-        "nom_en": "Volcán San Miguel",
-        "nom_fr": "Volcán San Miguel",
-        "alt_m": 2868,
-        "lat": 19.1625,
-        "lng": -99.00444,
-        "x": 464.6,
-        "y": 345,
-        "pays": "Mexique",
-        "region": "Amérique du Nord"
     },
     {
         "id": "kitumbeine-volcano",
@@ -143763,3 +141363,5 @@ createCityLabels(svg, LIEUX, { criterionKey: null, capitalKey: null });
 
 // plus petit = plus important (ex. rang, profondeur à minimiser)
 createCityLabels(svg, LISTE, { criterionKey: 'rang', criterionOrder: 'asc' }); */
+
+

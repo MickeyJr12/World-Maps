@@ -939,15 +939,18 @@ g[data-id].active .halo { opacity: 1; }
       
       #gMers {
         path{
-        fill:#1d5a85;
+        fill:#0263d9;
         stroke:#7fc4e8;
         stroke-width:.6;
         stroke-opacity:.6;
         stroke-linejoin:round;
-        fill-rule:evenodd
+        fill-rule:evenodd;
+        transition : all 0.2s ease;
       }
       path.active{
-        fill:#3a8fc0
+        fill:#009DFF;
+        stroke : white;
+        stroke-width : 1px;
       }
       }
 
@@ -59897,7 +59900,7 @@ g[data-id].active .halo { opacity: 1; }
 const HALO_ACTIF = "pointille";
 
 
-      function creerReperes(id, lat, lon, tailleMin = 1, taillenormale, vb, icone, classe, g, map = null) {
+      function creerReperes(id, lat, lon, tailleMin = 1, taillenormale, vb, icone, classe, g, map = null, marge = 0.5 ) {
   const [x, y] = projeter(lat, lon);
   const [vx, vy, vw, vh] = vb.split(/[\s,]+/).map(Number);
 
@@ -59907,6 +59910,8 @@ const HALO_ACTIF = "pointille";
   s.dataset.cx = x;
   s.dataset.cy = y;
   s.dataset.rayon = tailleMin;
+  s.dataset.rayoninit = tailleMin;
+
   s.dataset.taillenormale = taillenormale;
   s.dataset.tailleinit = taillenormale; // taille normale à l'initiale, pour la retrouver
   s.dataset.country = id;
@@ -59917,7 +59922,6 @@ const HALO_ACTIF = "pointille";
   s.style.pointerEvents = "auto";
 
   // zone de clic invisible
-  const marge = 0.5;
   const cxv = vx + vw / 2, cyv = vy + vh / 2;
   const R = Math.max(vw, vh) * 2;
 
@@ -59960,7 +59964,7 @@ function setTailleRepere(s, taille) {
 
       L_city.forEach(el=>{
         const d = D_land.city
-        creerReperes(el.nom,el.lat,el.lon,1.4,3.5,d.vb,d.icone,d.class + " repere",d.g)
+        creerReperes(el.nom,el.lat,el.lon,1.4,3.5,d.vb,d.icone,d.class + " repere",d.g,null,1.2)
       })
 
       old_SOMMETS.forEach(el=>{
@@ -59989,7 +59993,10 @@ function setTailleRepere(s, taille) {
 
   const p = e.target.closest('g[data-id]') ?? e.target.closest('path');
   const crtG = M_dMaps.get(mapViewD);
-  const changeTaille = (p,TF)=>{p.dataset.taillenormale = TF ? Number(p.dataset.tailleinit)*1.5 : p.dataset.tailleinit}
+  const changeTaille = (p,TF)=>{
+    p.dataset.taillenormale = TF ? Number(p.dataset.tailleinit)*1.5 : p.dataset.tailleinit
+    p.dataset.rayon = TF ? Number(p.dataset.rayoninit)*1.8 : p.dataset.rayoninit
+  }
   const desactiver = () =>
     crtG.querySelectorAll('.active').forEach(el => {changeTaille(el,false),el.classList.remove('active')});
 
@@ -60000,6 +60007,7 @@ function setTailleRepere(s, taille) {
   }
 
   desactiver();
+  crtG.append(p)
   p.classList.add('active');
   changeTaille(p,true)
   majTaillePoints()
