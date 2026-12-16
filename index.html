@@ -42185,7 +42185,7 @@ g[data-id].active .halo { opacity: 1; }
 </g>
 
 <g id="gSommets">
-<path class="sommet repere" data-taillenormale="14" data-nom="Everest" data-alt="8848" d="M1455.5 275.0L1461.5 286.0L1449.5 286.0Z"/>
+<!-- <path class="sommet repere" data-taillenormale="14" data-nom="Everest" data-alt="8848" d="M1455.5 275.0L1461.5 286.0L1449.5 286.0Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="K2" data-alt="8611" d="M1386.0 220.9L1392.0 231.9L1380.0 231.9Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="Dhaulagiri" data-alt="8172" d="M1436.4 270.0L1442.4 281.0L1430.4 281.0Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="Nanda Devi" data-alt="7817" d="M1414.5 257.2L1420.5 268.2L1408.5 268.2Z"/>
@@ -42211,6 +42211,10 @@ g[data-id].active .halo { opacity: 1; }
 <path class="sommet repere" data-taillenormale="14" data-nom="mont Kinabalu" data-alt="4101" d="M1645.8 434.5L1651.8 445.5L1639.8 445.5Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="Thabana Ntlenyana" data-alt="3482" d="M1152.5 695.4L1158.5 706.4L1146.5 706.4Z"/>
 <path class="sommet repere" data-taillenormale="14" data-nom="mont Hood" data-alt="3426" d="M422.2 159.8L428.2 170.8L416.2 170.8Z"/>
+ -->
+
+
+
 </g>
 </g>
 
@@ -59732,6 +59736,7 @@ g[data-id].active .halo { opacity: 1; }
       const gPlaques = getId('gPlaques');
       const gGrid = getId("gGrid");
       const gCity = getId("gCity");
+      const gSommets = getId("gSommets");
       const gBoats = getId("gBoats");
       const gSubs = getId("gSubs");
       const gReliefs = getId("gReliefs");
@@ -59822,7 +59827,7 @@ g[data-id].active .halo { opacity: 1; }
           "capitale": {g: gCapitales,class:"capitaleView" ,vb:"0 0 5054 5054", icone: `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
 <path d="M2439 310.289C2466.54 225.528 2586.46 225.528 2614 310.289L3063.87 1694.87C3076.19 1732.77 3111.51 1758.44 3151.37 1758.44H4607.2C4696.33 1758.44 4733.38 1872.48 4661.28 1924.87L3483.49 2780.58C3451.24 2804.01 3437.75 2845.54 3450.07 2883.44L3899.94 4268.02C3927.48 4352.78 3830.47 4423.27 3758.37 4370.88L2580.58 3515.17C2548.33 3491.74 2504.67 3491.74 2472.42 3515.17L1294.63 4370.88C1222.53 4423.27 1125.52 4352.78 1153.06 4268.02L1602.93 2883.44C1615.25 2845.54 1601.76 2804.01 1569.51 2780.58L391.72 1924.87C319.618 1872.48 356.673 1758.44 445.796 1758.44H1901.63C1941.49 1758.44 1976.81 1732.77 1989.13 1694.87L2439 310.289Z" fill="#FFC107"/>
 `},
-
+          "sommets": {g: gSommets,class:"sommet" ,vb:"0 0 24 24", icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <path d="M4.2433 17.6513L10.5859 5.67095C11.0445 4.80456 11.2739 4.37136 11.5798 4.22973C11.8463 4.10637 12.1535 4.10637 12.42 4.22973C12.726 4.37136 12.9553 4.80456 13.414 5.67094L19.7565 17.6513C20.1668 18.4263 20.372 18.8138 20.3305 19.13C20.2943 19.4059 20.1448 19.6543 19.9179 19.8154C19.6579 19.9999 19.2194 19.9999 18.3425 19.9999H5.65737C4.78044 19.9999 4.34198 19.9999 4.08198 19.8154C3.85505 19.6543 3.70551 19.4059 3.66932 19.13C3.62785 18.8138 3.833 18.4263 4.2433 17.6513Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g>`},
         }
       //    function creerReperes(id, lat, lon, tailleMin = 1,taillenormale,vb,icone,classe,g, map = null) {
       //   const [x, y] = projeter(lat, lon);
@@ -59955,6 +59960,11 @@ function setTailleRepere(s, taille) {
       L_city.forEach(el=>{
         const d = D_land.city
         creerReperes(el.nom,el.lat,el.lon,1.4,3.5,d.vb,d.icone,d.class + " repere",d.g)
+      })
+
+      old_SOMMETS.forEach(el=>{
+        const d = D_land.sommets
+        creerReperes(el.nom,el.lat,el.lon,4,15,d.vb,d.icone,d.class + " repere",d.g)
       })
       Object.keys(P_info).forEach(id=>{
         const d = P_info[id].cordCap

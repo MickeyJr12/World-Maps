@@ -142818,6 +142818,737 @@ const L_city = [
 {"nom":"Aden","pays":"YE","population":1000000,"capitale":false,"lon":45.0095,"lat":12.7797,"x":1247.1,"y":391.8}
 ]
 
+const old_SOMMETS = [
+  { nom: "Everest",            lat:  27.9881, lon:   86.9250 },
+  { nom: "K2",                 lat:  35.8825, lon:   76.5133 },
+  { nom: "Dhaulagiri",         lat:  28.6967, lon:   83.4875 },
+  { nom: "Nanda Devi",         lat:  30.3764, lon:   79.9709 },
+  { nom: "Minya Konka",        lat:  29.5961, lon:  101.8794 },
+  { nom: "Aconcagua",          lat: -32.6532, lon:  -70.0109 },
+  { nom: "Kailash",            lat:  31.0675, lon:   81.3119 },
+  { nom: "Volcan Chimborazo",  lat:  -1.4692, lon:  -78.8175 },
+  { nom: "Denali",             lat:  63.0695, lon: -151.0074 },
+  { nom: "Kilimanjaro",        lat:  -3.0674, lon:   37.3556 },
+  { nom: "Elbrouz",            lat:  43.3550, lon:   42.4378 },
+  { nom: "mont Kenya",         lat:  -0.1521, lon:   37.3084 },
+  { nom: "Pico Bolívar",       lat:   8.5435, lon:  -71.0392 },
+  { nom: "Puncak Jaya",        lat:  -4.0833, lon:  137.1833 },
+  { nom: "mont Blanc",         lat:  45.8326, lon:    6.8652 },
+  { nom: "Klioutchevskoï",     lat:  56.0561, lon:  160.6381 },
+  { nom: "Ras Dashan",         lat:  13.2417, lon:   38.3750 },
+  { nom: "mont Béloukha",      lat:  49.8069, lon:   86.5883 },
+  { nom: "mont Whitney",       lat:  36.5786, lon: -118.2920 },
+  { nom: "mont Elbert",        lat:  39.1178, lon: -106.4454 },
+  { nom: "mont Shasta",        lat:  41.4092, lon: -122.1949 },
+  { nom: "mont Elgon",         lat:   1.1333, lon:   34.5583 },
+  { nom: "Jbel Toubkal",       lat:  31.0592, lon:   -7.9153 },
+  { nom: "mont Kinabalu",      lat:   6.0750, lon:  116.5583 },
+  { nom: "Thabana Ntlenyana",  lat: -29.4667, lon:   29.2667 },
+  { nom: "mont Hood",          lat:  45.3736, lon: -121.6959 },
+];
+
+const L_sommets = [
+  {
+    "fr": "Ascraeus Mons",
+    "en": "Ascraeus Mons",
+    "alt": 18225,
+    "lat": 11.92,
+    "lon": 255.92
+  },
+  {
+    "fr": "mont Blackburn",
+    "en": "Mount Blackburn",
+    "alt": 16390,
+    "lat": 61.731908333,
+    "lon": -143.439297222
+  },
+  {
+    "fr": "aiguille Crestone",
+    "en": "Crestone Needle",
+    "alt": 14203,
+    "lat": 37.964722222,
+    "lon": -105.576666666
+  },
+  {
+    "fr": "mont Belford",
+    "en": "Mount Belford",
+    "alt": 14203,
+    "lat": 38.960555555,
+    "lon": -106.360833333
+  },
+  {
+    "fr": "mont Bross",
+    "en": "Mount Bross",
+    "alt": 14178,
+    "lat": 39.3353,
+    "lon": -106.107
+  },
+  {
+    "fr": "pic Kit Carson",
+    "en": "Kit Carson Peak",
+    "alt": 14171,
+    "lat": 37.979722222,
+    "lon": -105.6025
+  },
+  {
+    "fr": "El Diente Peak",
+    "en": "El Diente Peak",
+    "alt": 14165,
+    "lat": 37.839444444,
+    "lon": -108.005277777
+  },
+  {
+    "fr": "pic Tabeguache",
+    "en": "Tabeguache Peak",
+    "alt": 14162,
+    "lat": 38.625555555,
+    "lon": -106.250833333
+  },
+  {
+    "fr": "mont Sill",
+    "en": "Mount Sill",
+    "alt": 14159,
+    "lat": 37.094377777,
+    "lon": -118.502883333
+  },
+  {
+    "fr": "mont Democrat",
+    "en": "Mount Democrat",
+    "alt": 14155,
+    "lat": 39.339722222,
+    "lon": -106.14
+  },
+  {
+    "fr": "mont Russell",
+    "en": "Mount Russell",
+    "alt": 14094,
+    "lat": 36.59,
+    "lon": -118.290833333
+  },
+  {
+    "fr": "pointe Challenger",
+    "en": "Challenger Point",
+    "alt": 14087,
+    "lat": 37.980277777,
+    "lon": -105.606666666
+  },
+  {
+    "fr": "Missouri Mountain",
+    "en": "Missouri Mountain",
+    "alt": 14074,
+    "lat": 38.9475,
+    "lon": -106.378611111
+  },
+  {
+    "fr": "pic Sunlight",
+    "en": "Sunlight Peak",
+    "alt": 14065,
+    "lat": 37.627222222,
+    "lon": -107.595833333
+  },
+  {
+    "fr": "Split Mountain",
+    "en": "Split Mountain",
+    "alt": 14064,
+    "lat": 37.020833333,
+    "lon": -118.422222222
+  },
+  {
+    "fr": "pointe Ellingwood",
+    "en": "Ellingwood Point",
+    "alt": 14048,
+    "lat": 37.5825,
+    "lon": -105.4925
+  },
+  {
+    "fr": "mont Lindsey",
+    "en": "Mount Lindsey",
+    "alt": 14048,
+    "lat": 37.583611111,
+    "lon": -105.445
+  },
+  {
+    "fr": "pic Little Bear",
+    "en": "Little Bear Peak",
+    "alt": 14043,
+    "lat": 37.566666666,
+    "lon": -105.497222222
+  },
+  {
+    "fr": "mont Sherman",
+    "en": "Mount Sherman",
+    "alt": 14043,
+    "lat": 39.225,
+    "lon": -106.169722222
+  },
+  {
+    "fr": "pic Redcloud",
+    "en": "Redcloud Peak",
+    "alt": 14041,
+    "lat": 37.940833333,
+    "lon": -107.421388888
+  },
+  {
+    "fr": "mont Langley",
+    "en": "Mount Langley",
+    "alt": 14032,
+    "lat": 36.523333333,
+    "lon": -118.238888888
+  },
+  {
+    "fr": "mont Tyndall",
+    "en": "Mount Tyndall",
+    "alt": 14025,
+    "lat": 36.655,
+    "lon": -118.337
+  },
+  {
+    "fr": "pic Pyramid",
+    "en": "Pyramid Peak",
+    "alt": 14025,
+    "lat": 39.0717,
+    "lon": -106.95
+  },
+  {
+    "fr": "Middle Palisade",
+    "en": "Middle Palisade",
+    "alt": 14018,
+    "lat": 37.0705,
+    "lon": -118.4682
+  },
+  {
+    "fr": "pic Huron",
+    "en": "Huron Peak",
+    "alt": 14012,
+    "lat": 38.945555555,
+    "lon": -106.438055555
+  },
+  {
+    "fr": "Thunderbolt Peak",
+    "en": "Thunderbolt Peak",
+    "alt": 14009,
+    "lat": 37.098,
+    "lon": -118.518
+  },
+  {
+    "fr": "mont de l'Holy Cross",
+    "en": "Mount of the Holy Cross",
+    "alt": 14007,
+    "lat": 39.466944444,
+    "lon": -106.481666666
+  },
+  {
+    "fr": "pic Sunshine",
+    "en": "Sunshine Peak",
+    "alt": 14007,
+    "lat": 37.922777777,
+    "lon": -107.422777777
+  },
+  {
+    "fr": "Mount Barnard",
+    "en": "Mount Barnard",
+    "alt": 13996,
+    "lat": 36.628547222,
+    "lon": -118.321202777
+  },
+  {
+    "fr": "Mount Humphreys",
+    "en": "Mount Humphreys",
+    "alt": 13992,
+    "lat": 37.270547222,
+    "lon": -118.672997222
+  },
+  {
+    "fr": "Columbia Point",
+    "en": "Columbia Point",
+    "alt": 13986,
+    "lat": 37.9789,
+    "lon": -105.598
+  },
+  {
+    "fr": "Mount Keith",
+    "en": "Mount Keith",
+    "alt": 13982,
+    "lat": 36.7001,
+    "lon": -118.344
+  },
+  {
+    "fr": "Mount Stanford",
+    "en": "Mount Stanford",
+    "alt": 13979,
+    "lat": 36.7038,
+    "lon": -118.396
+  },
+  {
+    "fr": "Pigeon Peak",
+    "en": "Pigeon Peak",
+    "alt": 13978,
+    "lat": 37.6325,
+    "lon": -107.646111111
+  },
+  {
+    "fr": "Mount Stevens (Alaska)",
+    "en": "Mount Stevens (Alaska)",
+    "alt": 13966,
+    "lat": 62.9205,
+    "lon": -151.067
+  },
+  {
+    "fr": "French Mountain",
+    "en": "French Mountain",
+    "alt": 13966,
+    "lat": 39.1286,
+    "lon": -106.482
+  },
+  {
+    "fr": "Fletcher Mountain",
+    "en": "Fletcher Mountain",
+    "alt": 13958,
+    "lat": 39.4033,
+    "lon": -106.129
+  },
+  {
+    "fr": "Ice Mountain (Colorado)",
+    "en": "Ice Mountain (Colorado)",
+    "alt": 13958,
+    "lat": 38.9144,
+    "lon": -106.437
+  },
+  {
+    "fr": "Pacific Peak",
+    "en": "Pacific Peak",
+    "alt": 13957,
+    "lat": 39.4231,
+    "lon": -106.123
+  },
+  {
+    "fr": "Mount Hope (Colorado)",
+    "en": "Mount Hope (Colorado)",
+    "alt": 13939,
+    "lat": 39.0211,
+    "lon": -106.42
+  },
+  {
+    "fr": "Mount Adams",
+    "en": "Mount Adams",
+    "alt": 13937,
+    "lat": 38.0075,
+    "lon": -105.605
+  },
+  {
+    "fr": "Mount LeConte",
+    "en": "Mount LeConte",
+    "alt": 13936,
+    "lat": 36.5416166,
+    "lon": -118.2522251
+  },
+  {
+    "fr": "Mount Meeker",
+    "en": "Mount Meeker",
+    "alt": 13916,
+    "lat": 40.248611111,
+    "lon": -105.605
+  },
+  {
+    "fr": "Casco Peak",
+    "en": "Casco Peak",
+    "alt": 13915,
+    "lat": 39.1142,
+    "lon": -106.494
+  },
+  {
+    "fr": "Red Mountain",
+    "en": "Red Mountain",
+    "alt": 13914,
+    "lat": 37.1122,
+    "lon": -105.181
+  },
+  {
+    "fr": "Emerald Peak",
+    "en": "Emerald Peak",
+    "alt": 13911,
+    "lat": 38.9289,
+    "lon": -106.381
+  },
+  {
+    "fr": "Horseshoe Mountain (Colorado)",
+    "en": "Horseshoe Mountain (Colorado)",
+    "alt": 13905,
+    "lat": 39.1858,
+    "lon": -106.185
+  },
+  {
+    "fr": "mont Agassiz",
+    "en": "Mount Agassiz",
+    "alt": 13899,
+    "lat": 37.1116,
+    "lon": -118.531
+  },
+  {
+    "fr": "Junction Peak",
+    "en": "Junction Peak",
+    "alt": 13894,
+    "lat": 36.690961944,
+    "lon": -118.366281944
+  },
+  {
+    "fr": "Cronin Peak",
+    "en": "Cronin Peak",
+    "alt": 13877,
+    "lat": 38.6556,
+    "lon": -106.283
+  },
+  {
+    "fr": "Mount Buckskin",
+    "en": "Mount Buckskin",
+    "alt": 13872,
+    "lat": 39.3186,
+    "lon": -106.147
+  },
+  {
+    "fr": "Jones Mountain",
+    "en": "Jones Mountain",
+    "alt": 13866,
+    "lat": 37.8964,
+    "lon": -107.526
+  },
+  {
+    "fr": "Clinton Peak",
+    "en": "Clinton Peak",
+    "alt": 13864,
+    "lat": 39.3683,
+    "lon": -106.149
+  },
+  {
+    "fr": "Dyer Mountain",
+    "en": "Dyer Mountain",
+    "alt": 13862,
+    "lat": 39.2397,
+    "lon": -106.183
+  },
+  {
+    "fr": "Norman Clyde Peak",
+    "en": "Norman Clyde Peak",
+    "alt": 13861,
+    "lat": 37.074933333,
+    "lon": -118.472880555
+  },
+  {
+    "fr": "Crystal Peak",
+    "en": "Crystal Peak",
+    "alt": 13859,
+    "lat": 39.4344,
+    "lon": -106.114
+  },
+  {
+    "fr": "Mount Edwards",
+    "en": "Mount Edwards",
+    "alt": 13856,
+    "lat": 39.6364,
+    "lon": -105.794
+  },
+  {
+    "fr": "California Peak",
+    "en": "California Peak",
+    "alt": 13855,
+    "lat": 37.6142,
+    "lon": -105.499
+  },
+  {
+    "fr": "Mount Oklahoma",
+    "en": "Mount Oklahoma",
+    "alt": 13852,
+    "lat": 39.1789,
+    "lon": -106.506
+  },
+  {
+    "fr": "Mount Mallory",
+    "en": "Mount Mallory",
+    "alt": 13851,
+    "lat": 36.5488,
+    "lon": -118.263
+  },
+  {
+    "fr": "Half Peak",
+    "en": "Half Peak",
+    "alt": 13848,
+    "lat": 37.86416667,
+    "lon": -107.46611111
+  },
+  {
+    "fr": "Turret Peak",
+    "en": "Turret Peak",
+    "alt": 13841,
+    "lat": 37.6275,
+    "lon": -107.64
+  },
+  {
+    "fr": "Mount Darwin",
+    "en": "Mount Darwin",
+    "alt": 13837,
+    "lat": 37.1669,
+    "lon": -118.672
+  },
+  {
+    "fr": "Jupiter Mountain",
+    "en": "Jupiter Mountain",
+    "alt": 13836,
+    "lat": 37.6125,
+    "lon": -107.592
+  },
+  {
+    "fr": "mont Silverheels",
+    "en": "Mount Silverheels",
+    "alt": 13829,
+    "lat": 39.339166666,
+    "lon": -106.005277777
+  },
+  {
+    "fr": "Rio Grande Pyramid",
+    "en": "Rio Grande Pyramid",
+    "alt": 13827,
+    "lat": 37.679722222,
+    "lon": -107.3925
+  },
+  {
+    "fr": "Teakettle Mountain",
+    "en": "Teakettle Mountain",
+    "alt": 13825,
+    "lat": 38.0008,
+    "lon": -107.762
+  },
+  {
+    "fr": "Dallas Peak",
+    "en": "Dallas Peak",
+    "alt": 13815,
+    "lat": 37.9881,
+    "lon": -107.824
+  },
+  {
+    "fr": "Niagara Peak",
+    "en": "Niagara Peak",
+    "alt": 13812,
+    "lat": 37.8894,
+    "lon": -107.533
+  },
+  {
+    "fr": "Arrow Peak",
+    "en": "Arrow Peak",
+    "alt": 13809,
+    "lat": 37.6928,
+    "lon": -107.61
+  },
+  {
+    "fr": "Mount Kaweah",
+    "en": "Mount Kaweah",
+    "alt": 13807,
+    "lat": 36.5261,
+    "lon": -118.478
+  },
+  {
+    "fr": "Mount McAdie",
+    "en": "Mount McAdie",
+    "alt": 13805,
+    "lat": 36.5505,
+    "lon": -118.277
+  },
+  {
+    "fr": "Rito Alto Peak",
+    "en": "Rito Alto Peak",
+    "alt": 13803,
+    "lat": 38.1028,
+    "lon": -105.662
+  },
+  {
+    "fr": "Garfield Peak (Colorado)",
+    "en": "Garfield Peak (Colorado)",
+    "alt": 13787,
+    "lat": 39.0305,
+    "lon": -106.595
+  },
+  {
+    "fr": "The Sawtooth",
+    "en": "The Sawtooth",
+    "alt": 13786,
+    "lat": 39.590833333,
+    "lon": -105.664166666
+  },
+  {
+    "fr": "Mount Irvine",
+    "en": "Mount Irvine",
+    "alt": 13786,
+    "lat": 36.5558,
+    "lon": -118.263
+  },
+  {
+    "fr": "mont Winchell",
+    "en": "Mount Winchell",
+    "alt": 13781,
+    "lat": 37.1033,
+    "lon": -118.526
+  },
+  {
+    "fr": "Peak 13,762",
+    "en": "Peak 13,762",
+    "alt": 13769,
+    "lat": 38.9071,
+    "lon": -106.368
+  },
+  {
+    "fr": "Mount Morgan",
+    "en": "Mount Morgan",
+    "alt": 13754,
+    "lat": 37.4053,
+    "lon": -118.733
+  },
+  {
+    "fr": "Mount Gabb",
+    "en": "Mount Gabb",
+    "alt": 13747,
+    "lat": 37.376666666,
+    "lon": -118.8025
+  },
+  {
+    "fr": "pic Fremont",
+    "en": "Fremont Peak",
+    "alt": 13745,
+    "lat": 43.1247,
+    "lon": -109.618
+  },
+  {
+    "fr": "Argentine Peak",
+    "en": "Argentine Peak",
+    "alt": 13743,
+    "lat": 39.612211111,
+    "lon": -105.777094444
+  },
+  {
+    "fr": "Bear Creek Spire",
+    "en": "Bear Creek Spire",
+    "alt": 13726,
+    "lat": 37.368,
+    "lon": -118.768
+  },
+  {
+    "fr": "Mount Warren",
+    "en": "Mount Warren",
+    "alt": 13722,
+    "lat": 43.163611111,
+    "lon": -109.628055555
+  },
+  {
+    "fr": "Mount Mendel",
+    "en": "Mount Mendel",
+    "alt": 13716,
+    "lat": 37.1749,
+    "lon": -118.682
+  },
+  {
+    "fr": "Mount Jackson",
+    "en": "Mount Jackson",
+    "alt": 13676,
+    "lat": 39.4853,
+    "lon": -106.537
+  },
+  {
+    "fr": "Mount Tom",
+    "en": "Mount Tom",
+    "alt": 13658,
+    "lat": 37.3385,
+    "lon": -118.658
+  },
+  {
+    "fr": "Bard Peak",
+    "en": "Bard Peak",
+    "alt": 13647,
+    "lat": 39.7203,
+    "lon": -105.804
+  },
+  {
+    "fr": "Milestone Mountain",
+    "en": "Milestone Mountain",
+    "alt": 13644,
+    "lat": 36.6347,
+    "lon": -118.485
+  },
+  {
+    "fr": "West Spanish Peak",
+    "en": "West Spanish Peak",
+    "alt": 13631,
+    "lat": 37.375555555,
+    "lon": -104.993055555
+  },
+  {
+    "fr": "Snowmass Peak",
+    "en": "Snowmass Peak",
+    "alt": 13627,
+    "lat": 39.1108,
+    "lon": -107.052
+  },
+  {
+    "fr": "Table Mountain",
+    "en": "Table Mountain",
+    "alt": 13627,
+    "lat": 36.6604,
+    "lon": -118.474
+  },
+  {
+    "fr": "Mount Blaurock",
+    "en": "Mount Blaurock",
+    "alt": 13623,
+    "lat": 39.0111,
+    "lon": -106.454
+  },
+  {
+    "fr": "Mount Helen",
+    "en": "Mount Helen",
+    "alt": 13620,
+    "lat": 43.1511,
+    "lon": -109.631
+  },
+  {
+    "fr": "Birch Mountain",
+    "en": "Birch Mountain",
+    "alt": 13608,
+    "lat": 37.0627,
+    "lon": -118.419
+  },
+  {
+    "fr": "Doublet Peak",
+    "en": "Doublet Peak",
+    "alt": 13600,
+    "lat": 43.163333333,
+    "lon": -109.629722222
+  },
+  {
+    "fr": "Turret Peak",
+    "en": "Turret Peak (Wyoming)",
+    "alt": 13600,
+    "lat": 43.1647,
+    "lon": -109.619
+  },
+  {
+    "fr": "University Peak",
+    "en": "University Peak",
+    "alt": 13595,
+    "lat": 36.748,
+    "lon": -118.361
+  },
+  {
+    "fr": "mont Ericsson",
+    "en": "Mount Ericsson",
+    "alt": 13589,
+    "lat": 36.69716,
+    "lon": -118.41426
+  },
+  {
+    "fr": "mont Powell",
+    "en": "Mount Powell",
+    "alt": 13586,
+    "lat": 39.76,
+    "lon": -106.341
+  }
+];
 
 function createCityLabels(svg, cities, opts = {}) {
   const o = Object.assign({
