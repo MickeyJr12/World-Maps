@@ -840,7 +840,7 @@
         justify-content : center;
         opacity : 0;
         pointer-events : none;
-        transform : translateY(0.6rem);
+        transform : translateY(0.86rem);
         gap : 0.25rem;
         padding : 0.8rem;
         border-radius : 1rem;
@@ -60019,12 +60019,15 @@ function setTailleRepere(s, taille) {
         const val = cadreBCouches.querySelector('.val')
         cadreBCouches.classList.remove('oneInfo')
         const t = (el,txt) => el.textContent = txt
-        const ldata = (el)=> el.dataset['name' + currentIlg.slice(0,1).toUpperCase() + currentIlg.slice(1)]
+        const ldata = (el)=> el.dataset['name' + currentIlg.slice(0,1).toUpperCase() + currentIlg.slice(1)] ??el.dataset['nom' + currentIlg.slice(0,1).toUpperCase() + currentIlg.slice(1)]
         const lList = (el) => {}
         if(crtCouche === "plaques"){
         cadreBCouches.classList.add('oneInfo')
-          type.style.display = "none"
           t(name,ldata(el))
+        }
+        else if(crtCouche === "mers"){
+           cadreBCouches.classList.add('oneInfo')
+            t(name,ldata(el))
         }
       }
     
@@ -60107,7 +60110,9 @@ function setTailleRepere(s, taille) {
         const couche = query(".couche-toggle.active");
         if (couche) couche.classList.remove("active");
         gPays.classList.remove('viewCouche');        
-        [wrapperTool, openSearch].forEach((el) =>
+        cadreBCouches.classList.remove("active");
+
+        ;[wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
         );
         M_dMaps.get(crtCouche).style.opacity = "0";
@@ -60489,31 +60494,29 @@ function setTailleRepere(s, taille) {
 
       // Crée l'étoile d'une capitale et la range dans M_cap (sans l'afficher)
       function creerCapitale(id, lat, lon, tailleMin = 1) {
-        const [x, y] = projeter(lat, lon);
-        const s = document.createElementNS(SVG_NS, "svg");
+  const [x, y] = projeter(lat, lon);
+  const s = document.createElementNS(SVG_NS, "g");
+  const [vx, vy, vw, vh] = ICONE_VIEWBOX.split(/[\s,]+/).map(Number);
 
-        s.setAttribute("viewBox", ICONE_VIEWBOX);
-        s.setAttribute("class", "capitale");
-        s.dataset.id = id;
-        s.dataset.cx = x;
-        s.dataset.cy = y;
-        s.dataset.rayon = tailleMin; // taille minimale, en unités de la carte
-        s.dataset.taillenormale = ICONE_TAILLE_PX; // taille que ça doit faire normalement
-        s.dataset.country = id;
+  s.setAttribute("class", "capitale");
+  s.dataset.id = id;
+  s.dataset.country = id;
+  s.dataset.cx = x;
+  s.dataset.cy = y;
+  s.dataset.rayon = tailleMin;
+  s.dataset.taillenormale = ICONE_TAILLE_PX;
+  s.dataset.vbcx = vx + vw / 2;
+  s.dataset.vbcy = vy + vh / 2;
+  s.dataset.vbmax = Math.max(vw, vh);
 
-        // taille de départ, sinon un <svg> imbriqué prend toute la carte
-        s.setAttribute("width", tailleMin);
-        s.setAttribute("height", tailleMin);
-        s.setAttribute("x", x - tailleMin / 2);
-        s.setAttribute("y", y - tailleMin / 2);
+  s.style.pointerEvents = "none";
+  s.innerHTML = ICONE_CONTENU;
+  setTailleRepere(s, tailleMin); // évite une étoile géante avant le 1er zoom
 
-        s.style.pointerEvents = "none";
-        s.style.overflow = "visible";
-        s.innerHTML = ICONE_CONTENU;
-        M_reperes.get('reperes').push(s)
-        M_cap.set(id, s);
-        return s;
-      }
+  M_reperes.get("reperes").push(s);
+  M_cap.set(id, s);
+  return s;
+}
 
       // [latitude, longitude] par code pays
 
