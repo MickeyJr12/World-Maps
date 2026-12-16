@@ -13636,7 +13636,7 @@ g[data-id].active .halo { opacity: 1; }
         width : 2rem;
         bottom : 4rem;
         left : 2rem;
-        background: blue;
+        background: red;
       }
 
       /* Fin CSS pm */
@@ -60023,11 +60023,23 @@ function setTailleRepere(s, taille) {
         }
       }
     
+
+      function forcerRendu() { /* La couche de la mer ne se colore pas */
+  const vb = svgMonde.getAttribute("viewBox");
+  const [x, y, w, h] = vb.split(/[\s,]+/).map(Number);
+
+  requestAnimationFrame(() => {
+    svgMonde.setAttribute("viewBox", `${x + 0.01} ${y} ${w} ${h}`);
+    requestAnimationFrame(() => svgMonde.setAttribute("viewBox", vb));
+  });
+}
+
      function clickInView(e) {
   if (crtCouche === "fuseaux") {
     setFuseaux(e);
     return;
   }
+
 
   const p = e.target.closest('g[data-id]') ?? e.target.closest('path');
   const crtG = M_dMaps.get(crtCouche);
@@ -60066,6 +60078,7 @@ function setTailleRepere(s, taille) {
   else {
     p.classList.add('active')
   }
+  if(crtCouche === "mers")forcerRendu()
   changeTaille(p,true)
   majTaillePoints()
   fillInfoCouches(p)
