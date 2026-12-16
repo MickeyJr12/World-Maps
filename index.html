@@ -59879,7 +59879,7 @@ g[data-id].active .halo { opacity: 1; }
      <circle class="ping p2" cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#f09443" stroke-width="${R * 0.15}"/>`,
 
   pointille: (cx, cy, R) =>
-    `<circle class="spin" cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#378ADD"
+    `<circle class="spin" cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#f09443"
        stroke-width="${R * 0.08}" stroke-dasharray="${R * 0.16} ${R * 0.18}"/>`,
 
   viseur: (cx, cy, R) => {
@@ -59894,7 +59894,7 @@ g[data-id].active .halo { opacity: 1; }
      <circle class="ping" cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#185FA5" stroke-width="${R * 0.08}"/>`,
 };
 
-const HALO_ACTIF = "pulse";
+const HALO_ACTIF = "pointille";
 
 
       function creerReperes(id, lat, lon, tailleMin = 1, taillenormale, vb, icone, classe, g, map = null) {
