@@ -59923,7 +59923,7 @@ function setTailleRepere(s, taille) {
       // Fuseaux horaires : style des paths uniquement.
       // Rien n'est mémorisé au chargement : fonctionne aussi si la carte est recréée.
 
-     function animerFacteur(s, vers, duree = 200) {
+     function animerFacteur(s, vers, duree = 110) {
   const de = s._facteur ?? 1;
   const t0 = performance.now();
   cancelAnimationFrame(s._anim);
