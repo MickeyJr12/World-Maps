@@ -139937,87 +139937,87 @@ const L_airports = [
 
 
 const L_boats =  [
-{"nom":"Shanghai","en":"Shanghai","lon":121.4872,"lat":31.2219,"x":1627.7,"y":259.5},
-{"nom":"Singapour","en":"Singapore","lon":103.7221,"lat":1.2928,"x":1576.2,"y":477.3},
-{"nom":"Ningbo","en":"Ningbo","lon":121.5534,"lat":29.8667,"x":1632,"y":268.9},
-{"nom":"Hong Kong","en":"Hong Kong","lon":114.1562,"lat":22.3211,"x":1611.4,"y":322.2},
-{"nom":"Qingdao","en":"Qingdao","lon":120.317,"lat":36.0958,"x":1606.3,"y":226.5},
-{"nom":"Canton","en":"Guangzhou","lon":113.4094,"lat":23.0942,"x":1605.8,"y":316.6},
-{"nom":"Tianjin","en":"Tianjin","lon":117.4565,"lat":39.0094,"x":1581.9,"y":207.2},
-{"nom":"Dalian","en":"Dalian","lon":121.6504,"lat":38.9336,"x":1602.9,"y":207.7},
-{"nom":"Xiamen","en":"Xiamen","lon":118.02,"lat":24.45,"x":1627.4,"y":306.9},
-{"nom":"Kaohsiung","en":"Kaohsiung","lon":120.3071,"lat":22.5653,"x":1643.8,"y":320.4},
-{"nom":"Tokyo","en":"Tokyo","lon":139.7885,"lat":35.6247,"x":1706.2,"y":229.6},
-{"nom":"Yokohama","en":"Yokohama","lon":139.6674,"lat":35.4364,"x":1706.3,"y":230.9},
-{"nom":"Kobe","en":"Kobe","lon":135.2381,"lat":34.6842,"x":1686.7,"y":235.9},
-{"nom":"Osaka","en":"Osaka","lon":135.4339,"lat":34.6358,"x":1687.9,"y":236.2},
-{"nom":"Manille","en":"Manila","lon":120.9434,"lat":14.5242,"x":1661.6,"y":378.9},
-{"nom":"Hô Chi Minh-Ville","en":"Ho Chi Minh City","lon":106.7218,"lat":10.7939,"x":1587.9,"y":406.5},
-{"nom":"Bangkok","en":"Bangkok","lon":100.5691,"lat":13.6069,"x":1551.2,"y":385.7},
-{"nom":"Surabaya","en":"Surabaya","lon":112.7239,"lat":-7.2064,"x":1623.9,"y":540.9},
-{"nom":"Colombo","en":"Colombo","lon":79.8502,"lat":6.9514,"x":1442.1,"y":435},
-{"nom":"Karachi","en":"Karachi","lon":66.9737,"lat":24.835,"x":1355.5,"y":304.2},
-{"nom":"Chittagong","en":"Chittagong","lon":91.8259,"lat":22.2689,"x":1491.9,"y":322.5},
-{"nom":"Dubaï","en":"Dubai","lon":55.2693,"lat":25.2672,"x":1292.9,"y":301.1},
-{"nom":"Djeddah","en":"Jeddah","lon":39.159,"lat":21.4586,"x":1210.3,"y":328.4},
-{"nom":"Bandar Abbas","en":"Bandar Abbas","lon":56.2042,"lat":27.1408,"x":1295.7,"y":287.9},
-{"nom":"Port-Saïd","en":"Port Said","lon":32.306,"lat":31.2533,"x":1166.9,"y":259.3},
-{"nom":"Haïfa","en":"Haifa","lon":35.0183,"lat":32.8225,"x":1179.5,"y":248.5},
-{"nom":"Istanbul","en":"Istanbul","lon":28.9934,"lat":41.0128,"x":1141.8,"y":194.3},
-{"nom":"Rotterdam","en":"Rotterdam","lon":4.2929,"lat":51.9272,"x":1019.4,"y":128},
-{"nom":"Anvers","en":"Antwerp","lon":4.2938,"lat":51.2978,"x":1019.5,"y":131.6},
-{"nom":"Hambourg","en":"Hamburg","lon":9.9585,"lat":53.5247,"x":1044.3,"y":119.1},
-{"nom":"Le Havre","en":"Le Havre","lon":0.1737,"lat":49.4669,"x":1000.8,"y":142.3},
-{"nom":"Marseille","en":"Marseille","lon":5.3413,"lat":43.3294,"x":1025.7,"y":179.6},
-{"nom":"Barcelone","en":"Barcelona","lon":2.1688,"lat":41.3547,"x":1010.6,"y":192.1},
-{"nom":"Valence","en":"Valencia","lon":-0.3184,"lat":39.4442,"x":998.4,"y":204.4},
-{"nom":"Gibraltar","en":"Gibraltar","lon":-5.3572,"lat":36.1369,"x":973,"y":226.2},
-{"nom":"Southampton","en":"Southampton","lon":-1.4244,"lat":50.9025,"x":993.5,"y":133.9},
-{"nom":"Londres","en":"London","lon":-0.0672,"lat":51.5028,"x":999.7,"y":130.5},
-{"nom":"Oslo","en":"Oslo","lon":10.7346,"lat":59.8972,"x":1045,"y":85.4},
-{"nom":"Stockholm","en":"Stockholm","lon":18.1094,"lat":59.335,"x":1076.3,"y":88.2},
-{"nom":"Saint-Pétersbourg","en":"Saint Petersburg","lon":30.3,"lat":59.93,"x":1126.9,"y":85.3},
-{"nom":"Mourmansk","en":"Murmansk","lon":33.0415,"lat":68.9725,"x":1125.9,"y":44.8},
-{"nom":"Vladivostok","en":"Vladivostok","lon":131.8878,"lat":43.0944,"x":1636.4,"y":181.1},
-{"nom":"Odessa","en":"Odessa","lon":30.737,"lat":46.5011,"x":1144.8,"y":160},
-{"nom":"Reykjavik","en":"Reykjavik","lon":-21.8379,"lat":64.1483,"x":912.4,"y":65.2},
-{"nom":"Casablanca","en":"Casablanca","lon":-7.6002,"lat":33.6089,"x":961.2,"y":243.2},
-{"nom":"Dakar","en":"Dakar","lon":-17.4251,"lat":14.6822,"x":904.7,"y":377.7},
-{"nom":"Abidjan","en":"Abidjan","lon":-4.0213,"lat":5.2833,"x":977.7,"y":447.5},
-{"nom":"Lomé","en":"Lome","lon":1.2849,"lat":6.1392,"x":1007.1,"y":441.1},
-{"nom":"Douala","en":"Douala","lon":9.6856,"lat":4.055,"x":1053.7,"y":456.7},
-{"nom":"Luanda","en":"Luanda","lon":13.2509,"lat":-8.7839,"x":1073.2,"y":552.6},
-{"nom":"Le Cap","en":"Cape Town","lon":18.4353,"lat":-33.9092,"x":1094,"y":732.8},
-{"nom":"Durban","en":"Durban","lon":31.0234,"lat":-29.8811,"x":1161.3,"y":705.2},
-{"nom":"Maputo","en":"Maputo","lon":32.5571,"lat":-25.9728,"x":1172.1,"y":677.9},
-{"nom":"Dar es Salam","en":"Dar es Salaam","lon":39.2934,"lat":-6.8344,"x":1217.6,"y":538.1},
-{"nom":"Mombasa","en":"Mombasa","lon":39.6221,"lat":-4.0531,"x":1219.9,"y":517.3},
-{"nom":"Djibouti","en":"Djibouti","lon":43.1356,"lat":11.6019,"x":1237.3,"y":400.5},
-{"nom":"New York","en":"New York","lon":-74.0243,"lat":40.6883,"x":637.1,"y":196.4},
-{"nom":"Los Angeles","en":"Los Angeles","lon":-118.2597,"lat":33.7319,"x":396.5,"y":242.4},
-{"nom":"Long Beach","en":"Long Beach","lon":-118.2007,"lat":33.7489,"x":396.8,"y":242.2},
-{"nom":"San Francisco","en":"San Francisco","lon":-122.4009,"lat":37.7886,"x":389.2,"y":215.2},
-{"nom":"Seattle","en":"Seattle","lon":-122.3597,"lat":47.6022,"x":428.5,"y":153.3},
-{"nom":"Houston","en":"Houston","lon":-95.2021,"lat":29.7392,"x":504.7,"y":269.7},
-{"nom":"Miami","en":"Miami","lon":-80.167,"lat":25.775,"x":575.9,"y":297.5},
-{"nom":"Savannah","en":"Savannah","lon":-81.1225,"lat":32.1108,"x":582.6,"y":253.4},
-{"nom":"Montréal","en":"Montreal","lon":-73.5246,"lat":45.5436,"x":651.3,"y":165.8},
-{"nom":"Vancouver","en":"Vancouver","lon":-123.0714,"lat":49.2978,"x":432.8,"y":143.2},
-{"nom":"Veracruz","en":"Veracruz","lon":-96.1337,"lat":19.2083,"x":480.2,"y":344.7},
-{"nom":"Colón","en":"Colon","lon":-79.8851,"lat":9.3733,"x":559,"y":417},
-{"nom":"Carthagène des Indes","en":"Cartagena","lon":-75.5257,"lat":10.4033,"x":583.7,"y":409.4},
-{"nom":"Santos","en":"Santos","lon":-46.3005,"lat":-23.9689,"x":753.4,"y":663.6},
-{"nom":"Rio de Janeiro","en":"Rio de Janeiro","lon":-43.1918,"lat":-22.8831,"x":769.1,"y":655.9},
-{"nom":"Buenos Aires","en":"Buenos Aires","lon":-58.3697,"lat":-34.5992,"x":703.5,"y":737.5},
-{"nom":"Valparaíso","en":"Valparaiso","lon":-71.6191,"lat":-33.0353,"x":633.2,"y":726.9},
-{"nom":"Guayaquil","en":"Guayaquil","lon":-79.9025,"lat":-2.2842,"x":556.3,"y":504.1},
-{"nom":"Sydney","en":"Sydney","lon":151.1892,"lat":-33.8622,"x":1771,"y":732.5},
-{"nom":"Melbourne","en":"Melbourne","lon":144.9172,"lat":-37.8328,"x":1723,"y":759},
-{"nom":"Port Hedland","en":"Port Hedland","lon":118.5732,"lat":-20.3175,"x":1639.1,"y":637.4},
-{"nom":"Auckland","en":"Auckland","lon":174.7695,"lat":-36.8364,"x":1877,"y":752.5},
-{"nom":"Honolulu","en":"Honolulu","lon":-157.8737,"lat":21.3094,"x":151.7,"y":329.4},
-{"nom":"Fort-de-France","en":"Fort-de-France","lon":-61.0569,"lat":14.5992,"x":666,"y":378.4},
-{"nom":"Pointe-à-Pitre","en":"Pointe-a-Pitre","lon":-61.5385,"lat":16.2339,"x":664.7,"y":366.3}
+{"fr":"Shanghai","en":"Shanghai","lon":121.4872,"lat":31.2219,"x":1627.7,"y":259.5},
+{"fr":"Singapour","en":"Singapore","lon":103.7221,"lat":1.2928,"x":1576.2,"y":477.3},
+{"fr":"Ningbo","en":"Ningbo","lon":121.5534,"lat":29.8667,"x":1632,"y":268.9},
+{"fr":"Hong Kong","en":"Hong Kong","lon":114.1562,"lat":22.3211,"x":1611.4,"y":322.2},
+{"fr":"Qingdao","en":"Qingdao","lon":120.317,"lat":36.0958,"x":1606.3,"y":226.5},
+{"fr":"Canton","en":"Guangzhou","lon":113.4094,"lat":23.0942,"x":1605.8,"y":316.6},
+{"fr":"Dalian","en":"Dalian","lon":121.6504,"lat":38.9336,"x":1602.9,"y":207.7},
+{"fr":"Tianjin","en":"Tianjin","lon":117.4565,"lat":39.0094,"x":1581.9,"y":207.2},
+{"fr":"Xiamen","en":"Xiamen","lon":118.02,"lat":24.45,"x":1627.4,"y":306.9},
+{"fr":"Kaohsiung","en":"Kaohsiung","lon":120.3071,"lat":22.5653,"x":1643.8,"y":320.4},
+{"fr":"Tokyo","en":"Tokyo","lon":139.7885,"lat":35.6247,"x":1706.2,"y":229.6},
+{"fr":"Yokohama","en":"Yokohama","lon":139.6674,"lat":35.4364,"x":1706.3,"y":230.9},
+{"fr":"Kobe","en":"Kobe","lon":135.2381,"lat":34.6842,"x":1686.7,"y":235.9},
+{"fr":"Osaka","en":"Osaka","lon":135.4339,"lat":34.6358,"x":1687.9,"y":236.2},
+{"fr":"Manille","en":"Manila","lon":120.9434,"lat":14.5242,"x":1661.6,"y":378.9},
+{"fr":"Hô Chi Minh-Ville","en":"Ho Chi Minh City","lon":106.7218,"lat":10.7939,"x":1587.9,"y":406.5},
+{"fr":"Bangkok","en":"Bangkok","lon":100.5691,"lat":13.6069,"x":1551.2,"y":385.7},
+{"fr":"Surabaya","en":"Surabaya","lon":112.7239,"lat":-7.2064,"x":1623.9,"y":540.9},
+{"fr":"Colombo","en":"Colombo","lon":79.8502,"lat":6.9514,"x":1442.1,"y":435},
+{"fr":"Karachi","en":"Karachi","lon":66.9737,"lat":24.835,"x":1355.5,"y":304.2},
+{"fr":"Chittagong","en":"Chittagong","lon":91.8259,"lat":22.2689,"x":1491.9,"y":322.5},
+{"fr":"Dubaï","en":"Dubai","lon":55.2693,"lat":25.2672,"x":1292.9,"y":301.1},
+{"fr":"Djeddah","en":"Jeddah","lon":39.159,"lat":21.4586,"x":1210.3,"y":328.4},
+{"fr":"Bandar Abbas","en":"Bandar Abbas","lon":56.2042,"lat":27.1408,"x":1295.7,"y":287.9},
+{"fr":"Port-Saïd","en":"Port Said","lon":32.306,"lat":31.2533,"x":1166.9,"y":259.3},
+{"fr":"Haïfa","en":"Haifa","lon":35.0183,"lat":32.8225,"x":1179.5,"y":248.5},
+{"fr":"Istanbul","en":"Istanbul","lon":28.9934,"lat":41.0128,"x":1141.8,"y":194.3},
+{"fr":"Rotterdam","en":"Rotterdam","lon":4.2929,"lat":51.9272,"x":1019.4,"y":128},
+{"fr":"Anvers","en":"Antwerp","lon":4.2938,"lat":51.2978,"x":1019.5,"y":131.6},
+{"fr":"Hambourg","en":"Hamburg","lon":9.9585,"lat":53.5247,"x":1044.3,"y":119.1},
+{"fr":"Le Havre","en":"Le Havre","lon":0.1737,"lat":49.4669,"x":1000.8,"y":142.3},
+{"fr":"Marseille","en":"Marseille","lon":5.3413,"lat":43.3294,"x":1025.7,"y":179.6},
+{"fr":"Barcelone","en":"Barcelona","lon":2.1688,"lat":41.3547,"x":1010.6,"y":192.1},
+{"fr":"Valence","en":"Valencia","lon":-0.3184,"lat":39.4442,"x":998.4,"y":204.4},
+{"fr":"Gibraltar","en":"Gibraltar","lon":-5.3572,"lat":36.1369,"x":973,"y":226.2},
+{"fr":"Southampton","en":"Southampton","lon":-1.4244,"lat":50.9025,"x":993.5,"y":133.9},
+{"fr":"Londres","en":"London","lon":-0.0672,"lat":51.5028,"x":999.7,"y":130.5},
+{"fr":"Oslo","en":"Oslo","lon":10.7346,"lat":59.8972,"x":1045,"y":85.4},
+{"fr":"Stockholm","en":"Stockholm","lon":18.1094,"lat":59.335,"x":1076.3,"y":88.2},
+{"fr":"Saint-Pétersbourg","en":"Saint Petersburg","lon":30.3,"lat":59.93,"x":1126.9,"y":85.3},
+{"fr":"Mourmansk","en":"Murmansk","lon":33.0415,"lat":68.9725,"x":1125.9,"y":44.8},
+{"fr":"Vladivostok","en":"Vladivostok","lon":131.8878,"lat":43.0944,"x":1636.4,"y":181.1},
+{"fr":"Odessa","en":"Odessa","lon":30.737,"lat":46.5011,"x":1144.8,"y":160},
+{"fr":"Reykjavik","en":"Reykjavik","lon":-21.8379,"lat":64.1483,"x":912.4,"y":65.2},
+{"fr":"Casablanca","en":"Casablanca","lon":-7.6002,"lat":33.6089,"x":961.2,"y":243.2},
+{"fr":"Dakar","en":"Dakar","lon":-17.4251,"lat":14.6822,"x":904.7,"y":377.7},
+{"fr":"Abidjan","en":"Abidjan","lon":-4.0213,"lat":5.2833,"x":977.7,"y":447.5},
+{"fr":"Lomé","en":"Lome","lon":1.2849,"lat":6.1392,"x":1007.1,"y":441.1},
+{"fr":"Douala","en":"Douala","lon":9.6856,"lat":4.055,"x":1053.7,"y":456.7},
+{"fr":"Luanda","en":"Luanda","lon":13.2509,"lat":-8.7839,"x":1073.2,"y":552.6},
+{"fr":"Le Cap","en":"Cape Town","lon":18.4353,"lat":-33.9092,"x":1094,"y":732.8},
+{"fr":"Durban","en":"Durban","lon":31.0234,"lat":-29.8811,"x":1161.3,"y":705.2},
+{"fr":"Maputo","en":"Maputo","lon":32.5571,"lat":-25.9728,"x":1172.1,"y":677.9},
+{"fr":"Dar es Salam","en":"Dar es Salaam","lon":39.2934,"lat":-6.8344,"x":1217.6,"y":538.1},
+{"fr":"Mombasa","en":"Mombasa","lon":39.6221,"lat":-4.0531,"x":1219.9,"y":517.3},
+{"fr":"Djibouti","en":"Djibouti","lon":43.1356,"lat":11.6019,"x":1237.3,"y":400.5},
+{"fr":"New York","en":"New York","lon":-74.0243,"lat":40.6883,"x":637.1,"y":196.4},
+{"fr":"Los Angeles","en":"Los Angeles","lon":-118.2597,"lat":33.7319,"x":396.5,"y":242.4},
+{"fr":"Long Beach","en":"Long Beach","lon":-118.2007,"lat":33.7489,"x":396.8,"y":242.2},
+{"fr":"San Francisco","en":"San Francisco","lon":-122.4009,"lat":37.7886,"x":389.2,"y":215.2},
+{"fr":"Seattle","en":"Seattle","lon":-122.3597,"lat":47.6022,"x":428.5,"y":153.3},
+{"fr":"Houston","en":"Houston","lon":-95.2021,"lat":29.7392,"x":504.7,"y":269.7},
+{"fr":"Miami","en":"Miami","lon":-80.167,"lat":25.775,"x":575.9,"y":297.5},
+{"fr":"Savannah","en":"Savannah","lon":-81.1225,"lat":32.1108,"x":582.6,"y":253.4},
+{"fr":"Montréal","en":"Montreal","lon":-73.5246,"lat":45.5436,"x":651.3,"y":165.8},
+{"fr":"Vancouver","en":"Vancouver","lon":-123.0714,"lat":49.2978,"x":432.8,"y":143.2},
+{"fr":"Veracruz","en":"Veracruz","lon":-96.1337,"lat":19.2083,"x":480.2,"y":344.7},
+{"fr":"Colón","en":"Colon","lon":-79.8851,"lat":9.3733,"x":559,"y":417},
+{"fr":"Carthagène des Indes","en":"Cartagena","lon":-75.5257,"lat":10.4033,"x":583.7,"y":409.4},
+{"fr":"Santos","en":"Santos","lon":-46.3005,"lat":-23.9689,"x":753.4,"y":663.6},
+{"fr":"Rio de Janeiro","en":"Rio de Janeiro","lon":-43.1918,"lat":-22.8831,"x":769.1,"y":655.9},
+{"fr":"Buenos Aires","en":"Buenos Aires","lon":-58.3697,"lat":-34.5992,"x":703.5,"y":737.5},
+{"fr":"Valparaíso","en":"Valparaiso","lon":-71.6191,"lat":-33.0353,"x":633.2,"y":726.9},
+{"fr":"Guayaquil","en":"Guayaquil","lon":-79.9025,"lat":-2.2842,"x":556.3,"y":504.1},
+{"fr":"Sydney","en":"Sydney","lon":151.1892,"lat":-33.8622,"x":1771,"y":732.5},
+{"fr":"Melbourne","en":"Melbourne","lon":144.9172,"lat":-37.8328,"x":1723,"y":759},
+{"fr":"Port Hedland","en":"Port Hedland","lon":118.5732,"lat":-20.3175,"x":1639.1,"y":637.4},
+{"fr":"Auckland","en":"Auckland","lon":174.7695,"lat":-36.8364,"x":1877,"y":752.5},
+{"fr":"Honolulu","en":"Honolulu","lon":-157.8737,"lat":21.3094,"x":151.7,"y":329.4},
+{"fr":"Fort-de-France","en":"Fort-de-France","lon":-61.0569,"lat":14.5992,"x":666,"y":378.4},
+{"fr":"Pointe-à-Pitre","en":"Pointe-a-Pitre","lon":-61.5385,"lat":16.2339,"x":664.7,"y":366.3}
 ]
 
 const L_city = [
@@ -140418,7 +140418,7 @@ const L_city = [
 {"nom":"Aden","pays":"YE","population":1000000,"capitale":false,"lon":45.0095,"lat":12.7797,"x":1247.1,"y":391.8}
 ]
 
-const old_SOMMETS = [
+const L_sommets = [
   { nom: "Everest",            lat:  27.9881, lon:   86.9250 },
   { nom: "K2",                 lat:  35.8825, lon:   76.5133 },
   { nom: "Dhaulagiri",         lat:  28.6967, lon:   83.4875 },
@@ -140447,7 +140447,7 @@ const old_SOMMETS = [
   { nom: "mont Hood",          lat:  45.3736, lon: -121.6959 },
 ];
 
-const L_sommets = [
+const SOMMETS = [
   {
     "fr": "Ascraeus Mons",
     "en": "Ascraeus Mons",
@@ -141364,4 +141364,80 @@ createCityLabels(svg, LIEUX, { criterionKey: null, capitalKey: null });
 // plus petit = plus important (ex. rang, profondeur à minimiser)
 createCityLabels(svg, LISTE, { criterionKey: 'rang', criterionOrder: 'asc' }); */
 
+ const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
+  "ds-sahara": [
+    "ds-desert-libyque", "ds-desert-occidental", "ds-desert-de-nubie",
+    "ds-el-djouf", "ds-tenere", "ds-erg-chech", "ds-tassili-n-ajjer",
+    "ds-grand-erg-oriental", "ds-grand-erg-occidental", "ds-mourzouq",
+  ],
+  "ds-desert-libyque": ["ds-desert-occidental"],
+};
 
+const D_groupesMers = {
+  "mr-ocean-pacifique": [
+    "mr-mer-de-bering", "mr-golfe-d-alaska", "mr-golfe-de-californie", "mr-golfe-de-panama",
+    "mr-fleuve-columbia", "mr-mer-d-okhotsk", "mr-mer-du-japon", "mr-mer-jaune",
+    "mr-mer-de-chine-orientale", "mr-mer-de-chine-meridionale", "mr-mer-des-philippines",
+    "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse", "mr-mer-de-sulu",
+    "mr-mer-de-celebes", "mr-detroit-de-macassar", "mr-mer-de-java", "mr-mer-des-moluques",
+    "mr-mer-de-seram", "mr-mer-de-banda", "mr-mer-d-arafura", "mr-mer-de-bismarck",
+    "mr-mer-des-salomon", "mr-mer-de-corail", "mr-mer-de-tasman", "mr-baie-de-l-abondance"
+  ],
+  "mr-ocean-atlantique": [
+    "mr-mer-des-sargasses", "mr-mer-des-caraibes", "mr-golfe-du-mexique",
+    "mr-golfe-du-saint-laurent", "mr-golfe-du-maine", "mr-baie-de-chesapeake",
+    "mr-mer-du-labrador", "mr-detroit-de-davis", "mr-mer-du-nord", "mr-mer-baltique",
+    "mr-manche", "mr-mer-d-irlande", "mr-canal-de-bristol", "mr-mer-des-hebrides",
+    "mr-golfe-de-gascogne", "mr-mer-mediterranee", "mr-mer-noire", "mr-golfe-de-guinee",
+    "mr-amazone", "mr-rio-de-la-plata", "mr-golfe-san-jorge"
+  ],
+  "mr-ocean-indien": [
+    "mr-mer-d-arabie", "mr-mer-rouge", "mr-canal-du-mozambique", "mr-mer-des-laquedives",
+    "mr-golfe-du-bengale", "mr-mer-d-andaman", "mr-mer-de-timor", "mr-grande-baie-australienne"
+  ],
+  "mr-ocean-arctique": [
+    "mr-mer-du-groenland", "mr-mer-de-norvege", "mr-mer-de-barents", "mr-mer-de-kara",
+    "mr-mer-de-laptev", "mr-mer-des-tchouktches", "mr-mer-de-beaufort",
+    "mr-passage-du-nord-ouest", "mr-mer-de-baffin", "mr-baie-d-hudson", "mr-detroit-d-hudson"
+  ],
+  "mr-ocean-austral": [
+    "mr-mer-de-weddell", "mr-mer-de-ross", "mr-mer-d-amundsen",
+    "mr-mer-de-bellingshausen", "mr-mer-de-la-scotia"
+  ],
+
+  "mr-mer-mediterranee": [
+    "mr-mer-adriatique", "mr-mer-egee", "mr-mer-ionienne", "mr-mer-tyrrhenienne",
+    "mr-mer-des-baleares", "mr-golfe-du-lion"
+  ],
+  "mr-mer-baltique": ["mr-golfe-de-botnie", "mr-golfe-de-finlande"],
+  "mr-golfe-du-mexique": ["mr-baie-de-campeche", "mr-detroit-de-floride"],
+  "mr-mer-des-caraibes": ["mr-golfe-du-honduras"],
+  "mr-golfe-du-maine": ["mr-baie-de-fundy"],
+  "mr-mer-de-bering": ["mr-baie-de-bristol"],
+  "mr-golfe-d-alaska": ["mr-golfe-de-cook"],
+  "mr-mer-d-okhotsk": ["mr-golfe-de-chelikhov"],
+  "mr-mer-jaune": ["mr-mer-de-bohai"],
+  "mr-mer-de-chine-orientale": ["mr-detroit-de-taiwan", "mr-detroit-de-coree", "mr-yangzi-jiang"],
+  "mr-mer-de-chine-meridionale": ["mr-golfe-du-tonkin", "mr-golfe-de-thailande"],
+  "mr-mer-de-corail": ["mr-grande-barriere-de-corail"],
+  "mr-mer-d-arafura": ["mr-golfe-de-carpentarie"],
+  "mr-mer-d-arabie": ["mr-golfe-d-aden", "mr-golfe-d-oman", "mr-golfe-persique", "mr-golfe-de-kutch"],
+  "mr-mer-des-laquedives": ["mr-golfe-de-mannar"],
+  "mr-mer-d-andaman": ["mr-detroit-de-malacca"],
+  "mr-detroit-de-malacca": ["mr-detroit-de-singapour"],
+  "mr-mer-de-barents": ["mr-mer-blanche"],
+  "mr-mer-de-beaufort": ["mr-golfe-d-amundsen"],
+  "mr-passage-du-nord-ouest": ["mr-detroit-du-vicomte-melville"],
+  "mr-mer-de-baffin": ["mr-baie-de-melville"],
+  "mr-baie-d-hudson": ["mr-baie-james"],
+  "mr-detroit-d-hudson": ["mr-baie-d-ungava"]
+};
+
+// tous les descendants d'un élément (enfants, petits-enfants…)
+function descendants(id) {
+  return (D_appartenances[id] ?? []).flatMap(e => [e, ...descendants(e)]);
+}
+
+function appartient(D,el){ // Si un élément est dans une liste de liste
+    return Object.values(D).some(t => t.includes(el))
+}

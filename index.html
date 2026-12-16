@@ -59790,14 +59790,11 @@ g[data-id].active .halo { opacity: 1; }
       const gVolcans = getId("gVolcans");
       const gAirports = getId("gAirports");
       const gDeserts = getId("gDeserts");
-      const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
-  "ds-sahara": [
-    "ds-desert-libyque", "ds-desert-occidental", "ds-desert-de-nubie",
-    "ds-el-djouf", "ds-tenere", "ds-erg-chech", "ds-tassili-n-ajjer",
-    "ds-grand-erg-oriental", "ds-grand-erg-occidental", "ds-mourzouq",
-  ],
-  "ds-desert-libyque": ["ds-desert-occidental"],
-};
+      Object.values(D_groupesMers).forEach(L=>{
+        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
+      })
+
+
 
       const M_dMaps = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
       const M_cTarget = new Map() // les zones de clics associées au path
@@ -60018,6 +60015,9 @@ function setTailleRepere(s, taille) {
           t(name,ldata(el))
         }
         else if(crtCouche === "mers"){
+          if(el.id in D_groupesMers){
+            D_groupesMers[el.id].forEach(id=>getId(id).classList.add('active',"asaChild"))
+          }
            cadreBCouches.classList.add('oneInfo')
             t(name,ldata(el))
         }
@@ -60048,9 +60048,9 @@ function setTailleRepere(s, taille) {
     p.dataset.rayon = TF ? Number(p.dataset.rayoninit)*1.8 : p.dataset.rayoninit
   }
   const desactiver = () =>
-    crtG.querySelectorAll('.active').forEach(el => {changeTaille(el,false),el.classList.remove('active')});
+    crtG.querySelectorAll('.active').forEach(el => {changeTaille(el,false),el.classList.remove('active',"asaChild")});
 
-  if (!p || !crtG.contains(p) || p.classList.contains('active')) {  
+  if (!p || !crtG.contains(p) || p.classList.contains('active') && !p.classList.contains("asaChild")) {  
     desactiver();
     cadreBCouches.classList.remove('active')
     majTaillePoints()
