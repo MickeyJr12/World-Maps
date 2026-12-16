@@ -897,7 +897,9 @@
         fill : rgba(245, 180, 80, 0.45);
       }
        path.active{
-        fill : rgba(106, 86, 61,0.8)
+        fill : rgba(106, 86, 61,0.8);
+        stroke : rgba(255,255,255,0.6);
+        stroke-width : 0.4px;
       }
     }
     #gSommets{
@@ -59892,23 +59894,57 @@
       // Fuseaux horaires : style des paths uniquement.
       // Rien n'est mémorisé au chargement : fonctionne aussi si la carte est recréée.
 
-      // Renvoie le décalage UTC sous le pointeur (ex. 1, -3, 5.5), ou null.
-      function clickInView(e){
-        if (mapViewD === "fuseaux"){
-          setFuseaux(e)
-        }
-        else {
-          const p = e.target.closest('svg[data-id]') ?? e.target.closest('path')
-          const crtG = M_dMaps.get(mapViewD)
-          if(!p || !crtG.contains(p) || p?.classList.contains('active')){
-          crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
-            return
-          }
-          crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
-          p.classList.add('active')
-        }
+      // // Renvoie le décalage UTC sous le pointeur (ex. 1, -3, 5.5), ou null.
+      // function clickInView(e){
+      //   if (mapViewD === "fuseaux"){
+      //     setFuseaux(e)
+      //   }
+      //   else {
+      //     const p = e.target.closest('svg[data-id]') ?? e.target.closest('path')
+      //     const crtG = M_dMaps.get(mapViewD)
+      //     if(!p || !crtG.contains(p) || p?.classList.contains('active')){
+      //     crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
+      //       return
+      //     }
+      //     crtG.querySelectorAll('.active').forEach(el=>el.classList.remove('active'))
+      //     p.classList.add('active')
+      //   }
 
-      }
+      // }
+
+
+      function clickInView(e) {
+  if (mapViewD === "fuseaux") return setFuseaux(e);
+
+  const g  = M_dMaps.get(mapViewD);
+  // l'ordre compte : un <path> à l'intérieur d'une icône doit renvoyer l'icône
+  const el = e.target.closest('svg[data-id]') ?? e.target.closest('path');
+  const etaitActif = el?.classList.contains('active');
+
+  g.querySelectorAll('.active').forEach(x => activer(x, false));
+  if (el && g.contains(el) && !etaitActif) activer(el, true);
+}
+
+function activer(el, actif) {
+  el.classList.toggle('active', actif);
+  const echelle = +el.dataset.scale;                      // pas de data-scale => pas de zoom
+  if (echelle) animerScale(el.matches('svg') ? el.querySelector('.ico') : el,
+                           actif ? echelle : 1);
+}
+
+function animerScale(t, cible, duree = 200) {
+  if (!t._pivot) { const b = t.getBBox(); t._pivot = [b.x + b.width / 2, b.y + b.height]; }  // centre bas
+  const [px, py] = t._pivot, depart = t._s ?? 1, t0 = performance.now();
+  cancelAnimationFrame(t._raf);
+  (function pas(now) {
+    const p = Math.min(1, (now - t0) / duree);
+    const s = t._s = depart + (cible - depart) * (1 - (1 - p) ** 3);   // ease-out
+    t.setAttribute('transform', `translate(${px} ${py}) scale(${s}) translate(${-px} ${-py})`);
+    if (p < 1) t._raf = requestAnimationFrame(pas);
+  })(t0);
+}
+
+
 
       function fuseauSous(svg, ev) {
         const point = svg.createSVGPoint();
@@ -59966,6 +60002,10 @@
           crtG.remove()
         }, 500);
       }
+
+   
+
+
       function setViewMaps(view, TF,remove = null) {
         if (!TF) {
           resetViewMaps();
