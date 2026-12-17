@@ -1054,10 +1054,6 @@ g[data-id].active .halo { opacity: 1; }
           stroke-width: 1px;
           stroke: blue;
           }
-        path.active{
-        stroke : #4eb8e9;
-        stroke-width : 3px;
-      }
       .target{
         stroke : blue;
         opacity : 0;
@@ -1066,7 +1062,7 @@ g[data-id].active .halo { opacity: 1; }
       .target.active{
         stroke : #4eb8e9;
         stroke-width : 3px;
-        visibility : visible;
+        opacity : 1;
       }
       }
        @keyframes lacsSelection {
@@ -57603,6 +57599,8 @@ svgMonde.addEventListener('click', e => {
   }
   else {
     p.classList.toggle('active')
+    forcerRendu()
+    
   }
 
   /* Colorer plusieurs paths */
@@ -71084,7 +71082,7 @@ volc.setVisible(false)
 
 
 
-play.style.display = ""
+play.style.display = "none"
 
 
 
