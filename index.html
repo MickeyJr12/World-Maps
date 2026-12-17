@@ -1057,7 +1057,7 @@ g[data-id].active .halo { opacity: 1; }
       .target{
         stroke : blue;
         opacity : 0;
-        stroke-width : 7.5px;
+        stroke-width : 8px;
       }
       .target.active{
         stroke : #4eb8e9;
@@ -57174,18 +57174,8 @@ g[data-id].active .halo { opacity: 1; }
       const gVolcans = getId("gVolcans");
       const gAirports = getId("gAirports");
       const gDeserts = getId("gDeserts");
-      Object.values(D_groupesMers).forEach(L=>{
-        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
-      })
 
-      Object.values(D_groupesDeserts).forEach(L=>{
-        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
-      })
-
-      Object.values(D_groupesZonesMontagnes).forEach(L=>{
-        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
-      })
-      /* Zone de clic pour les fleuves */
+        /* Zone de clic pour les fleuves */
       const clone = gFleuves.cloneNode(true)
       const M_flTarget  = new Map()
       clone.id = "gFleuvesClone"
@@ -57200,6 +57190,23 @@ g[data-id].active .halo { opacity: 1; }
         gFleuves.append(clone)
       })
 
+      Object.values(D_groupesMers).forEach(L=>{
+        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
+      })
+
+      Object.values(D_groupesDeserts).forEach(L=>{
+        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
+      })
+
+      Object.values(D_groupesZonesMontagnes).forEach(L=>{
+        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
+      })
+      
+      Object.values(D_groupesFleuves).forEach(L=>{
+        L.forEach(id=>M_flTarget.get(getId(id)).style.stroke="#3540c0")
+      })
+
+    
 
 
       const M_couches = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
@@ -57607,6 +57614,8 @@ svgMonde.addEventListener('click', e => {
      const appartenances = {
           'mers' : D_groupesMers,
           'deserts' : D_groupesDeserts,
+          'reliefs' : D_groupesZonesMontagnes,
+          'fleuves' : D_groupesFleuves,
         }
         if(crtCouche in appartenances && appartenances[crtCouche][p.id] ){
           appartenances[crtCouche][p.id].forEach(id=>getId(id).classList.add('active',"asaChild"))

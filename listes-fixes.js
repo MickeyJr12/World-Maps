@@ -145276,6 +145276,222 @@ const D_groupesZonesMontagnes  = {
   "mt-chaines-cotieres-du-pacifique": ["mt-chaine-cotiere", "mt-chugach"]
 };;
 
+const D_groupesFleuves = {
+  // ===== AFRIQUE =====
+  "fl-298": [ // Nil
+    "fl-47",
+    "fl-126", "fl-6", "fl-90", "fl-108", "fl-125", "fl-182", "fl-419", "fl-124", // Nil Blanc
+    "fl-183", "fl-22", "fl-103", "fl-104",                                      // Nil Bleu
+    "fl-119", "fl-9",                                                           // Atbara
+    "fl-165", "fl-342",                                                         // Damiette, Rosetta
+  ],
+  "fl-126": ["fl-6", "fl-90", "fl-108", "fl-125", "fl-182", "fl-419", "fl-124"],
+  "fl-183": ["fl-22", "fl-103", "fl-104"],
+  "fl-119": ["fl-9"],
+
+  "fl-157": [ // Congo
+    "fl-262", "fl-263", "fl-235", "fl-251", "fl-140", "fl-343", "fl-406",
+    "fl-410", "fl-412", "fl-242", "fl-355", "fl-230",
+  ],
+  "fl-263": ["fl-262"],
+  "fl-235": ["fl-251"],
+  "fl-410": ["fl-412", "fl-242"],
+  "fl-412": ["fl-242"],
+  "fl-355": ["fl-230"],
+  "fl-140": ["fl-343", "fl-406"],
+
+  "fl-146": ["fl-127", "fl-316"],                       // Chari
+  "fl-297": ["fl-46", "fl-130", "fl-142"],              // Niger
+  "fl-142": ["fl-130"],                                 // Bénoué
+  "fl-423": ["fl-94", "fl-40", "fl-284", "fl-42", "fl-287"], // Volta
+  "fl-386": ["fl-123"],                                 // Sénégal (Bafing)
+  "fl-358": ["fl-68"],                                  // Sassandra
+  "fl-448": ["fl-100", "fl-231", "fl-71", "fl-366"],    // Zambèze
+  "fl-366": ["fl-71"],                                  // Shire
+  "fl-312": ["fl-49", "fl-88", "fl-416"],               // Orange
+  "fl-416": ["fl-88"],                                  // Vaal
+  "fl-308": ["fl-160"],                                 // Okavango
+  "fl-378": ["fl-75", "fl-223"],                        // Canal de Suez (lac Timsah)
+  "fl-362": ["fl-70"],                                  // Semliki
+
+  // ===== EUROPE =====
+  "fl-166": [ // Danube
+    "fl-177", "fl-132", "fl-136", "fl-137", "fl-138", "fl-188",
+    "fl-372", "fl-399", "fl-400", "fl-179",
+  ],
+  "fl-399": ["fl-400"],                                 // Tisza
+  "fl-337": ["fl-338", "fl-339", "fl-291", "fl-427", "fl-255"], // Rhin (Waal, Lek)
+  "fl-340": ["fl-60"],                                  // Rhône
+  "fl-173": ["fl-20", "fl-175"],                        // Dniepr
+  "fl-174": ["fl-19"],                                  // Dniestr
+  "fl-176": ["fl-21"],                                  // Don
+  "fl-421": ["fl-92"],                                  // Vistule
+  "fl-295": ["fl-45"],                                  // Neva
+  "fl-425": ["fl-96"],                                  // Vuoksi
+  "fl-383": ["fl-78", "fl-468"],                        // Svir
+  "fl-413": ["fl-87"],                                  // Oural
+  "fl-387": ["fl-81", "fl-393"],                        // Tage
+  "fl-164": ["fl-18"],                                  // Dalälven
+  "fl-239": ["fl-31"],                                  // Kemijoki
+  "fl-199": ["fl-424", "fl-95"],                        // Glomma (Vorma)
+  "fl-424": ["fl-95"],
+
+  "fl-422": [ // Volga
+    "fl-93", "fl-0", "fl-1", "fl-462", "fl-463", "fl-464",
+    "fl-465", "fl-466", "fl-467", "fl-461",
+  ],
+  "fl-0": ["fl-1"],                                     // Kama
+  "fl-462": ["fl-463", "fl-464", "fl-465", "fl-466", "fl-467"], // Cheksna (Kovja)
+  "fl-465": ["fl-466", "fl-467"],                       // Kovja
+  "fl-469": ["fl-470", "fl-471", "fl-472", "fl-473", "fl-476"], // Canal mer Blanche
+  "fl-474": ["fl-475"],                                 // Canal Don-Volga
+  "fl-382": ["fl-76", "fl-379", "fl-426"],              // Dvina septentrionale
+  "fl-379": ["fl-76"],                                  // Soukhona
+
+  // ===== ASIE =====
+  "fl-444": [ // Ienisseï
+    "fl-89", "fl-418", "fl-252", "fl-270", "fl-8", "fl-115",
+    "fl-261", "fl-361", "fl-215",
+  ],
+  "fl-115": ["fl-8", "fl-361", "fl-215"],               // Angara
+  "fl-361": ["fl-215"],                                 // Selenga (Ider)
+  "fl-252": ["fl-270"],                                 // Petit Ienisseï
+
+  "fl-303": [ // Ob
+    "fl-48", "fl-304", "fl-305", "fl-131", "fl-12", "fl-403",
+    "fl-221", "fl-23", "fl-185", "fl-186", "fl-401",
+  ],
+  "fl-131": ["fl-12"],                                  // Biia
+  "fl-221": ["fl-23", "fl-185", "fl-186", "fl-401"],    // Irtych (Tobol)
+
+  "fl-256": ["fl-141", "fl-109", "fl-91", "fl-420", "fl-405", "fl-408", "fl-309"], // Léna
+  "fl-420": ["fl-91"],                                  // Viliouï
+  "fl-240": ["fl-241"],                                 // Khatanga (Cheta)
+
+  "fl-113": ["fl-7", "fl-207", "fl-117", "fl-205", "fl-371"], // Amour
+  "fl-117": ["fl-205"],                                 // Argoun
+  "fl-257": ["fl-436"],                                 // Liao (Xiliao)
+
+  "fl-441": [ // Yangzi
+    "fl-145", "fl-226", "fl-404", "fl-409", "fl-280", "fl-162",
+    "fl-206", "fl-27", "fl-193", "fl-25", "fl-445", "fl-99",
+  ],
+  "fl-226": ["fl-404", "fl-409"],                       // Jinsha
+  "fl-404": ["fl-409"],                                 // Tongtian (Tuotuo)
+  "fl-280": ["fl-162"],                                 // Min (Dadu)
+  "fl-206": ["fl-27"],                                  // Han
+  "fl-193": ["fl-25"],                                  // Gan
+  "fl-445": ["fl-99"],                                  // Yuan
+
+  "fl-212": ["fl-213", "fl-28"],                        // Fleuve Jaune
+
+  "fl-435": ["fl-438", "fl-334", "fl-211", "fl-288"],   // Xi
+  "fl-438": ["fl-334", "fl-211", "fl-288"],             // Xunjiang
+  "fl-334": ["fl-211", "fl-288"],                       // Qian
+  "fl-211": ["fl-288"],                                 // Hongshui (Nanpan)
+
+  "fl-134": ["fl-172", "fl-443", "fl-275"],             // Brahmapoutre
+  "fl-443": ["fl-275"],                                 // Yarlung Tsanpo
+
+  "fl-219": ["fl-29", "fl-149", "fl-381", "fl-77"],     // Indus
+  "fl-381": ["fl-77"],                                  // Sutlej
+
+  "fl-194": ["fl-440"],                                 // Gange (Yamunâ)
+  "fl-277": ["fl-254"],                                 // Mékong
+  "fl-351": ["fl-301", "fl-302"],                       // Salouen
+  "fl-220": ["fl-121"],                                 // Irrawaddy
+  "fl-269": ["fl-37"],                                  // Mahana
+  "fl-249": ["fl-33"],                                  // Krishnâ
+
+  "fl-112": ["fl-319", "fl-317"],                       // Amou-Daria
+  "fl-319": ["fl-317"],                                 // Piandj
+  "fl-384": ["fl-79", "fl-43", "fl-290"],               // Syr-Daria
+  "fl-290": ["fl-43"],                                  // Naryn
+  "fl-390": ["fl-442", "fl-246"],                       // Tarim
+
+  "fl-187": ["fl-3", "fl-24", "fl-105", "fl-190"],      // Euphrate
+  "fl-398": ["fl-170", "fl-197"],                       // Tigre
+  "fl-227": ["fl-30"],                                  // Jourdain
+
+  // ===== AMÉRIQUE DU NORD =====
+  "fl-281": [ // Mississippi
+    "fl-38", "fl-282", "fl-39", "fl-266", "fl-36", "fl-307", "fl-110",
+    "fl-428", "fl-394", "fl-82", "fl-209", "fl-118",
+  ],
+  "fl-282": ["fl-39", "fl-266", "fl-36"],               // Missouri
+  "fl-266": ["fl-36"],                                  // Madison
+  "fl-307": ["fl-110", "fl-428", "fl-394", "fl-82", "fl-209"], // Ohio
+  "fl-394": ["fl-82", "fl-209"],                        // Tennessee (Holston)
+
+  "fl-156": ["fl-16", "fl-325", "fl-370", "fl-73", "fl-432"], // Columbia
+  "fl-370": ["fl-73"],                                  // Snake
+  "fl-155": ["fl-15", "fl-198", "fl-417"],              // Colorado
+  "fl-198": ["fl-417"],                                 // Gila (Verde)
+  "fl-348": ["fl-64", "fl-56", "fl-327"],               // Sacramento (Pit)
+  "fl-352": ["fl-65"],                                  // San Joaquin
+  "fl-243": ["fl-32", "fl-374"],                        // Klamath (Sprague)
+  "fl-139": ["fl-178"],                                 // Brazos
+  "fl-359": ["fl-69", "fl-407", "fl-86", "fl-148"],     // Savannah
+  "fl-407": ["fl-86", "fl-148"],                        // Tugaloo (Chattooga)
+  "fl-202": ["fl-439"],                                 // Pee Dee (Yadkin)
+  "fl-330": ["fl-347"],                                 // Potomac
+  "fl-106": ["fl-4"],                                   // Alabama
+  "fl-147": ["fl-13"],                                  // Chattahoochee
+
+  "fl-376": ["fl-315", "fl-51", "fl-57", "fl-335", "fl-296", "fl-375"], // Saint-Laurent
+  "fl-315": ["fl-51", "fl-57", "fl-335"],               // Outaouais
+
+  "fl-293": [ // Nelson
+    "fl-44", "fl-357", "fl-67", "fl-74", "fl-373", "fl-300", "fl-433", "fl-98",
+  ],
+  "fl-357": ["fl-67", "fl-74", "fl-373", "fl-300"],     // Saskatchewan
+  "fl-433": ["fl-98"],                                  // Winnipeg
+
+  "fl-264": [ // Mackenzie
+    "fl-35", "fl-323", "fl-55", "fl-189", "fl-10", "fl-120", "fl-258", "fl-369",
+  ],
+  "fl-323": ["fl-55", "fl-189"],                        // Paix (Finlay)
+  "fl-10": ["fl-120"],                                  // Athabasca
+
+  "fl-446": ["fl-83", "fl-395", "fl-329", "fl-248", "fl-388"], // Yukon
+  "fl-395": ["fl-83"],                                  // Teslin
+  "fl-250": ["fl-286"],                                 // Kuskokwim
+  "fl-14": ["fl-153"],                                  // Churchill
+  "fl-253": ["fl-34"],                                  // La Grande
+  "fl-159": ["fl-17"],                                  // Coppermine
+  "fl-397": ["fl-84"],                                  // Thelon
+  "fl-122": ["fl-11"],                                  // Back
+  "fl-336": ["fl-58"],                                  // Pluie
+  "fl-318": ["fl-52"],                                  // Canal de Panama
+  "fl-449": ["fl-450", "fl-451", "fl-452", "fl-453", "fl-454"], // Grand lac de l'Ours
+
+  // ===== AMÉRIQUE DU SUD =====
+  "fl-111": [ // Amazone
+    "fl-265", "fl-272", "fl-203", "fl-267", "fl-332", "fl-135", "fl-276",
+    "fl-411", "fl-389", "fl-229", "fl-437", "fl-161", "fl-144", "fl-224",
+  ],
+  "fl-265": ["fl-272", "fl-203", "fl-267"],             // Madeira
+  "fl-272": ["fl-203"],                                 // Mamoré (Guaporé)
+  "fl-389": ["fl-229"],                                 // Tapajós (Juruena)
+  "fl-437": ["fl-161"],                                 // Xingu (Culuene)
+  "fl-144": ["fl-224"],                                 // Caquetá
+  "fl-402": ["fl-85", "fl-116", "fl-133"],              // Tocantins
+  "fl-116": ["fl-133"],                                 // Araguaia
+  "fl-322": ["fl-54", "fl-321", "fl-53", "fl-326"],     // Paraná
+  "fl-321": ["fl-53"],                                  // Paranaíba
+  "fl-314": ["fl-279"],                                 // Orénoque (Meta)
+  "fl-385": ["fl-80"],                                  // São Francisco
+  "fl-346": ["fl-63"],                                  // Santiago
+
+  // ===== OCÉANIE =====
+  "fl-285": ["fl-41", "fl-167", "fl-129"],              // Murray
+  "fl-167": ["fl-129"],                                 // Darling (Barwon)
+  "fl-163": ["fl-236"],                                 // Daly (Katherine)
+  "fl-313": ["fl-50"],                                  // Ord
+  "fl-429": ["fl-97"],                                  // Waikato
+  "fl-271": ["fl-391"],                                 // Mamberamo (Taritatu)
+};
+
 const D_groupesMers = {
   "mr-ocean-pacifique": [
     "mr-mer-de-bering", "mr-golfe-d-alaska", "mr-golfe-de-californie", "mr-golfe-de-panama", "mr-mer-d-okhotsk", "mr-mer-du-japon", "mr-mer-jaune",
