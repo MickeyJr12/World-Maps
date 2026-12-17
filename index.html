@@ -1053,8 +1053,7 @@ g[data-id].active .halo { opacity: 1; }
         path{  
           stroke-width: 1px;
           stroke: blue;
-          transition : stroke-width 0.2s ease;
-        }
+          }
         path.active{
         stroke : #4eb8e9;
         stroke-width : 3px;
@@ -57595,7 +57594,7 @@ svgMonde.addEventListener('click', e => {
   requestAnimationFrame(()=>p.classList.add('active'))
   }
   else {
-    p.classList.add('active')
+    p.classList.toggle('active')
   }
 
   /* Colorer plusieurs paths */
@@ -57608,9 +57607,10 @@ svgMonde.addEventListener('click', e => {
         }
     if(crtCouche === "fleuves"){
       queryAll(`[data-nom = "${p.dataset.nom}"]`).forEach(el=>{
-        el.parentNode.append(el)
-        el.getBoundingClientRect();     
-        M_flTarget.get(el).classList.add('active')
+        const oldP = M_flTarget.get(el)
+        oldP.parentNode.append(oldP)
+        oldP.classList.add('active')
+        forcerRendu()
       })
     }
   
