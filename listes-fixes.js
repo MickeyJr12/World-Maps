@@ -139937,1218 +139937,5114 @@ const L_airports = [
 
 
 const L_boats =  [
-{"fr":"Shanghai","en":"Shanghai","lon":121.4872,"lat":31.2219,"x":1627.7,"y":259.5},
-{"fr":"Singapour","en":"Singapore","lon":103.7221,"lat":1.2928,"x":1576.2,"y":477.3},
-{"fr":"Ningbo","en":"Ningbo","lon":121.5534,"lat":29.8667,"x":1632,"y":268.9},
-{"fr":"Hong Kong","en":"Hong Kong","lon":114.1562,"lat":22.3211,"x":1611.4,"y":322.2},
-{"fr":"Qingdao","en":"Qingdao","lon":120.317,"lat":36.0958,"x":1606.3,"y":226.5},
-{"fr":"Canton","en":"Guangzhou","lon":113.4094,"lat":23.0942,"x":1605.8,"y":316.6},
-{"fr":"Dalian","en":"Dalian","lon":121.6504,"lat":38.9336,"x":1602.9,"y":207.7},
-{"fr":"Tianjin","en":"Tianjin","lon":117.4565,"lat":39.0094,"x":1581.9,"y":207.2},
-{"fr":"Xiamen","en":"Xiamen","lon":118.02,"lat":24.45,"x":1627.4,"y":306.9},
-{"fr":"Kaohsiung","en":"Kaohsiung","lon":120.3071,"lat":22.5653,"x":1643.8,"y":320.4},
-{"fr":"Tokyo","en":"Tokyo","lon":139.7885,"lat":35.6247,"x":1706.2,"y":229.6},
-{"fr":"Yokohama","en":"Yokohama","lon":139.6674,"lat":35.4364,"x":1706.3,"y":230.9},
-{"fr":"Kobe","en":"Kobe","lon":135.2381,"lat":34.6842,"x":1686.7,"y":235.9},
-{"fr":"Osaka","en":"Osaka","lon":135.4339,"lat":34.6358,"x":1687.9,"y":236.2},
-{"fr":"Manille","en":"Manila","lon":120.9434,"lat":14.5242,"x":1661.6,"y":378.9},
-{"fr":"Hô Chi Minh-Ville","en":"Ho Chi Minh City","lon":106.7218,"lat":10.7939,"x":1587.9,"y":406.5},
-{"fr":"Bangkok","en":"Bangkok","lon":100.5691,"lat":13.6069,"x":1551.2,"y":385.7},
-{"fr":"Surabaya","en":"Surabaya","lon":112.7239,"lat":-7.2064,"x":1623.9,"y":540.9},
-{"fr":"Colombo","en":"Colombo","lon":79.8502,"lat":6.9514,"x":1442.1,"y":435},
-{"fr":"Karachi","en":"Karachi","lon":66.9737,"lat":24.835,"x":1355.5,"y":304.2},
-{"fr":"Chittagong","en":"Chittagong","lon":91.8259,"lat":22.2689,"x":1491.9,"y":322.5},
-{"fr":"Dubaï","en":"Dubai","lon":55.2693,"lat":25.2672,"x":1292.9,"y":301.1},
-{"fr":"Djeddah","en":"Jeddah","lon":39.159,"lat":21.4586,"x":1210.3,"y":328.4},
-{"fr":"Bandar Abbas","en":"Bandar Abbas","lon":56.2042,"lat":27.1408,"x":1295.7,"y":287.9},
-{"fr":"Port-Saïd","en":"Port Said","lon":32.306,"lat":31.2533,"x":1166.9,"y":259.3},
-{"fr":"Haïfa","en":"Haifa","lon":35.0183,"lat":32.8225,"x":1179.5,"y":248.5},
-{"fr":"Istanbul","en":"Istanbul","lon":28.9934,"lat":41.0128,"x":1141.8,"y":194.3},
-{"fr":"Rotterdam","en":"Rotterdam","lon":4.2929,"lat":51.9272,"x":1019.4,"y":128},
-{"fr":"Anvers","en":"Antwerp","lon":4.2938,"lat":51.2978,"x":1019.5,"y":131.6},
-{"fr":"Hambourg","en":"Hamburg","lon":9.9585,"lat":53.5247,"x":1044.3,"y":119.1},
-{"fr":"Le Havre","en":"Le Havre","lon":0.1737,"lat":49.4669,"x":1000.8,"y":142.3},
-{"fr":"Marseille","en":"Marseille","lon":5.3413,"lat":43.3294,"x":1025.7,"y":179.6},
-{"fr":"Barcelone","en":"Barcelona","lon":2.1688,"lat":41.3547,"x":1010.6,"y":192.1},
-{"fr":"Valence","en":"Valencia","lon":-0.3184,"lat":39.4442,"x":998.4,"y":204.4},
-{"fr":"Gibraltar","en":"Gibraltar","lon":-5.3572,"lat":36.1369,"x":973,"y":226.2},
-{"fr":"Southampton","en":"Southampton","lon":-1.4244,"lat":50.9025,"x":993.5,"y":133.9},
-{"fr":"Londres","en":"London","lon":-0.0672,"lat":51.5028,"x":999.7,"y":130.5},
-{"fr":"Oslo","en":"Oslo","lon":10.7346,"lat":59.8972,"x":1045,"y":85.4},
-{"fr":"Stockholm","en":"Stockholm","lon":18.1094,"lat":59.335,"x":1076.3,"y":88.2},
-{"fr":"Saint-Pétersbourg","en":"Saint Petersburg","lon":30.3,"lat":59.93,"x":1126.9,"y":85.3},
-{"fr":"Mourmansk","en":"Murmansk","lon":33.0415,"lat":68.9725,"x":1125.9,"y":44.8},
-{"fr":"Vladivostok","en":"Vladivostok","lon":131.8878,"lat":43.0944,"x":1636.4,"y":181.1},
-{"fr":"Odessa","en":"Odessa","lon":30.737,"lat":46.5011,"x":1144.8,"y":160},
-{"fr":"Reykjavik","en":"Reykjavik","lon":-21.8379,"lat":64.1483,"x":912.4,"y":65.2},
-{"fr":"Casablanca","en":"Casablanca","lon":-7.6002,"lat":33.6089,"x":961.2,"y":243.2},
-{"fr":"Dakar","en":"Dakar","lon":-17.4251,"lat":14.6822,"x":904.7,"y":377.7},
-{"fr":"Abidjan","en":"Abidjan","lon":-4.0213,"lat":5.2833,"x":977.7,"y":447.5},
-{"fr":"Lomé","en":"Lome","lon":1.2849,"lat":6.1392,"x":1007.1,"y":441.1},
-{"fr":"Douala","en":"Douala","lon":9.6856,"lat":4.055,"x":1053.7,"y":456.7},
-{"fr":"Luanda","en":"Luanda","lon":13.2509,"lat":-8.7839,"x":1073.2,"y":552.6},
-{"fr":"Le Cap","en":"Cape Town","lon":18.4353,"lat":-33.9092,"x":1094,"y":732.8},
-{"fr":"Durban","en":"Durban","lon":31.0234,"lat":-29.8811,"x":1161.3,"y":705.2},
-{"fr":"Maputo","en":"Maputo","lon":32.5571,"lat":-25.9728,"x":1172.1,"y":677.9},
-{"fr":"Dar es Salam","en":"Dar es Salaam","lon":39.2934,"lat":-6.8344,"x":1217.6,"y":538.1},
-{"fr":"Mombasa","en":"Mombasa","lon":39.6221,"lat":-4.0531,"x":1219.9,"y":517.3},
-{"fr":"Djibouti","en":"Djibouti","lon":43.1356,"lat":11.6019,"x":1237.3,"y":400.5},
-{"fr":"New York","en":"New York","lon":-74.0243,"lat":40.6883,"x":637.1,"y":196.4},
-{"fr":"Los Angeles","en":"Los Angeles","lon":-118.2597,"lat":33.7319,"x":396.5,"y":242.4},
-{"fr":"Long Beach","en":"Long Beach","lon":-118.2007,"lat":33.7489,"x":396.8,"y":242.2},
-{"fr":"San Francisco","en":"San Francisco","lon":-122.4009,"lat":37.7886,"x":389.2,"y":215.2},
-{"fr":"Seattle","en":"Seattle","lon":-122.3597,"lat":47.6022,"x":428.5,"y":153.3},
-{"fr":"Houston","en":"Houston","lon":-95.2021,"lat":29.7392,"x":504.7,"y":269.7},
-{"fr":"Miami","en":"Miami","lon":-80.167,"lat":25.775,"x":575.9,"y":297.5},
-{"fr":"Savannah","en":"Savannah","lon":-81.1225,"lat":32.1108,"x":582.6,"y":253.4},
-{"fr":"Montréal","en":"Montreal","lon":-73.5246,"lat":45.5436,"x":651.3,"y":165.8},
-{"fr":"Vancouver","en":"Vancouver","lon":-123.0714,"lat":49.2978,"x":432.8,"y":143.2},
-{"fr":"Veracruz","en":"Veracruz","lon":-96.1337,"lat":19.2083,"x":480.2,"y":344.7},
-{"fr":"Colón","en":"Colon","lon":-79.8851,"lat":9.3733,"x":559,"y":417},
-{"fr":"Carthagène des Indes","en":"Cartagena","lon":-75.5257,"lat":10.4033,"x":583.7,"y":409.4},
-{"fr":"Santos","en":"Santos","lon":-46.3005,"lat":-23.9689,"x":753.4,"y":663.6},
-{"fr":"Rio de Janeiro","en":"Rio de Janeiro","lon":-43.1918,"lat":-22.8831,"x":769.1,"y":655.9},
-{"fr":"Buenos Aires","en":"Buenos Aires","lon":-58.3697,"lat":-34.5992,"x":703.5,"y":737.5},
-{"fr":"Valparaíso","en":"Valparaiso","lon":-71.6191,"lat":-33.0353,"x":633.2,"y":726.9},
-{"fr":"Guayaquil","en":"Guayaquil","lon":-79.9025,"lat":-2.2842,"x":556.3,"y":504.1},
-{"fr":"Sydney","en":"Sydney","lon":151.1892,"lat":-33.8622,"x":1771,"y":732.5},
-{"fr":"Melbourne","en":"Melbourne","lon":144.9172,"lat":-37.8328,"x":1723,"y":759},
-{"fr":"Port Hedland","en":"Port Hedland","lon":118.5732,"lat":-20.3175,"x":1639.1,"y":637.4},
-{"fr":"Auckland","en":"Auckland","lon":174.7695,"lat":-36.8364,"x":1877,"y":752.5},
-{"fr":"Honolulu","en":"Honolulu","lon":-157.8737,"lat":21.3094,"x":151.7,"y":329.4},
-{"fr":"Fort-de-France","en":"Fort-de-France","lon":-61.0569,"lat":14.5992,"x":666,"y":378.4},
-{"fr":"Pointe-à-Pitre","en":"Pointe-a-Pitre","lon":-61.5385,"lat":16.2339,"x":664.7,"y":366.3}
+    {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "lon": 121.4872,
+        "lat": 31.2219,
+        "x": 1627.7,
+        "y": 259.5,
+        "id": "b-Shanghai"
+    },
+    {
+        "fr": "Singapour",
+        "en": "Singapore",
+        "lon": 103.7221,
+        "lat": 1.2928,
+        "x": 1576.2,
+        "y": 477.3,
+        "id": "b-Singapour"
+    },
+    {
+        "fr": "Ningbo",
+        "en": "Ningbo",
+        "lon": 121.5534,
+        "lat": 29.8667,
+        "x": 1632,
+        "y": 268.9,
+        "id": "b-Ningbo"
+    },
+    {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "lon": 114.1562,
+        "lat": 22.3211,
+        "x": 1611.4,
+        "y": 322.2,
+        "id": "b-Hong-Kong"
+    },
+    {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "lon": 120.317,
+        "lat": 36.0958,
+        "x": 1606.3,
+        "y": 226.5,
+        "id": "b-Qingdao"
+    },
+    {
+        "fr": "Canton",
+        "en": "Guangzhou",
+        "lon": 113.4094,
+        "lat": 23.0942,
+        "x": 1605.8,
+        "y": 316.6,
+        "id": "b-Canton"
+    },
+    {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "lon": 121.6504,
+        "lat": 38.9336,
+        "x": 1602.9,
+        "y": 207.7,
+        "id": "b-Dalian"
+    },
+    {
+        "fr": "Tianjin",
+        "en": "Tianjin",
+        "lon": 117.4565,
+        "lat": 39.0094,
+        "x": 1581.9,
+        "y": 207.2,
+        "id": "b-Tianjin"
+    },
+    {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "lon": 118.02,
+        "lat": 24.45,
+        "x": 1627.4,
+        "y": 306.9,
+        "id": "b-Xiamen"
+    },
+    {
+        "fr": "Kaohsiung",
+        "en": "Kaohsiung",
+        "lon": 120.3071,
+        "lat": 22.5653,
+        "x": 1643.8,
+        "y": 320.4,
+        "id": "b-Kaohsiung"
+    },
+    {
+        "fr": "Tokyo",
+        "en": "Tokyo",
+        "lon": 139.7885,
+        "lat": 35.6247,
+        "x": 1706.2,
+        "y": 229.6,
+        "id": "b-Tokyo"
+    },
+    {
+        "fr": "Yokohama",
+        "en": "Yokohama",
+        "lon": 139.6674,
+        "lat": 35.4364,
+        "x": 1706.3,
+        "y": 230.9,
+        "id": "b-Yokohama"
+    },
+    {
+        "fr": "Kobe",
+        "en": "Kobe",
+        "lon": 135.2381,
+        "lat": 34.6842,
+        "x": 1686.7,
+        "y": 235.9,
+        "id": "b-Kobe"
+    },
+    {
+        "fr": "Osaka",
+        "en": "Osaka",
+        "lon": 135.4339,
+        "lat": 34.6358,
+        "x": 1687.9,
+        "y": 236.2,
+        "id": "b-Osaka"
+    },
+    {
+        "fr": "Manille",
+        "en": "Manila",
+        "lon": 120.9434,
+        "lat": 14.5242,
+        "x": 1661.6,
+        "y": 378.9,
+        "id": "b-Manille"
+    },
+    {
+        "fr": "Hô Chi Minh-Ville",
+        "en": "Ho Chi Minh City",
+        "lon": 106.7218,
+        "lat": 10.7939,
+        "x": 1587.9,
+        "y": 406.5,
+        "id": "b-Hô-Chi-Minh-Ville"
+    },
+    {
+        "fr": "Bangkok",
+        "en": "Bangkok",
+        "lon": 100.5691,
+        "lat": 13.6069,
+        "x": 1551.2,
+        "y": 385.7,
+        "id": "b-Bangkok"
+    },
+    {
+        "fr": "Surabaya",
+        "en": "Surabaya",
+        "lon": 112.7239,
+        "lat": -7.2064,
+        "x": 1623.9,
+        "y": 540.9,
+        "id": "b-Surabaya"
+    },
+    {
+        "fr": "Colombo",
+        "en": "Colombo",
+        "lon": 79.8502,
+        "lat": 6.9514,
+        "x": 1442.1,
+        "y": 435,
+        "id": "b-Colombo"
+    },
+    {
+        "fr": "Karachi",
+        "en": "Karachi",
+        "lon": 66.9737,
+        "lat": 24.835,
+        "x": 1355.5,
+        "y": 304.2,
+        "id": "b-Karachi"
+    },
+    {
+        "fr": "Chittagong",
+        "en": "Chittagong",
+        "lon": 91.8259,
+        "lat": 22.2689,
+        "x": 1491.9,
+        "y": 322.5,
+        "id": "b-Chittagong"
+    },
+    {
+        "fr": "Dubaï",
+        "en": "Dubai",
+        "lon": 55.2693,
+        "lat": 25.2672,
+        "x": 1292.9,
+        "y": 301.1,
+        "id": "b-Dubaï"
+    },
+    {
+        "fr": "Djeddah",
+        "en": "Jeddah",
+        "lon": 39.159,
+        "lat": 21.4586,
+        "x": 1210.3,
+        "y": 328.4,
+        "id": "b-Djeddah"
+    },
+    {
+        "fr": "Bandar Abbas",
+        "en": "Bandar Abbas",
+        "lon": 56.2042,
+        "lat": 27.1408,
+        "x": 1295.7,
+        "y": 287.9,
+        "id": "b-Bandar-Abbas"
+    },
+    {
+        "fr": "Port-Saïd",
+        "en": "Port Said",
+        "lon": 32.306,
+        "lat": 31.2533,
+        "x": 1166.9,
+        "y": 259.3,
+        "id": "b-Port-Saïd"
+    },
+    {
+        "fr": "Haïfa",
+        "en": "Haifa",
+        "lon": 35.0183,
+        "lat": 32.8225,
+        "x": 1179.5,
+        "y": 248.5,
+        "id": "b-Haïfa"
+    },
+    {
+        "fr": "Istanbul",
+        "en": "Istanbul",
+        "lon": 28.9934,
+        "lat": 41.0128,
+        "x": 1141.8,
+        "y": 194.3,
+        "id": "b-Istanbul"
+    },
+    {
+        "fr": "Rotterdam",
+        "en": "Rotterdam",
+        "lon": 4.2929,
+        "lat": 51.9272,
+        "x": 1019.4,
+        "y": 128,
+        "id": "b-Rotterdam"
+    },
+    {
+        "fr": "Anvers",
+        "en": "Antwerp",
+        "lon": 4.2938,
+        "lat": 51.2978,
+        "x": 1019.5,
+        "y": 131.6,
+        "id": "b-Anvers"
+    },
+    {
+        "fr": "Hambourg",
+        "en": "Hamburg",
+        "lon": 9.9585,
+        "lat": 53.5247,
+        "x": 1044.3,
+        "y": 119.1,
+        "id": "b-Hambourg"
+    },
+    {
+        "fr": "Le Havre",
+        "en": "Le Havre",
+        "lon": 0.1737,
+        "lat": 49.4669,
+        "x": 1000.8,
+        "y": 142.3,
+        "id": "b-Le-Havre"
+    },
+    {
+        "fr": "Marseille",
+        "en": "Marseille",
+        "lon": 5.3413,
+        "lat": 43.3294,
+        "x": 1025.7,
+        "y": 179.6,
+        "id": "b-Marseille"
+    },
+    {
+        "fr": "Barcelone",
+        "en": "Barcelona",
+        "lon": 2.1688,
+        "lat": 41.3547,
+        "x": 1010.6,
+        "y": 192.1,
+        "id": "b-Barcelone"
+    },
+    {
+        "fr": "Valence",
+        "en": "Valencia",
+        "lon": -0.3184,
+        "lat": 39.4442,
+        "x": 998.4,
+        "y": 204.4,
+        "id": "b-Valence"
+    },
+    {
+        "fr": "Gibraltar",
+        "en": "Gibraltar",
+        "lon": -5.3572,
+        "lat": 36.1369,
+        "x": 973,
+        "y": 226.2,
+        "id": "b-Gibraltar"
+    },
+    {
+        "fr": "Southampton",
+        "en": "Southampton",
+        "lon": -1.4244,
+        "lat": 50.9025,
+        "x": 993.5,
+        "y": 133.9,
+        "id": "b-Southampton"
+    },
+    {
+        "fr": "Londres",
+        "en": "London",
+        "lon": -0.0672,
+        "lat": 51.5028,
+        "x": 999.7,
+        "y": 130.5,
+        "id": "b-Londres"
+    },
+    {
+        "fr": "Oslo",
+        "en": "Oslo",
+        "lon": 10.7346,
+        "lat": 59.8972,
+        "x": 1045,
+        "y": 85.4,
+        "id": "b-Oslo"
+    },
+    {
+        "fr": "Stockholm",
+        "en": "Stockholm",
+        "lon": 18.1094,
+        "lat": 59.335,
+        "x": 1076.3,
+        "y": 88.2,
+        "id": "b-Stockholm"
+    },
+    {
+        "fr": "Saint-Pétersbourg",
+        "en": "Saint Petersburg",
+        "lon": 30.3,
+        "lat": 59.93,
+        "x": 1126.9,
+        "y": 85.3,
+        "id": "b-Saint-Pétersbourg"
+    },
+    {
+        "fr": "Mourmansk",
+        "en": "Murmansk",
+        "lon": 33.0415,
+        "lat": 68.9725,
+        "x": 1125.9,
+        "y": 44.8,
+        "id": "b-Mourmansk"
+    },
+    {
+        "fr": "Vladivostok",
+        "en": "Vladivostok",
+        "lon": 131.8878,
+        "lat": 43.0944,
+        "x": 1636.4,
+        "y": 181.1,
+        "id": "b-Vladivostok"
+    },
+    {
+        "fr": "Odessa",
+        "en": "Odessa",
+        "lon": 30.737,
+        "lat": 46.5011,
+        "x": 1144.8,
+        "y": 160,
+        "id": "b-Odessa"
+    },
+    {
+        "fr": "Reykjavik",
+        "en": "Reykjavik",
+        "lon": -21.8379,
+        "lat": 64.1483,
+        "x": 912.4,
+        "y": 65.2,
+        "id": "b-Reykjavik"
+    },
+    {
+        "fr": "Casablanca",
+        "en": "Casablanca",
+        "lon": -7.6002,
+        "lat": 33.6089,
+        "x": 961.2,
+        "y": 243.2,
+        "id": "b-Casablanca"
+    },
+    {
+        "fr": "Dakar",
+        "en": "Dakar",
+        "lon": -17.4251,
+        "lat": 14.6822,
+        "x": 904.7,
+        "y": 377.7,
+        "id": "b-Dakar"
+    },
+    {
+        "fr": "Abidjan",
+        "en": "Abidjan",
+        "lon": -4.0213,
+        "lat": 5.2833,
+        "x": 977.7,
+        "y": 447.5,
+        "id": "b-Abidjan"
+    },
+    {
+        "fr": "Lomé",
+        "en": "Lome",
+        "lon": 1.2849,
+        "lat": 6.1392,
+        "x": 1007.1,
+        "y": 441.1,
+        "id": "b-Lomé"
+    },
+    {
+        "fr": "Douala",
+        "en": "Douala",
+        "lon": 9.6856,
+        "lat": 4.055,
+        "x": 1053.7,
+        "y": 456.7,
+        "id": "b-Douala"
+    },
+    {
+        "fr": "Luanda",
+        "en": "Luanda",
+        "lon": 13.2509,
+        "lat": -8.7839,
+        "x": 1073.2,
+        "y": 552.6,
+        "id": "b-Luanda"
+    },
+    {
+        "fr": "Le Cap",
+        "en": "Cape Town",
+        "lon": 18.4353,
+        "lat": -33.9092,
+        "x": 1094,
+        "y": 732.8,
+        "id": "b-Le-Cap"
+    },
+    {
+        "fr": "Durban",
+        "en": "Durban",
+        "lon": 31.0234,
+        "lat": -29.8811,
+        "x": 1161.3,
+        "y": 705.2,
+        "id": "b-Durban"
+    },
+    {
+        "fr": "Maputo",
+        "en": "Maputo",
+        "lon": 32.5571,
+        "lat": -25.9728,
+        "x": 1172.1,
+        "y": 677.9,
+        "id": "b-Maputo"
+    },
+    {
+        "fr": "Dar es Salam",
+        "en": "Dar es Salaam",
+        "lon": 39.2934,
+        "lat": -6.8344,
+        "x": 1217.6,
+        "y": 538.1,
+        "id": "b-Dar-es-Salam"
+    },
+    {
+        "fr": "Mombasa",
+        "en": "Mombasa",
+        "lon": 39.6221,
+        "lat": -4.0531,
+        "x": 1219.9,
+        "y": 517.3,
+        "id": "b-Mombasa"
+    },
+    {
+        "fr": "Djibouti",
+        "en": "Djibouti",
+        "lon": 43.1356,
+        "lat": 11.6019,
+        "x": 1237.3,
+        "y": 400.5,
+        "id": "b-Djibouti"
+    },
+    {
+        "fr": "New York",
+        "en": "New York",
+        "lon": -74.0243,
+        "lat": 40.6883,
+        "x": 637.1,
+        "y": 196.4,
+        "id": "b-New-York"
+    },
+    {
+        "fr": "Los Angeles",
+        "en": "Los Angeles",
+        "lon": -118.2597,
+        "lat": 33.7319,
+        "x": 396.5,
+        "y": 242.4,
+        "id": "b-Los-Angeles"
+    },
+    {
+        "fr": "Long Beach",
+        "en": "Long Beach",
+        "lon": -118.2007,
+        "lat": 33.7489,
+        "x": 396.8,
+        "y": 242.2,
+        "id": "b-Long-Beach"
+    },
+    {
+        "fr": "San Francisco",
+        "en": "San Francisco",
+        "lon": -122.4009,
+        "lat": 37.7886,
+        "x": 389.2,
+        "y": 215.2,
+        "id": "b-San-Francisco"
+    },
+    {
+        "fr": "Seattle",
+        "en": "Seattle",
+        "lon": -122.3597,
+        "lat": 47.6022,
+        "x": 428.5,
+        "y": 153.3,
+        "id": "b-Seattle"
+    },
+    {
+        "fr": "Houston",
+        "en": "Houston",
+        "lon": -95.2021,
+        "lat": 29.7392,
+        "x": 504.7,
+        "y": 269.7,
+        "id": "b-Houston"
+    },
+    {
+        "fr": "Miami",
+        "en": "Miami",
+        "lon": -80.167,
+        "lat": 25.775,
+        "x": 575.9,
+        "y": 297.5,
+        "id": "b-Miami"
+    },
+    {
+        "fr": "Savannah",
+        "en": "Savannah",
+        "lon": -81.1225,
+        "lat": 32.1108,
+        "x": 582.6,
+        "y": 253.4,
+        "id": "b-Savannah"
+    },
+    {
+        "fr": "Montréal",
+        "en": "Montreal",
+        "lon": -73.5246,
+        "lat": 45.5436,
+        "x": 651.3,
+        "y": 165.8,
+        "id": "b-Montréal"
+    },
+    {
+        "fr": "Vancouver",
+        "en": "Vancouver",
+        "lon": -123.0714,
+        "lat": 49.2978,
+        "x": 432.8,
+        "y": 143.2,
+        "id": "b-Vancouver"
+    },
+    {
+        "fr": "Veracruz",
+        "en": "Veracruz",
+        "lon": -96.1337,
+        "lat": 19.2083,
+        "x": 480.2,
+        "y": 344.7,
+        "id": "b-Veracruz"
+    },
+    {
+        "fr": "Colón",
+        "en": "Colon",
+        "lon": -79.8851,
+        "lat": 9.3733,
+        "x": 559,
+        "y": 417,
+        "id": "b-Colón"
+    },
+    {
+        "fr": "Carthagène des Indes",
+        "en": "Cartagena",
+        "lon": -75.5257,
+        "lat": 10.4033,
+        "x": 583.7,
+        "y": 409.4,
+        "id": "b-Carthagène-des-Indes"
+    },
+    {
+        "fr": "Santos",
+        "en": "Santos",
+        "lon": -46.3005,
+        "lat": -23.9689,
+        "x": 753.4,
+        "y": 663.6,
+        "id": "b-Santos"
+    },
+    {
+        "fr": "Rio de Janeiro",
+        "en": "Rio de Janeiro",
+        "lon": -43.1918,
+        "lat": -22.8831,
+        "x": 769.1,
+        "y": 655.9,
+        "id": "b-Rio-de-Janeiro"
+    },
+    {
+        "fr": "Buenos Aires",
+        "en": "Buenos Aires",
+        "lon": -58.3697,
+        "lat": -34.5992,
+        "x": 703.5,
+        "y": 737.5,
+        "id": "b-Buenos-Aires"
+    },
+    {
+        "fr": "Valparaíso",
+        "en": "Valparaiso",
+        "lon": -71.6191,
+        "lat": -33.0353,
+        "x": 633.2,
+        "y": 726.9,
+        "id": "b-Valparaíso"
+    },
+    {
+        "fr": "Guayaquil",
+        "en": "Guayaquil",
+        "lon": -79.9025,
+        "lat": -2.2842,
+        "x": 556.3,
+        "y": 504.1,
+        "id": "b-Guayaquil"
+    },
+    {
+        "fr": "Sydney",
+        "en": "Sydney",
+        "lon": 151.1892,
+        "lat": -33.8622,
+        "x": 1771,
+        "y": 732.5,
+        "id": "b-Sydney"
+    },
+    {
+        "fr": "Melbourne",
+        "en": "Melbourne",
+        "lon": 144.9172,
+        "lat": -37.8328,
+        "x": 1723,
+        "y": 759,
+        "id": "b-Melbourne"
+    },
+    {
+        "fr": "Port Hedland",
+        "en": "Port Hedland",
+        "lon": 118.5732,
+        "lat": -20.3175,
+        "x": 1639.1,
+        "y": 637.4,
+        "id": "b-Port-Hedland"
+    },
+    {
+        "fr": "Auckland",
+        "en": "Auckland",
+        "lon": 174.7695,
+        "lat": -36.8364,
+        "x": 1877,
+        "y": 752.5,
+        "id": "b-Auckland"
+    },
+    {
+        "fr": "Honolulu",
+        "en": "Honolulu",
+        "lon": -157.8737,
+        "lat": 21.3094,
+        "x": 151.7,
+        "y": 329.4,
+        "id": "b-Honolulu"
+    },
+    {
+        "fr": "Fort-de-France",
+        "en": "Fort-de-France",
+        "lon": -61.0569,
+        "lat": 14.5992,
+        "x": 666,
+        "y": 378.4,
+        "id": "b-Fort-de-France"
+    },
+    {
+        "fr": "Pointe-à-Pitre",
+        "en": "Pointe-a-Pitre",
+        "lon": -61.5385,
+        "lat": 16.2339,
+        "x": 664.7,
+        "y": 366.3,
+        "id": "b-Pointe-à-Pitre"
+    }
 ]
 
 const L_city = [
-{"nom":"Tokyo","pays":"JP","population":35676000,"capitale":true,"lon":139.7495,"lat":35.687,"x":1705.8,"y":229.2},
-{"nom":"New York","pays":"US","population":19040000,"capitale":false,"lon":-73.9957,"lat":40.7216,"x":637.3,"y":196.2},
-{"nom":"Mexico City","pays":"MX","population":19028000,"capitale":true,"lon":-99.1329,"lat":19.4444,"x":464.3,"y":342.9},
-{"nom":"Mumbai","pays":"IN","population":18978000,"capitale":false,"lon":72.8758,"lat":19.0684,"x":1394.2,"y":345.7},
-{"nom":"São Paulo","pays":"BR","population":18845000,"capitale":false,"lon":-46.627,"lat":-23.5567,"x":751.3,"y":660.7},
-{"nom":"Delhi","pays":"IN","population":15926000,"capitale":false,"lon":77.2281,"lat":28.6719,"x":1403.7,"y":277.2},
-{"nom":"Shanghai","pays":"CN","population":14987000,"capitale":false,"lon":121.4346,"lat":31.2184,"x":1627.5,"y":259.5},
-{"nom":"Kolkata","pays":"IN","population":14787000,"capitale":false,"lon":88.3691,"lat":22.5696,"x":1472.9,"y":320.4},
-{"nom":"Dhaka","pays":"BD","population":12797394,"capitale":true,"lon":90.4066,"lat":23.725,"x":1481.9,"y":312.1},
-{"nom":"Buenos Aires","pays":"AR","population":12795000,"capitale":true,"lon":-58.4325,"lat":-34.6107,"x":703.2,"y":737.6},
-{"nom":"Los Angeles","pays":"US","population":12500000,"capitale":false,"lon":-118.232,"lat":34.0492,"x":397.6,"y":240.2},
-{"nom":"Karachi","pays":"PK","population":12130000,"capitale":false,"lon":66.9881,"lat":24.8719,"x":1355.6,"y":303.9},
-{"nom":"Cairo","pays":"EG","population":11893000,"capitale":true,"lon":31.248,"lat":30.0519,"x":1162.3,"y":267.6},
-{"nom":"Rio de Janeiro","pays":"BR","population":11748000,"capitale":false,"lon":-43.2121,"lat":-22.9073,"x":769,"y":656},
-{"nom":"Ōsaka","pays":"JP","population":11294000,"capitale":false,"lon":135.5038,"lat":34.6911,"x":1688,"y":235.9},
-{"nom":"Beijing","pays":"CN","population":11106000,"capitale":true,"lon":116.3942,"lat":39.9017,"x":1573.5,"y":201.4},
-{"nom":"Manila","pays":"PH","population":11100000,"capitale":true,"lon":120.9803,"lat":14.6061,"x":1661.7,"y":378.3},
-{"nom":"Moscow","pays":"RU","population":10452000,"capitale":true,"lon":37.6136,"lat":55.7541,"x":1164,"y":106.9},
-{"nom":"Istanbul","pays":"TR","population":10061000,"capitale":false,"lon":28.9743,"lat":41.0176,"x":1141.7,"y":194.3},
-{"nom":"Paris","pays":"FR","population":9904000,"capitale":true,"lon":2.353,"lat":48.8581,"x":1010.9,"y":145.8},
-{"nom":"Seoul","pays":"KR","population":9796000,"capitale":true,"lon":126.9978,"lat":37.5683,"x":1634.6,"y":216.7},
-{"nom":"Lagos","pays":"NG","population":9466000,"capitale":false,"lon":3.3896,"lat":6.4452,"x":1018.8,"y":438.8},
-{"nom":"Jakarta","pays":"ID","population":9125000,"capitale":true,"lon":106.8275,"lat":-6.1725,"x":1591.8,"y":533.2},
-{"nom":"Chicago","pays":"US","population":8990000,"capitale":false,"lon":-87.6352,"lat":41.848,"x":573.6,"y":188.9},
-{"nom":"Guangzhou","pays":"CN","population":8829000,"capitale":false,"lon":113.2618,"lat":23.1247,"x":1604.9,"y":316.4},
-{"nom":"London","pays":"GB","population":8567000,"capitale":true,"lon":-0.1187,"lat":51.5019,"x":999.5,"y":130.5},
-{"nom":"Lima","pays":"PE","population":8012000,"capitale":true,"lon":-77.052,"lat":-12.0461,"x":576.4,"y":576.8},
-{"nom":"Tehran","pays":"IR","population":7873000,"capitale":true,"lon":51.4224,"lat":35.6739,"x":1259.7,"y":229.3},
-{"nom":"Kinshasa","pays":"CD","population":7843000,"capitale":true,"lon":15.313,"lat":-4.3278,"x":1085,"y":519.4},
-{"nom":"Bogota","pays":"CO","population":7772000,"capitale":true,"lon":-74.0853,"lat":4.5984,"x":589,"y":452.6},
-{"nom":"Shenzhen","pays":"CN","population":7581000,"capitale":false,"lon":114.0612,"lat":22.5481,"x":1610.4,"y":320.5},
-{"nom":"Wuhan","pays":"CN","population":7243000,"capitale":false,"lon":114.2681,"lat":30.582,"x":1592.2,"y":263.9},
-{"nom":"Hong Kong","pays":"HK","population":7206000,"capitale":false,"lon":114.1831,"lat":22.3069,"x":1611.5,"y":322.3},
-{"nom":"Tianjin","pays":"CN","population":7180000,"capitale":false,"lon":117.1966,"lat":39.0828,"x":1580.3,"y":206.8},
-{"nom":"Chennai","pays":"IN","population":7163000,"capitale":false,"lon":80.2781,"lat":13.0919,"x":1440.4,"y":389.5},
-{"nom":"Taipei","pays":"TW","population":6900273,"capitale":true,"lon":121.5683,"lat":25.0358,"x":1644.9,"y":302.8},
-{"nom":"Bengaluru","pays":"IN","population":6787000,"capitale":false,"lon":77.5581,"lat":12.9719,"x":1425.6,"y":390.3},
-{"nom":"Bangkok","pays":"TH","population":6704000,"capitale":true,"lon":100.5147,"lat":13.7519,"x":1550.8,"y":384.6},
-{"nom":"Lahore","pays":"PK","population":6577000,"capitale":false,"lon":74.3481,"lat":31.5619,"x":1383.5,"y":257.2},
-{"nom":"Chongqing","pays":"CN","population":6461000,"capitale":false,"lon":106.593,"lat":29.5669,"x":1555,"y":270.9},
-{"nom":"Hyderabad","pays":"IN","population":6376000,"capitale":false,"lon":78.478,"lat":17.4019,"x":1426.4,"y":357.8},
-{"nom":"Amaravati","pays":"IN","population":5800000,"capitale":false,"lon":80.5243,"lat":16.5337,"x":1438.5,"y":364.2},
-{"nom":"Santiago","pays":"CL","population":5720000,"capitale":true,"lon":-70.6505,"lat":-33.4402,"x":638.9,"y":729.7},
-{"nom":"Miami","pays":"US","population":5585000,"capitale":false,"lon":-80.2261,"lat":25.7896,"x":575.7,"y":297.4},
-{"nom":"Belo Horizonte","pays":"BR","population":5575000,"capitale":false,"lon":-43.9169,"lat":-19.9131,"x":763,"y":634.5},
-{"nom":"Madrid","pays":"ES","population":5567000,"capitale":true,"lon":-3.6853,"lat":40.402,"x":981.9,"y":198.2},
-{"nom":"Philadelphia","pays":"US","population":5492000,"capitale":false,"lon":-75.1798,"lat":39.9459,"x":629.7,"y":201.2},
-{"nom":"Ahmedabad","pays":"IN","population":5375000,"capitale":false,"lon":72.5781,"lat":23.032,"x":1387.8,"y":317.1},
-{"nom":"Ho Chi Minh City","pays":"VN","population":5314000,"capitale":false,"lon":106.703,"lat":10.7621,"x":1587.8,"y":406.7},
-{"nom":"Toronto","pays":"CA","population":5213000,"capitale":false,"lon":-79.3895,"lat":43.6646,"x":618.4,"y":177.5},
-{"nom":"Singapore","pays":"SG","population":5183700,"capitale":true,"lon":103.8539,"lat":1.295,"x":1576.9,"y":477.3},
-{"nom":"Luanda","pays":"AO","population":5172900,"capitale":true,"lon":13.2325,"lat":-8.8363,"x":1073.1,"y":553},
-{"nom":"Baghdad","pays":"IQ","population":5054000,"capitale":true,"lon":44.3919,"lat":33.3406,"x":1227,"y":245},
-{"nom":"Barcelona","pays":"ES","population":4920000,"capitale":false,"lon":2.1814,"lat":41.3852,"x":1010.6,"y":191.9},
-{"nom":"Dallas","pays":"US","population":4798000,"capitale":false,"lon":-96.7947,"lat":32.772,"x":503.6,"y":248.9},
-{"nom":"Shenyeng","pays":"CN","population":4787000,"capitale":false,"lon":123.448,"lat":41.8069,"x":1600.8,"y":189.2},
-{"nom":"Khartoum","pays":"SD","population":4754000,"capitale":true,"lon":32.5322,"lat":15.59,"x":1177.5,"y":371.1},
-{"nom":"Pune","pays":"IN","population":4672000,"capitale":false,"lon":73.8519,"lat":18.5164,"x":1400.1,"y":349.7},
-{"nom":"Sydney","pays":"AU","population":4630000,"capitale":false,"lon":151.2125,"lat":-33.8714,"x":1771.1,"y":732.6},
-{"nom":"St.  Petersburg","pays":"RU","population":4553000,"capitale":false,"lon":30.3141,"lat":59.941,"x":1126.9,"y":85.2},
-{"nom":"Chattogram","pays":"BD","population":4529000,"capitale":false,"lon":91.798,"lat":22.3319,"x":1491.6,"y":322.1},
-{"nom":"Dongguan","pays":"CN","population":4528000,"capitale":false,"lon":113.7505,"lat":23.0215,"x":1607.8,"y":317.1},
-{"nom":"Atlanta","pays":"US","population":4506000,"capitale":false,"lon":-84.3676,"lat":33.7395,"x":569.5,"y":242.3},
-{"nom":"Boston","pays":"US","population":4467000,"capitale":false,"lon":-71.072,"lat":42.3319,"x":655.3,"y":185.9},
-{"nom":"Riyadh","pays":"SA","population":4465000,"capitale":true,"lon":46.7205,"lat":24.6345,"x":1248.2,"y":305.6},
-{"nom":"Houston","pays":"US","population":4459000,"capitale":false,"lon":-95.3484,"lat":29.7413,"x":503.9,"y":269.7},
-{"nom":"Hanoi","pays":"VN","population":4378000,"capitale":true,"lon":105.8481,"lat":21.0353,"x":1569.2,"y":331.4},
-{"nom":"Washington, D.C.","pays":"US","population":4338000,"capitale":true,"lon":-77.0114,"lat":38.9015,"x":618.2,"y":207.9},
-{"nom":"Guadalajara","pays":"MX","population":4198000,"capitale":false,"lon":-103.332,"lat":20.672,"x":443.7,"y":334},
-{"nom":"Melbourne","pays":"AU","population":4170000,"capitale":false,"lon":144.9731,"lat":-37.8181,"x":1723.3,"y":759},
-{"nom":"Alexandria","pays":"EG","population":4165000,"capitale":false,"lon":29.948,"lat":31.202,"x":1154.8,"y":259.6},
-{"nom":"Chengdu","pays":"CN","population":4123000,"capitale":false,"lon":104.0681,"lat":30.6719,"x":1539.1,"y":263.3},
-{"nom":"Detroit","pays":"US","population":4101000,"capitale":false,"lon":-83.0513,"lat":42.3336,"x":597.2,"y":185.9},
-{"nom":"Yangon","pays":"MM","population":4088000,"capitale":false,"lon":96.1647,"lat":16.7853,"x":1523.3,"y":362.3},
-{"nom":"Xian","pays":"CN","population":4009000,"capitale":false,"lon":108.8931,"lat":34.277,"x":1554.1,"y":238.7},
-{"nom":"Porto Alegre","pays":"BR","population":3917000,"capitale":false,"lon":-51.202,"lat":-30.0481,"x":734,"y":706.4},
-{"nom":"Surat","pays":"IN","population":3842000,"capitale":false,"lon":72.8381,"lat":21.2019,"x":1391.5,"y":330.2},
-{"nom":"Abidjan","pays":"CI","population":3802000,"capitale":true,"lon":-4.0202,"lat":5.3231,"x":977.7,"y":447.2},
-{"nom":"Brasília","pays":"BR","population":3716996,"capitale":true,"lon":-47.918,"lat":-15.7814,"x":738.6,"y":604.3},
-{"nom":"Ankara","pays":"TR","population":3716000,"capitale":true,"lon":32.8624,"lat":39.9292,"x":1161.9,"y":201.3},
-{"nom":"Monterrey","pays":"MX","population":3712000,"capitale":false,"lon":-100.3319,"lat":25.6719,"x":469.1,"y":298.3},
-{"nom":"Nanjing","pays":"CN","population":3679000,"capitale":false,"lon":118.778,"lat":32.052,"x":1611.3,"y":253.8},
-{"nom":"Montréal","pays":"CA","population":3678000,"capitale":false,"lon":-73.5852,"lat":45.5019,"x":650.9,"y":166.1},
-{"nom":"Guiyang","pays":"CN","population":3662000,"capitale":false,"lon":106.7181,"lat":26.582,"x":1562.7,"y":291.8},
-{"nom":"Recife","pays":"BR","population":3651000,"capitale":false,"lon":-34.9088,"lat":-8.0605,"x":807,"y":547.2},
-{"nom":"Harbin","pays":"CN","population":3621000,"capitale":false,"lon":126.648,"lat":45.7519,"x":1599.7,"y":164.6},
-{"nom":"Fortaleza","pays":"BR","population":3602319,"capitale":false,"lon":-38.5819,"lat":-3.7481,"x":785.9,"y":515},
-{"nom":"Ürümqi","pays":"CN","population":3575000,"capitale":false,"lon":87.5731,"lat":43.807,"x":1420.5,"y":176.6},
-{"nom":"Phoenix","pays":"US","population":3551000,"capitale":false,"lon":-112.0674,"lat":33.4483,"x":427.3,"y":244.3},
-{"nom":"Salvador","pays":"BR","population":3484000,"capitale":false,"lon":-38.4819,"lat":-12.968,"x":788.8,"y":583.6},
-{"nom":"Busan","pays":"KR","population":3480000,"capitale":false,"lon":129.0081,"lat":35.097,"x":1653.6,"y":233.1},
-{"nom":"San Francisco","pays":"US","population":3450000,"capitale":false,"lon":-122.3996,"lat":37.7843,"x":389.2,"y":215.3},
-{"nom":"Johannesburg","pays":"ZA","population":3435000,"capitale":false,"lon":28.0281,"lat":-26.1681,"x":1148,"y":679.2},
-{"nom":"Berlin","pays":"DE","population":3406000,"capitale":true,"lon":13.3996,"lat":52.5238,"x":1060.1,"y":124.7},
-{"nom":"Algiers","pays":"DZ","population":3354000,"capitale":true,"lon":3.0486,"lat":36.765,"x":1015.3,"y":222},
-{"nom":"Rome","pays":"IT","population":3339000,"capitale":true,"lon":12.4813,"lat":41.8979,"x":1060.7,"y":188.6},
-{"nom":"Pyongyang","pays":"KP","population":3300000,"capitale":true,"lon":125.7527,"lat":39.0214,"x":1622.9,"y":207.2},
-{"nom":"Medellín","pays":"CO","population":3297000,"capitale":false,"lon":-75.577,"lat":6.2769,"x":581.3,"y":440.1},
-{"nom":"Kabul","pays":"AF","population":3277000,"capitale":true,"lon":69.1813,"lat":34.5186,"x":1351.6,"y":237},
-{"nom":"Athens","pays":"GR","population":3242000,"capitale":true,"lon":23.7314,"lat":37.9853,"x":1118.3,"y":213.9},
-{"nom":"Nagoya","pays":"JP","population":3230000,"capitale":false,"lon":136.913,"lat":35.1569,"x":1693.5,"y":232.7},
-{"nom":"Cape Town","pays":"ZA","population":3215000,"capitale":true,"lon":18.433,"lat":-33.9181,"x":1094,"y":732.9},
-{"nom":"Changchun","pays":"CN","population":3183000,"capitale":false,"lon":125.338,"lat":43.867,"x":1601.6,"y":176.2},
-{"nom":"Casablanca","pays":"MA","population":3181000,"capitale":false,"lon":-7.6183,"lat":33.6019,"x":961.1,"y":243.2},
-{"nom":"Dalian","pays":"CN","population":3167000,"capitale":false,"lon":121.6279,"lat":38.9248,"x":1602.9,"y":207.8},
-{"nom":"Kanpur","pays":"IN","population":3162000,"capitale":false,"lon":80.318,"lat":26.4619,"x":1423.7,"y":292.7},
-{"nom":"Kano","pays":"NG","population":3140000,"capitale":false,"lon":8.5181,"lat":12.0019,"x":1046.8,"y":397.5},
-{"nom":"Tel Aviv","pays":"IL","population":3112000,"capitale":false,"lon":34.7681,"lat":32.0819,"x":1178.9,"y":253.6},
-{"nom":"Addis Ababa","pays":"ET","population":3100000,"capitale":true,"lon":38.6981,"lat":9.0353,"x":1213.7,"y":419.5},
-{"nom":"Curitiba","pays":"BR","population":3084000,"capitale":false,"lon":-49.3219,"lat":-25.4181,"x":738.8,"y":673.9},
-{"nom":"Seattle","pays":"US","population":3074000,"capitale":false,"lon":-122.3153,"lat":47.6004,"x":428.7,"y":153.3},
-{"nom":"Zibo","pays":"CN","population":3061000,"capitale":false,"lon":117.9965,"lat":36.8214,"x":1592.1,"y":221.6},
-{"nom":"Jeddah","pays":"SA","population":3012000,"capitale":false,"lon":39.2173,"lat":21.5188,"x":1210.6,"y":327.9},
-{"nom":"Nairobi","pays":"KE","population":3010000,"capitale":true,"lon":36.8147,"lat":-1.2814,"x":1204.5,"y":496.6},
-{"nom":"Hangzhou","pays":"CN","population":3007000,"capitale":false,"lon":120.1681,"lat":30.2519,"x":1623.7,"y":266.2},
-{"nom":"Caracas","pays":"VE","population":2985000,"capitale":true,"lon":-66.919,"lat":10.5029,"x":631.2,"y":408.6},
-{"nom":"Milan","pays":"IT","population":2945000,"capitale":false,"lon":9.2031,"lat":45.4719,"x":1043.7,"y":166.3},
-{"nom":"Kunming","pays":"CN","population":2931000,"capitale":false,"lon":102.6974,"lat":25.0429,"x":1544.7,"y":302.7},
-{"nom":"Dar es Salaam","pays":"TZ","population":2930000,"capitale":true,"lon":39.2664,"lat":-6.7981,"x":1217.4,"y":537.8},
-{"nom":"Jaipur","pays":"IN","population":2917000,"capitale":false,"lon":75.808,"lat":26.9231,"x":1399.2,"y":289.4},
-{"nom":"San Diego","pays":"US","population":2916000,"capitale":false,"lon":-117.1509,"lat":32.7189,"x":399.1,"y":249.2},
-{"nom":"Taiyuan","pays":"CN","population":2913000,"capitale":false,"lon":112.5431,"lat":37.877,"x":1561.3,"y":214.7},
-{"nom":"Frankfurt","pays":"DE","population":2895000,"capitale":false,"lon":8.675,"lat":50.1,"x":1039.7,"y":138.6},
-{"nom":"Qingdao","pays":"CN","population":2866000,"capitale":false,"lon":120.3281,"lat":36.0919,"x":1606.3,"y":226.5},
-{"nom":"Surabaya","pays":"ID","population":2845000,"capitale":false,"lon":112.7489,"lat":-7.2473,"x":1624,"y":541.2},
-{"nom":"Lisbon","pays":"PT","population":2812000,"capitale":true,"lon":-9.1468,"lat":38.7247,"x":954.6,"y":209.1},
-{"nom":"Jinan","pays":"CN","population":2798000,"capitale":false,"lon":116.9931,"lat":36.6769,"x":1587.6,"y":222.6},
-{"nom":"Fukuoka","pays":"JP","population":2792000,"capitale":false,"lon":130.4081,"lat":33.597,"x":1666,"y":243.3},
-{"nom":"Campinas","pays":"BR","population":2791000,"capitale":false,"lon":-47.0559,"lat":-22.9079,"x":748.5,"y":656},
-{"nom":"Kaohsiung","pays":"TW","population":2769072,"capitale":false,"lon":120.2666,"lat":22.6333,"x":1643.4,"y":319.9},
-{"nom":"Aleppo","pays":"SY","population":2738000,"capitale":false,"lon":37.1681,"lat":36.2319,"x":1187.1,"y":225.6},
-{"nom":"Durban","pays":"ZA","population":2729000,"capitale":false,"lon":31.0109,"lat":-29.8607,"x":1161.3,"y":705.1},
-{"nom":"Kyiv","pays":"UA","population":2709000,"capitale":true,"lon":30.5147,"lat":50.4353,"x":1139.3,"y":136.6},
-{"nom":"Lucknow","pays":"IN","population":2695000,"capitale":false,"lon":80.9131,"lat":26.857,"x":1426.2,"y":289.9},
-{"nom":"Zhengzhou","pays":"CN","population":2636000,"capitale":false,"lon":113.6631,"lat":34.7569,"x":1576.9,"y":235.4},
-{"nom":"Taichung","pays":"TW","population":2629323,"capitale":false,"lon":120.6817,"lat":24.1521,"x":1642.2,"y":309.1},
-{"nom":"Ibadan","pays":"NG","population":2628000,"capitale":false,"lon":3.928,"lat":7.382,"x":1021.7,"y":431.8},
-{"nom":"Minneapolis","pays":"US","population":2616000,"capitale":false,"lon":-93.2537,"lat":44.9819,"x":555.9,"y":169.3},
-{"nom":"Fuzhou","pays":"CN","population":2606000,"capitale":false,"lon":119.2981,"lat":26.0819,"x":1630.3,"y":295.4},
-{"nom":"Changsha","pays":"CN","population":2604000,"capitale":false,"lon":112.968,"lat":28.2019,"x":1591.7,"y":280.5},
-{"nom":"Dakar","pays":"SN","population":2604000,"capitale":true,"lon":-17.4751,"lat":14.7178,"x":904.4,"y":377.5},
-{"nom":"İzmir","pays":"TR","population":2587000,"capitale":false,"lon":27.1498,"lat":38.4381,"x":1135,"y":211},
-{"nom":"Lanzhou","pays":"CN","population":2561000,"capitale":false,"lon":103.7901,"lat":36.058,"x":1523.1,"y":226.7},
-{"nom":"Incheon","pays":"KR","population":2550000,"capitale":false,"lon":126.6403,"lat":37.4781,"x":1633.1,"y":217.3},
-{"nom":"Sapporo","pays":"JP","population":2544000,"capitale":false,"lon":141.3381,"lat":43.0769,"x":1682.1,"y":181.2},
-{"nom":"Xiamen","pays":"CN","population":2519000,"capitale":false,"lon":118.0781,"lat":24.4519,"x":1627.7,"y":306.9},
-{"nom":"Guayaquil","pays":"EC","population":2514000,"capitale":false,"lon":-79.922,"lat":-2.2181,"x":556.1,"y":503.6},
-{"nom":"George Town","pays":"MY","population":2500000,"capitale":false,"lon":100.3294,"lat":5.4136,"x":1556.2,"y":446.5},
-{"nom":"San Juan","pays":"PR","population":2478905,"capitale":false,"lon":-66.13,"lat":18.44,"x":641.7,"y":350.2},
-{"nom":"Mashhad","pays":"IR","population":2469000,"capitale":false,"lon":59.5681,"lat":36.272,"x":1299.9,"y":225.3},
-{"nom":"Damascus","pays":"SY","population":2466000,"capitale":true,"lon":36.2981,"lat":33.502,"x":1185.5,"y":243.9},
-{"nom":"Nagpur","pays":"IN","population":2454000,"capitale":false,"lon":79.088,"lat":21.1719,"x":1425.1,"y":330.4},
-{"nom":"Jinxi","pays":"CN","population":2426000,"capitale":false,"lon":120.828,"lat":40.7523,"x":1592.1,"y":196},
-{"nom":"Shijiazhuang","pays":"CN","population":2417000,"capitale":false,"lon":114.478,"lat":38.052,"x":1570.4,"y":213.5},
-{"nom":"Tunis","pays":"TN","population":2412500,"capitale":true,"lon":10.1797,"lat":36.8028,"x":1051.1,"y":221.8},
-{"nom":"Vienna","pays":"AT","population":2400000,"capitale":true,"lon":16.3647,"lat":48.202,"x":1076.1,"y":149.7},
-{"nom":"Jilin","pays":"CN","population":2396000,"capitale":false,"lon":126.5481,"lat":43.8519,"x":1607.5,"y":176.3},
-{"nom":"Omdurman","pays":"SD","population":2395159,"capitale":false,"lon":32.48,"lat":15.6167,"x":1177.3,"y":370.9},
-{"nom":"Bandung","pays":"ID","population":2394000,"capitale":false,"lon":107.5681,"lat":-6.9481,"x":1595.5,"y":538.9},
-{"nom":"Wenzhou","pays":"CN","population":2350000,"capitale":false,"lon":120.6481,"lat":28.0219,"x":1632.4,"y":281.7},
-{"nom":"Nanchang","pays":"CN","population":2350000,"capitale":false,"lon":115.8781,"lat":28.6819,"x":1605.7,"y":277.1},
-{"nom":"Tampa","pays":"US","population":2314000,"capitale":false,"lon":-82.4606,"lat":27.9489,"x":567.6,"y":282.2},
-{"nom":"Vancouver","pays":"CA","population":2313328,"capitale":false,"lon":-123.1236,"lat":49.2754,"x":432.5,"y":143.4},
-{"nom":"Denver","pays":"US","population":2313000,"capitale":false,"lon":-104.986,"lat":39.7411,"x":482.2,"y":202.5},
-{"nom":"Birmingham","pays":"GB","population":2285000,"capitale":false,"lon":-1.9219,"lat":52.4769,"x":991.4,"y":124.9},
-{"nom":"Baltimore","pays":"US","population":2255000,"capitale":false,"lon":-76.6146,"lat":39.2815,"x":621.1,"y":205.5},
-{"nom":"Cali","pays":"CO","population":2254000,"capitale":false,"lon":-76.5019,"lat":3.4019,"x":575.3,"y":461.5},
-{"nom":"Sendai","pays":"JP","population":2250000,"capitale":false,"lon":140.8697,"lat":38.2684,"x":1701,"y":212.1},
-{"nom":"Naples","pays":"IT","population":2250000,"capitale":false,"lon":14.2431,"lat":40.842,"x":1069.8,"y":195.4},
-{"nom":"Manchester","pays":"GB","population":2230000,"capitale":false,"lon":-2.2487,"lat":53.4753,"x":990,"y":119.3},
-{"nom":"St. Louis","pays":"US","population":2199000,"capitale":false,"lon":-90.2419,"lat":38.637,"x":551.9,"y":209.7},
-{"nom":"Puebla","pays":"MX","population":2195000,"capitale":false,"lon":-98.2037,"lat":19.0326,"x":468.7,"y":345.9},
-{"nom":"Tripoli","pays":"LY","population":2189000,"capitale":true,"lon":13.18,"lat":32.8925,"x":1067.5,"y":248.1},
-{"nom":"Tashkent","pays":"UZ","population":2184000,"capitale":true,"lon":69.2688,"lat":41.3038,"x":1338.3,"y":192.4},
-{"nom":"Nanchong","pays":"CN","population":2174000,"capitale":false,"lon":106.1281,"lat":30.7824,"x":1549.5,"y":262.5},
-{"nom":"Havana","pays":"CU","population":2174000,"capitale":true,"lon":-82.3661,"lat":23.1339,"x":560.1,"y":316.3},
-{"nom":"Nanning","pays":"CN","population":2167000,"capitale":false,"lon":108.3181,"lat":22.8219,"x":1579.1,"y":318.6},
-{"nom":"Belém","pays":"BR","population":2167000,"capitale":false,"lon":-48.482,"lat":-1.4481,"x":730.7,"y":497.8},
-{"nom":"Patna","pays":"IN","population":2158000,"capitale":false,"lon":85.1281,"lat":25.6269,"x":1450.5,"y":298.6},
-{"nom":"Santo Domingo","pays":"DO","population":2154000,"capitale":true,"lon":-69.9297,"lat":18.4707,"x":621.1,"y":350},
-{"nom":"Zaozhuang","pays":"CN","population":2145000,"capitale":false,"lon":117.5681,"lat":34.8819,"x":1596.4,"y":234.6},
-{"nom":"Baku","pays":"AZ","population":2122300,"capitale":true,"lon":49.8603,"lat":40.3972,"x":1244.9,"y":198.2},
-{"nom":"Accra","pays":"GH","population":2121000,"capitale":true,"lon":-0.2187,"lat":5.552,"x":998.8,"y":445.5},
-{"nom":"Yantai","pays":"CN","population":2116000,"capitale":false,"lon":121.3981,"lat":37.5324,"x":1606.7,"y":216.9},
-{"nom":"Medan","pays":"ID","population":2115000,"capitale":false,"lon":98.6481,"lat":3.5819,"x":1547.5,"y":460.2},
-{"nom":"Santa Cruz","pays":"BO","population":2102998,"capitale":false,"lon":-63.2279,"lat":-17.752,"x":656.8,"y":618.7},
-{"nom":"Xuzhou","pays":"CN","population":2091000,"capitale":false,"lon":117.1781,"lat":34.282,"x":1596.3,"y":238.6},
-{"nom":"Linyi","pays":"CN","population":2082000,"capitale":false,"lon":118.328,"lat":35.0819,"x":1599.6,"y":233.2},
-{"nom":"Maracaibo","pays":"VE","population":2072000,"capitale":false,"lon":-71.6619,"lat":10.7319,"x":605.2,"y":406.9},
-{"nom":"Kuwait City","pays":"KW","population":2063000,"capitale":true,"lon":47.9764,"lat":29.3717,"x":1250,"y":272.3},
-{"nom":"Hiroshima","pays":"JP","population":2045000,"capitale":false,"lon":132.441,"lat":34.3898,"x":1673.6,"y":237.9},
-{"nom":"Baotou","pays":"CN","population":2036000,"capitale":false,"lon":109.8201,"lat":40.6542,"x":1538.5,"y":196.6},
-{"nom":"Hefei","pays":"CN","population":2035000,"capitale":false,"lon":117.2781,"lat":31.852,"x":1604.2,"y":255.2},
-{"nom":"Indore","pays":"IN","population":2026000,"capitale":false,"lon":75.8631,"lat":22.717,"x":1405.8,"y":319.3},
-{"nom":"Goiânia","pays":"BR","population":2022000,"capitale":false,"lon":-49.302,"lat":-16.7181,"x":731.6,"y":611.2},
-{"nom":"Sanaa","pays":"YE","population":2008000,"capitale":true,"lon":44.2046,"lat":15.3567,"x":1241.4,"y":372.8},
-{"nom":"Port-au-Prince","pays":"HT","population":1998000,"capitale":true,"lon":-72.338,"lat":18.543,"x":608.1,"y":349.5},
-{"nom":"Haiphong","pays":"VN","population":1969000,"capitale":false,"lon":106.6781,"lat":20.832,"x":1574.1,"y":332.9},
-{"nom":"Suzhou","pays":"CN","population":1964000,"capitale":false,"lon":116.9769,"lat":33.6381,"x":1597.2,"y":243},
-{"nom":"Nanyang","pays":"CN","population":1944000,"capitale":false,"lon":112.5281,"lat":33.0023,"x":1576.4,"y":247.3},
-{"nom":"Bucharest","pays":"RO","population":1942000,"capitale":true,"lon":26.098,"lat":44.4353,"x":1124.8,"y":172.7},
-{"nom":"Ningbo","pays":"CN","population":1923000,"capitale":false,"lon":121.5481,"lat":29.8819,"x":1632,"y":268.8},
-{"nom":"Douala","pays":"CM","population":1906000,"capitale":false,"lon":9.708,"lat":4.0624,"x":1053.9,"y":456.6},
-{"nom":"Cleveland","pays":"US","population":1890000,"capitale":false,"lon":-81.6969,"lat":41.4719,"x":601.5,"y":191.3},
-{"nom":"Portland","pays":"US","population":1875000,"capitale":false,"lon":-122.6819,"lat":45.522,"x":418.1,"y":166},
-{"nom":"Asunción","pays":"PY","population":1870000,"capitale":true,"lon":-57.6258,"lat":-25.2907,"x":694.6,"y":673},
-{"nom":"Brisbane","pays":"AU","population":1860000,"capitale":false,"lon":153.0331,"lat":-27.4531,"x":1804.1,"y":688.3},
-{"nom":"Beirut","pays":"LB","population":1846000,"capitale":true,"lon":35.5078,"lat":33.8739,"x":1181.1,"y":241.4},
-{"nom":"Pittsburgh","pays":"US","population":1838000,"capitale":false,"lon":-80.0019,"lat":40.4319,"x":607.1,"y":198},
-{"nom":"Las Vegas","pays":"US","population":1823000,"capitale":false,"lon":-115.1514,"lat":36.1648,"x":420,"y":226},
-{"nom":"Kyoto","pays":"JP","population":1805000,"capitale":false,"lon":135.7481,"lat":35.0319,"x":1688,"y":233.6},
-{"nom":"Minsk","pays":"BY","population":1805000,"capitale":true,"lon":27.5647,"lat":53.9019,"x":1122.2,"y":117},
-{"nom":"Barranquilla","pays":"CO","population":1798000,"capitale":false,"lon":-74.8019,"lat":10.9619,"x":588.1,"y":405.2},
-{"nom":"Valencia","pays":"VE","population":1770000,"capitale":false,"lon":-67.982,"lat":10.2319,"x":625.2,"y":410.6},
-{"nom":"Hamburg","pays":"DE","population":1757000,"capitale":false,"lon":9.9981,"lat":53.552,"x":1044.5,"y":118.9},
-{"nom":"Vadodara","pays":"IN","population":1756000,"capitale":false,"lon":73.1781,"lat":22.312,"x":1391.9,"y":322.2},
-{"nom":"Manaus","pays":"BR","population":1753000,"capitale":false,"lon":-60.002,"lat":-3.0981,"x":666.9,"y":510.2},
-{"nom":"Wuxi","pays":"CN","population":1749000,"capitale":false,"lon":120.298,"lat":31.5819,"x":1620.5,"y":257},
-{"nom":"Palembang","pays":"ID","population":1749000,"capitale":false,"lon":104.7481,"lat":-2.9781,"x":1581.6,"y":509.3},
-{"nom":"San Bernardino","pays":"US","population":1745000,"capitale":false,"lon":-117.302,"lat":34.1223,"x":402.6,"y":239.7},
-{"nom":"Brussels","pays":"BE","population":1743000,"capitale":true,"lon":4.3314,"lat":50.8353,"x":1019.7,"y":134.3},
-{"nom":"Bhopal","pays":"IN","population":1727000,"capitale":false,"lon":77.408,"lat":23.2519,"x":1413.3,"y":315.5},
-{"nom":"Hohhot","pays":"CN","population":1726000,"capitale":false,"lon":111.6581,"lat":40.8219,"x":1546.9,"y":195.5},
-{"nom":"Warsaw","pays":"PL","population":1707000,"capitale":true,"lon":21.0053,"lat":52.2309,"x":1094.5,"y":126.3},
-{"nom":"Rabat","pays":"MA","population":1705000,"capitale":true,"lon":-6.8364,"lat":34.0253,"x":965.2,"y":240.4},
-{"nom":"Quito","pays":"EC","population":1701000,"capitale":true,"lon":-78.502,"lat":-0.213,"x":563.9,"y":488.6},
-{"nom":"Antananarivo","pays":"MG","population":1697000,"capitale":true,"lon":47.5147,"lat":-18.9147,"x":1257.1,"y":627.2},
-{"nom":"Coimbatore","pays":"IN","population":1696000,"capitale":false,"lon":76.9481,"lat":11.0019,"x":1423.7,"y":404.9},
-{"nom":"Daqing","pays":"CN","population":1693000,"capitale":false,"lon":124.9981,"lat":46.5819,"x":1588.3,"y":159.5},
-{"nom":"Budapest","pays":"HU","population":1679000,"capitale":true,"lon":19.0814,"lat":47.502,"x":1089.2,"y":153.9},
-{"nom":"San Jose","pays":"US","population":1668000,"capitale":false,"lon":-121.8882,"lat":37.3309,"x":390.1,"y":218.3},
-{"nom":"Turin","pays":"IT","population":1652000,"capitale":false,"lon":7.668,"lat":45.0723,"x":1036.5,"y":168.7},
-{"nom":"Suzhou","pays":"CN","population":1650000,"capitale":false,"lon":120.6181,"lat":31.3024,"x":1623,"y":258.9},
-{"nom":"Ludhiana","pays":"IN","population":1649000,"capitale":false,"lon":75.8703,"lat":30.9297,"x":1392.6,"y":261.5},
-{"nom":"Qiqihar","pays":"CN","population":1641000,"capitale":false,"lon":123.988,"lat":47.3469,"x":1580.2,"y":154.9},
-{"nom":"Anshan","pays":"CN","population":1639000,"capitale":false,"lon":122.9381,"lat":41.117,"x":1601.1,"y":193.6},
-{"nom":"Cincinnati","pays":"US","population":1636000,"capitale":false,"lon":-84.4589,"lat":39.1638,"x":582,"y":206.2},
-{"nom":"Handan","pays":"CN","population":1631000,"capitale":false,"lon":114.478,"lat":36.5819,"x":1575.3,"y":223.2},
-{"nom":"Isfahan","pays":"IR","population":1628000,"capitale":false,"lon":51.6981,"lat":32.702,"x":1265.2,"y":249.4},
-{"nom":"Yaoundé","pays":"CM","population":1611000,"capitale":true,"lon":11.5147,"lat":3.8686,"x":1063.9,"y":458.1},
-{"nom":"Sacramento","pays":"US","population":1604000,"capitale":false,"lon":-121.472,"lat":38.577,"x":396.6,"y":210.1},
-{"nom":"Shantou","pays":"CN","population":1601000,"capitale":false,"lon":116.6681,"lat":23.372,"x":1622.6,"y":314.6},
-{"nom":"Agra","pays":"IN","population":1592000,"capitale":false,"lon":78.0131,"lat":27.1724,"x":1410.4,"y":287.7},
-{"nom":"Zhanjiang","pays":"CN","population":1590000,"capitale":false,"lon":110.3781,"lat":21.2019,"x":1593.3,"y":330.2},
-{"nom":"La Paz","pays":"BO","population":1590000,"capitale":true,"lon":-68.1519,"lat":-16.496,"x":628.8,"y":609.6},
-{"nom":"Abuja","pays":"NG","population":1576000,"capitale":true,"lon":7.4895,"lat":9.0546,"x":1041.4,"y":419.4},
-{"nom":"Harare","pays":"ZW","population":1572000,"capitale":true,"lon":31.0428,"lat":-17.8158,"x":1168.5,"y":619.2},
-{"nom":"Khulna","pays":"BD","population":1553000,"capitale":false,"lon":89.5581,"lat":22.8419,"x":1478.8,"y":318.4},
-{"nom":"Tijuana","pays":"MX","population":1553000,"capitale":false,"lon":-117.0819,"lat":32.502,"x":398.8,"y":250.7},
-{"nom":"Santiago","pays":"DO","population":1550753,"capitale":false,"lon":-70.67,"lat":19.5,"x":618.2,"y":342.5},
-{"nom":"Perth","pays":"AU","population":1532000,"capitale":false,"lon":115.8381,"lat":-31.9531,"x":1596.4,"y":719.5},
-{"nom":"Vishakhapatnam","pays":"IN","population":1529000,"capitale":false,"lon":83.2198,"lat":17.6829,"x":1451.9,"y":355.8},
-{"nom":"Multan","pays":"PK","population":1522000,"capitale":false,"lon":71.4531,"lat":30.2019,"x":1371,"y":266.5},
-{"nom":"Kochi","pays":"IN","population":1519000,"capitale":false,"lon":76.222,"lat":10.017,"x":1420.4,"y":412.2},
-{"nom":"Gujranwala","pays":"PK","population":1513000,"capitale":false,"lon":74.1831,"lat":32.1624,"x":1381.6,"y":253},
-{"nom":"Montevideo","pays":"UY","population":1513000,"capitale":true,"lon":-56.1868,"lat":-34.9054,"x":715,"y":739.6},
-{"nom":"Florence","pays":"IT","population":1500000,"capitale":false,"lon":11.25,"lat":43.78,"x":1054,"y":176.8},
-{"nom":"Bamako","pays":"ML","population":1494000,"capitale":true,"lon":-8.002,"lat":12.652,"x":956.1,"y":392.7},
-{"nom":"Conakry","pays":"GN","population":1494000,"capitale":true,"lon":-13.6822,"lat":9.5335,"x":924.5,"y":415.8},
-{"nom":"Bursa","pays":"TR","population":1492000,"capitale":false,"lon":29.0681,"lat":40.2019,"x":1142.9,"y":199.5},
-{"nom":"León","pays":"MX","population":1488000,"capitale":false,"lon":-101.702,"lat":21.1519,"x":453.3,"y":330.6},
-{"nom":"Nasik","pays":"IN","population":1473000,"capitale":false,"lon":73.778,"lat":20.0024,"x":1398,"y":338.9},
-{"nom":"San Antonio","pays":"US","population":1473000,"capitale":false,"lon":-98.4927,"lat":29.4198,"x":486.8,"y":272},
-{"nom":"Kansas City","pays":"US","population":1469000,"capitale":false,"lon":-94.606,"lat":39.109,"x":531.6,"y":206.6},
-{"nom":"Daejeon","pays":"KR","population":1468000,"capitale":false,"lon":127.4231,"lat":36.3375,"x":1641.2,"y":224.8},
-{"nom":"Neijiang","pays":"CN","population":1466000,"capitale":false,"lon":105.0481,"lat":29.5823,"x":1546.9,"y":270.8},
-{"nom":"Phnom Penh","pays":"KH","population":1466000,"capitale":true,"lon":104.9147,"lat":11.552,"x":1577.2,"y":400.8},
-{"nom":"Quanzhou","pays":"CN","population":1463000,"capitale":false,"lon":118.578,"lat":24.902,"x":1629.3,"y":303.7},
-{"nom":"Kharkiv","pays":"UA","population":1461000,"capitale":false,"lon":36.2481,"lat":50.0019,"x":1166.1,"y":139.1},
-{"nom":"Hyderabad","pays":"PK","population":1459000,"capitale":false,"lon":68.373,"lat":25.3819,"x":1362.2,"y":300.3},
-{"nom":"Lomé","pays":"TG","population":1452000,"capitale":true,"lon":1.2208,"lat":6.1339,"x":1006.8,"y":441.1},
-{"nom":"Córdoba","pays":"AR","population":1452000,"capitale":false,"lon":-64.1842,"lat":-31.398,"x":668.6,"y":715.7},
-{"nom":"Huainan","pays":"CN","population":1451000,"capitale":false,"lon":116.978,"lat":32.6319,"x":1600.3,"y":249.8},
-{"nom":"Doha","pays":"QA","population":1450000,"capitale":true,"lon":51.533,"lat":25.2866,"x":1273.1,"y":301},
-{"nom":"Kuala Lumpur","pays":"MY","population":1448000,"capitale":true,"lon":101.6887,"lat":3.1398,"x":1564.5,"y":463.5},
-{"nom":"Maputo","pays":"MZ","population":1446000,"capitale":true,"lon":32.5872,"lat":-25.9533,"x":1172.3,"y":677.7},
-{"nom":"Kaduna","pays":"NG","population":1442000,"capitale":false,"lon":7.4381,"lat":10.522,"x":1041,"y":408.5},
-{"nom":"Ft. Worth","pays":"US","population":1440454,"capitale":false,"lon":-97.34,"lat":32.74,"x":500.7,"y":249.1},
-{"nom":"Gwangju","pays":"KR","population":1440000,"capitale":false,"lon":126.9085,"lat":35.1729,"x":1642.7,"y":232.6},
-{"nom":"Indianapolis","pays":"US","population":1436000,"capitale":false,"lon":-86.172,"lat":39.7519,"x":575,"y":202.4},
-{"nom":"San Salvador","pays":"SV","population":1433000,"capitale":true,"lon":-89.2156,"lat":13.7033,"x":511.1,"y":384.9},
-{"nom":"Lyon","pays":"FR","population":1423000,"capitale":false,"lon":4.8281,"lat":45.772,"x":1022.9,"y":164.4},
-{"nom":"Kampala","pays":"UG","population":1420000,"capitale":true,"lon":32.5814,"lat":0.3186,"x":1181,"y":484.6},
-{"nom":"Tabriz","pays":"IR","population":1413000,"capitale":false,"lon":46.2993,"lat":38.0882,"x":1230.6,"y":213.3},
-{"nom":"The Hague","pays":"NL","population":1406000,"capitale":false,"lon":4.27,"lat":52.08,"x":1019.2,"y":127.2},
-{"nom":"Davao","pays":"PH","population":1402000,"capitale":false,"lon":125.6281,"lat":7.112,"x":1695.4,"y":433.8},
-{"nom":"Marseille","pays":"FR","population":1400000,"capitale":false,"lon":5.3731,"lat":43.2919,"x":1025.9,"y":179.8},
-{"nom":"Meerut","pays":"IN","population":1398000,"capitale":false,"lon":77.6981,"lat":29.0024,"x":1405.6,"y":274.9},
-{"nom":"Mianyang","pays":"CN","population":1396000,"capitale":false,"lon":104.69,"lat":31.4648,"x":1540.3,"y":257.8},
-{"nom":"Semarang","pays":"ID","population":1396000,"capitale":false,"lon":110.4181,"lat":-6.9647,"x":1611.3,"y":539.1},
-{"nom":"Faridabad","pays":"IN","population":1394000,"capitale":false,"lon":77.3147,"lat":28.4353,"x":1404.6,"y":278.8},
-{"nom":"Novosibirsk","pays":"RU","population":1389000,"capitale":false,"lon":82.9581,"lat":55.0319,"x":1364,"y":110.8},
-{"nom":"Milwaukee","pays":"US","population":1388000,"capitale":false,"lon":-87.9167,"lat":43.0296,"x":575.6,"y":181.5},
-{"nom":"Makkah","pays":"SA","population":1385000,"capitale":false,"lon":39.8181,"lat":21.432,"x":1213.9,"y":328.6},
-{"nom":"Dubai","pays":"AE","population":1379000,"capitale":false,"lon":55.2869,"lat":25.2149,"x":1293.1,"y":301.5},
-{"nom":"Auckland","pays":"NZ","population":1377200,"capitale":false,"lon":174.763,"lat":-36.8481,"x":1876.9,"y":752.5},
-{"nom":"Brazzaville","pays":"CG","population":1355000,"capitale":true,"lon":15.2827,"lat":-4.2572,"x":1084.8,"y":518.8},
-{"nom":"Lubumbashi","pays":"CD","population":1352000,"capitale":false,"lon":27.4781,"lat":-11.6781,"x":1151.1,"y":574.1},
-{"nom":"Varanasi","pays":"IN","population":1352000,"capitale":false,"lon":82.9981,"lat":25.3319,"x":1439.8,"y":300.7},
-{"nom":"Orlando","pays":"US","population":1350000,"capitale":false,"lon":-81.382,"lat":28.5119,"x":574.3,"y":278.3},
-{"nom":"Ghaziabad","pays":"IN","population":1341000,"capitale":false,"lon":77.4064,"lat":28.6623,"x":1404.6,"y":277.2},
-{"nom":"Pretoria","pays":"ZA","population":1338000,"capitale":true,"lon":28.2275,"lat":-25.705,"x":1149.4,"y":676},
-{"nom":"Lusaka","pays":"ZM","population":1328000,"capitale":true,"lon":28.2814,"lat":-15.4147,"x":1154.4,"y":601.6},
-{"nom":"Asansol","pays":"IN","population":1328000,"capitale":false,"lon":86.9814,"lat":23.6853,"x":1463.7,"y":312.4},
-{"nom":"Mosul","pays":"IQ","population":1316000,"capitale":false,"lon":43.1431,"lat":36.3469,"x":1217.1,"y":224.8},
-{"nom":"Yekaterinburg","pays":"RU","population":1313000,"capitale":false,"lon":60.598,"lat":56.852,"x":1261.5,"y":101},
-{"nom":"Peshawar","pays":"PK","population":1303000,"capitale":false,"lon":71.5331,"lat":34.007,"x":1364.5,"y":240.5},
-{"nom":"Mandalay","pays":"MM","population":1300000,"capitale":false,"lon":96.0831,"lat":21.9719,"x":1515.2,"y":324.7},
-{"nom":"Jamshedpur","pays":"IN","population":1300000,"capitale":false,"lon":86.1956,"lat":22.7895,"x":1460.9,"y":318.8},
-{"nom":"Mbuji-Mayi","pays":"CD","population":1295000,"capitale":false,"lon":23.5981,"lat":-6.1481,"x":1130.7,"y":533},
-{"nom":"Madurai","pays":"IN","population":1294000,"capitale":false,"lon":78.1181,"lat":9.922,"x":1430.9,"y":412.9},
-{"nom":"Adana","pays":"TR","population":1293000,"capitale":false,"lon":35.3181,"lat":36.9969,"x":1177.1,"y":220.5},
-{"nom":"Jabalpur","pays":"IN","population":1285000,"capitale":false,"lon":79.9531,"lat":23.177,"x":1427,"y":316},
-{"nom":"San José","pays":"CR","population":1284000,"capitale":true,"lon":-84.0788,"lat":9.9304,"x":536.2,"y":412.9},
-{"nom":"Panama City","pays":"PA","population":1281000,"capitale":true,"lon":-79.535,"lat":8.97,"x":560.7,"y":420},
-{"nom":"Nizhny Novgorod","pays":"RU","population":1278000,"capitale":false,"lon":43.9981,"lat":56.335,"x":1190.8,"y":103.8},
-{"nom":"Chifeng","pays":"CN","population":1277000,"capitale":false,"lon":118.948,"lat":42.272,"x":1577.2,"y":186.3},
-{"nom":"Munich","pays":"DE","population":1275000,"capitale":false,"lon":11.573,"lat":48.1319,"x":1053.8,"y":150.2},
-{"nom":"Huaiyin","pays":"CN","population":1264000,"capitale":false,"lon":119.066,"lat":33.5852,"x":1608.1,"y":243.3},
-{"nom":"Stockholm","pays":"SE","population":1264000,"capitale":true,"lon":18.0663,"lat":59.3241,"x":1076.1,"y":88.3},
-{"nom":"Makassar","pays":"ID","population":1262000,"capitale":false,"lon":119.4301,"lat":-5.138,"x":1662.2,"y":525.4},
-{"nom":"Rajkot","pays":"IN","population":1260000,"capitale":false,"lon":70.7981,"lat":22.312,"x":1379.2,"y":322.2},
-{"nom":"Dhanbad","pays":"IN","population":1246000,"capitale":false,"lon":86.418,"lat":23.8023,"x":1460.5,"y":311.6},
-{"nom":"Shiraz","pays":"IR","population":1240000,"capitale":false,"lon":52.5681,"lat":29.6319,"x":1273.6,"y":270.5},
-{"nom":"Geneva","pays":"CH","population":1240000,"capitale":false,"lon":6.14,"lat":46.21,"x":1029,"y":161.8},
-{"nom":"Tianshui","pays":"CN","population":1225000,"capitale":false,"lon":105.918,"lat":34.602,"x":1538.1,"y":236.5},
-{"nom":"Liupanshui","pays":"CN","population":1221000,"capitale":false,"lon":104.8314,"lat":26.5964,"x":1552.7,"y":291.7},
-{"nom":"Seville","pays":"ES","population":1212045,"capitale":false,"lon":-5.98,"lat":37.405,"x":970.1,"y":217.8},
-{"nom":"Amritsar","pays":"IN","population":1212000,"capitale":false,"lon":74.868,"lat":31.6419,"x":1386.1,"y":256.6},
-{"nom":"Vila Velha","pays":"BR","population":1209091,"capitale":false,"lon":-40.2902,"lat":-20.338,"x":782.9,"y":637.5},
-{"nom":"Almaty","pays":"KZ","population":1209000,"capitale":false,"lon":76.9131,"lat":43.3269,"x":1370.5,"y":179.6},
-{"nom":"Rosario","pays":"AR","population":1203000,"capitale":false,"lon":-60.6683,"lat":-32.9492,"x":689.2,"y":726.3},
-{"nom":"Allahabad","pays":"IN","population":1201000,"capitale":false,"lon":81.8381,"lat":25.4569,"x":1433.4,"y":299.8},
-{"nom":"Benin City","pays":"NG","population":1190000,"capitale":false,"lon":5.6181,"lat":6.3424,"x":1031.1,"y":439.6},
-{"nom":"Maceió","pays":"BR","population":1186000,"capitale":false,"lon":-35.7319,"lat":-9.6181,"x":802.8,"y":558.8},
-{"nom":"Sofia","pays":"BG","population":1185000,"capitale":true,"lon":23.3147,"lat":42.6853,"x":1112.8,"y":183.6},
-{"nom":"Banghazi","pays":"LY","population":1180000,"capitale":false,"lon":20.0648,"lat":32.1187,"x":1103.2,"y":253.3},
-{"nom":"Raleigh","pays":"US","population":1163515,"capitale":false,"lon":-78.647,"lat":35.7727,"x":603,"y":228.6},
-{"nom":"Prague","pays":"CZ","population":1162000,"capitale":true,"lon":14.4229,"lat":50.087,"x":1066,"y":138.6},
-{"nom":"Austin","pays":"US","population":1161000,"capitale":false,"lon":-97.7447,"lat":30.2689,"x":492.7,"y":266.1},
-{"nom":"Glasgow","pays":"GB","population":1160000,"capitale":false,"lon":-4.2391,"lat":55.8623,"x":981.5,"y":106.3},
-{"nom":"Ouagadougou","pays":"BF","population":1149000,"capitale":true,"lon":-1.5267,"lat":12.3723,"x":991.6,"y":394.8},
-{"nom":"Ottawa","pays":"CA","population":1145000,"capitale":true,"lon":-75.702,"lat":45.4186,"x":640.6,"y":166.6},
-{"nom":"Adelaide","pays":"AU","population":1145000,"capitale":false,"lon":138.5981,"lat":-34.933,"x":1702.8,"y":739.8},
-{"nom":"Torreón","pays":"MX","population":1144000,"capitale":false,"lon":-103.4219,"lat":25.572,"x":452.5,"y":299},
-{"nom":"Srinagar","pays":"IN","population":1140000,"capitale":false,"lon":74.8283,"lat":34.0695,"x":1381.2,"y":240.1},
-{"nom":"Vijayawada","pays":"IN","population":1137000,"capitale":false,"lon":80.6281,"lat":16.5219,"x":1439.1,"y":364.2},
-{"nom":"Samara","pays":"RU","population":1137000,"capitale":false,"lon":50.1493,"lat":53.197,"x":1223.7,"y":120.9},
-{"nom":"Omsk","pays":"RU","population":1135000,"capitale":false,"lon":73.398,"lat":54.9919,"x":1322.2,"y":111},
-{"nom":"Yulin","pays":"CN","population":1127000,"capitale":false,"lon":110.1481,"lat":22.6319,"x":1589.3,"y":319.9},
-{"nom":"Kazan","pays":"RU","population":1115000,"capitale":false,"lon":49.1244,"lat":55.7519,"x":1214.2,"y":106.9},
-{"nom":"Helsinki","pays":"FI","population":1115000,"capitale":true,"lon":24.9325,"lat":60.1638,"x":1104.2,"y":84.1},
-{"nom":"Aurangabad","pays":"IN","population":1113000,"capitale":false,"lon":75.3289,"lat":19.8617,"x":1406.6,"y":339.9},
-{"nom":"Calgary","pays":"CA","population":1110000,"capitale":false,"lon":-114.0819,"lat":51.0849,"x":481.9,"y":132.9},
-{"nom":"Zürich","pays":"CH","population":1108000,"capitale":false,"lon":8.5481,"lat":47.3819,"x":1040,"y":154.7},
-{"nom":"Yerevan","pays":"AM","population":1102000,"capitale":true,"lon":44.5116,"lat":40.1831,"x":1218.9,"y":199.6},
-{"nom":"Ankang","pays":"CN","population":1100000,"capitale":false,"lon":109.02,"lat":32.68,"x":1559.3,"y":249.5},
-{"nom":"Mogadishu","pays":"SO","population":1100000,"capitale":true,"lon":45.3647,"lat":2.0686,"x":1251.9,"y":471.5},
-{"nom":"Tbilisi","pays":"GE","population":1100000,"capitale":true,"lon":44.7888,"lat":41.727,"x":1218.1,"y":189.7},
-{"nom":"Huambo","pays":"AO","population":1100000,"capitale":false,"lon":15.7581,"lat":-12.748,"x":1086.5,"y":582},
-{"nom":"Belgrade","pays":"RS","population":1099000,"capitale":true,"lon":20.466,"lat":44.8206,"x":1097.6,"y":170.3},
-{"nom":"Bhilai","pays":"IN","population":1097000,"capitale":false,"lon":81.3722,"lat":21.2113,"x":1437.4,"y":330.2},
-{"nom":"Chelyabinsk","pays":"RU","population":1091000,"capitale":false,"lon":61.4367,"lat":55.1569,"x":1269.3,"y":110.1},
-{"nom":"Natal","pays":"BR","population":1088000,"capitale":false,"lon":-35.242,"lat":-5.7781,"x":804.7,"y":530.2},
-{"nom":"Dushanbe","pays":"TJ","population":1086244,"capitale":true,"lon":68.7739,"lat":38.56,"x":1341.6,"y":210.2},
-{"nom":"København","pays":"DK","population":1085000,"capitale":true,"lon":12.5615,"lat":55.6805,"x":1054.8,"y":107.3},
-{"nom":"Memphis","pays":"US","population":1081000,"capitale":false,"lon":-90.0288,"lat":35.1447,"x":544,"y":232.8},
-{"nom":"Amman","pays":"JO","population":1060000,"capitale":true,"lon":35.9314,"lat":31.952,"x":1185,"y":254.5},
-{"nom":"Dublin","pays":"IE","population":1059000,"capitale":true,"lon":-6.257,"lat":53.3467,"x":972.1,"y":120},
-{"nom":"Edmonton","pays":"CA","population":1058000,"capitale":false,"lon":-113.5019,"lat":53.552,"x":495.3,"y":118.9},
-{"nom":"Sholapur","pays":"IN","population":1057000,"capitale":false,"lon":75.8981,"lat":17.6724,"x":1412.1,"y":355.8},
-{"nom":"Rostov","pays":"RU","population":1052000,"capitale":false,"lon":39.7107,"lat":47.2366,"x":1186,"y":155.5},
-{"nom":"Dnipro","pays":"UA","population":1050000,"capitale":false,"lon":34.9981,"lat":48.4819,"x":1162.3,"y":148.1},
-{"nom":"Xining","pays":"CN","population":1048000,"capitale":false,"lon":101.7681,"lat":36.6219,"x":1511.3,"y":223},
-{"nom":"Norfolk","pays":"US","population":1047869,"capitale":false,"lon":-76.28,"lat":36.85,"x":617.3,"y":221.4},
-{"nom":"Lille","pays":"FR","population":1044000,"capitale":false,"lon":3.0781,"lat":50.6519,"x":1014,"y":135.3},
-{"nom":"Ranchi","pays":"IN","population":1044000,"capitale":false,"lon":85.3281,"lat":23.372,"x":1455.4,"y":314.6},
-{"nom":"Monrovia","pays":"LR","population":1041000,"capitale":true,"lon":-10.7997,"lat":6.3146,"x":940.2,"y":439.8},
-{"nom":"São Luís","pays":"BR","population":1038000,"capitale":false,"lon":-44.2679,"lat":-2.514,"x":754.2,"y":505.8},
-{"nom":"Amsterdam","pays":"NL","population":1031000,"capitale":true,"lon":4.9147,"lat":52.3519,"x":1022.1,"y":125.6},
-{"nom":"Jerusalem","pays":"IL","population":1029300,"capitale":true,"lon":35.2066,"lat":31.7784,"x":1181.4,"y":255.7},
-{"nom":"Guatemala City","pays":"GT","population":1024000,"capitale":true,"lon":-90.5289,"lat":14.6231,"x":504.9,"y":378.2},
-{"nom":"Florianópolis","pays":"BR","population":1023000,"capitale":false,"lon":-48.522,"lat":-27.578,"x":745.2,"y":689.2},
-{"nom":"Port Elizabeth","pays":"ZA","population":1021000,"capitale":false,"lon":25.5981,"lat":-33.9681,"x":1130.5,"y":733.2},
-{"nom":"Port Harcourt","pays":"NG","population":1020000,"capitale":false,"lon":7.0081,"lat":4.8119,"x":1038.9,"y":451},
-{"nom":"Jiamusi","pays":"CN","population":1020000,"capitale":false,"lon":130.3481,"lat":46.832,"x":1612.3,"y":158},
-{"nom":"Bridgeport","pays":"US","population":1018000,"capitale":false,"lon":-73.2019,"lat":41.1819,"x":642.3,"y":193.2},
-{"nom":"Ufa","pays":"RU","population":1018000,"capitale":false,"lon":56.0381,"lat":54.7919,"x":1246.4,"y":112.1},
-{"nom":"Hengyang","pays":"CN","population":1016000,"capitale":false,"lon":112.5881,"lat":26.882,"x":1592.9,"y":289.7},
-{"nom":"Buffalo","pays":"US","population":1016000,"capitale":false,"lon":-78.8819,"lat":42.8819,"x":618.8,"y":182.4},
-{"nom":"Medina","pays":"SA","population":1010000,"capitale":false,"lon":39.5781,"lat":24.5019,"x":1210.4,"y":306.6},
-{"nom":"Fez","pays":"MA","population":1002000,"capitale":false,"lon":-5.0023,"lat":34.0565,"x":974.5,"y":240.2},
-{"nom":"Da Nang","pays":"VN","population":1000000,"capitale":false,"lon":108.25,"lat":16.06,"x":1590.1,"y":367.6},
-{"nom":"Baoshan","pays":"CN","population":1000000,"capitale":false,"lon":99.15,"lat":25.12,"x":1525.8,"y":302.2},
-{"nom":"Aden","pays":"YE","population":1000000,"capitale":false,"lon":45.0095,"lat":12.7797,"x":1247.1,"y":391.8}
+    {
+        "nom": "Tokyo",
+        "pays": "JP",
+        "population": 35676000,
+        "capitale": true,
+        "lon": 139.7495,
+        "lat": 35.687,
+        "x": 1705.8,
+        "y": 229.2,
+        "id": "c-tokyo"
+    },
+    {
+        "nom": "New York",
+        "pays": "US",
+        "population": 19040000,
+        "capitale": false,
+        "lon": -73.9957,
+        "lat": 40.7216,
+        "x": 637.3,
+        "y": 196.2,
+        "id": "c-new-york"
+    },
+    {
+        "nom": "Mexico City",
+        "pays": "MX",
+        "population": 19028000,
+        "capitale": true,
+        "lon": -99.1329,
+        "lat": 19.4444,
+        "x": 464.3,
+        "y": 342.9,
+        "id": "c-mexico-city"
+    },
+    {
+        "nom": "Mumbai",
+        "pays": "IN",
+        "population": 18978000,
+        "capitale": false,
+        "lon": 72.8758,
+        "lat": 19.0684,
+        "x": 1394.2,
+        "y": 345.7,
+        "id": "c-mumbai"
+    },
+    {
+        "nom": "São Paulo",
+        "pays": "BR",
+        "population": 18845000,
+        "capitale": false,
+        "lon": -46.627,
+        "lat": -23.5567,
+        "x": 751.3,
+        "y": 660.7,
+        "id": "c-são-paulo"
+    },
+    {
+        "nom": "Delhi",
+        "pays": "IN",
+        "population": 15926000,
+        "capitale": false,
+        "lon": 77.2281,
+        "lat": 28.6719,
+        "x": 1403.7,
+        "y": 277.2,
+        "id": "c-delhi"
+    },
+    {
+        "nom": "Shanghai",
+        "pays": "CN",
+        "population": 14987000,
+        "capitale": false,
+        "lon": 121.4346,
+        "lat": 31.2184,
+        "x": 1627.5,
+        "y": 259.5,
+        "id": "c-shanghai"
+    },
+    {
+        "nom": "Kolkata",
+        "pays": "IN",
+        "population": 14787000,
+        "capitale": false,
+        "lon": 88.3691,
+        "lat": 22.5696,
+        "x": 1472.9,
+        "y": 320.4,
+        "id": "c-kolkata"
+    },
+    {
+        "nom": "Dhaka",
+        "pays": "BD",
+        "population": 12797394,
+        "capitale": true,
+        "lon": 90.4066,
+        "lat": 23.725,
+        "x": 1481.9,
+        "y": 312.1,
+        "id": "c-dhaka"
+    },
+    {
+        "nom": "Buenos Aires",
+        "pays": "AR",
+        "population": 12795000,
+        "capitale": true,
+        "lon": -58.4325,
+        "lat": -34.6107,
+        "x": 703.2,
+        "y": 737.6,
+        "id": "c-buenos-aires"
+    },
+    {
+        "nom": "Los Angeles",
+        "pays": "US",
+        "population": 12500000,
+        "capitale": false,
+        "lon": -118.232,
+        "lat": 34.0492,
+        "x": 397.6,
+        "y": 240.2,
+        "id": "c-los-angeles"
+    },
+    {
+        "nom": "Karachi",
+        "pays": "PK",
+        "population": 12130000,
+        "capitale": false,
+        "lon": 66.9881,
+        "lat": 24.8719,
+        "x": 1355.6,
+        "y": 303.9,
+        "id": "c-karachi"
+    },
+    {
+        "nom": "Cairo",
+        "pays": "EG",
+        "population": 11893000,
+        "capitale": true,
+        "lon": 31.248,
+        "lat": 30.0519,
+        "x": 1162.3,
+        "y": 267.6,
+        "id": "c-cairo"
+    },
+    {
+        "nom": "Rio de Janeiro",
+        "pays": "BR",
+        "population": 11748000,
+        "capitale": false,
+        "lon": -43.2121,
+        "lat": -22.9073,
+        "x": 769,
+        "y": 656,
+        "id": "c-rio-de-janeiro"
+    },
+    {
+        "nom": "Ōsaka",
+        "pays": "JP",
+        "population": 11294000,
+        "capitale": false,
+        "lon": 135.5038,
+        "lat": 34.6911,
+        "x": 1688,
+        "y": 235.9,
+        "id": "c-ōsaka"
+    },
+    {
+        "nom": "Beijing",
+        "pays": "CN",
+        "population": 11106000,
+        "capitale": true,
+        "lon": 116.3942,
+        "lat": 39.9017,
+        "x": 1573.5,
+        "y": 201.4,
+        "id": "c-beijing"
+    },
+    {
+        "nom": "Manila",
+        "pays": "PH",
+        "population": 11100000,
+        "capitale": true,
+        "lon": 120.9803,
+        "lat": 14.6061,
+        "x": 1661.7,
+        "y": 378.3,
+        "id": "c-manila"
+    },
+    {
+        "nom": "Moscow",
+        "pays": "RU",
+        "population": 10452000,
+        "capitale": true,
+        "lon": 37.6136,
+        "lat": 55.7541,
+        "x": 1164,
+        "y": 106.9,
+        "id": "c-moscow"
+    },
+    {
+        "nom": "Istanbul",
+        "pays": "TR",
+        "population": 10061000,
+        "capitale": false,
+        "lon": 28.9743,
+        "lat": 41.0176,
+        "x": 1141.7,
+        "y": 194.3,
+        "id": "c-istanbul"
+    },
+    {
+        "nom": "Paris",
+        "pays": "FR",
+        "population": 9904000,
+        "capitale": true,
+        "lon": 2.353,
+        "lat": 48.8581,
+        "x": 1010.9,
+        "y": 145.8,
+        "id": "c-paris"
+    },
+    {
+        "nom": "Seoul",
+        "pays": "KR",
+        "population": 9796000,
+        "capitale": true,
+        "lon": 126.9978,
+        "lat": 37.5683,
+        "x": 1634.6,
+        "y": 216.7,
+        "id": "c-seoul"
+    },
+    {
+        "nom": "Lagos",
+        "pays": "NG",
+        "population": 9466000,
+        "capitale": false,
+        "lon": 3.3896,
+        "lat": 6.4452,
+        "x": 1018.8,
+        "y": 438.8,
+        "id": "c-lagos"
+    },
+    {
+        "nom": "Jakarta",
+        "pays": "ID",
+        "population": 9125000,
+        "capitale": true,
+        "lon": 106.8275,
+        "lat": -6.1725,
+        "x": 1591.8,
+        "y": 533.2,
+        "id": "c-jakarta"
+    },
+    {
+        "nom": "Chicago",
+        "pays": "US",
+        "population": 8990000,
+        "capitale": false,
+        "lon": -87.6352,
+        "lat": 41.848,
+        "x": 573.6,
+        "y": 188.9,
+        "id": "c-chicago"
+    },
+    {
+        "nom": "Guangzhou",
+        "pays": "CN",
+        "population": 8829000,
+        "capitale": false,
+        "lon": 113.2618,
+        "lat": 23.1247,
+        "x": 1604.9,
+        "y": 316.4,
+        "id": "c-guangzhou"
+    },
+    {
+        "nom": "London",
+        "pays": "GB",
+        "population": 8567000,
+        "capitale": true,
+        "lon": -0.1187,
+        "lat": 51.5019,
+        "x": 999.5,
+        "y": 130.5,
+        "id": "c-london"
+    },
+    {
+        "nom": "Lima",
+        "pays": "PE",
+        "population": 8012000,
+        "capitale": true,
+        "lon": -77.052,
+        "lat": -12.0461,
+        "x": 576.4,
+        "y": 576.8,
+        "id": "c-lima"
+    },
+    {
+        "nom": "Tehran",
+        "pays": "IR",
+        "population": 7873000,
+        "capitale": true,
+        "lon": 51.4224,
+        "lat": 35.6739,
+        "x": 1259.7,
+        "y": 229.3,
+        "id": "c-tehran"
+    },
+    {
+        "nom": "Kinshasa",
+        "pays": "CD",
+        "population": 7843000,
+        "capitale": true,
+        "lon": 15.313,
+        "lat": -4.3278,
+        "x": 1085,
+        "y": 519.4,
+        "id": "c-kinshasa"
+    },
+    {
+        "nom": "Bogota",
+        "pays": "CO",
+        "population": 7772000,
+        "capitale": true,
+        "lon": -74.0853,
+        "lat": 4.5984,
+        "x": 589,
+        "y": 452.6,
+        "id": "c-bogota"
+    },
+    {
+        "nom": "Shenzhen",
+        "pays": "CN",
+        "population": 7581000,
+        "capitale": false,
+        "lon": 114.0612,
+        "lat": 22.5481,
+        "x": 1610.4,
+        "y": 320.5,
+        "id": "c-shenzhen"
+    },
+    {
+        "nom": "Wuhan",
+        "pays": "CN",
+        "population": 7243000,
+        "capitale": false,
+        "lon": 114.2681,
+        "lat": 30.582,
+        "x": 1592.2,
+        "y": 263.9,
+        "id": "c-wuhan"
+    },
+    {
+        "nom": "Hong Kong",
+        "pays": "HK",
+        "population": 7206000,
+        "capitale": false,
+        "lon": 114.1831,
+        "lat": 22.3069,
+        "x": 1611.5,
+        "y": 322.3,
+        "id": "c-hong-kong"
+    },
+    {
+        "nom": "Tianjin",
+        "pays": "CN",
+        "population": 7180000,
+        "capitale": false,
+        "lon": 117.1966,
+        "lat": 39.0828,
+        "x": 1580.3,
+        "y": 206.8,
+        "id": "c-tianjin"
+    },
+    {
+        "nom": "Chennai",
+        "pays": "IN",
+        "population": 7163000,
+        "capitale": false,
+        "lon": 80.2781,
+        "lat": 13.0919,
+        "x": 1440.4,
+        "y": 389.5,
+        "id": "c-chennai"
+    },
+    {
+        "nom": "Taipei",
+        "pays": "TW",
+        "population": 6900273,
+        "capitale": true,
+        "lon": 121.5683,
+        "lat": 25.0358,
+        "x": 1644.9,
+        "y": 302.8,
+        "id": "c-taipei"
+    },
+    {
+        "nom": "Bengaluru",
+        "pays": "IN",
+        "population": 6787000,
+        "capitale": false,
+        "lon": 77.5581,
+        "lat": 12.9719,
+        "x": 1425.6,
+        "y": 390.3,
+        "id": "c-bengaluru"
+    },
+    {
+        "nom": "Bangkok",
+        "pays": "TH",
+        "population": 6704000,
+        "capitale": true,
+        "lon": 100.5147,
+        "lat": 13.7519,
+        "x": 1550.8,
+        "y": 384.6,
+        "id": "c-bangkok"
+    },
+    {
+        "nom": "Lahore",
+        "pays": "PK",
+        "population": 6577000,
+        "capitale": false,
+        "lon": 74.3481,
+        "lat": 31.5619,
+        "x": 1383.5,
+        "y": 257.2,
+        "id": "c-lahore"
+    },
+    {
+        "nom": "Chongqing",
+        "pays": "CN",
+        "population": 6461000,
+        "capitale": false,
+        "lon": 106.593,
+        "lat": 29.5669,
+        "x": 1555,
+        "y": 270.9,
+        "id": "c-chongqing"
+    },
+    {
+        "nom": "Hyderabad",
+        "pays": "IN",
+        "population": 6376000,
+        "capitale": false,
+        "lon": 78.478,
+        "lat": 17.4019,
+        "x": 1426.4,
+        "y": 357.8,
+        "id": "c-hyderabad"
+    },
+    {
+        "nom": "Amaravati",
+        "pays": "IN",
+        "population": 5800000,
+        "capitale": false,
+        "lon": 80.5243,
+        "lat": 16.5337,
+        "x": 1438.5,
+        "y": 364.2,
+        "id": "c-amaravati"
+    },
+    {
+        "nom": "Santiago",
+        "pays": "CL",
+        "population": 5720000,
+        "capitale": true,
+        "lon": -70.6505,
+        "lat": -33.4402,
+        "x": 638.9,
+        "y": 729.7,
+        "id": "c-santiago"
+    },
+    {
+        "nom": "Miami",
+        "pays": "US",
+        "population": 5585000,
+        "capitale": false,
+        "lon": -80.2261,
+        "lat": 25.7896,
+        "x": 575.7,
+        "y": 297.4,
+        "id": "c-miami"
+    },
+    {
+        "nom": "Belo Horizonte",
+        "pays": "BR",
+        "population": 5575000,
+        "capitale": false,
+        "lon": -43.9169,
+        "lat": -19.9131,
+        "x": 763,
+        "y": 634.5,
+        "id": "c-belo-horizonte"
+    },
+    {
+        "nom": "Madrid",
+        "pays": "ES",
+        "population": 5567000,
+        "capitale": true,
+        "lon": -3.6853,
+        "lat": 40.402,
+        "x": 981.9,
+        "y": 198.2,
+        "id": "c-madrid"
+    },
+    {
+        "nom": "Philadelphia",
+        "pays": "US",
+        "population": 5492000,
+        "capitale": false,
+        "lon": -75.1798,
+        "lat": 39.9459,
+        "x": 629.7,
+        "y": 201.2,
+        "id": "c-philadelphia"
+    },
+    {
+        "nom": "Ahmedabad",
+        "pays": "IN",
+        "population": 5375000,
+        "capitale": false,
+        "lon": 72.5781,
+        "lat": 23.032,
+        "x": 1387.8,
+        "y": 317.1,
+        "id": "c-ahmedabad"
+    },
+    {
+        "nom": "Ho Chi Minh City",
+        "pays": "VN",
+        "population": 5314000,
+        "capitale": false,
+        "lon": 106.703,
+        "lat": 10.7621,
+        "x": 1587.8,
+        "y": 406.7,
+        "id": "c-ho-chi-minh-city"
+    },
+    {
+        "nom": "Toronto",
+        "pays": "CA",
+        "population": 5213000,
+        "capitale": false,
+        "lon": -79.3895,
+        "lat": 43.6646,
+        "x": 618.4,
+        "y": 177.5,
+        "id": "c-toronto"
+    },
+    {
+        "nom": "Singapore",
+        "pays": "SG",
+        "population": 5183700,
+        "capitale": true,
+        "lon": 103.8539,
+        "lat": 1.295,
+        "x": 1576.9,
+        "y": 477.3,
+        "id": "c-singapore"
+    },
+    {
+        "nom": "Luanda",
+        "pays": "AO",
+        "population": 5172900,
+        "capitale": true,
+        "lon": 13.2325,
+        "lat": -8.8363,
+        "x": 1073.1,
+        "y": 553,
+        "id": "c-luanda"
+    },
+    {
+        "nom": "Baghdad",
+        "pays": "IQ",
+        "population": 5054000,
+        "capitale": true,
+        "lon": 44.3919,
+        "lat": 33.3406,
+        "x": 1227,
+        "y": 245,
+        "id": "c-baghdad"
+    },
+    {
+        "nom": "Barcelona",
+        "pays": "ES",
+        "population": 4920000,
+        "capitale": false,
+        "lon": 2.1814,
+        "lat": 41.3852,
+        "x": 1010.6,
+        "y": 191.9,
+        "id": "c-barcelona"
+    },
+    {
+        "nom": "Dallas",
+        "pays": "US",
+        "population": 4798000,
+        "capitale": false,
+        "lon": -96.7947,
+        "lat": 32.772,
+        "x": 503.6,
+        "y": 248.9,
+        "id": "c-dallas"
+    },
+    {
+        "nom": "Shenyeng",
+        "pays": "CN",
+        "population": 4787000,
+        "capitale": false,
+        "lon": 123.448,
+        "lat": 41.8069,
+        "x": 1600.8,
+        "y": 189.2,
+        "id": "c-shenyeng"
+    },
+    {
+        "nom": "Khartoum",
+        "pays": "SD",
+        "population": 4754000,
+        "capitale": true,
+        "lon": 32.5322,
+        "lat": 15.59,
+        "x": 1177.5,
+        "y": 371.1,
+        "id": "c-khartoum"
+    },
+    {
+        "nom": "Pune",
+        "pays": "IN",
+        "population": 4672000,
+        "capitale": false,
+        "lon": 73.8519,
+        "lat": 18.5164,
+        "x": 1400.1,
+        "y": 349.7,
+        "id": "c-pune"
+    },
+    {
+        "nom": "Sydney",
+        "pays": "AU",
+        "population": 4630000,
+        "capitale": false,
+        "lon": 151.2125,
+        "lat": -33.8714,
+        "x": 1771.1,
+        "y": 732.6,
+        "id": "c-sydney"
+    },
+    {
+        "nom": "St.  Petersburg",
+        "pays": "RU",
+        "population": 4553000,
+        "capitale": false,
+        "lon": 30.3141,
+        "lat": 59.941,
+        "x": 1126.9,
+        "y": 85.2,
+        "id": "c-st.--petersburg"
+    },
+    {
+        "nom": "Chattogram",
+        "pays": "BD",
+        "population": 4529000,
+        "capitale": false,
+        "lon": 91.798,
+        "lat": 22.3319,
+        "x": 1491.6,
+        "y": 322.1,
+        "id": "c-chattogram"
+    },
+    {
+        "nom": "Dongguan",
+        "pays": "CN",
+        "population": 4528000,
+        "capitale": false,
+        "lon": 113.7505,
+        "lat": 23.0215,
+        "x": 1607.8,
+        "y": 317.1,
+        "id": "c-dongguan"
+    },
+    {
+        "nom": "Atlanta",
+        "pays": "US",
+        "population": 4506000,
+        "capitale": false,
+        "lon": -84.3676,
+        "lat": 33.7395,
+        "x": 569.5,
+        "y": 242.3,
+        "id": "c-atlanta"
+    },
+    {
+        "nom": "Boston",
+        "pays": "US",
+        "population": 4467000,
+        "capitale": false,
+        "lon": -71.072,
+        "lat": 42.3319,
+        "x": 655.3,
+        "y": 185.9,
+        "id": "c-boston"
+    },
+    {
+        "nom": "Riyadh",
+        "pays": "SA",
+        "population": 4465000,
+        "capitale": true,
+        "lon": 46.7205,
+        "lat": 24.6345,
+        "x": 1248.2,
+        "y": 305.6,
+        "id": "c-riyadh"
+    },
+    {
+        "nom": "Houston",
+        "pays": "US",
+        "population": 4459000,
+        "capitale": false,
+        "lon": -95.3484,
+        "lat": 29.7413,
+        "x": 503.9,
+        "y": 269.7,
+        "id": "c-houston"
+    },
+    {
+        "nom": "Hanoi",
+        "pays": "VN",
+        "population": 4378000,
+        "capitale": true,
+        "lon": 105.8481,
+        "lat": 21.0353,
+        "x": 1569.2,
+        "y": 331.4,
+        "id": "c-hanoi"
+    },
+    {
+        "nom": "Washington, D.C.",
+        "pays": "US",
+        "population": 4338000,
+        "capitale": true,
+        "lon": -77.0114,
+        "lat": 38.9015,
+        "x": 618.2,
+        "y": 207.9,
+        "id": "c-washington,-d.c."
+    },
+    {
+        "nom": "Guadalajara",
+        "pays": "MX",
+        "population": 4198000,
+        "capitale": false,
+        "lon": -103.332,
+        "lat": 20.672,
+        "x": 443.7,
+        "y": 334,
+        "id": "c-guadalajara"
+    },
+    {
+        "nom": "Melbourne",
+        "pays": "AU",
+        "population": 4170000,
+        "capitale": false,
+        "lon": 144.9731,
+        "lat": -37.8181,
+        "x": 1723.3,
+        "y": 759,
+        "id": "c-melbourne"
+    },
+    {
+        "nom": "Alexandria",
+        "pays": "EG",
+        "population": 4165000,
+        "capitale": false,
+        "lon": 29.948,
+        "lat": 31.202,
+        "x": 1154.8,
+        "y": 259.6,
+        "id": "c-alexandria"
+    },
+    {
+        "nom": "Chengdu",
+        "pays": "CN",
+        "population": 4123000,
+        "capitale": false,
+        "lon": 104.0681,
+        "lat": 30.6719,
+        "x": 1539.1,
+        "y": 263.3,
+        "id": "c-chengdu"
+    },
+    {
+        "nom": "Detroit",
+        "pays": "US",
+        "population": 4101000,
+        "capitale": false,
+        "lon": -83.0513,
+        "lat": 42.3336,
+        "x": 597.2,
+        "y": 185.9,
+        "id": "c-detroit"
+    },
+    {
+        "nom": "Yangon",
+        "pays": "MM",
+        "population": 4088000,
+        "capitale": false,
+        "lon": 96.1647,
+        "lat": 16.7853,
+        "x": 1523.3,
+        "y": 362.3,
+        "id": "c-yangon"
+    },
+    {
+        "nom": "Xian",
+        "pays": "CN",
+        "population": 4009000,
+        "capitale": false,
+        "lon": 108.8931,
+        "lat": 34.277,
+        "x": 1554.1,
+        "y": 238.7,
+        "id": "c-xian"
+    },
+    {
+        "nom": "Porto Alegre",
+        "pays": "BR",
+        "population": 3917000,
+        "capitale": false,
+        "lon": -51.202,
+        "lat": -30.0481,
+        "x": 734,
+        "y": 706.4,
+        "id": "c-porto-alegre"
+    },
+    {
+        "nom": "Surat",
+        "pays": "IN",
+        "population": 3842000,
+        "capitale": false,
+        "lon": 72.8381,
+        "lat": 21.2019,
+        "x": 1391.5,
+        "y": 330.2,
+        "id": "c-surat"
+    },
+    {
+        "nom": "Abidjan",
+        "pays": "CI",
+        "population": 3802000,
+        "capitale": true,
+        "lon": -4.0202,
+        "lat": 5.3231,
+        "x": 977.7,
+        "y": 447.2,
+        "id": "c-abidjan"
+    },
+    {
+        "nom": "Brasília",
+        "pays": "BR",
+        "population": 3716996,
+        "capitale": true,
+        "lon": -47.918,
+        "lat": -15.7814,
+        "x": 738.6,
+        "y": 604.3,
+        "id": "c-brasília"
+    },
+    {
+        "nom": "Ankara",
+        "pays": "TR",
+        "population": 3716000,
+        "capitale": true,
+        "lon": 32.8624,
+        "lat": 39.9292,
+        "x": 1161.9,
+        "y": 201.3,
+        "id": "c-ankara"
+    },
+    {
+        "nom": "Monterrey",
+        "pays": "MX",
+        "population": 3712000,
+        "capitale": false,
+        "lon": -100.3319,
+        "lat": 25.6719,
+        "x": 469.1,
+        "y": 298.3,
+        "id": "c-monterrey"
+    },
+    {
+        "nom": "Nanjing",
+        "pays": "CN",
+        "population": 3679000,
+        "capitale": false,
+        "lon": 118.778,
+        "lat": 32.052,
+        "x": 1611.3,
+        "y": 253.8,
+        "id": "c-nanjing"
+    },
+    {
+        "nom": "Montréal",
+        "pays": "CA",
+        "population": 3678000,
+        "capitale": false,
+        "lon": -73.5852,
+        "lat": 45.5019,
+        "x": 650.9,
+        "y": 166.1,
+        "id": "c-montréal"
+    },
+    {
+        "nom": "Guiyang",
+        "pays": "CN",
+        "population": 3662000,
+        "capitale": false,
+        "lon": 106.7181,
+        "lat": 26.582,
+        "x": 1562.7,
+        "y": 291.8,
+        "id": "c-guiyang"
+    },
+    {
+        "nom": "Recife",
+        "pays": "BR",
+        "population": 3651000,
+        "capitale": false,
+        "lon": -34.9088,
+        "lat": -8.0605,
+        "x": 807,
+        "y": 547.2,
+        "id": "c-recife"
+    },
+    {
+        "nom": "Harbin",
+        "pays": "CN",
+        "population": 3621000,
+        "capitale": false,
+        "lon": 126.648,
+        "lat": 45.7519,
+        "x": 1599.7,
+        "y": 164.6,
+        "id": "c-harbin"
+    },
+    {
+        "nom": "Fortaleza",
+        "pays": "BR",
+        "population": 3602319,
+        "capitale": false,
+        "lon": -38.5819,
+        "lat": -3.7481,
+        "x": 785.9,
+        "y": 515,
+        "id": "c-fortaleza"
+    },
+    {
+        "nom": "Ürümqi",
+        "pays": "CN",
+        "population": 3575000,
+        "capitale": false,
+        "lon": 87.5731,
+        "lat": 43.807,
+        "x": 1420.5,
+        "y": 176.6,
+        "id": "c-ürümqi"
+    },
+    {
+        "nom": "Phoenix",
+        "pays": "US",
+        "population": 3551000,
+        "capitale": false,
+        "lon": -112.0674,
+        "lat": 33.4483,
+        "x": 427.3,
+        "y": 244.3,
+        "id": "c-phoenix"
+    },
+    {
+        "nom": "Salvador",
+        "pays": "BR",
+        "population": 3484000,
+        "capitale": false,
+        "lon": -38.4819,
+        "lat": -12.968,
+        "x": 788.8,
+        "y": 583.6,
+        "id": "c-salvador"
+    },
+    {
+        "nom": "Busan",
+        "pays": "KR",
+        "population": 3480000,
+        "capitale": false,
+        "lon": 129.0081,
+        "lat": 35.097,
+        "x": 1653.6,
+        "y": 233.1,
+        "id": "c-busan"
+    },
+    {
+        "nom": "San Francisco",
+        "pays": "US",
+        "population": 3450000,
+        "capitale": false,
+        "lon": -122.3996,
+        "lat": 37.7843,
+        "x": 389.2,
+        "y": 215.3,
+        "id": "c-san-francisco"
+    },
+    {
+        "nom": "Johannesburg",
+        "pays": "ZA",
+        "population": 3435000,
+        "capitale": false,
+        "lon": 28.0281,
+        "lat": -26.1681,
+        "x": 1148,
+        "y": 679.2,
+        "id": "c-johannesburg"
+    },
+    {
+        "nom": "Berlin",
+        "pays": "DE",
+        "population": 3406000,
+        "capitale": true,
+        "lon": 13.3996,
+        "lat": 52.5238,
+        "x": 1060.1,
+        "y": 124.7,
+        "id": "c-berlin"
+    },
+    {
+        "nom": "Algiers",
+        "pays": "DZ",
+        "population": 3354000,
+        "capitale": true,
+        "lon": 3.0486,
+        "lat": 36.765,
+        "x": 1015.3,
+        "y": 222,
+        "id": "c-algiers"
+    },
+    {
+        "nom": "Rome",
+        "pays": "IT",
+        "population": 3339000,
+        "capitale": true,
+        "lon": 12.4813,
+        "lat": 41.8979,
+        "x": 1060.7,
+        "y": 188.6,
+        "id": "c-rome"
+    },
+    {
+        "nom": "Pyongyang",
+        "pays": "KP",
+        "population": 3300000,
+        "capitale": true,
+        "lon": 125.7527,
+        "lat": 39.0214,
+        "x": 1622.9,
+        "y": 207.2,
+        "id": "c-pyongyang"
+    },
+    {
+        "nom": "Medellín",
+        "pays": "CO",
+        "population": 3297000,
+        "capitale": false,
+        "lon": -75.577,
+        "lat": 6.2769,
+        "x": 581.3,
+        "y": 440.1,
+        "id": "c-medellín"
+    },
+    {
+        "nom": "Kabul",
+        "pays": "AF",
+        "population": 3277000,
+        "capitale": true,
+        "lon": 69.1813,
+        "lat": 34.5186,
+        "x": 1351.6,
+        "y": 237,
+        "id": "c-kabul"
+    },
+    {
+        "nom": "Athens",
+        "pays": "GR",
+        "population": 3242000,
+        "capitale": true,
+        "lon": 23.7314,
+        "lat": 37.9853,
+        "x": 1118.3,
+        "y": 213.9,
+        "id": "c-athens"
+    },
+    {
+        "nom": "Nagoya",
+        "pays": "JP",
+        "population": 3230000,
+        "capitale": false,
+        "lon": 136.913,
+        "lat": 35.1569,
+        "x": 1693.5,
+        "y": 232.7,
+        "id": "c-nagoya"
+    },
+    {
+        "nom": "Cape Town",
+        "pays": "ZA",
+        "population": 3215000,
+        "capitale": true,
+        "lon": 18.433,
+        "lat": -33.9181,
+        "x": 1094,
+        "y": 732.9,
+        "id": "c-cape-town"
+    },
+    {
+        "nom": "Changchun",
+        "pays": "CN",
+        "population": 3183000,
+        "capitale": false,
+        "lon": 125.338,
+        "lat": 43.867,
+        "x": 1601.6,
+        "y": 176.2,
+        "id": "c-changchun"
+    },
+    {
+        "nom": "Casablanca",
+        "pays": "MA",
+        "population": 3181000,
+        "capitale": false,
+        "lon": -7.6183,
+        "lat": 33.6019,
+        "x": 961.1,
+        "y": 243.2,
+        "id": "c-casablanca"
+    },
+    {
+        "nom": "Dalian",
+        "pays": "CN",
+        "population": 3167000,
+        "capitale": false,
+        "lon": 121.6279,
+        "lat": 38.9248,
+        "x": 1602.9,
+        "y": 207.8,
+        "id": "c-dalian"
+    },
+    {
+        "nom": "Kanpur",
+        "pays": "IN",
+        "population": 3162000,
+        "capitale": false,
+        "lon": 80.318,
+        "lat": 26.4619,
+        "x": 1423.7,
+        "y": 292.7,
+        "id": "c-kanpur"
+    },
+    {
+        "nom": "Kano",
+        "pays": "NG",
+        "population": 3140000,
+        "capitale": false,
+        "lon": 8.5181,
+        "lat": 12.0019,
+        "x": 1046.8,
+        "y": 397.5,
+        "id": "c-kano"
+    },
+    {
+        "nom": "Tel Aviv",
+        "pays": "IL",
+        "population": 3112000,
+        "capitale": false,
+        "lon": 34.7681,
+        "lat": 32.0819,
+        "x": 1178.9,
+        "y": 253.6,
+        "id": "c-tel-aviv"
+    },
+    {
+        "nom": "Addis Ababa",
+        "pays": "ET",
+        "population": 3100000,
+        "capitale": true,
+        "lon": 38.6981,
+        "lat": 9.0353,
+        "x": 1213.7,
+        "y": 419.5,
+        "id": "c-addis-ababa"
+    },
+    {
+        "nom": "Curitiba",
+        "pays": "BR",
+        "population": 3084000,
+        "capitale": false,
+        "lon": -49.3219,
+        "lat": -25.4181,
+        "x": 738.8,
+        "y": 673.9,
+        "id": "c-curitiba"
+    },
+    {
+        "nom": "Seattle",
+        "pays": "US",
+        "population": 3074000,
+        "capitale": false,
+        "lon": -122.3153,
+        "lat": 47.6004,
+        "x": 428.7,
+        "y": 153.3,
+        "id": "c-seattle"
+    },
+    {
+        "nom": "Zibo",
+        "pays": "CN",
+        "population": 3061000,
+        "capitale": false,
+        "lon": 117.9965,
+        "lat": 36.8214,
+        "x": 1592.1,
+        "y": 221.6,
+        "id": "c-zibo"
+    },
+    {
+        "nom": "Jeddah",
+        "pays": "SA",
+        "population": 3012000,
+        "capitale": false,
+        "lon": 39.2173,
+        "lat": 21.5188,
+        "x": 1210.6,
+        "y": 327.9,
+        "id": "c-jeddah"
+    },
+    {
+        "nom": "Nairobi",
+        "pays": "KE",
+        "population": 3010000,
+        "capitale": true,
+        "lon": 36.8147,
+        "lat": -1.2814,
+        "x": 1204.5,
+        "y": 496.6,
+        "id": "c-nairobi"
+    },
+    {
+        "nom": "Hangzhou",
+        "pays": "CN",
+        "population": 3007000,
+        "capitale": false,
+        "lon": 120.1681,
+        "lat": 30.2519,
+        "x": 1623.7,
+        "y": 266.2,
+        "id": "c-hangzhou"
+    },
+    {
+        "nom": "Caracas",
+        "pays": "VE",
+        "population": 2985000,
+        "capitale": true,
+        "lon": -66.919,
+        "lat": 10.5029,
+        "x": 631.2,
+        "y": 408.6,
+        "id": "c-caracas"
+    },
+    {
+        "nom": "Milan",
+        "pays": "IT",
+        "population": 2945000,
+        "capitale": false,
+        "lon": 9.2031,
+        "lat": 45.4719,
+        "x": 1043.7,
+        "y": 166.3,
+        "id": "c-milan"
+    },
+    {
+        "nom": "Kunming",
+        "pays": "CN",
+        "population": 2931000,
+        "capitale": false,
+        "lon": 102.6974,
+        "lat": 25.0429,
+        "x": 1544.7,
+        "y": 302.7,
+        "id": "c-kunming"
+    },
+    {
+        "nom": "Dar es Salaam",
+        "pays": "TZ",
+        "population": 2930000,
+        "capitale": true,
+        "lon": 39.2664,
+        "lat": -6.7981,
+        "x": 1217.4,
+        "y": 537.8,
+        "id": "c-dar-es-salaam"
+    },
+    {
+        "nom": "Jaipur",
+        "pays": "IN",
+        "population": 2917000,
+        "capitale": false,
+        "lon": 75.808,
+        "lat": 26.9231,
+        "x": 1399.2,
+        "y": 289.4,
+        "id": "c-jaipur"
+    },
+    {
+        "nom": "San Diego",
+        "pays": "US",
+        "population": 2916000,
+        "capitale": false,
+        "lon": -117.1509,
+        "lat": 32.7189,
+        "x": 399.1,
+        "y": 249.2,
+        "id": "c-san-diego"
+    },
+    {
+        "nom": "Taiyuan",
+        "pays": "CN",
+        "population": 2913000,
+        "capitale": false,
+        "lon": 112.5431,
+        "lat": 37.877,
+        "x": 1561.3,
+        "y": 214.7,
+        "id": "c-taiyuan"
+    },
+    {
+        "nom": "Frankfurt",
+        "pays": "DE",
+        "population": 2895000,
+        "capitale": false,
+        "lon": 8.675,
+        "lat": 50.1,
+        "x": 1039.7,
+        "y": 138.6,
+        "id": "c-frankfurt"
+    },
+    {
+        "nom": "Qingdao",
+        "pays": "CN",
+        "population": 2866000,
+        "capitale": false,
+        "lon": 120.3281,
+        "lat": 36.0919,
+        "x": 1606.3,
+        "y": 226.5,
+        "id": "c-qingdao"
+    },
+    {
+        "nom": "Surabaya",
+        "pays": "ID",
+        "population": 2845000,
+        "capitale": false,
+        "lon": 112.7489,
+        "lat": -7.2473,
+        "x": 1624,
+        "y": 541.2,
+        "id": "c-surabaya"
+    },
+    {
+        "nom": "Lisbon",
+        "pays": "PT",
+        "population": 2812000,
+        "capitale": true,
+        "lon": -9.1468,
+        "lat": 38.7247,
+        "x": 954.6,
+        "y": 209.1,
+        "id": "c-lisbon"
+    },
+    {
+        "nom": "Jinan",
+        "pays": "CN",
+        "population": 2798000,
+        "capitale": false,
+        "lon": 116.9931,
+        "lat": 36.6769,
+        "x": 1587.6,
+        "y": 222.6,
+        "id": "c-jinan"
+    },
+    {
+        "nom": "Fukuoka",
+        "pays": "JP",
+        "population": 2792000,
+        "capitale": false,
+        "lon": 130.4081,
+        "lat": 33.597,
+        "x": 1666,
+        "y": 243.3,
+        "id": "c-fukuoka"
+    },
+    {
+        "nom": "Campinas",
+        "pays": "BR",
+        "population": 2791000,
+        "capitale": false,
+        "lon": -47.0559,
+        "lat": -22.9079,
+        "x": 748.5,
+        "y": 656,
+        "id": "c-campinas"
+    },
+    {
+        "nom": "Kaohsiung",
+        "pays": "TW",
+        "population": 2769072,
+        "capitale": false,
+        "lon": 120.2666,
+        "lat": 22.6333,
+        "x": 1643.4,
+        "y": 319.9,
+        "id": "c-kaohsiung"
+    },
+    {
+        "nom": "Aleppo",
+        "pays": "SY",
+        "population": 2738000,
+        "capitale": false,
+        "lon": 37.1681,
+        "lat": 36.2319,
+        "x": 1187.1,
+        "y": 225.6,
+        "id": "c-aleppo"
+    },
+    {
+        "nom": "Durban",
+        "pays": "ZA",
+        "population": 2729000,
+        "capitale": false,
+        "lon": 31.0109,
+        "lat": -29.8607,
+        "x": 1161.3,
+        "y": 705.1,
+        "id": "c-durban"
+    },
+    {
+        "nom": "Kyiv",
+        "pays": "UA",
+        "population": 2709000,
+        "capitale": true,
+        "lon": 30.5147,
+        "lat": 50.4353,
+        "x": 1139.3,
+        "y": 136.6,
+        "id": "c-kyiv"
+    },
+    {
+        "nom": "Lucknow",
+        "pays": "IN",
+        "population": 2695000,
+        "capitale": false,
+        "lon": 80.9131,
+        "lat": 26.857,
+        "x": 1426.2,
+        "y": 289.9,
+        "id": "c-lucknow"
+    },
+    {
+        "nom": "Zhengzhou",
+        "pays": "CN",
+        "population": 2636000,
+        "capitale": false,
+        "lon": 113.6631,
+        "lat": 34.7569,
+        "x": 1576.9,
+        "y": 235.4,
+        "id": "c-zhengzhou"
+    },
+    {
+        "nom": "Taichung",
+        "pays": "TW",
+        "population": 2629323,
+        "capitale": false,
+        "lon": 120.6817,
+        "lat": 24.1521,
+        "x": 1642.2,
+        "y": 309.1,
+        "id": "c-taichung"
+    },
+    {
+        "nom": "Ibadan",
+        "pays": "NG",
+        "population": 2628000,
+        "capitale": false,
+        "lon": 3.928,
+        "lat": 7.382,
+        "x": 1021.7,
+        "y": 431.8,
+        "id": "c-ibadan"
+    },
+    {
+        "nom": "Minneapolis",
+        "pays": "US",
+        "population": 2616000,
+        "capitale": false,
+        "lon": -93.2537,
+        "lat": 44.9819,
+        "x": 555.9,
+        "y": 169.3,
+        "id": "c-minneapolis"
+    },
+    {
+        "nom": "Fuzhou",
+        "pays": "CN",
+        "population": 2606000,
+        "capitale": false,
+        "lon": 119.2981,
+        "lat": 26.0819,
+        "x": 1630.3,
+        "y": 295.4,
+        "id": "c-fuzhou"
+    },
+    {
+        "nom": "Changsha",
+        "pays": "CN",
+        "population": 2604000,
+        "capitale": false,
+        "lon": 112.968,
+        "lat": 28.2019,
+        "x": 1591.7,
+        "y": 280.5,
+        "id": "c-changsha"
+    },
+    {
+        "nom": "Dakar",
+        "pays": "SN",
+        "population": 2604000,
+        "capitale": true,
+        "lon": -17.4751,
+        "lat": 14.7178,
+        "x": 904.4,
+        "y": 377.5,
+        "id": "c-dakar"
+    },
+    {
+        "nom": "İzmir",
+        "pays": "TR",
+        "population": 2587000,
+        "capitale": false,
+        "lon": 27.1498,
+        "lat": 38.4381,
+        "x": 1135,
+        "y": 211,
+        "id": "c-i̇zmir"
+    },
+    {
+        "nom": "Lanzhou",
+        "pays": "CN",
+        "population": 2561000,
+        "capitale": false,
+        "lon": 103.7901,
+        "lat": 36.058,
+        "x": 1523.1,
+        "y": 226.7,
+        "id": "c-lanzhou"
+    },
+    {
+        "nom": "Incheon",
+        "pays": "KR",
+        "population": 2550000,
+        "capitale": false,
+        "lon": 126.6403,
+        "lat": 37.4781,
+        "x": 1633.1,
+        "y": 217.3,
+        "id": "c-incheon"
+    },
+    {
+        "nom": "Sapporo",
+        "pays": "JP",
+        "population": 2544000,
+        "capitale": false,
+        "lon": 141.3381,
+        "lat": 43.0769,
+        "x": 1682.1,
+        "y": 181.2,
+        "id": "c-sapporo"
+    },
+    {
+        "nom": "Xiamen",
+        "pays": "CN",
+        "population": 2519000,
+        "capitale": false,
+        "lon": 118.0781,
+        "lat": 24.4519,
+        "x": 1627.7,
+        "y": 306.9,
+        "id": "c-xiamen"
+    },
+    {
+        "nom": "Guayaquil",
+        "pays": "EC",
+        "population": 2514000,
+        "capitale": false,
+        "lon": -79.922,
+        "lat": -2.2181,
+        "x": 556.1,
+        "y": 503.6,
+        "id": "c-guayaquil"
+    },
+    {
+        "nom": "George Town",
+        "pays": "MY",
+        "population": 2500000,
+        "capitale": false,
+        "lon": 100.3294,
+        "lat": 5.4136,
+        "x": 1556.2,
+        "y": 446.5,
+        "id": "c-george-town"
+    },
+    {
+        "nom": "San Juan",
+        "pays": "PR",
+        "population": 2478905,
+        "capitale": false,
+        "lon": -66.13,
+        "lat": 18.44,
+        "x": 641.7,
+        "y": 350.2,
+        "id": "c-san-juan"
+    },
+    {
+        "nom": "Mashhad",
+        "pays": "IR",
+        "population": 2469000,
+        "capitale": false,
+        "lon": 59.5681,
+        "lat": 36.272,
+        "x": 1299.9,
+        "y": 225.3,
+        "id": "c-mashhad"
+    },
+    {
+        "nom": "Damascus",
+        "pays": "SY",
+        "population": 2466000,
+        "capitale": true,
+        "lon": 36.2981,
+        "lat": 33.502,
+        "x": 1185.5,
+        "y": 243.9,
+        "id": "c-damascus"
+    },
+    {
+        "nom": "Nagpur",
+        "pays": "IN",
+        "population": 2454000,
+        "capitale": false,
+        "lon": 79.088,
+        "lat": 21.1719,
+        "x": 1425.1,
+        "y": 330.4,
+        "id": "c-nagpur"
+    },
+    {
+        "nom": "Jinxi",
+        "pays": "CN",
+        "population": 2426000,
+        "capitale": false,
+        "lon": 120.828,
+        "lat": 40.7523,
+        "x": 1592.1,
+        "y": 196,
+        "id": "c-jinxi"
+    },
+    {
+        "nom": "Shijiazhuang",
+        "pays": "CN",
+        "population": 2417000,
+        "capitale": false,
+        "lon": 114.478,
+        "lat": 38.052,
+        "x": 1570.4,
+        "y": 213.5,
+        "id": "c-shijiazhuang"
+    },
+    {
+        "nom": "Tunis",
+        "pays": "TN",
+        "population": 2412500,
+        "capitale": true,
+        "lon": 10.1797,
+        "lat": 36.8028,
+        "x": 1051.1,
+        "y": 221.8,
+        "id": "c-tunis"
+    },
+    {
+        "nom": "Vienna",
+        "pays": "AT",
+        "population": 2400000,
+        "capitale": true,
+        "lon": 16.3647,
+        "lat": 48.202,
+        "x": 1076.1,
+        "y": 149.7,
+        "id": "c-vienna"
+    },
+    {
+        "nom": "Jilin",
+        "pays": "CN",
+        "population": 2396000,
+        "capitale": false,
+        "lon": 126.5481,
+        "lat": 43.8519,
+        "x": 1607.5,
+        "y": 176.3,
+        "id": "c-jilin"
+    },
+    {
+        "nom": "Omdurman",
+        "pays": "SD",
+        "population": 2395159,
+        "capitale": false,
+        "lon": 32.48,
+        "lat": 15.6167,
+        "x": 1177.3,
+        "y": 370.9,
+        "id": "c-omdurman"
+    },
+    {
+        "nom": "Bandung",
+        "pays": "ID",
+        "population": 2394000,
+        "capitale": false,
+        "lon": 107.5681,
+        "lat": -6.9481,
+        "x": 1595.5,
+        "y": 538.9,
+        "id": "c-bandung"
+    },
+    {
+        "nom": "Wenzhou",
+        "pays": "CN",
+        "population": 2350000,
+        "capitale": false,
+        "lon": 120.6481,
+        "lat": 28.0219,
+        "x": 1632.4,
+        "y": 281.7,
+        "id": "c-wenzhou"
+    },
+    {
+        "nom": "Nanchang",
+        "pays": "CN",
+        "population": 2350000,
+        "capitale": false,
+        "lon": 115.8781,
+        "lat": 28.6819,
+        "x": 1605.7,
+        "y": 277.1,
+        "id": "c-nanchang"
+    },
+    {
+        "nom": "Tampa",
+        "pays": "US",
+        "population": 2314000,
+        "capitale": false,
+        "lon": -82.4606,
+        "lat": 27.9489,
+        "x": 567.6,
+        "y": 282.2,
+        "id": "c-tampa"
+    },
+    {
+        "nom": "Vancouver",
+        "pays": "CA",
+        "population": 2313328,
+        "capitale": false,
+        "lon": -123.1236,
+        "lat": 49.2754,
+        "x": 432.5,
+        "y": 143.4,
+        "id": "c-vancouver"
+    },
+    {
+        "nom": "Denver",
+        "pays": "US",
+        "population": 2313000,
+        "capitale": false,
+        "lon": -104.986,
+        "lat": 39.7411,
+        "x": 482.2,
+        "y": 202.5,
+        "id": "c-denver"
+    },
+    {
+        "nom": "Birmingham",
+        "pays": "GB",
+        "population": 2285000,
+        "capitale": false,
+        "lon": -1.9219,
+        "lat": 52.4769,
+        "x": 991.4,
+        "y": 124.9,
+        "id": "c-birmingham"
+    },
+    {
+        "nom": "Baltimore",
+        "pays": "US",
+        "population": 2255000,
+        "capitale": false,
+        "lon": -76.6146,
+        "lat": 39.2815,
+        "x": 621.1,
+        "y": 205.5,
+        "id": "c-baltimore"
+    },
+    {
+        "nom": "Cali",
+        "pays": "CO",
+        "population": 2254000,
+        "capitale": false,
+        "lon": -76.5019,
+        "lat": 3.4019,
+        "x": 575.3,
+        "y": 461.5,
+        "id": "c-cali"
+    },
+    {
+        "nom": "Sendai",
+        "pays": "JP",
+        "population": 2250000,
+        "capitale": false,
+        "lon": 140.8697,
+        "lat": 38.2684,
+        "x": 1701,
+        "y": 212.1,
+        "id": "c-sendai"
+    },
+    {
+        "nom": "Naples",
+        "pays": "IT",
+        "population": 2250000,
+        "capitale": false,
+        "lon": 14.2431,
+        "lat": 40.842,
+        "x": 1069.8,
+        "y": 195.4,
+        "id": "c-naples"
+    },
+    {
+        "nom": "Manchester",
+        "pays": "GB",
+        "population": 2230000,
+        "capitale": false,
+        "lon": -2.2487,
+        "lat": 53.4753,
+        "x": 990,
+        "y": 119.3,
+        "id": "c-manchester"
+    },
+    {
+        "nom": "St. Louis",
+        "pays": "US",
+        "population": 2199000,
+        "capitale": false,
+        "lon": -90.2419,
+        "lat": 38.637,
+        "x": 551.9,
+        "y": 209.7,
+        "id": "c-st.-louis"
+    },
+    {
+        "nom": "Puebla",
+        "pays": "MX",
+        "population": 2195000,
+        "capitale": false,
+        "lon": -98.2037,
+        "lat": 19.0326,
+        "x": 468.7,
+        "y": 345.9,
+        "id": "c-puebla"
+    },
+    {
+        "nom": "Tripoli",
+        "pays": "LY",
+        "population": 2189000,
+        "capitale": true,
+        "lon": 13.18,
+        "lat": 32.8925,
+        "x": 1067.5,
+        "y": 248.1,
+        "id": "c-tripoli"
+    },
+    {
+        "nom": "Tashkent",
+        "pays": "UZ",
+        "population": 2184000,
+        "capitale": true,
+        "lon": 69.2688,
+        "lat": 41.3038,
+        "x": 1338.3,
+        "y": 192.4,
+        "id": "c-tashkent"
+    },
+    {
+        "nom": "Nanchong",
+        "pays": "CN",
+        "population": 2174000,
+        "capitale": false,
+        "lon": 106.1281,
+        "lat": 30.7824,
+        "x": 1549.5,
+        "y": 262.5,
+        "id": "c-nanchong"
+    },
+    {
+        "nom": "Havana",
+        "pays": "CU",
+        "population": 2174000,
+        "capitale": true,
+        "lon": -82.3661,
+        "lat": 23.1339,
+        "x": 560.1,
+        "y": 316.3,
+        "id": "c-havana"
+    },
+    {
+        "nom": "Nanning",
+        "pays": "CN",
+        "population": 2167000,
+        "capitale": false,
+        "lon": 108.3181,
+        "lat": 22.8219,
+        "x": 1579.1,
+        "y": 318.6,
+        "id": "c-nanning"
+    },
+    {
+        "nom": "Belém",
+        "pays": "BR",
+        "population": 2167000,
+        "capitale": false,
+        "lon": -48.482,
+        "lat": -1.4481,
+        "x": 730.7,
+        "y": 497.8,
+        "id": "c-belém"
+    },
+    {
+        "nom": "Patna",
+        "pays": "IN",
+        "population": 2158000,
+        "capitale": false,
+        "lon": 85.1281,
+        "lat": 25.6269,
+        "x": 1450.5,
+        "y": 298.6,
+        "id": "c-patna"
+    },
+    {
+        "nom": "Santo Domingo",
+        "pays": "DO",
+        "population": 2154000,
+        "capitale": true,
+        "lon": -69.9297,
+        "lat": 18.4707,
+        "x": 621.1,
+        "y": 350,
+        "id": "c-santo-domingo"
+    },
+    {
+        "nom": "Zaozhuang",
+        "pays": "CN",
+        "population": 2145000,
+        "capitale": false,
+        "lon": 117.5681,
+        "lat": 34.8819,
+        "x": 1596.4,
+        "y": 234.6,
+        "id": "c-zaozhuang"
+    },
+    {
+        "nom": "Baku",
+        "pays": "AZ",
+        "population": 2122300,
+        "capitale": true,
+        "lon": 49.8603,
+        "lat": 40.3972,
+        "x": 1244.9,
+        "y": 198.2,
+        "id": "c-baku"
+    },
+    {
+        "nom": "Accra",
+        "pays": "GH",
+        "population": 2121000,
+        "capitale": true,
+        "lon": -0.2187,
+        "lat": 5.552,
+        "x": 998.8,
+        "y": 445.5,
+        "id": "c-accra"
+    },
+    {
+        "nom": "Yantai",
+        "pays": "CN",
+        "population": 2116000,
+        "capitale": false,
+        "lon": 121.3981,
+        "lat": 37.5324,
+        "x": 1606.7,
+        "y": 216.9,
+        "id": "c-yantai"
+    },
+    {
+        "nom": "Medan",
+        "pays": "ID",
+        "population": 2115000,
+        "capitale": false,
+        "lon": 98.6481,
+        "lat": 3.5819,
+        "x": 1547.5,
+        "y": 460.2,
+        "id": "c-medan"
+    },
+    {
+        "nom": "Santa Cruz",
+        "pays": "BO",
+        "population": 2102998,
+        "capitale": false,
+        "lon": -63.2279,
+        "lat": -17.752,
+        "x": 656.8,
+        "y": 618.7,
+        "id": "c-santa-cruz"
+    },
+    {
+        "nom": "Xuzhou",
+        "pays": "CN",
+        "population": 2091000,
+        "capitale": false,
+        "lon": 117.1781,
+        "lat": 34.282,
+        "x": 1596.3,
+        "y": 238.6,
+        "id": "c-xuzhou"
+    },
+    {
+        "nom": "Linyi",
+        "pays": "CN",
+        "population": 2082000,
+        "capitale": false,
+        "lon": 118.328,
+        "lat": 35.0819,
+        "x": 1599.6,
+        "y": 233.2,
+        "id": "c-linyi"
+    },
+    {
+        "nom": "Maracaibo",
+        "pays": "VE",
+        "population": 2072000,
+        "capitale": false,
+        "lon": -71.6619,
+        "lat": 10.7319,
+        "x": 605.2,
+        "y": 406.9,
+        "id": "c-maracaibo"
+    },
+    {
+        "nom": "Kuwait City",
+        "pays": "KW",
+        "population": 2063000,
+        "capitale": true,
+        "lon": 47.9764,
+        "lat": 29.3717,
+        "x": 1250,
+        "y": 272.3,
+        "id": "c-kuwait-city"
+    },
+    {
+        "nom": "Hiroshima",
+        "pays": "JP",
+        "population": 2045000,
+        "capitale": false,
+        "lon": 132.441,
+        "lat": 34.3898,
+        "x": 1673.6,
+        "y": 237.9,
+        "id": "c-hiroshima"
+    },
+    {
+        "nom": "Baotou",
+        "pays": "CN",
+        "population": 2036000,
+        "capitale": false,
+        "lon": 109.8201,
+        "lat": 40.6542,
+        "x": 1538.5,
+        "y": 196.6,
+        "id": "c-baotou"
+    },
+    {
+        "nom": "Hefei",
+        "pays": "CN",
+        "population": 2035000,
+        "capitale": false,
+        "lon": 117.2781,
+        "lat": 31.852,
+        "x": 1604.2,
+        "y": 255.2,
+        "id": "c-hefei"
+    },
+    {
+        "nom": "Indore",
+        "pays": "IN",
+        "population": 2026000,
+        "capitale": false,
+        "lon": 75.8631,
+        "lat": 22.717,
+        "x": 1405.8,
+        "y": 319.3,
+        "id": "c-indore"
+    },
+    {
+        "nom": "Goiânia",
+        "pays": "BR",
+        "population": 2022000,
+        "capitale": false,
+        "lon": -49.302,
+        "lat": -16.7181,
+        "x": 731.6,
+        "y": 611.2,
+        "id": "c-goiânia"
+    },
+    {
+        "nom": "Sanaa",
+        "pays": "YE",
+        "population": 2008000,
+        "capitale": true,
+        "lon": 44.2046,
+        "lat": 15.3567,
+        "x": 1241.4,
+        "y": 372.8,
+        "id": "c-sanaa"
+    },
+    {
+        "nom": "Port-au-Prince",
+        "pays": "HT",
+        "population": 1998000,
+        "capitale": true,
+        "lon": -72.338,
+        "lat": 18.543,
+        "x": 608.1,
+        "y": 349.5,
+        "id": "c-port-au-prince"
+    },
+    {
+        "nom": "Haiphong",
+        "pays": "VN",
+        "population": 1969000,
+        "capitale": false,
+        "lon": 106.6781,
+        "lat": 20.832,
+        "x": 1574.1,
+        "y": 332.9,
+        "id": "c-haiphong"
+    },
+    {
+        "nom": "Suzhou",
+        "pays": "CN",
+        "population": 1964000,
+        "capitale": false,
+        "lon": 116.9769,
+        "lat": 33.6381,
+        "x": 1597.2,
+        "y": 243,
+        "id": "c-suzhou"
+    },
+    {
+        "nom": "Nanyang",
+        "pays": "CN",
+        "population": 1944000,
+        "capitale": false,
+        "lon": 112.5281,
+        "lat": 33.0023,
+        "x": 1576.4,
+        "y": 247.3,
+        "id": "c-nanyang"
+    },
+    {
+        "nom": "Bucharest",
+        "pays": "RO",
+        "population": 1942000,
+        "capitale": true,
+        "lon": 26.098,
+        "lat": 44.4353,
+        "x": 1124.8,
+        "y": 172.7,
+        "id": "c-bucharest"
+    },
+    {
+        "nom": "Ningbo",
+        "pays": "CN",
+        "population": 1923000,
+        "capitale": false,
+        "lon": 121.5481,
+        "lat": 29.8819,
+        "x": 1632,
+        "y": 268.8,
+        "id": "c-ningbo"
+    },
+    {
+        "nom": "Douala",
+        "pays": "CM",
+        "population": 1906000,
+        "capitale": false,
+        "lon": 9.708,
+        "lat": 4.0624,
+        "x": 1053.9,
+        "y": 456.6,
+        "id": "c-douala"
+    },
+    {
+        "nom": "Cleveland",
+        "pays": "US",
+        "population": 1890000,
+        "capitale": false,
+        "lon": -81.6969,
+        "lat": 41.4719,
+        "x": 601.5,
+        "y": 191.3,
+        "id": "c-cleveland"
+    },
+    {
+        "nom": "Portland",
+        "pays": "US",
+        "population": 1875000,
+        "capitale": false,
+        "lon": -122.6819,
+        "lat": 45.522,
+        "x": 418.1,
+        "y": 166,
+        "id": "c-portland"
+    },
+    {
+        "nom": "Asunción",
+        "pays": "PY",
+        "population": 1870000,
+        "capitale": true,
+        "lon": -57.6258,
+        "lat": -25.2907,
+        "x": 694.6,
+        "y": 673,
+        "id": "c-asunción"
+    },
+    {
+        "nom": "Brisbane",
+        "pays": "AU",
+        "population": 1860000,
+        "capitale": false,
+        "lon": 153.0331,
+        "lat": -27.4531,
+        "x": 1804.1,
+        "y": 688.3,
+        "id": "c-brisbane"
+    },
+    {
+        "nom": "Beirut",
+        "pays": "LB",
+        "population": 1846000,
+        "capitale": true,
+        "lon": 35.5078,
+        "lat": 33.8739,
+        "x": 1181.1,
+        "y": 241.4,
+        "id": "c-beirut"
+    },
+    {
+        "nom": "Pittsburgh",
+        "pays": "US",
+        "population": 1838000,
+        "capitale": false,
+        "lon": -80.0019,
+        "lat": 40.4319,
+        "x": 607.1,
+        "y": 198,
+        "id": "c-pittsburgh"
+    },
+    {
+        "nom": "Las Vegas",
+        "pays": "US",
+        "population": 1823000,
+        "capitale": false,
+        "lon": -115.1514,
+        "lat": 36.1648,
+        "x": 420,
+        "y": 226,
+        "id": "c-las-vegas"
+    },
+    {
+        "nom": "Kyoto",
+        "pays": "JP",
+        "population": 1805000,
+        "capitale": false,
+        "lon": 135.7481,
+        "lat": 35.0319,
+        "x": 1688,
+        "y": 233.6,
+        "id": "c-kyoto"
+    },
+    {
+        "nom": "Minsk",
+        "pays": "BY",
+        "population": 1805000,
+        "capitale": true,
+        "lon": 27.5647,
+        "lat": 53.9019,
+        "x": 1122.2,
+        "y": 117,
+        "id": "c-minsk"
+    },
+    {
+        "nom": "Barranquilla",
+        "pays": "CO",
+        "population": 1798000,
+        "capitale": false,
+        "lon": -74.8019,
+        "lat": 10.9619,
+        "x": 588.1,
+        "y": 405.2,
+        "id": "c-barranquilla"
+    },
+    {
+        "nom": "Valencia",
+        "pays": "VE",
+        "population": 1770000,
+        "capitale": false,
+        "lon": -67.982,
+        "lat": 10.2319,
+        "x": 625.2,
+        "y": 410.6,
+        "id": "c-valencia"
+    },
+    {
+        "nom": "Hamburg",
+        "pays": "DE",
+        "population": 1757000,
+        "capitale": false,
+        "lon": 9.9981,
+        "lat": 53.552,
+        "x": 1044.5,
+        "y": 118.9,
+        "id": "c-hamburg"
+    },
+    {
+        "nom": "Vadodara",
+        "pays": "IN",
+        "population": 1756000,
+        "capitale": false,
+        "lon": 73.1781,
+        "lat": 22.312,
+        "x": 1391.9,
+        "y": 322.2,
+        "id": "c-vadodara"
+    },
+    {
+        "nom": "Manaus",
+        "pays": "BR",
+        "population": 1753000,
+        "capitale": false,
+        "lon": -60.002,
+        "lat": -3.0981,
+        "x": 666.9,
+        "y": 510.2,
+        "id": "c-manaus"
+    },
+    {
+        "nom": "Wuxi",
+        "pays": "CN",
+        "population": 1749000,
+        "capitale": false,
+        "lon": 120.298,
+        "lat": 31.5819,
+        "x": 1620.5,
+        "y": 257,
+        "id": "c-wuxi"
+    },
+    {
+        "nom": "Palembang",
+        "pays": "ID",
+        "population": 1749000,
+        "capitale": false,
+        "lon": 104.7481,
+        "lat": -2.9781,
+        "x": 1581.6,
+        "y": 509.3,
+        "id": "c-palembang"
+    },
+    {
+        "nom": "San Bernardino",
+        "pays": "US",
+        "population": 1745000,
+        "capitale": false,
+        "lon": -117.302,
+        "lat": 34.1223,
+        "x": 402.6,
+        "y": 239.7,
+        "id": "c-san-bernardino"
+    },
+    {
+        "nom": "Brussels",
+        "pays": "BE",
+        "population": 1743000,
+        "capitale": true,
+        "lon": 4.3314,
+        "lat": 50.8353,
+        "x": 1019.7,
+        "y": 134.3,
+        "id": "c-brussels"
+    },
+    {
+        "nom": "Bhopal",
+        "pays": "IN",
+        "population": 1727000,
+        "capitale": false,
+        "lon": 77.408,
+        "lat": 23.2519,
+        "x": 1413.3,
+        "y": 315.5,
+        "id": "c-bhopal"
+    },
+    {
+        "nom": "Hohhot",
+        "pays": "CN",
+        "population": 1726000,
+        "capitale": false,
+        "lon": 111.6581,
+        "lat": 40.8219,
+        "x": 1546.9,
+        "y": 195.5,
+        "id": "c-hohhot"
+    },
+    {
+        "nom": "Warsaw",
+        "pays": "PL",
+        "population": 1707000,
+        "capitale": true,
+        "lon": 21.0053,
+        "lat": 52.2309,
+        "x": 1094.5,
+        "y": 126.3,
+        "id": "c-warsaw"
+    },
+    {
+        "nom": "Rabat",
+        "pays": "MA",
+        "population": 1705000,
+        "capitale": true,
+        "lon": -6.8364,
+        "lat": 34.0253,
+        "x": 965.2,
+        "y": 240.4,
+        "id": "c-rabat"
+    },
+    {
+        "nom": "Quito",
+        "pays": "EC",
+        "population": 1701000,
+        "capitale": true,
+        "lon": -78.502,
+        "lat": -0.213,
+        "x": 563.9,
+        "y": 488.6,
+        "id": "c-quito"
+    },
+    {
+        "nom": "Antananarivo",
+        "pays": "MG",
+        "population": 1697000,
+        "capitale": true,
+        "lon": 47.5147,
+        "lat": -18.9147,
+        "x": 1257.1,
+        "y": 627.2,
+        "id": "c-antananarivo"
+    },
+    {
+        "nom": "Coimbatore",
+        "pays": "IN",
+        "population": 1696000,
+        "capitale": false,
+        "lon": 76.9481,
+        "lat": 11.0019,
+        "x": 1423.7,
+        "y": 404.9,
+        "id": "c-coimbatore"
+    },
+    {
+        "nom": "Daqing",
+        "pays": "CN",
+        "population": 1693000,
+        "capitale": false,
+        "lon": 124.9981,
+        "lat": 46.5819,
+        "x": 1588.3,
+        "y": 159.5,
+        "id": "c-daqing"
+    },
+    {
+        "nom": "Budapest",
+        "pays": "HU",
+        "population": 1679000,
+        "capitale": true,
+        "lon": 19.0814,
+        "lat": 47.502,
+        "x": 1089.2,
+        "y": 153.9,
+        "id": "c-budapest"
+    },
+    {
+        "nom": "San Jose",
+        "pays": "US",
+        "population": 1668000,
+        "capitale": false,
+        "lon": -121.8882,
+        "lat": 37.3309,
+        "x": 390.1,
+        "y": 218.3,
+        "id": "c-san-jose"
+    },
+    {
+        "nom": "Turin",
+        "pays": "IT",
+        "population": 1652000,
+        "capitale": false,
+        "lon": 7.668,
+        "lat": 45.0723,
+        "x": 1036.5,
+        "y": 168.7,
+        "id": "c-turin"
+    },
+    {
+        "nom": "Suzhou",
+        "pays": "CN",
+        "population": 1650000,
+        "capitale": false,
+        "lon": 120.6181,
+        "lat": 31.3024,
+        "x": 1623,
+        "y": 258.9,
+        "id": "c-suzhou"
+    },
+    {
+        "nom": "Ludhiana",
+        "pays": "IN",
+        "population": 1649000,
+        "capitale": false,
+        "lon": 75.8703,
+        "lat": 30.9297,
+        "x": 1392.6,
+        "y": 261.5,
+        "id": "c-ludhiana"
+    },
+    {
+        "nom": "Qiqihar",
+        "pays": "CN",
+        "population": 1641000,
+        "capitale": false,
+        "lon": 123.988,
+        "lat": 47.3469,
+        "x": 1580.2,
+        "y": 154.9,
+        "id": "c-qiqihar"
+    },
+    {
+        "nom": "Anshan",
+        "pays": "CN",
+        "population": 1639000,
+        "capitale": false,
+        "lon": 122.9381,
+        "lat": 41.117,
+        "x": 1601.1,
+        "y": 193.6,
+        "id": "c-anshan"
+    },
+    {
+        "nom": "Cincinnati",
+        "pays": "US",
+        "population": 1636000,
+        "capitale": false,
+        "lon": -84.4589,
+        "lat": 39.1638,
+        "x": 582,
+        "y": 206.2,
+        "id": "c-cincinnati"
+    },
+    {
+        "nom": "Handan",
+        "pays": "CN",
+        "population": 1631000,
+        "capitale": false,
+        "lon": 114.478,
+        "lat": 36.5819,
+        "x": 1575.3,
+        "y": 223.2,
+        "id": "c-handan"
+    },
+    {
+        "nom": "Isfahan",
+        "pays": "IR",
+        "population": 1628000,
+        "capitale": false,
+        "lon": 51.6981,
+        "lat": 32.702,
+        "x": 1265.2,
+        "y": 249.4,
+        "id": "c-isfahan"
+    },
+    {
+        "nom": "Yaoundé",
+        "pays": "CM",
+        "population": 1611000,
+        "capitale": true,
+        "lon": 11.5147,
+        "lat": 3.8686,
+        "x": 1063.9,
+        "y": 458.1,
+        "id": "c-yaoundé"
+    },
+    {
+        "nom": "Sacramento",
+        "pays": "US",
+        "population": 1604000,
+        "capitale": false,
+        "lon": -121.472,
+        "lat": 38.577,
+        "x": 396.6,
+        "y": 210.1,
+        "id": "c-sacramento"
+    },
+    {
+        "nom": "Shantou",
+        "pays": "CN",
+        "population": 1601000,
+        "capitale": false,
+        "lon": 116.6681,
+        "lat": 23.372,
+        "x": 1622.6,
+        "y": 314.6,
+        "id": "c-shantou"
+    },
+    {
+        "nom": "Agra",
+        "pays": "IN",
+        "population": 1592000,
+        "capitale": false,
+        "lon": 78.0131,
+        "lat": 27.1724,
+        "x": 1410.4,
+        "y": 287.7,
+        "id": "c-agra"
+    },
+    {
+        "nom": "Zhanjiang",
+        "pays": "CN",
+        "population": 1590000,
+        "capitale": false,
+        "lon": 110.3781,
+        "lat": 21.2019,
+        "x": 1593.3,
+        "y": 330.2,
+        "id": "c-zhanjiang"
+    },
+    {
+        "nom": "La Paz",
+        "pays": "BO",
+        "population": 1590000,
+        "capitale": true,
+        "lon": -68.1519,
+        "lat": -16.496,
+        "x": 628.8,
+        "y": 609.6,
+        "id": "c-la-paz"
+    },
+    {
+        "nom": "Abuja",
+        "pays": "NG",
+        "population": 1576000,
+        "capitale": true,
+        "lon": 7.4895,
+        "lat": 9.0546,
+        "x": 1041.4,
+        "y": 419.4,
+        "id": "c-abuja"
+    },
+    {
+        "nom": "Harare",
+        "pays": "ZW",
+        "population": 1572000,
+        "capitale": true,
+        "lon": 31.0428,
+        "lat": -17.8158,
+        "x": 1168.5,
+        "y": 619.2,
+        "id": "c-harare"
+    },
+    {
+        "nom": "Khulna",
+        "pays": "BD",
+        "population": 1553000,
+        "capitale": false,
+        "lon": 89.5581,
+        "lat": 22.8419,
+        "x": 1478.8,
+        "y": 318.4,
+        "id": "c-khulna"
+    },
+    {
+        "nom": "Tijuana",
+        "pays": "MX",
+        "population": 1553000,
+        "capitale": false,
+        "lon": -117.0819,
+        "lat": 32.502,
+        "x": 398.8,
+        "y": 250.7,
+        "id": "c-tijuana"
+    },
+    {
+        "nom": "Santiago",
+        "pays": "DO",
+        "population": 1550753,
+        "capitale": false,
+        "lon": -70.67,
+        "lat": 19.5,
+        "x": 618.2,
+        "y": 342.5,
+        "id": "c-santiago"
+    },
+    {
+        "nom": "Perth",
+        "pays": "AU",
+        "population": 1532000,
+        "capitale": false,
+        "lon": 115.8381,
+        "lat": -31.9531,
+        "x": 1596.4,
+        "y": 719.5,
+        "id": "c-perth"
+    },
+    {
+        "nom": "Vishakhapatnam",
+        "pays": "IN",
+        "population": 1529000,
+        "capitale": false,
+        "lon": 83.2198,
+        "lat": 17.6829,
+        "x": 1451.9,
+        "y": 355.8,
+        "id": "c-vishakhapatnam"
+    },
+    {
+        "nom": "Multan",
+        "pays": "PK",
+        "population": 1522000,
+        "capitale": false,
+        "lon": 71.4531,
+        "lat": 30.2019,
+        "x": 1371,
+        "y": 266.5,
+        "id": "c-multan"
+    },
+    {
+        "nom": "Kochi",
+        "pays": "IN",
+        "population": 1519000,
+        "capitale": false,
+        "lon": 76.222,
+        "lat": 10.017,
+        "x": 1420.4,
+        "y": 412.2,
+        "id": "c-kochi"
+    },
+    {
+        "nom": "Gujranwala",
+        "pays": "PK",
+        "population": 1513000,
+        "capitale": false,
+        "lon": 74.1831,
+        "lat": 32.1624,
+        "x": 1381.6,
+        "y": 253,
+        "id": "c-gujranwala"
+    },
+    {
+        "nom": "Montevideo",
+        "pays": "UY",
+        "population": 1513000,
+        "capitale": true,
+        "lon": -56.1868,
+        "lat": -34.9054,
+        "x": 715,
+        "y": 739.6,
+        "id": "c-montevideo"
+    },
+    {
+        "nom": "Florence",
+        "pays": "IT",
+        "population": 1500000,
+        "capitale": false,
+        "lon": 11.25,
+        "lat": 43.78,
+        "x": 1054,
+        "y": 176.8,
+        "id": "c-florence"
+    },
+    {
+        "nom": "Bamako",
+        "pays": "ML",
+        "population": 1494000,
+        "capitale": true,
+        "lon": -8.002,
+        "lat": 12.652,
+        "x": 956.1,
+        "y": 392.7,
+        "id": "c-bamako"
+    },
+    {
+        "nom": "Conakry",
+        "pays": "GN",
+        "population": 1494000,
+        "capitale": true,
+        "lon": -13.6822,
+        "lat": 9.5335,
+        "x": 924.5,
+        "y": 415.8,
+        "id": "c-conakry"
+    },
+    {
+        "nom": "Bursa",
+        "pays": "TR",
+        "population": 1492000,
+        "capitale": false,
+        "lon": 29.0681,
+        "lat": 40.2019,
+        "x": 1142.9,
+        "y": 199.5,
+        "id": "c-bursa"
+    },
+    {
+        "nom": "León",
+        "pays": "MX",
+        "population": 1488000,
+        "capitale": false,
+        "lon": -101.702,
+        "lat": 21.1519,
+        "x": 453.3,
+        "y": 330.6,
+        "id": "c-león"
+    },
+    {
+        "nom": "Nasik",
+        "pays": "IN",
+        "population": 1473000,
+        "capitale": false,
+        "lon": 73.778,
+        "lat": 20.0024,
+        "x": 1398,
+        "y": 338.9,
+        "id": "c-nasik"
+    },
+    {
+        "nom": "San Antonio",
+        "pays": "US",
+        "population": 1473000,
+        "capitale": false,
+        "lon": -98.4927,
+        "lat": 29.4198,
+        "x": 486.8,
+        "y": 272,
+        "id": "c-san-antonio"
+    },
+    {
+        "nom": "Kansas City",
+        "pays": "US",
+        "population": 1469000,
+        "capitale": false,
+        "lon": -94.606,
+        "lat": 39.109,
+        "x": 531.6,
+        "y": 206.6,
+        "id": "c-kansas-city"
+    },
+    {
+        "nom": "Daejeon",
+        "pays": "KR",
+        "population": 1468000,
+        "capitale": false,
+        "lon": 127.4231,
+        "lat": 36.3375,
+        "x": 1641.2,
+        "y": 224.8,
+        "id": "c-daejeon"
+    },
+    {
+        "nom": "Neijiang",
+        "pays": "CN",
+        "population": 1466000,
+        "capitale": false,
+        "lon": 105.0481,
+        "lat": 29.5823,
+        "x": 1546.9,
+        "y": 270.8,
+        "id": "c-neijiang"
+    },
+    {
+        "nom": "Phnom Penh",
+        "pays": "KH",
+        "population": 1466000,
+        "capitale": true,
+        "lon": 104.9147,
+        "lat": 11.552,
+        "x": 1577.2,
+        "y": 400.8,
+        "id": "c-phnom-penh"
+    },
+    {
+        "nom": "Quanzhou",
+        "pays": "CN",
+        "population": 1463000,
+        "capitale": false,
+        "lon": 118.578,
+        "lat": 24.902,
+        "x": 1629.3,
+        "y": 303.7,
+        "id": "c-quanzhou"
+    },
+    {
+        "nom": "Kharkiv",
+        "pays": "UA",
+        "population": 1461000,
+        "capitale": false,
+        "lon": 36.2481,
+        "lat": 50.0019,
+        "x": 1166.1,
+        "y": 139.1,
+        "id": "c-kharkiv"
+    },
+    {
+        "nom": "Hyderabad",
+        "pays": "PK",
+        "population": 1459000,
+        "capitale": false,
+        "lon": 68.373,
+        "lat": 25.3819,
+        "x": 1362.2,
+        "y": 300.3,
+        "id": "c-hyderabad"
+    },
+    {
+        "nom": "Lomé",
+        "pays": "TG",
+        "population": 1452000,
+        "capitale": true,
+        "lon": 1.2208,
+        "lat": 6.1339,
+        "x": 1006.8,
+        "y": 441.1,
+        "id": "c-lomé"
+    },
+    {
+        "nom": "Córdoba",
+        "pays": "AR",
+        "population": 1452000,
+        "capitale": false,
+        "lon": -64.1842,
+        "lat": -31.398,
+        "x": 668.6,
+        "y": 715.7,
+        "id": "c-córdoba"
+    },
+    {
+        "nom": "Huainan",
+        "pays": "CN",
+        "population": 1451000,
+        "capitale": false,
+        "lon": 116.978,
+        "lat": 32.6319,
+        "x": 1600.3,
+        "y": 249.8,
+        "id": "c-huainan"
+    },
+    {
+        "nom": "Doha",
+        "pays": "QA",
+        "population": 1450000,
+        "capitale": true,
+        "lon": 51.533,
+        "lat": 25.2866,
+        "x": 1273.1,
+        "y": 301,
+        "id": "c-doha"
+    },
+    {
+        "nom": "Kuala Lumpur",
+        "pays": "MY",
+        "population": 1448000,
+        "capitale": true,
+        "lon": 101.6887,
+        "lat": 3.1398,
+        "x": 1564.5,
+        "y": 463.5,
+        "id": "c-kuala-lumpur"
+    },
+    {
+        "nom": "Maputo",
+        "pays": "MZ",
+        "population": 1446000,
+        "capitale": true,
+        "lon": 32.5872,
+        "lat": -25.9533,
+        "x": 1172.3,
+        "y": 677.7,
+        "id": "c-maputo"
+    },
+    {
+        "nom": "Kaduna",
+        "pays": "NG",
+        "population": 1442000,
+        "capitale": false,
+        "lon": 7.4381,
+        "lat": 10.522,
+        "x": 1041,
+        "y": 408.5,
+        "id": "c-kaduna"
+    },
+    {
+        "nom": "Ft. Worth",
+        "pays": "US",
+        "population": 1440454,
+        "capitale": false,
+        "lon": -97.34,
+        "lat": 32.74,
+        "x": 500.7,
+        "y": 249.1,
+        "id": "c-ft.-worth"
+    },
+    {
+        "nom": "Gwangju",
+        "pays": "KR",
+        "population": 1440000,
+        "capitale": false,
+        "lon": 126.9085,
+        "lat": 35.1729,
+        "x": 1642.7,
+        "y": 232.6,
+        "id": "c-gwangju"
+    },
+    {
+        "nom": "Indianapolis",
+        "pays": "US",
+        "population": 1436000,
+        "capitale": false,
+        "lon": -86.172,
+        "lat": 39.7519,
+        "x": 575,
+        "y": 202.4,
+        "id": "c-indianapolis"
+    },
+    {
+        "nom": "San Salvador",
+        "pays": "SV",
+        "population": 1433000,
+        "capitale": true,
+        "lon": -89.2156,
+        "lat": 13.7033,
+        "x": 511.1,
+        "y": 384.9,
+        "id": "c-san-salvador"
+    },
+    {
+        "nom": "Lyon",
+        "pays": "FR",
+        "population": 1423000,
+        "capitale": false,
+        "lon": 4.8281,
+        "lat": 45.772,
+        "x": 1022.9,
+        "y": 164.4,
+        "id": "c-lyon"
+    },
+    {
+        "nom": "Kampala",
+        "pays": "UG",
+        "population": 1420000,
+        "capitale": true,
+        "lon": 32.5814,
+        "lat": 0.3186,
+        "x": 1181,
+        "y": 484.6,
+        "id": "c-kampala"
+    },
+    {
+        "nom": "Tabriz",
+        "pays": "IR",
+        "population": 1413000,
+        "capitale": false,
+        "lon": 46.2993,
+        "lat": 38.0882,
+        "x": 1230.6,
+        "y": 213.3,
+        "id": "c-tabriz"
+    },
+    {
+        "nom": "The Hague",
+        "pays": "NL",
+        "population": 1406000,
+        "capitale": false,
+        "lon": 4.27,
+        "lat": 52.08,
+        "x": 1019.2,
+        "y": 127.2,
+        "id": "c-the-hague"
+    },
+    {
+        "nom": "Davao",
+        "pays": "PH",
+        "population": 1402000,
+        "capitale": false,
+        "lon": 125.6281,
+        "lat": 7.112,
+        "x": 1695.4,
+        "y": 433.8,
+        "id": "c-davao"
+    },
+    {
+        "nom": "Marseille",
+        "pays": "FR",
+        "population": 1400000,
+        "capitale": false,
+        "lon": 5.3731,
+        "lat": 43.2919,
+        "x": 1025.9,
+        "y": 179.8,
+        "id": "c-marseille"
+    },
+    {
+        "nom": "Meerut",
+        "pays": "IN",
+        "population": 1398000,
+        "capitale": false,
+        "lon": 77.6981,
+        "lat": 29.0024,
+        "x": 1405.6,
+        "y": 274.9,
+        "id": "c-meerut"
+    },
+    {
+        "nom": "Mianyang",
+        "pays": "CN",
+        "population": 1396000,
+        "capitale": false,
+        "lon": 104.69,
+        "lat": 31.4648,
+        "x": 1540.3,
+        "y": 257.8,
+        "id": "c-mianyang"
+    },
+    {
+        "nom": "Semarang",
+        "pays": "ID",
+        "population": 1396000,
+        "capitale": false,
+        "lon": 110.4181,
+        "lat": -6.9647,
+        "x": 1611.3,
+        "y": 539.1,
+        "id": "c-semarang"
+    },
+    {
+        "nom": "Faridabad",
+        "pays": "IN",
+        "population": 1394000,
+        "capitale": false,
+        "lon": 77.3147,
+        "lat": 28.4353,
+        "x": 1404.6,
+        "y": 278.8,
+        "id": "c-faridabad"
+    },
+    {
+        "nom": "Novosibirsk",
+        "pays": "RU",
+        "population": 1389000,
+        "capitale": false,
+        "lon": 82.9581,
+        "lat": 55.0319,
+        "x": 1364,
+        "y": 110.8,
+        "id": "c-novosibirsk"
+    },
+    {
+        "nom": "Milwaukee",
+        "pays": "US",
+        "population": 1388000,
+        "capitale": false,
+        "lon": -87.9167,
+        "lat": 43.0296,
+        "x": 575.6,
+        "y": 181.5,
+        "id": "c-milwaukee"
+    },
+    {
+        "nom": "Makkah",
+        "pays": "SA",
+        "population": 1385000,
+        "capitale": false,
+        "lon": 39.8181,
+        "lat": 21.432,
+        "x": 1213.9,
+        "y": 328.6,
+        "id": "c-makkah"
+    },
+    {
+        "nom": "Dubai",
+        "pays": "AE",
+        "population": 1379000,
+        "capitale": false,
+        "lon": 55.2869,
+        "lat": 25.2149,
+        "x": 1293.1,
+        "y": 301.5,
+        "id": "c-dubai"
+    },
+    {
+        "nom": "Auckland",
+        "pays": "NZ",
+        "population": 1377200,
+        "capitale": false,
+        "lon": 174.763,
+        "lat": -36.8481,
+        "x": 1876.9,
+        "y": 752.5,
+        "id": "c-auckland"
+    },
+    {
+        "nom": "Brazzaville",
+        "pays": "CG",
+        "population": 1355000,
+        "capitale": true,
+        "lon": 15.2827,
+        "lat": -4.2572,
+        "x": 1084.8,
+        "y": 518.8,
+        "id": "c-brazzaville"
+    },
+    {
+        "nom": "Lubumbashi",
+        "pays": "CD",
+        "population": 1352000,
+        "capitale": false,
+        "lon": 27.4781,
+        "lat": -11.6781,
+        "x": 1151.1,
+        "y": 574.1,
+        "id": "c-lubumbashi"
+    },
+    {
+        "nom": "Varanasi",
+        "pays": "IN",
+        "population": 1352000,
+        "capitale": false,
+        "lon": 82.9981,
+        "lat": 25.3319,
+        "x": 1439.8,
+        "y": 300.7,
+        "id": "c-varanasi"
+    },
+    {
+        "nom": "Orlando",
+        "pays": "US",
+        "population": 1350000,
+        "capitale": false,
+        "lon": -81.382,
+        "lat": 28.5119,
+        "x": 574.3,
+        "y": 278.3,
+        "id": "c-orlando"
+    },
+    {
+        "nom": "Ghaziabad",
+        "pays": "IN",
+        "population": 1341000,
+        "capitale": false,
+        "lon": 77.4064,
+        "lat": 28.6623,
+        "x": 1404.6,
+        "y": 277.2,
+        "id": "c-ghaziabad"
+    },
+    {
+        "nom": "Pretoria",
+        "pays": "ZA",
+        "population": 1338000,
+        "capitale": true,
+        "lon": 28.2275,
+        "lat": -25.705,
+        "x": 1149.4,
+        "y": 676,
+        "id": "c-pretoria"
+    },
+    {
+        "nom": "Lusaka",
+        "pays": "ZM",
+        "population": 1328000,
+        "capitale": true,
+        "lon": 28.2814,
+        "lat": -15.4147,
+        "x": 1154.4,
+        "y": 601.6,
+        "id": "c-lusaka"
+    },
+    {
+        "nom": "Asansol",
+        "pays": "IN",
+        "population": 1328000,
+        "capitale": false,
+        "lon": 86.9814,
+        "lat": 23.6853,
+        "x": 1463.7,
+        "y": 312.4,
+        "id": "c-asansol"
+    },
+    {
+        "nom": "Mosul",
+        "pays": "IQ",
+        "population": 1316000,
+        "capitale": false,
+        "lon": 43.1431,
+        "lat": 36.3469,
+        "x": 1217.1,
+        "y": 224.8,
+        "id": "c-mosul"
+    },
+    {
+        "nom": "Yekaterinburg",
+        "pays": "RU",
+        "population": 1313000,
+        "capitale": false,
+        "lon": 60.598,
+        "lat": 56.852,
+        "x": 1261.5,
+        "y": 101,
+        "id": "c-yekaterinburg"
+    },
+    {
+        "nom": "Peshawar",
+        "pays": "PK",
+        "population": 1303000,
+        "capitale": false,
+        "lon": 71.5331,
+        "lat": 34.007,
+        "x": 1364.5,
+        "y": 240.5,
+        "id": "c-peshawar"
+    },
+    {
+        "nom": "Mandalay",
+        "pays": "MM",
+        "population": 1300000,
+        "capitale": false,
+        "lon": 96.0831,
+        "lat": 21.9719,
+        "x": 1515.2,
+        "y": 324.7,
+        "id": "c-mandalay"
+    },
+    {
+        "nom": "Jamshedpur",
+        "pays": "IN",
+        "population": 1300000,
+        "capitale": false,
+        "lon": 86.1956,
+        "lat": 22.7895,
+        "x": 1460.9,
+        "y": 318.8,
+        "id": "c-jamshedpur"
+    },
+    {
+        "nom": "Mbuji-Mayi",
+        "pays": "CD",
+        "population": 1295000,
+        "capitale": false,
+        "lon": 23.5981,
+        "lat": -6.1481,
+        "x": 1130.7,
+        "y": 533,
+        "id": "c-mbuji-mayi"
+    },
+    {
+        "nom": "Madurai",
+        "pays": "IN",
+        "population": 1294000,
+        "capitale": false,
+        "lon": 78.1181,
+        "lat": 9.922,
+        "x": 1430.9,
+        "y": 412.9,
+        "id": "c-madurai"
+    },
+    {
+        "nom": "Adana",
+        "pays": "TR",
+        "population": 1293000,
+        "capitale": false,
+        "lon": 35.3181,
+        "lat": 36.9969,
+        "x": 1177.1,
+        "y": 220.5,
+        "id": "c-adana"
+    },
+    {
+        "nom": "Jabalpur",
+        "pays": "IN",
+        "population": 1285000,
+        "capitale": false,
+        "lon": 79.9531,
+        "lat": 23.177,
+        "x": 1427,
+        "y": 316,
+        "id": "c-jabalpur"
+    },
+    {
+        "nom": "San José",
+        "pays": "CR",
+        "population": 1284000,
+        "capitale": true,
+        "lon": -84.0788,
+        "lat": 9.9304,
+        "x": 536.2,
+        "y": 412.9,
+        "id": "c-san-josé"
+    },
+    {
+        "nom": "Panama City",
+        "pays": "PA",
+        "population": 1281000,
+        "capitale": true,
+        "lon": -79.535,
+        "lat": 8.97,
+        "x": 560.7,
+        "y": 420,
+        "id": "c-panama-city"
+    },
+    {
+        "nom": "Nizhny Novgorod",
+        "pays": "RU",
+        "population": 1278000,
+        "capitale": false,
+        "lon": 43.9981,
+        "lat": 56.335,
+        "x": 1190.8,
+        "y": 103.8,
+        "id": "c-nizhny-novgorod"
+    },
+    {
+        "nom": "Chifeng",
+        "pays": "CN",
+        "population": 1277000,
+        "capitale": false,
+        "lon": 118.948,
+        "lat": 42.272,
+        "x": 1577.2,
+        "y": 186.3,
+        "id": "c-chifeng"
+    },
+    {
+        "nom": "Munich",
+        "pays": "DE",
+        "population": 1275000,
+        "capitale": false,
+        "lon": 11.573,
+        "lat": 48.1319,
+        "x": 1053.8,
+        "y": 150.2,
+        "id": "c-munich"
+    },
+    {
+        "nom": "Huaiyin",
+        "pays": "CN",
+        "population": 1264000,
+        "capitale": false,
+        "lon": 119.066,
+        "lat": 33.5852,
+        "x": 1608.1,
+        "y": 243.3,
+        "id": "c-huaiyin"
+    },
+    {
+        "nom": "Stockholm",
+        "pays": "SE",
+        "population": 1264000,
+        "capitale": true,
+        "lon": 18.0663,
+        "lat": 59.3241,
+        "x": 1076.1,
+        "y": 88.3,
+        "id": "c-stockholm"
+    },
+    {
+        "nom": "Makassar",
+        "pays": "ID",
+        "population": 1262000,
+        "capitale": false,
+        "lon": 119.4301,
+        "lat": -5.138,
+        "x": 1662.2,
+        "y": 525.4,
+        "id": "c-makassar"
+    },
+    {
+        "nom": "Rajkot",
+        "pays": "IN",
+        "population": 1260000,
+        "capitale": false,
+        "lon": 70.7981,
+        "lat": 22.312,
+        "x": 1379.2,
+        "y": 322.2,
+        "id": "c-rajkot"
+    },
+    {
+        "nom": "Dhanbad",
+        "pays": "IN",
+        "population": 1246000,
+        "capitale": false,
+        "lon": 86.418,
+        "lat": 23.8023,
+        "x": 1460.5,
+        "y": 311.6,
+        "id": "c-dhanbad"
+    },
+    {
+        "nom": "Shiraz",
+        "pays": "IR",
+        "population": 1240000,
+        "capitale": false,
+        "lon": 52.5681,
+        "lat": 29.6319,
+        "x": 1273.6,
+        "y": 270.5,
+        "id": "c-shiraz"
+    },
+    {
+        "nom": "Geneva",
+        "pays": "CH",
+        "population": 1240000,
+        "capitale": false,
+        "lon": 6.14,
+        "lat": 46.21,
+        "x": 1029,
+        "y": 161.8,
+        "id": "c-geneva"
+    },
+    {
+        "nom": "Tianshui",
+        "pays": "CN",
+        "population": 1225000,
+        "capitale": false,
+        "lon": 105.918,
+        "lat": 34.602,
+        "x": 1538.1,
+        "y": 236.5,
+        "id": "c-tianshui"
+    },
+    {
+        "nom": "Liupanshui",
+        "pays": "CN",
+        "population": 1221000,
+        "capitale": false,
+        "lon": 104.8314,
+        "lat": 26.5964,
+        "x": 1552.7,
+        "y": 291.7,
+        "id": "c-liupanshui"
+    },
+    {
+        "nom": "Seville",
+        "pays": "ES",
+        "population": 1212045,
+        "capitale": false,
+        "lon": -5.98,
+        "lat": 37.405,
+        "x": 970.1,
+        "y": 217.8,
+        "id": "c-seville"
+    },
+    {
+        "nom": "Amritsar",
+        "pays": "IN",
+        "population": 1212000,
+        "capitale": false,
+        "lon": 74.868,
+        "lat": 31.6419,
+        "x": 1386.1,
+        "y": 256.6,
+        "id": "c-amritsar"
+    },
+    {
+        "nom": "Vila Velha",
+        "pays": "BR",
+        "population": 1209091,
+        "capitale": false,
+        "lon": -40.2902,
+        "lat": -20.338,
+        "x": 782.9,
+        "y": 637.5,
+        "id": "c-vila-velha"
+    },
+    {
+        "nom": "Almaty",
+        "pays": "KZ",
+        "population": 1209000,
+        "capitale": false,
+        "lon": 76.9131,
+        "lat": 43.3269,
+        "x": 1370.5,
+        "y": 179.6,
+        "id": "c-almaty"
+    },
+    {
+        "nom": "Rosario",
+        "pays": "AR",
+        "population": 1203000,
+        "capitale": false,
+        "lon": -60.6683,
+        "lat": -32.9492,
+        "x": 689.2,
+        "y": 726.3,
+        "id": "c-rosario"
+    },
+    {
+        "nom": "Allahabad",
+        "pays": "IN",
+        "population": 1201000,
+        "capitale": false,
+        "lon": 81.8381,
+        "lat": 25.4569,
+        "x": 1433.4,
+        "y": 299.8,
+        "id": "c-allahabad"
+    },
+    {
+        "nom": "Benin City",
+        "pays": "NG",
+        "population": 1190000,
+        "capitale": false,
+        "lon": 5.6181,
+        "lat": 6.3424,
+        "x": 1031.1,
+        "y": 439.6,
+        "id": "c-benin-city"
+    },
+    {
+        "nom": "Maceió",
+        "pays": "BR",
+        "population": 1186000,
+        "capitale": false,
+        "lon": -35.7319,
+        "lat": -9.6181,
+        "x": 802.8,
+        "y": 558.8,
+        "id": "c-maceió"
+    },
+    {
+        "nom": "Sofia",
+        "pays": "BG",
+        "population": 1185000,
+        "capitale": true,
+        "lon": 23.3147,
+        "lat": 42.6853,
+        "x": 1112.8,
+        "y": 183.6,
+        "id": "c-sofia"
+    },
+    {
+        "nom": "Banghazi",
+        "pays": "LY",
+        "population": 1180000,
+        "capitale": false,
+        "lon": 20.0648,
+        "lat": 32.1187,
+        "x": 1103.2,
+        "y": 253.3,
+        "id": "c-banghazi"
+    },
+    {
+        "nom": "Raleigh",
+        "pays": "US",
+        "population": 1163515,
+        "capitale": false,
+        "lon": -78.647,
+        "lat": 35.7727,
+        "x": 603,
+        "y": 228.6,
+        "id": "c-raleigh"
+    },
+    {
+        "nom": "Prague",
+        "pays": "CZ",
+        "population": 1162000,
+        "capitale": true,
+        "lon": 14.4229,
+        "lat": 50.087,
+        "x": 1066,
+        "y": 138.6,
+        "id": "c-prague"
+    },
+    {
+        "nom": "Austin",
+        "pays": "US",
+        "population": 1161000,
+        "capitale": false,
+        "lon": -97.7447,
+        "lat": 30.2689,
+        "x": 492.7,
+        "y": 266.1,
+        "id": "c-austin"
+    },
+    {
+        "nom": "Glasgow",
+        "pays": "GB",
+        "population": 1160000,
+        "capitale": false,
+        "lon": -4.2391,
+        "lat": 55.8623,
+        "x": 981.5,
+        "y": 106.3,
+        "id": "c-glasgow"
+    },
+    {
+        "nom": "Ouagadougou",
+        "pays": "BF",
+        "population": 1149000,
+        "capitale": true,
+        "lon": -1.5267,
+        "lat": 12.3723,
+        "x": 991.6,
+        "y": 394.8,
+        "id": "c-ouagadougou"
+    },
+    {
+        "nom": "Ottawa",
+        "pays": "CA",
+        "population": 1145000,
+        "capitale": true,
+        "lon": -75.702,
+        "lat": 45.4186,
+        "x": 640.6,
+        "y": 166.6,
+        "id": "c-ottawa"
+    },
+    {
+        "nom": "Adelaide",
+        "pays": "AU",
+        "population": 1145000,
+        "capitale": false,
+        "lon": 138.5981,
+        "lat": -34.933,
+        "x": 1702.8,
+        "y": 739.8,
+        "id": "c-adelaide"
+    },
+    {
+        "nom": "Torreón",
+        "pays": "MX",
+        "population": 1144000,
+        "capitale": false,
+        "lon": -103.4219,
+        "lat": 25.572,
+        "x": 452.5,
+        "y": 299,
+        "id": "c-torreón"
+    },
+    {
+        "nom": "Srinagar",
+        "pays": "IN",
+        "population": 1140000,
+        "capitale": false,
+        "lon": 74.8283,
+        "lat": 34.0695,
+        "x": 1381.2,
+        "y": 240.1,
+        "id": "c-srinagar"
+    },
+    {
+        "nom": "Vijayawada",
+        "pays": "IN",
+        "population": 1137000,
+        "capitale": false,
+        "lon": 80.6281,
+        "lat": 16.5219,
+        "x": 1439.1,
+        "y": 364.2,
+        "id": "c-vijayawada"
+    },
+    {
+        "nom": "Samara",
+        "pays": "RU",
+        "population": 1137000,
+        "capitale": false,
+        "lon": 50.1493,
+        "lat": 53.197,
+        "x": 1223.7,
+        "y": 120.9,
+        "id": "c-samara"
+    },
+    {
+        "nom": "Omsk",
+        "pays": "RU",
+        "population": 1135000,
+        "capitale": false,
+        "lon": 73.398,
+        "lat": 54.9919,
+        "x": 1322.2,
+        "y": 111,
+        "id": "c-omsk"
+    },
+    {
+        "nom": "Yulin",
+        "pays": "CN",
+        "population": 1127000,
+        "capitale": false,
+        "lon": 110.1481,
+        "lat": 22.6319,
+        "x": 1589.3,
+        "y": 319.9,
+        "id": "c-yulin"
+    },
+    {
+        "nom": "Kazan",
+        "pays": "RU",
+        "population": 1115000,
+        "capitale": false,
+        "lon": 49.1244,
+        "lat": 55.7519,
+        "x": 1214.2,
+        "y": 106.9,
+        "id": "c-kazan"
+    },
+    {
+        "nom": "Helsinki",
+        "pays": "FI",
+        "population": 1115000,
+        "capitale": true,
+        "lon": 24.9325,
+        "lat": 60.1638,
+        "x": 1104.2,
+        "y": 84.1,
+        "id": "c-helsinki"
+    },
+    {
+        "nom": "Aurangabad",
+        "pays": "IN",
+        "population": 1113000,
+        "capitale": false,
+        "lon": 75.3289,
+        "lat": 19.8617,
+        "x": 1406.6,
+        "y": 339.9,
+        "id": "c-aurangabad"
+    },
+    {
+        "nom": "Calgary",
+        "pays": "CA",
+        "population": 1110000,
+        "capitale": false,
+        "lon": -114.0819,
+        "lat": 51.0849,
+        "x": 481.9,
+        "y": 132.9,
+        "id": "c-calgary"
+    },
+    {
+        "nom": "Zürich",
+        "pays": "CH",
+        "population": 1108000,
+        "capitale": false,
+        "lon": 8.5481,
+        "lat": 47.3819,
+        "x": 1040,
+        "y": 154.7,
+        "id": "c-zürich"
+    },
+    {
+        "nom": "Yerevan",
+        "pays": "AM",
+        "population": 1102000,
+        "capitale": true,
+        "lon": 44.5116,
+        "lat": 40.1831,
+        "x": 1218.9,
+        "y": 199.6,
+        "id": "c-yerevan"
+    },
+    {
+        "nom": "Ankang",
+        "pays": "CN",
+        "population": 1100000,
+        "capitale": false,
+        "lon": 109.02,
+        "lat": 32.68,
+        "x": 1559.3,
+        "y": 249.5,
+        "id": "c-ankang"
+    },
+    {
+        "nom": "Mogadishu",
+        "pays": "SO",
+        "population": 1100000,
+        "capitale": true,
+        "lon": 45.3647,
+        "lat": 2.0686,
+        "x": 1251.9,
+        "y": 471.5,
+        "id": "c-mogadishu"
+    },
+    {
+        "nom": "Tbilisi",
+        "pays": "GE",
+        "population": 1100000,
+        "capitale": true,
+        "lon": 44.7888,
+        "lat": 41.727,
+        "x": 1218.1,
+        "y": 189.7,
+        "id": "c-tbilisi"
+    },
+    {
+        "nom": "Huambo",
+        "pays": "AO",
+        "population": 1100000,
+        "capitale": false,
+        "lon": 15.7581,
+        "lat": -12.748,
+        "x": 1086.5,
+        "y": 582,
+        "id": "c-huambo"
+    },
+    {
+        "nom": "Belgrade",
+        "pays": "RS",
+        "population": 1099000,
+        "capitale": true,
+        "lon": 20.466,
+        "lat": 44.8206,
+        "x": 1097.6,
+        "y": 170.3,
+        "id": "c-belgrade"
+    },
+    {
+        "nom": "Bhilai",
+        "pays": "IN",
+        "population": 1097000,
+        "capitale": false,
+        "lon": 81.3722,
+        "lat": 21.2113,
+        "x": 1437.4,
+        "y": 330.2,
+        "id": "c-bhilai"
+    },
+    {
+        "nom": "Chelyabinsk",
+        "pays": "RU",
+        "population": 1091000,
+        "capitale": false,
+        "lon": 61.4367,
+        "lat": 55.1569,
+        "x": 1269.3,
+        "y": 110.1,
+        "id": "c-chelyabinsk"
+    },
+    {
+        "nom": "Natal",
+        "pays": "BR",
+        "population": 1088000,
+        "capitale": false,
+        "lon": -35.242,
+        "lat": -5.7781,
+        "x": 804.7,
+        "y": 530.2,
+        "id": "c-natal"
+    },
+    {
+        "nom": "Dushanbe",
+        "pays": "TJ",
+        "population": 1086244,
+        "capitale": true,
+        "lon": 68.7739,
+        "lat": 38.56,
+        "x": 1341.6,
+        "y": 210.2,
+        "id": "c-dushanbe"
+    },
+    {
+        "nom": "København",
+        "pays": "DK",
+        "population": 1085000,
+        "capitale": true,
+        "lon": 12.5615,
+        "lat": 55.6805,
+        "x": 1054.8,
+        "y": 107.3,
+        "id": "c-københavn"
+    },
+    {
+        "nom": "Memphis",
+        "pays": "US",
+        "population": 1081000,
+        "capitale": false,
+        "lon": -90.0288,
+        "lat": 35.1447,
+        "x": 544,
+        "y": 232.8,
+        "id": "c-memphis"
+    },
+    {
+        "nom": "Amman",
+        "pays": "JO",
+        "population": 1060000,
+        "capitale": true,
+        "lon": 35.9314,
+        "lat": 31.952,
+        "x": 1185,
+        "y": 254.5,
+        "id": "c-amman"
+    },
+    {
+        "nom": "Dublin",
+        "pays": "IE",
+        "population": 1059000,
+        "capitale": true,
+        "lon": -6.257,
+        "lat": 53.3467,
+        "x": 972.1,
+        "y": 120,
+        "id": "c-dublin"
+    },
+    {
+        "nom": "Edmonton",
+        "pays": "CA",
+        "population": 1058000,
+        "capitale": false,
+        "lon": -113.5019,
+        "lat": 53.552,
+        "x": 495.3,
+        "y": 118.9,
+        "id": "c-edmonton"
+    },
+    {
+        "nom": "Sholapur",
+        "pays": "IN",
+        "population": 1057000,
+        "capitale": false,
+        "lon": 75.8981,
+        "lat": 17.6724,
+        "x": 1412.1,
+        "y": 355.8,
+        "id": "c-sholapur"
+    },
+    {
+        "nom": "Rostov",
+        "pays": "RU",
+        "population": 1052000,
+        "capitale": false,
+        "lon": 39.7107,
+        "lat": 47.2366,
+        "x": 1186,
+        "y": 155.5,
+        "id": "c-rostov"
+    },
+    {
+        "nom": "Dnipro",
+        "pays": "UA",
+        "population": 1050000,
+        "capitale": false,
+        "lon": 34.9981,
+        "lat": 48.4819,
+        "x": 1162.3,
+        "y": 148.1,
+        "id": "c-dnipro"
+    },
+    {
+        "nom": "Xining",
+        "pays": "CN",
+        "population": 1048000,
+        "capitale": false,
+        "lon": 101.7681,
+        "lat": 36.6219,
+        "x": 1511.3,
+        "y": 223,
+        "id": "c-xining"
+    },
+    {
+        "nom": "Norfolk",
+        "pays": "US",
+        "population": 1047869,
+        "capitale": false,
+        "lon": -76.28,
+        "lat": 36.85,
+        "x": 617.3,
+        "y": 221.4,
+        "id": "c-norfolk"
+    },
+    {
+        "nom": "Lille",
+        "pays": "FR",
+        "population": 1044000,
+        "capitale": false,
+        "lon": 3.0781,
+        "lat": 50.6519,
+        "x": 1014,
+        "y": 135.3,
+        "id": "c-lille"
+    },
+    {
+        "nom": "Ranchi",
+        "pays": "IN",
+        "population": 1044000,
+        "capitale": false,
+        "lon": 85.3281,
+        "lat": 23.372,
+        "x": 1455.4,
+        "y": 314.6,
+        "id": "c-ranchi"
+    },
+    {
+        "nom": "Monrovia",
+        "pays": "LR",
+        "population": 1041000,
+        "capitale": true,
+        "lon": -10.7997,
+        "lat": 6.3146,
+        "x": 940.2,
+        "y": 439.8,
+        "id": "c-monrovia"
+    },
+    {
+        "nom": "São Luís",
+        "pays": "BR",
+        "population": 1038000,
+        "capitale": false,
+        "lon": -44.2679,
+        "lat": -2.514,
+        "x": 754.2,
+        "y": 505.8,
+        "id": "c-são-luís"
+    },
+    {
+        "nom": "Amsterdam",
+        "pays": "NL",
+        "population": 1031000,
+        "capitale": true,
+        "lon": 4.9147,
+        "lat": 52.3519,
+        "x": 1022.1,
+        "y": 125.6,
+        "id": "c-amsterdam"
+    },
+    {
+        "nom": "Jerusalem",
+        "pays": "IL",
+        "population": 1029300,
+        "capitale": true,
+        "lon": 35.2066,
+        "lat": 31.7784,
+        "x": 1181.4,
+        "y": 255.7,
+        "id": "c-jerusalem"
+    },
+    {
+        "nom": "Guatemala City",
+        "pays": "GT",
+        "population": 1024000,
+        "capitale": true,
+        "lon": -90.5289,
+        "lat": 14.6231,
+        "x": 504.9,
+        "y": 378.2,
+        "id": "c-guatemala-city"
+    },
+    {
+        "nom": "Florianópolis",
+        "pays": "BR",
+        "population": 1023000,
+        "capitale": false,
+        "lon": -48.522,
+        "lat": -27.578,
+        "x": 745.2,
+        "y": 689.2,
+        "id": "c-florianópolis"
+    },
+    {
+        "nom": "Port Elizabeth",
+        "pays": "ZA",
+        "population": 1021000,
+        "capitale": false,
+        "lon": 25.5981,
+        "lat": -33.9681,
+        "x": 1130.5,
+        "y": 733.2,
+        "id": "c-port-elizabeth"
+    },
+    {
+        "nom": "Port Harcourt",
+        "pays": "NG",
+        "population": 1020000,
+        "capitale": false,
+        "lon": 7.0081,
+        "lat": 4.8119,
+        "x": 1038.9,
+        "y": 451,
+        "id": "c-port-harcourt"
+    },
+    {
+        "nom": "Jiamusi",
+        "pays": "CN",
+        "population": 1020000,
+        "capitale": false,
+        "lon": 130.3481,
+        "lat": 46.832,
+        "x": 1612.3,
+        "y": 158,
+        "id": "c-jiamusi"
+    },
+    {
+        "nom": "Bridgeport",
+        "pays": "US",
+        "population": 1018000,
+        "capitale": false,
+        "lon": -73.2019,
+        "lat": 41.1819,
+        "x": 642.3,
+        "y": 193.2,
+        "id": "c-bridgeport"
+    },
+    {
+        "nom": "Ufa",
+        "pays": "RU",
+        "population": 1018000,
+        "capitale": false,
+        "lon": 56.0381,
+        "lat": 54.7919,
+        "x": 1246.4,
+        "y": 112.1,
+        "id": "c-ufa"
+    },
+    {
+        "nom": "Hengyang",
+        "pays": "CN",
+        "population": 1016000,
+        "capitale": false,
+        "lon": 112.5881,
+        "lat": 26.882,
+        "x": 1592.9,
+        "y": 289.7,
+        "id": "c-hengyang"
+    },
+    {
+        "nom": "Buffalo",
+        "pays": "US",
+        "population": 1016000,
+        "capitale": false,
+        "lon": -78.8819,
+        "lat": 42.8819,
+        "x": 618.8,
+        "y": 182.4,
+        "id": "c-buffalo"
+    },
+    {
+        "nom": "Medina",
+        "pays": "SA",
+        "population": 1010000,
+        "capitale": false,
+        "lon": 39.5781,
+        "lat": 24.5019,
+        "x": 1210.4,
+        "y": 306.6,
+        "id": "c-medina"
+    },
+    {
+        "nom": "Fez",
+        "pays": "MA",
+        "population": 1002000,
+        "capitale": false,
+        "lon": -5.0023,
+        "lat": 34.0565,
+        "x": 974.5,
+        "y": 240.2,
+        "id": "c-fez"
+    },
+    {
+        "nom": "Da Nang",
+        "pays": "VN",
+        "population": 1000000,
+        "capitale": false,
+        "lon": 108.25,
+        "lat": 16.06,
+        "x": 1590.1,
+        "y": 367.6,
+        "id": "c-da-nang"
+    },
+    {
+        "nom": "Baoshan",
+        "pays": "CN",
+        "population": 1000000,
+        "capitale": false,
+        "lon": 99.15,
+        "lat": 25.12,
+        "x": 1525.8,
+        "y": 302.2,
+        "id": "c-baoshan"
+    },
+    {
+        "nom": "Aden",
+        "pays": "YE",
+        "population": 1000000,
+        "capitale": false,
+        "lon": 45.0095,
+        "lat": 12.7797,
+        "x": 1247.1,
+        "y": 391.8,
+        "id": "c-aden"
+    }
 ]
 
 const L_sommets = [
-  { nom: "Everest",            lat:  27.9881, lon:   86.9250 },
-  { nom: "K2",                 lat:  35.8825, lon:   76.5133 },
-  { nom: "Dhaulagiri",         lat:  28.6967, lon:   83.4875 },
-  { nom: "Nanda Devi",         lat:  30.3764, lon:   79.9709 },
-  { nom: "Minya Konka",        lat:  29.5961, lon:  101.8794 },
-  { nom: "Aconcagua",          lat: -32.6532, lon:  -70.0109 },
-  { nom: "Kailash",            lat:  31.0675, lon:   81.3119 },
-  { nom: "Volcan Chimborazo",  lat:  -1.4692, lon:  -78.8175 },
-  { nom: "Denali",             lat:  63.0695, lon: -151.0074 },
-  { nom: "Kilimanjaro",        lat:  -3.0674, lon:   37.3556 },
-  { nom: "Elbrouz",            lat:  43.3550, lon:   42.4378 },
-  { nom: "mont Kenya",         lat:  -0.1521, lon:   37.3084 },
-  { nom: "Pico Bolívar",       lat:   8.5435, lon:  -71.0392 },
-  { nom: "Puncak Jaya",        lat:  -4.0833, lon:  137.1833 },
-  { nom: "mont Blanc",         lat:  45.8326, lon:    6.8652 },
-  { nom: "Klioutchevskoï",     lat:  56.0561, lon:  160.6381 },
-  { nom: "Ras Dashan",         lat:  13.2417, lon:   38.3750 },
-  { nom: "mont Béloukha",      lat:  49.8069, lon:   86.5883 },
-  { nom: "mont Whitney",       lat:  36.5786, lon: -118.2920 },
-  { nom: "mont Elbert",        lat:  39.1178, lon: -106.4454 },
-  { nom: "mont Shasta",        lat:  41.4092, lon: -122.1949 },
-  { nom: "mont Elgon",         lat:   1.1333, lon:   34.5583 },
-  { nom: "Jbel Toubkal",       lat:  31.0592, lon:   -7.9153 },
-  { nom: "mont Kinabalu",      lat:   6.0750, lon:  116.5583 },
-  { nom: "Thabana Ntlenyana",  lat: -29.4667, lon:   29.2667 },
-  { nom: "mont Hood",          lat:  45.3736, lon: -121.6959 },
+  { "nom": "Everest", "lat": 27.9881, "lon": 86.925, "id": "mt-everest", "alt_m": 8848 },
+  { "nom": "K2", "lat": 35.8825, "lon": 76.5133, "id": "mt-k2", "alt_m": 8611 },
+  { "nom": "Dhaulagiri", "lat": 28.6967, "lon": 83.4875, "id": "mt-dhaulagiri", "alt_m": 8172 },
+  { "nom": "Nanda Devi", "lat": 30.3764, "lon": 79.9709, "id": "mt-nanda-devi", "alt_m": 7817 },
+  { "nom": "Minya Konka", "lat": 29.5961, "lon": 101.8794, "id": "mt-minya-konka", "alt_m": 7556 },
+  { "nom": "Aconcagua", "lat": -32.6532, "lon": -70.0109, "id": "mt-aconcagua", "alt_m": 6959 },
+  { "nom": "Kailash", "lat": 31.0675, "lon": 81.3119, "id": "mt-kailash", "alt_m": 6638 },
+  { "nom": "Volcan Chimborazo", "lat": -1.4692, "lon": -78.8175, "id": "mt-volcan-chimborazo", "alt_m": 6267 },
+  { "nom": "Denali", "lat": 63.0695, "lon": -151.0074, "id": "mt-denali", "alt_m": 6194 },
+  { "nom": "Kilimanjaro", "lat": -3.0674, "lon": 37.3556, "id": "mt-kilimanjaro", "alt_m": 5895 },
+  { "nom": "Elbrouz", "lat": 43.355, "lon": 42.4378, "id": "mt-elbrouz", "alt_m": 5642 },
+  { "nom": "mont Kenya", "lat": -0.1521, "lon": 37.3084, "id": "mt-mont-kenya", "alt_m": 5199 },
+  { "nom": "Pico Bolívar", "lat": 8.5435, "lon": -71.0392, "id": "mt-pico-bolívar", "alt_m": 4980 },
+  { "nom": "Puncak Jaya", "lat": -4.0833, "lon": 137.1833, "id": "mt-puncak-jaya", "alt_m": 4884 },
+  { "nom": "mont Blanc", "lat": 45.8326, "lon": 6.8652, "id": "mt-mont-blanc", "alt_m": 4807 },
+  { "nom": "Klioutchevskoï", "lat": 56.0561, "lon": 160.6381, "id": "mt-klioutchevskoï", "alt_m": 4750 },
+  { "nom": "Ras Dashan", "lat": 13.2417, "lon": 38.375, "id": "mt-ras-dashan", "alt_m": 4533 },
+  { "nom": "mont Béloukha", "lat": 49.8069, "lon": 86.5883, "id": "mt-mont-béloukha", "alt_m": 4506 },
+  { "nom": "mont Whitney", "lat": 36.5786, "lon": -118.292, "id": "mt-mont-whitney", "alt_m": 4421 },
+  { "nom": "mont Elbert", "lat": 39.1178, "lon": -106.4454, "id": "mt-mont-elbert", "alt_m": 4402 },
+  { "nom": "mont Shasta", "lat": 41.4092, "lon": -122.1949, "id": "mt-mont-shasta", "alt_m": 4322 },
+  { "nom": "mont Elgon", "lat": 1.1333, "lon": 34.5583, "id": "mt-mont-elgon", "alt_m": 4321 },
+  { "nom": "Jbel Toubkal", "lat": 31.0592, "lon": -7.9153, "id": "mt-jbel-toubkal", "alt_m": 4165 },
+  { "nom": "mont Kinabalu", "lat": 6.075, "lon": 116.5583, "id": "mt-mont-kinabalu", "alt_m": 4101 },
+  { "nom": "Thabana Ntlenyana", "lat": -29.4667, "lon": 29.2667, "id": "mt-thabana-ntlenyana", "alt_m": 3482 },
+  { "nom": "mont Hood", "lat": 45.3736, "lon": -121.6959, "id": "mt-mont-hood", "alt_m": 3426 }
 ];
 
-const SOMMETS = [
-  {
-    "fr": "Ascraeus Mons",
-    "en": "Ascraeus Mons",
-    "alt": 18225,
-    "lat": 11.92,
-    "lon": 255.92
-  },
-  {
-    "fr": "mont Blackburn",
-    "en": "Mount Blackburn",
-    "alt": 16390,
-    "lat": 61.731908333,
-    "lon": -143.439297222
-  },
-  {
-    "fr": "aiguille Crestone",
-    "en": "Crestone Needle",
-    "alt": 14203,
-    "lat": 37.964722222,
-    "lon": -105.576666666
-  },
-  {
-    "fr": "mont Belford",
-    "en": "Mount Belford",
-    "alt": 14203,
-    "lat": 38.960555555,
-    "lon": -106.360833333
-  },
-  {
-    "fr": "mont Bross",
-    "en": "Mount Bross",
-    "alt": 14178,
-    "lat": 39.3353,
-    "lon": -106.107
-  },
-  {
-    "fr": "pic Kit Carson",
-    "en": "Kit Carson Peak",
-    "alt": 14171,
-    "lat": 37.979722222,
-    "lon": -105.6025
-  },
-  {
-    "fr": "El Diente Peak",
-    "en": "El Diente Peak",
-    "alt": 14165,
-    "lat": 37.839444444,
-    "lon": -108.005277777
-  },
-  {
-    "fr": "pic Tabeguache",
-    "en": "Tabeguache Peak",
-    "alt": 14162,
-    "lat": 38.625555555,
-    "lon": -106.250833333
-  },
-  {
-    "fr": "mont Sill",
-    "en": "Mount Sill",
-    "alt": 14159,
-    "lat": 37.094377777,
-    "lon": -118.502883333
-  },
-  {
-    "fr": "mont Democrat",
-    "en": "Mount Democrat",
-    "alt": 14155,
-    "lat": 39.339722222,
-    "lon": -106.14
-  },
-  {
-    "fr": "mont Russell",
-    "en": "Mount Russell",
-    "alt": 14094,
-    "lat": 36.59,
-    "lon": -118.290833333
-  },
-  {
-    "fr": "pointe Challenger",
-    "en": "Challenger Point",
-    "alt": 14087,
-    "lat": 37.980277777,
-    "lon": -105.606666666
-  },
-  {
-    "fr": "Missouri Mountain",
-    "en": "Missouri Mountain",
-    "alt": 14074,
-    "lat": 38.9475,
-    "lon": -106.378611111
-  },
-  {
-    "fr": "pic Sunlight",
-    "en": "Sunlight Peak",
-    "alt": 14065,
-    "lat": 37.627222222,
-    "lon": -107.595833333
-  },
-  {
-    "fr": "Split Mountain",
-    "en": "Split Mountain",
-    "alt": 14064,
-    "lat": 37.020833333,
-    "lon": -118.422222222
-  },
-  {
-    "fr": "pointe Ellingwood",
-    "en": "Ellingwood Point",
-    "alt": 14048,
-    "lat": 37.5825,
-    "lon": -105.4925
-  },
-  {
-    "fr": "mont Lindsey",
-    "en": "Mount Lindsey",
-    "alt": 14048,
-    "lat": 37.583611111,
-    "lon": -105.445
-  },
-  {
-    "fr": "pic Little Bear",
-    "en": "Little Bear Peak",
-    "alt": 14043,
-    "lat": 37.566666666,
-    "lon": -105.497222222
-  },
-  {
-    "fr": "mont Sherman",
-    "en": "Mount Sherman",
-    "alt": 14043,
-    "lat": 39.225,
-    "lon": -106.169722222
-  },
-  {
-    "fr": "pic Redcloud",
-    "en": "Redcloud Peak",
-    "alt": 14041,
-    "lat": 37.940833333,
-    "lon": -107.421388888
-  },
-  {
-    "fr": "mont Langley",
-    "en": "Mount Langley",
-    "alt": 14032,
-    "lat": 36.523333333,
-    "lon": -118.238888888
-  },
-  {
-    "fr": "mont Tyndall",
-    "en": "Mount Tyndall",
-    "alt": 14025,
-    "lat": 36.655,
-    "lon": -118.337
-  },
-  {
-    "fr": "pic Pyramid",
-    "en": "Pyramid Peak",
-    "alt": 14025,
-    "lat": 39.0717,
-    "lon": -106.95
-  },
-  {
-    "fr": "Middle Palisade",
-    "en": "Middle Palisade",
-    "alt": 14018,
-    "lat": 37.0705,
-    "lon": -118.4682
-  },
-  {
-    "fr": "pic Huron",
-    "en": "Huron Peak",
-    "alt": 14012,
-    "lat": 38.945555555,
-    "lon": -106.438055555
-  },
-  {
-    "fr": "Thunderbolt Peak",
-    "en": "Thunderbolt Peak",
-    "alt": 14009,
-    "lat": 37.098,
-    "lon": -118.518
-  },
-  {
-    "fr": "mont de l'Holy Cross",
-    "en": "Mount of the Holy Cross",
-    "alt": 14007,
-    "lat": 39.466944444,
-    "lon": -106.481666666
-  },
-  {
-    "fr": "pic Sunshine",
-    "en": "Sunshine Peak",
-    "alt": 14007,
-    "lat": 37.922777777,
-    "lon": -107.422777777
-  },
-  {
-    "fr": "Mount Barnard",
-    "en": "Mount Barnard",
-    "alt": 13996,
-    "lat": 36.628547222,
-    "lon": -118.321202777
-  },
-  {
-    "fr": "Mount Humphreys",
-    "en": "Mount Humphreys",
-    "alt": 13992,
-    "lat": 37.270547222,
-    "lon": -118.672997222
-  },
-  {
-    "fr": "Columbia Point",
-    "en": "Columbia Point",
-    "alt": 13986,
-    "lat": 37.9789,
-    "lon": -105.598
-  },
-  {
-    "fr": "Mount Keith",
-    "en": "Mount Keith",
-    "alt": 13982,
-    "lat": 36.7001,
-    "lon": -118.344
-  },
-  {
-    "fr": "Mount Stanford",
-    "en": "Mount Stanford",
-    "alt": 13979,
-    "lat": 36.7038,
-    "lon": -118.396
-  },
-  {
-    "fr": "Pigeon Peak",
-    "en": "Pigeon Peak",
-    "alt": 13978,
-    "lat": 37.6325,
-    "lon": -107.646111111
-  },
-  {
-    "fr": "Mount Stevens (Alaska)",
-    "en": "Mount Stevens (Alaska)",
-    "alt": 13966,
-    "lat": 62.9205,
-    "lon": -151.067
-  },
-  {
-    "fr": "French Mountain",
-    "en": "French Mountain",
-    "alt": 13966,
-    "lat": 39.1286,
-    "lon": -106.482
-  },
-  {
-    "fr": "Fletcher Mountain",
-    "en": "Fletcher Mountain",
-    "alt": 13958,
-    "lat": 39.4033,
-    "lon": -106.129
-  },
-  {
-    "fr": "Ice Mountain (Colorado)",
-    "en": "Ice Mountain (Colorado)",
-    "alt": 13958,
-    "lat": 38.9144,
-    "lon": -106.437
-  },
-  {
-    "fr": "Pacific Peak",
-    "en": "Pacific Peak",
-    "alt": 13957,
-    "lat": 39.4231,
-    "lon": -106.123
-  },
-  {
-    "fr": "Mount Hope (Colorado)",
-    "en": "Mount Hope (Colorado)",
-    "alt": 13939,
-    "lat": 39.0211,
-    "lon": -106.42
-  },
-  {
-    "fr": "Mount Adams",
-    "en": "Mount Adams",
-    "alt": 13937,
-    "lat": 38.0075,
-    "lon": -105.605
-  },
-  {
-    "fr": "Mount LeConte",
-    "en": "Mount LeConte",
-    "alt": 13936,
-    "lat": 36.5416166,
-    "lon": -118.2522251
-  },
-  {
-    "fr": "Mount Meeker",
-    "en": "Mount Meeker",
-    "alt": 13916,
-    "lat": 40.248611111,
-    "lon": -105.605
-  },
-  {
-    "fr": "Casco Peak",
-    "en": "Casco Peak",
-    "alt": 13915,
-    "lat": 39.1142,
-    "lon": -106.494
-  },
-  {
-    "fr": "Red Mountain",
-    "en": "Red Mountain",
-    "alt": 13914,
-    "lat": 37.1122,
-    "lon": -105.181
-  },
-  {
-    "fr": "Emerald Peak",
-    "en": "Emerald Peak",
-    "alt": 13911,
-    "lat": 38.9289,
-    "lon": -106.381
-  },
-  {
-    "fr": "Horseshoe Mountain (Colorado)",
-    "en": "Horseshoe Mountain (Colorado)",
-    "alt": 13905,
-    "lat": 39.1858,
-    "lon": -106.185
-  },
-  {
-    "fr": "mont Agassiz",
-    "en": "Mount Agassiz",
-    "alt": 13899,
-    "lat": 37.1116,
-    "lon": -118.531
-  },
-  {
-    "fr": "Junction Peak",
-    "en": "Junction Peak",
-    "alt": 13894,
-    "lat": 36.690961944,
-    "lon": -118.366281944
-  },
-  {
-    "fr": "Cronin Peak",
-    "en": "Cronin Peak",
-    "alt": 13877,
-    "lat": 38.6556,
-    "lon": -106.283
-  },
-  {
-    "fr": "Mount Buckskin",
-    "en": "Mount Buckskin",
-    "alt": 13872,
-    "lat": 39.3186,
-    "lon": -106.147
-  },
-  {
-    "fr": "Jones Mountain",
-    "en": "Jones Mountain",
-    "alt": 13866,
-    "lat": 37.8964,
-    "lon": -107.526
-  },
-  {
-    "fr": "Clinton Peak",
-    "en": "Clinton Peak",
-    "alt": 13864,
-    "lat": 39.3683,
-    "lon": -106.149
-  },
-  {
-    "fr": "Dyer Mountain",
-    "en": "Dyer Mountain",
-    "alt": 13862,
-    "lat": 39.2397,
-    "lon": -106.183
-  },
-  {
-    "fr": "Norman Clyde Peak",
-    "en": "Norman Clyde Peak",
-    "alt": 13861,
-    "lat": 37.074933333,
-    "lon": -118.472880555
-  },
-  {
-    "fr": "Crystal Peak",
-    "en": "Crystal Peak",
-    "alt": 13859,
-    "lat": 39.4344,
-    "lon": -106.114
-  },
-  {
-    "fr": "Mount Edwards",
-    "en": "Mount Edwards",
-    "alt": 13856,
-    "lat": 39.6364,
-    "lon": -105.794
-  },
-  {
-    "fr": "California Peak",
-    "en": "California Peak",
-    "alt": 13855,
-    "lat": 37.6142,
-    "lon": -105.499
-  },
-  {
-    "fr": "Mount Oklahoma",
-    "en": "Mount Oklahoma",
-    "alt": 13852,
-    "lat": 39.1789,
-    "lon": -106.506
-  },
-  {
-    "fr": "Mount Mallory",
-    "en": "Mount Mallory",
-    "alt": 13851,
-    "lat": 36.5488,
-    "lon": -118.263
-  },
-  {
-    "fr": "Half Peak",
-    "en": "Half Peak",
-    "alt": 13848,
-    "lat": 37.86416667,
-    "lon": -107.46611111
-  },
-  {
-    "fr": "Turret Peak",
-    "en": "Turret Peak",
-    "alt": 13841,
-    "lat": 37.6275,
-    "lon": -107.64
-  },
-  {
-    "fr": "Mount Darwin",
-    "en": "Mount Darwin",
-    "alt": 13837,
-    "lat": 37.1669,
-    "lon": -118.672
-  },
-  {
-    "fr": "Jupiter Mountain",
-    "en": "Jupiter Mountain",
-    "alt": 13836,
-    "lat": 37.6125,
-    "lon": -107.592
-  },
-  {
-    "fr": "mont Silverheels",
-    "en": "Mount Silverheels",
-    "alt": 13829,
-    "lat": 39.339166666,
-    "lon": -106.005277777
-  },
-  {
-    "fr": "Rio Grande Pyramid",
-    "en": "Rio Grande Pyramid",
-    "alt": 13827,
-    "lat": 37.679722222,
-    "lon": -107.3925
-  },
-  {
-    "fr": "Teakettle Mountain",
-    "en": "Teakettle Mountain",
-    "alt": 13825,
-    "lat": 38.0008,
-    "lon": -107.762
-  },
-  {
-    "fr": "Dallas Peak",
-    "en": "Dallas Peak",
-    "alt": 13815,
-    "lat": 37.9881,
-    "lon": -107.824
-  },
-  {
-    "fr": "Niagara Peak",
-    "en": "Niagara Peak",
-    "alt": 13812,
-    "lat": 37.8894,
-    "lon": -107.533
-  },
-  {
-    "fr": "Arrow Peak",
-    "en": "Arrow Peak",
-    "alt": 13809,
-    "lat": 37.6928,
-    "lon": -107.61
-  },
-  {
-    "fr": "Mount Kaweah",
-    "en": "Mount Kaweah",
-    "alt": 13807,
-    "lat": 36.5261,
-    "lon": -118.478
-  },
-  {
-    "fr": "Mount McAdie",
-    "en": "Mount McAdie",
-    "alt": 13805,
-    "lat": 36.5505,
-    "lon": -118.277
-  },
-  {
-    "fr": "Rito Alto Peak",
-    "en": "Rito Alto Peak",
-    "alt": 13803,
-    "lat": 38.1028,
-    "lon": -105.662
-  },
-  {
-    "fr": "Garfield Peak (Colorado)",
-    "en": "Garfield Peak (Colorado)",
-    "alt": 13787,
-    "lat": 39.0305,
-    "lon": -106.595
-  },
-  {
-    "fr": "The Sawtooth",
-    "en": "The Sawtooth",
-    "alt": 13786,
-    "lat": 39.590833333,
-    "lon": -105.664166666
-  },
-  {
-    "fr": "Mount Irvine",
-    "en": "Mount Irvine",
-    "alt": 13786,
-    "lat": 36.5558,
-    "lon": -118.263
-  },
-  {
-    "fr": "mont Winchell",
-    "en": "Mount Winchell",
-    "alt": 13781,
-    "lat": 37.1033,
-    "lon": -118.526
-  },
-  {
-    "fr": "Peak 13,762",
-    "en": "Peak 13,762",
-    "alt": 13769,
-    "lat": 38.9071,
-    "lon": -106.368
-  },
-  {
-    "fr": "Mount Morgan",
-    "en": "Mount Morgan",
-    "alt": 13754,
-    "lat": 37.4053,
-    "lon": -118.733
-  },
-  {
-    "fr": "Mount Gabb",
-    "en": "Mount Gabb",
-    "alt": 13747,
-    "lat": 37.376666666,
-    "lon": -118.8025
-  },
-  {
-    "fr": "pic Fremont",
-    "en": "Fremont Peak",
-    "alt": 13745,
-    "lat": 43.1247,
-    "lon": -109.618
-  },
-  {
-    "fr": "Argentine Peak",
-    "en": "Argentine Peak",
-    "alt": 13743,
-    "lat": 39.612211111,
-    "lon": -105.777094444
-  },
-  {
-    "fr": "Bear Creek Spire",
-    "en": "Bear Creek Spire",
-    "alt": 13726,
-    "lat": 37.368,
-    "lon": -118.768
-  },
-  {
-    "fr": "Mount Warren",
-    "en": "Mount Warren",
-    "alt": 13722,
-    "lat": 43.163611111,
-    "lon": -109.628055555
-  },
-  {
-    "fr": "Mount Mendel",
-    "en": "Mount Mendel",
-    "alt": 13716,
-    "lat": 37.1749,
-    "lon": -118.682
-  },
-  {
-    "fr": "Mount Jackson",
-    "en": "Mount Jackson",
-    "alt": 13676,
-    "lat": 39.4853,
-    "lon": -106.537
-  },
-  {
-    "fr": "Mount Tom",
-    "en": "Mount Tom",
-    "alt": 13658,
-    "lat": 37.3385,
-    "lon": -118.658
-  },
-  {
-    "fr": "Bard Peak",
-    "en": "Bard Peak",
-    "alt": 13647,
-    "lat": 39.7203,
-    "lon": -105.804
-  },
-  {
-    "fr": "Milestone Mountain",
-    "en": "Milestone Mountain",
-    "alt": 13644,
-    "lat": 36.6347,
-    "lon": -118.485
-  },
-  {
-    "fr": "West Spanish Peak",
-    "en": "West Spanish Peak",
-    "alt": 13631,
-    "lat": 37.375555555,
-    "lon": -104.993055555
-  },
-  {
-    "fr": "Snowmass Peak",
-    "en": "Snowmass Peak",
-    "alt": 13627,
-    "lat": 39.1108,
-    "lon": -107.052
-  },
-  {
-    "fr": "Table Mountain",
-    "en": "Table Mountain",
-    "alt": 13627,
-    "lat": 36.6604,
-    "lon": -118.474
-  },
-  {
-    "fr": "Mount Blaurock",
-    "en": "Mount Blaurock",
-    "alt": 13623,
-    "lat": 39.0111,
-    "lon": -106.454
-  },
-  {
-    "fr": "Mount Helen",
-    "en": "Mount Helen",
-    "alt": 13620,
-    "lat": 43.1511,
-    "lon": -109.631
-  },
-  {
-    "fr": "Birch Mountain",
-    "en": "Birch Mountain",
-    "alt": 13608,
-    "lat": 37.0627,
-    "lon": -118.419
-  },
-  {
-    "fr": "Doublet Peak",
-    "en": "Doublet Peak",
-    "alt": 13600,
-    "lat": 43.163333333,
-    "lon": -109.629722222
-  },
-  {
-    "fr": "Turret Peak",
-    "en": "Turret Peak (Wyoming)",
-    "alt": 13600,
-    "lat": 43.1647,
-    "lon": -109.619
-  },
-  {
-    "fr": "University Peak",
-    "en": "University Peak",
-    "alt": 13595,
-    "lat": 36.748,
-    "lon": -118.361
-  },
-  {
-    "fr": "mont Ericsson",
-    "en": "Mount Ericsson",
-    "alt": 13589,
-    "lat": 36.69716,
-    "lon": -118.41426
-  },
-  {
-    "fr": "mont Powell",
-    "en": "Mount Powell",
-    "alt": 13586,
-    "lat": 39.76,
-    "lon": -106.341
-  }
-];
 
 function createCityLabels(svg, cities, opts = {}) {
   const o = Object.assign({
@@ -141372,6 +145268,13 @@ createCityLabels(svg, LISTE, { criterionKey: 'rang', criterionOrder: 'asc' }); *
   ],
   "ds-desert-libyque": ["ds-desert-occidental"],
 };
+const D_groupesZonesMontagnes  = {
+  "mt-atlas": ["mt-haut-atlas", "mt-anti-atlas", "mt-atlas-saharien"],
+  "mt-himalaya": ["mt-siwaliks"],
+  "mt-tian-shan": ["mt-borohoro"],
+  "mt-caucase": ["mt-petit-caucase"],
+  "mt-chaines-cotieres-du-pacifique": ["mt-chaine-cotiere", "mt-chugach"]
+};;
 
 const D_groupesMers = {
   "mr-ocean-pacifique": [
@@ -141440,3 +145343,12275 @@ function descendants(id) {
 function appartient(D,el){ // Si un élément est dans une liste de liste
     return Object.values(D).some(t => t.includes(el))
 }
+
+
+
+const D_infosC = {
+    "fleuves" : {
+    "fl-0": {
+        "nom": {
+            "fr": "Kama",
+            "en": "Kama River"
+        }
+    },
+    "fl-1": {
+        "nom": {
+            "fr": "Kama",
+            "en": "Kama River"
+        }
+    },
+    "fl-2": {
+        "nom": {
+            "fr": "Abbey Lake",
+            "en": "Abbey Lake"
+        }
+    },
+    "fl-3": {
+        "nom": {
+            "fr": "Euphrate",
+            "en": "Euphrates River"
+        }
+    },
+    "fl-4": {
+        "nom": {
+            "fr": "Alabama",
+            "en": "Alabama River"
+        }
+    },
+    "fl-5": {
+        "nom": {
+            "fr": "Albany",
+            "en": "Albany River"
+        }
+    },
+    "fl-6": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-7": {
+        "nom": {
+            "fr": "Amour",
+            "en": "Amur River"
+        }
+    },
+    "fl-8": {
+        "nom": {
+            "fr": "Angara",
+            "en": "Angara River"
+        }
+    },
+    "fl-9": {
+        "nom": {
+            "fr": "Atbara",
+            "en": "Atbara River"
+        }
+    },
+    "fl-10": {
+        "nom": {
+            "fr": "Athabasca",
+            "en": "Athabasca River"
+        }
+    },
+    "fl-11": {
+        "nom": {
+            "fr": "Back",
+            "en": "Back River"
+        }
+    },
+    "fl-12": {
+        "nom": {
+            "fr": "Biia",
+            "en": "Biya River"
+        }
+    },
+    "fl-13": {
+        "nom": {
+            "fr": "Chattahoochee",
+            "en": "Chattahoochee River"
+        }
+    },
+    "fl-14": {
+        "nom": {
+            "fr": "fleuve Churchill",
+            "en": "Churchill River"
+        }
+    },
+    "fl-15": {
+        "nom": {
+            "fr": "Colorado",
+            "en": "Colorado River"
+        }
+    },
+    "fl-16": {
+        "nom": {
+            "fr": "fleuve Columbia",
+            "en": "Columbia River"
+        }
+    },
+    "fl-17": {
+        "nom": {
+            "fr": "Coppermine",
+            "en": "Coppermine River"
+        }
+    },
+    "fl-18": {
+        "nom": {
+            "fr": "Dalälven",
+            "en": "Dalälven River"
+        }
+    },
+    "fl-19": {
+        "nom": {
+            "fr": "Dniestr",
+            "en": "Dniester River"
+        }
+    },
+    "fl-20": {
+        "nom": {
+            "fr": "Dniepr",
+            "en": "Dnieper River"
+        }
+    },
+    "fl-21": {
+        "nom": {
+            "fr": "Don",
+            "en": "Don River"
+        }
+    },
+    "fl-22": {
+        "nom": {
+            "fr": "Nil Bleu",
+            "en": "Blue Nile"
+        }
+    },
+    "fl-23": {
+        "nom": {
+            "fr": "Irtych",
+            "en": "Irtysh River"
+        }
+    },
+    "fl-24": {
+        "nom": {
+            "fr": "Euphrate",
+            "en": "Euphrates River"
+        }
+    },
+    "fl-25": {
+        "nom": {
+            "fr": "Gan",
+            "en": "Gan River"
+        }
+    },
+    "fl-26": {
+        "nom": {
+            "fr": "Grande",
+            "en": "Grande River"
+        }
+    },
+    "fl-27": {
+        "nom": {
+            "fr": "Han",
+            "en": "Han River"
+        }
+    },
+    "fl-28": {
+        "nom": {
+            "fr": "Huang",
+            "en": "Yellow River"
+        }
+    },
+    "fl-29": {
+        "nom": {
+            "fr": "Indus",
+            "en": "Indus River"
+        }
+    },
+    "fl-30": {
+        "nom": {
+            "fr": "Jourdain",
+            "en": "Jordan River"
+        }
+    },
+    "fl-31": {
+        "nom": {
+            "fr": "Kemijoki",
+            "en": "Kemijoki River"
+        }
+    },
+    "fl-32": {
+        "nom": {
+            "fr": "Klamath",
+            "en": "Klamath River"
+        }
+    },
+    "fl-33": {
+        "nom": {
+            "fr": "Krishnâ",
+            "en": "Krishna River"
+        }
+    },
+    "fl-34": {
+        "nom": {
+            "fr": "la Grande",
+            "en": "La Grande River"
+        }
+    },
+    "fl-35": {
+        "nom": {
+            "fr": "fleuve Mackenzie",
+            "en": "Mackenzie River"
+        }
+    },
+    "fl-36": {
+        "nom": {
+            "fr": "Madison",
+            "en": "Madison River"
+        }
+    },
+    "fl-37": {
+        "nom": {
+            "fr": "Mahäna Nadï",
+            "en": "Mahanadi River"
+        }
+    },
+    "fl-38": {
+        "nom": {
+            "fr": "Mississippi",
+            "en": "Mississippi River"
+        }
+    },
+    "fl-39": {
+        "nom": {
+            "fr": "Missouri",
+            "en": "Missouri River"
+        }
+    },
+    "fl-40": {
+        "nom": {
+            "fr": "Volta Noire",
+            "en": "Black Volta"
+        }
+    },
+    "fl-41": {
+        "nom": {
+            "fr": "Murray",
+            "en": "Murray River"
+        }
+    },
+    "fl-42": {
+        "nom": {
+            "fr": "Volta Blanche",
+            "en": "White Volta"
+        }
+    },
+    "fl-43": {
+        "nom": {
+            "fr": "Naryn",
+            "en": "Naryn River"
+        }
+    },
+    "fl-44": {
+        "nom": {
+            "fr": "fleuve Nelson",
+            "en": "Nelson River"
+        }
+    },
+    "fl-45": {
+        "nom": {
+            "fr": "Neva",
+            "en": "Neva River"
+        }
+    },
+    "fl-46": {
+        "nom": {
+            "fr": "Niger",
+            "en": "Niger River"
+        }
+    },
+    "fl-47": {
+        "nom": {
+            "fr": "Nil",
+            "en": "Nile"
+        }
+    },
+    "fl-48": {
+        "nom": {
+            "fr": "Ob",
+            "en": "Ob River"
+        }
+    },
+    "fl-49": {
+        "nom": {
+            "fr": "Orange",
+            "en": "Orange River"
+        }
+    },
+    "fl-50": {
+        "nom": {
+            "fr": "Ord",
+            "en": "Ord River"
+        }
+    },
+    "fl-51": {
+        "nom": {
+            "fr": "Outaouais",
+            "en": "Ottawa River"
+        }
+    },
+    "fl-52": {
+        "nom": {
+            "fr": "canal de Panama",
+            "en": "Panama Canal"
+        }
+    },
+    "fl-53": {
+        "nom": {
+            "fr": "Paranaíba",
+            "en": "Paranaíba River"
+        }
+    },
+    "fl-54": {
+        "nom": {
+            "fr": "Paraná",
+            "en": "Paraná River"
+        }
+    },
+    "fl-55": {
+        "nom": {
+            "fr": "Paix",
+            "en": "Peace River"
+        }
+    },
+    "fl-56": {
+        "nom": {
+            "fr": "Pit",
+            "en": "Pit River"
+        }
+    },
+    "fl-57": {
+        "nom": {
+            "fr": "Rivière des Outaouais",
+            "en": "Ottawa River"
+        }
+    },
+    "fl-58": {
+        "nom": {
+            "fr": "Pluie",
+            "en": "Rainy River"
+        }
+    },
+    "fl-59": {
+        "nom": {
+            "fr": "Rhin",
+            "en": "Rhine"
+        }
+    },
+    "fl-60": {
+        "nom": {
+            "fr": "Rhône",
+            "en": "Rhône"
+        }
+    },
+    "fl-61": {
+        "nom": {
+            "fr": "Grande",
+            "en": "Grande River"
+        }
+    },
+    "fl-62": {
+        "nom": {
+            "fr": "Rupert",
+            "en": "Rupert River"
+        }
+    },
+    "fl-63": {
+        "nom": {
+            "fr": "Santiago",
+            "en": "Santiago River"
+        }
+    },
+    "fl-64": {
+        "nom": {
+            "fr": "Sacramento",
+            "en": "Sacramento River"
+        }
+    },
+    "fl-65": {
+        "nom": {
+            "fr": "San Joaquin",
+            "en": "San Joaquin River"
+        }
+    },
+    "fl-66": {
+        "nom": {
+            "fr": "San Juan",
+            "en": "San Juan River"
+        }
+    },
+    "fl-67": {
+        "nom": {
+            "fr": "Saskatchewan",
+            "en": "Saskatchewan River"
+        }
+    },
+    "fl-68": {
+        "nom": {
+            "fr": "Sassandra",
+            "en": "Sassandra River"
+        }
+    },
+    "fl-69": {
+        "nom": {
+            "fr": "Savannah",
+            "en": "Savannah River"
+        }
+    },
+    "fl-70": {
+        "nom": {
+            "fr": "Semliki",
+            "en": "Semliki River"
+        }
+    },
+    "fl-71": {
+        "nom": {
+            "fr": "Shire",
+            "en": "Shire River"
+        }
+    },
+    "fl-72": {
+        "nom": {
+            "fr": "Shishged",
+            "en": "Shishged River"
+        }
+    },
+    "fl-73": {
+        "nom": {
+            "fr": "Snake",
+            "en": "Snake River"
+        }
+    },
+    "fl-74": {
+        "nom": {
+            "fr": "Saskatchewan Sud",
+            "en": "South Saskatchewan River"
+        }
+    },
+    "fl-75": {
+        "nom": {
+            "fr": "canal de Suez",
+            "en": "Suez Canal"
+        }
+    },
+    "fl-76": {
+        "nom": {
+            "fr": "Soukhona",
+            "en": "Sukhona River"
+        }
+    },
+    "fl-77": {
+        "nom": {
+            "fr": "Sutlej",
+            "en": "Sutlej River"
+        }
+    },
+    "fl-78": {
+        "nom": {
+            "fr": "Svir",
+            "en": "Svir River"
+        }
+    },
+    "fl-79": {
+        "nom": {
+            "fr": "Syr-Daria",
+            "en": "Syr Darya"
+        }
+    },
+    "fl-80": {
+        "nom": {
+            "fr": "São Francisco",
+            "en": "São Francisco River"
+        }
+    },
+    "fl-81": {
+        "nom": {
+            "fr": "Tage",
+            "en": "Tagus"
+        }
+    },
+    "fl-82": {
+        "nom": {
+            "fr": "Tennessee",
+            "en": "Tennessee River"
+        }
+    },
+    "fl-83": {
+        "nom": {
+            "fr": "Teslin",
+            "en": "Teslin River"
+        }
+    },
+    "fl-84": {
+        "nom": {
+            "fr": "Thelon",
+            "en": "Thelon River"
+        }
+    },
+    "fl-85": {
+        "nom": {
+            "fr": "Tocantins",
+            "en": "Tocantins River"
+        }
+    },
+    "fl-86": {
+        "nom": {
+            "fr": "Tugaloo",
+            "en": "Tugaloo River"
+        }
+    },
+    "fl-87": {
+        "nom": {
+            "fr": "Oural",
+            "en": "Ural River"
+        }
+    },
+    "fl-88": {
+        "nom": {
+            "fr": "Vaal",
+            "en": "Vaal River"
+        }
+    },
+    "fl-89": {
+        "nom": {
+            "fr": "Ienisseï supérieur",
+            "en": "Upper Yenisey"
+        }
+    },
+    "fl-90": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-91": {
+        "nom": {
+            "fr": "Viliouï",
+            "en": "Vilyuy River"
+        }
+    },
+    "fl-92": {
+        "nom": {
+            "fr": "Vistule",
+            "en": "Vistula"
+        }
+    },
+    "fl-93": {
+        "nom": {
+            "fr": "Volga",
+            "en": "Volga River"
+        }
+    },
+    "fl-94": {
+        "nom": {
+            "fr": "Volta",
+            "en": "Volta River"
+        }
+    },
+    "fl-95": {
+        "nom": {
+            "fr": "Vorma",
+            "en": "Vorma River"
+        }
+    },
+    "fl-96": {
+        "nom": {
+            "fr": "Vuoksi",
+            "en": "Vuoksi River"
+        }
+    },
+    "fl-97": {
+        "nom": {
+            "fr": "Waikato",
+            "en": "Waikato River"
+        }
+    },
+    "fl-98": {
+        "nom": {
+            "fr": "Winnipeg",
+            "en": "Winnipeg River"
+        }
+    },
+    "fl-99": {
+        "nom": {
+            "fr": "Yuan",
+            "en": "Yuan River"
+        }
+    },
+    "fl-100": {
+        "nom": {
+            "fr": "Zambèze",
+            "en": "Zambezi River"
+        }
+    },
+    "fl-101": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "fl-102": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "fl-103": {
+        "nom": {
+            "fr": "Nil Bleu",
+            "en": "Blue Nile"
+        }
+    },
+    "fl-104": {
+        "nom": {
+            "fr": "Nil Bleu",
+            "en": "Blue Nile"
+        }
+    },
+    "fl-105": {
+        "nom": {
+            "fr": "Euphrate",
+            "en": "Euphrates River"
+        }
+    },
+    "fl-106": {
+        "nom": {
+            "fr": "Alabama",
+            "en": "Alabama River"
+        }
+    },
+    "fl-107": {
+        "nom": {
+            "fr": "Albany",
+            "en": "Albany River"
+        }
+    },
+    "fl-108": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-109": {
+        "nom": {
+            "fr": "Aldan",
+            "en": "Aldan River"
+        }
+    },
+    "fl-110": {
+        "nom": {
+            "fr": "Allegheny",
+            "en": "Allegheny River"
+        }
+    },
+    "fl-111": {
+        "nom": {
+            "fr": "Amazone",
+            "en": "Amazon River"
+        }
+    },
+    "fl-112": {
+        "nom": {
+            "fr": "Amou-Daria",
+            "en": "Amu Darya"
+        }
+    },
+    "fl-113": {
+        "nom": {
+            "fr": "Amour",
+            "en": "Amur River"
+        }
+    },
+    "fl-114": {
+        "nom": {
+            "fr": "Anadyr",
+            "en": "Anadyr River"
+        }
+    },
+    "fl-115": {
+        "nom": {
+            "fr": "Angara",
+            "en": "Angara River"
+        }
+    },
+    "fl-116": {
+        "nom": {
+            "fr": "Araguaia",
+            "en": "Araguaia River"
+        }
+    },
+    "fl-117": {
+        "nom": {
+            "fr": "Argoun",
+            "en": "Argun River"
+        }
+    },
+    "fl-118": {
+        "nom": {
+            "fr": "Arkansas",
+            "en": "Arkansas River"
+        }
+    },
+    "fl-119": {
+        "nom": {
+            "fr": "Atbara",
+            "en": "Atbara River"
+        }
+    },
+    "fl-120": {
+        "nom": {
+            "fr": "Athabasca",
+            "en": "Athabasca River"
+        }
+    },
+    "fl-121": {
+        "nom": {
+            "fr": "Irrawaddy",
+            "en": "Irrawaddy River"
+        }
+    },
+    "fl-122": {
+        "nom": {
+            "fr": "Back",
+            "en": "Back River"
+        }
+    },
+    "fl-123": {
+        "nom": {
+            "fr": "Bafing",
+            "en": "Bafing River"
+        }
+    },
+    "fl-124": {
+        "nom": {
+            "fr": "Bahr el-Zeraf",
+            "en": "Bahr el Zeraf"
+        }
+    },
+    "fl-125": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-126": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-127": {
+        "nom": {
+            "fr": "Chari",
+            "en": "Chari River"
+        }
+    },
+    "fl-128": {
+        "nom": {
+            "fr": "Barito",
+            "en": "Barito River"
+        }
+    },
+    "fl-129": {
+        "nom": {
+            "fr": "Barwon",
+            "en": "Barwon River"
+        }
+    },
+    "fl-130": {
+        "nom": {
+            "fr": "Bénoué",
+            "en": "Benue River"
+        }
+    },
+    "fl-131": {
+        "nom": {
+            "fr": "Biia",
+            "en": "Biya River"
+        }
+    },
+    "fl-132": {
+        "nom": {
+            "fr": "Borcea",
+            "en": "Borcea River"
+        }
+    },
+    "fl-133": {
+        "nom": {
+            "fr": "Braço Menor do Araguaia",
+            "en": "Braço Menor do Araguaia"
+        }
+    },
+    "fl-134": {
+        "nom": {
+            "fr": "Brahmapoutre",
+            "en": "Brahmaputra River"
+        }
+    },
+    "fl-135": {
+        "nom": {
+            "fr": "Branco",
+            "en": "Branco River"
+        }
+    },
+    "fl-136": {
+        "nom": {
+            "fr": "Bras de Chilia",
+            "en": "Chilia Branch"
+        }
+    },
+    "fl-137": {
+        "nom": {
+            "fr": "Bras de Saint Georges",
+            "en": "St. George Branch"
+        }
+    },
+    "fl-138": {
+        "nom": {
+            "fr": "Bras de Sulina",
+            "en": "Sulina Branch"
+        }
+    },
+    "fl-139": {
+        "nom": {
+            "fr": "Brazos",
+            "en": "Brazos River"
+        }
+    },
+    "fl-140": {
+        "nom": {
+            "fr": "Tshwapa",
+            "en": "Tshuapa River"
+        }
+    },
+    "fl-141": {
+        "nom": {
+            "fr": "Léna",
+            "en": "Lena River"
+        }
+    },
+    "fl-142": {
+        "nom": {
+            "fr": "Bénoué",
+            "en": "Benue River"
+        }
+    },
+    "fl-143": {
+        "nom": {
+            "fr": "Biobío",
+            "en": "Biobío River"
+        }
+    },
+    "fl-144": {
+        "nom": {
+            "fr": "Caquetá",
+            "en": "Caquetá River"
+        }
+    },
+    "fl-145": {
+        "nom": {
+            "fr": "Yangzi",
+            "en": "Yangtze River"
+        }
+    },
+    "fl-146": {
+        "nom": {
+            "fr": "Chari",
+            "en": "Chari River"
+        }
+    },
+    "fl-147": {
+        "nom": {
+            "fr": "Chattahoochee",
+            "en": "Chattahoochee River"
+        }
+    },
+    "fl-148": {
+        "nom": {
+            "fr": "Chattooga",
+            "en": "Chattooga River"
+        }
+    },
+    "fl-149": {
+        "nom": {
+            "fr": "Chenab",
+            "en": "Chenab River"
+        }
+    },
+    "fl-150": {
+        "nom": {
+            "fr": "Chixoy",
+            "en": "Chixoy River"
+        }
+    },
+    "fl-151": {
+        "nom": {
+            "fr": "Chubut",
+            "en": "Chubut River"
+        }
+    },
+    "fl-152": {
+        "nom": {
+            "fr": "Tchoulychman",
+            "en": "Chulyshman River"
+        }
+    },
+    "fl-153": {
+        "nom": {
+            "fr": "fleuve Churchill",
+            "en": "Churchill River"
+        }
+    },
+    "fl-154": {
+        "nom": {
+            "fr": "Coco",
+            "en": "Coco River"
+        }
+    },
+    "fl-155": {
+        "nom": {
+            "fr": "Colorado",
+            "en": "Colorado River"
+        }
+    },
+    "fl-156": {
+        "nom": {
+            "fr": "fleuve Columbia",
+            "en": "Columbia River"
+        }
+    },
+    "fl-157": {
+        "nom": {
+            "fr": "Congo",
+            "en": "Congo River"
+        }
+    },
+    "fl-158": {
+        "nom": {
+            "fr": "Copper",
+            "en": "Copper River"
+        }
+    },
+    "fl-159": {
+        "nom": {
+            "fr": "Coppermine",
+            "en": "Coppermine River"
+        }
+    },
+    "fl-160": {
+        "nom": {
+            "fr": "Okavango",
+            "en": "Okavango River"
+        }
+    },
+    "fl-161": {
+        "nom": {
+            "fr": "Culuene",
+            "en": "Culuene River"
+        }
+    },
+    "fl-162": {
+        "nom": {
+            "fr": "Dadu",
+            "en": "Dadu River"
+        }
+    },
+    "fl-163": {
+        "nom": {
+            "fr": "Daly",
+            "en": "Daly River"
+        }
+    },
+    "fl-164": {
+        "nom": {
+            "fr": "Dalälven",
+            "en": "Dalälven River"
+        }
+    },
+    "fl-165": {
+        "nom": {
+            "fr": "Damiette",
+            "en": "Damietta Branch"
+        }
+    },
+    "fl-166": {
+        "nom": {
+            "fr": "Danube",
+            "en": "Danube"
+        }
+    },
+    "fl-167": {
+        "nom": {
+            "fr": "Darling",
+            "en": "Darling River"
+        }
+    },
+    "fl-168": {
+        "nom": {
+            "fr": "Daugava",
+            "en": "Daugava River"
+        }
+    },
+    "fl-169": {
+        "nom": {
+            "fr": "Desaguadero",
+            "en": "Desaguadero River"
+        }
+    },
+    "fl-170": {
+        "nom": {
+            "fr": "Tigre",
+            "en": "Tigris River"
+        }
+    },
+    "fl-171": {
+        "nom": {
+            "fr": "Digul",
+            "en": "Digul River"
+        }
+    },
+    "fl-172": {
+        "nom": {
+            "fr": "Brahmapoutre",
+            "en": "Brahmaputra River"
+        }
+    },
+    "fl-173": {
+        "nom": {
+            "fr": "Dniepr",
+            "en": "Dnieper River"
+        }
+    },
+    "fl-174": {
+        "nom": {
+            "fr": "Dniestr",
+            "en": "Dniester River"
+        }
+    },
+    "fl-175": {
+        "nom": {
+            "fr": "Dniepr",
+            "en": "Dnieper River"
+        }
+    },
+    "fl-176": {
+        "nom": {
+            "fr": "Don",
+            "en": "Don River"
+        }
+    },
+    "fl-177": {
+        "nom": {
+            "fr": "Danube",
+            "en": "Danube"
+        }
+    },
+    "fl-178": {
+        "nom": {
+            "fr": "Double Mountain Fork Br",
+            "en": "Double Mountain Fork Brazos River"
+        }
+    },
+    "fl-179": {
+        "nom": {
+            "fr": "Mur",
+            "en": "Mur River"
+        }
+    },
+    "fl-180": {
+        "nom": {
+            "fr": "Douro",
+            "en": "Douro River"
+        }
+    },
+    "fl-181": {
+        "nom": {
+            "fr": "Èbre",
+            "en": "Ebro"
+        }
+    },
+    "fl-182": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-183": {
+        "nom": {
+            "fr": "Nil Bleu",
+            "en": "Blue Nile"
+        }
+    },
+    "fl-184": {
+        "nom": {
+            "fr": "Elbe",
+            "en": "Elbe River"
+        }
+    },
+    "fl-185": {
+        "nom": {
+            "fr": "Irtych",
+            "en": "Irtysh River"
+        }
+    },
+    "fl-186": {
+        "nom": {
+            "fr": "Irtych",
+            "en": "Irtysh River"
+        }
+    },
+    "fl-187": {
+        "nom": {
+            "fr": "Euphrate",
+            "en": "Euphrates River"
+        }
+    },
+    "fl-188": {
+        "nom": {
+            "fr": "Canal Danube-Tisa-Danub",
+            "en": "Danube-Tisa-Danube Canal"
+        }
+    },
+    "fl-189": {
+        "nom": {
+            "fr": "Finlay",
+            "en": "Finlay River"
+        }
+    },
+    "fl-190": {
+        "nom": {
+            "fr": "Euphrate",
+            "en": "Euphrates River"
+        }
+    },
+    "fl-191": {
+        "nom": {
+            "fr": "Fitzroy",
+            "en": "Fitzroy River"
+        }
+    },
+    "fl-192": {
+        "nom": {
+            "fr": "fleuve Fraser",
+            "en": "Fraser River"
+        }
+    },
+    "fl-193": {
+        "nom": {
+            "fr": "Gan",
+            "en": "Gan River"
+        }
+    },
+    "fl-194": {
+        "nom": {
+            "fr": "Gange",
+            "en": "Ganges"
+        }
+    },
+    "fl-195": {
+        "nom": {
+            "fr": "Ariège",
+            "en": "Ariège River"
+        }
+    },
+    "fl-196": {
+        "nom": {
+            "fr": "Janale",
+            "en": "Janale River"
+        }
+    },
+    "fl-197": {
+        "nom": {
+            "fr": "Shatt Al Gharraf",
+            "en": "Shatt al-Gharraf"
+        }
+    },
+    "fl-198": {
+        "nom": {
+            "fr": "Gila",
+            "en": "Gila River"
+        }
+    },
+    "fl-199": {
+        "nom": {
+            "fr": "Glomma",
+            "en": "Glomma River"
+        }
+    },
+    "fl-200": {
+        "nom": {
+            "fr": "Godâvarî",
+            "en": "Godavari River"
+        }
+    },
+    "fl-201": {
+        "nom": {
+            "fr": "Grande",
+            "en": "Grande River"
+        }
+    },
+    "fl-202": {
+        "nom": {
+            "fr": "Pee Dee",
+            "en": "Great Pee Dee River"
+        }
+    },
+    "fl-203": {
+        "nom": {
+            "fr": "Guaporé",
+            "en": "Guaporé River"
+        }
+    },
+    "fl-204": {
+        "nom": {
+            "fr": "Göta älv",
+            "en": "Göta River"
+        }
+    },
+    "fl-205": {
+        "nom": {
+            "fr": "Argoun",
+            "en": "Argun River"
+        }
+    },
+    "fl-206": {
+        "nom": {
+            "fr": "Han",
+            "en": "Han River"
+        }
+    },
+    "fl-207": {
+        "nom": {
+            "fr": "Amour",
+            "en": "Amur River"
+        }
+    },
+    "fl-208": {
+        "nom": {
+            "fr": "Helmand",
+            "en": "Helmand River"
+        }
+    },
+    "fl-209": {
+        "nom": {
+            "fr": "Holston",
+            "en": "Holston River"
+        }
+    },
+    "fl-210": {
+        "nom": {
+            "fr": "fleuve Rouge",
+            "en": "Red River"
+        }
+    },
+    "fl-211": {
+        "nom": {
+            "fr": "Hongshui",
+            "en": "Hongshui River"
+        }
+    },
+    "fl-212": {
+        "nom": {
+            "fr": "fleuve Jaune",
+            "en": "Yellow River"
+        }
+    },
+    "fl-213": {
+        "nom": {
+            "fr": "fleuve Jaune",
+            "en": "Yellow River"
+        }
+    },
+    "fl-214": {
+        "nom": {
+            "fr": "Hudson",
+            "en": "Hudson River"
+        }
+    },
+    "fl-215": {
+        "nom": {
+            "fr": "Ider",
+            "en": "Ider River"
+        }
+    },
+    "fl-216": {
+        "nom": {
+            "fr": "Indaiá",
+            "en": "Indaiá River"
+        }
+    },
+    "fl-217": {
+        "nom": {
+            "fr": "Indiguirka",
+            "en": "Indigirka River"
+        }
+    },
+    "fl-218": {
+        "nom": {
+            "fr": "Indaragi",
+            "en": "Indragiri River"
+        }
+    },
+    "fl-219": {
+        "nom": {
+            "fr": "Indus",
+            "en": "Indus River"
+        }
+    },
+    "fl-220": {
+        "nom": {
+            "fr": "Irrawaddy",
+            "en": "Irrawaddy River"
+        }
+    },
+    "fl-221": {
+        "nom": {
+            "fr": "Irtych",
+            "en": "Irtysh River"
+        }
+    },
+    "fl-222": {
+        "nom": {
+            "fr": "Ishikari-gawa",
+            "en": "Ishikari River"
+        }
+    },
+    "fl-223": {
+        "nom": {
+            "fr": "Lac Timsah",
+            "en": "Lake Timsah"
+        }
+    },
+    "fl-224": {
+        "nom": {
+            "fr": "Caquetá",
+            "en": "Caquetá River"
+        }
+    },
+    "fl-225": {
+        "nom": {
+            "fr": "Jequitinhonha",
+            "en": "Jequitinhonha River"
+        }
+    },
+    "fl-226": {
+        "nom": {
+            "fr": "Fleuve Jinsha",
+            "en": "Jinsha River"
+        }
+    },
+    "fl-227": {
+        "nom": {
+            "fr": "Jourdain",
+            "en": "Jordan River"
+        }
+    },
+    "fl-228": {
+        "nom": {
+            "fr": "Jubba",
+            "en": "Jubba River"
+        }
+    },
+    "fl-229": {
+        "nom": {
+            "fr": "Juruena",
+            "en": "Juruena River"
+        }
+    },
+    "fl-230": {
+        "nom": {
+            "fr": "Kadéï",
+            "en": "Kadéï River"
+        }
+    },
+    "fl-231": {
+        "nom": {
+            "fr": "Kafue",
+            "en": "Kafue River"
+        }
+    },
+    "fl-232": {
+        "nom": {
+            "fr": "Kagera",
+            "en": "Kagera River"
+        }
+    },
+    "fl-233": {
+        "nom": {
+            "fr": "Kamtchatka",
+            "en": "Kamchatka River"
+        }
+    },
+    "fl-234": {
+        "nom": {
+            "fr": "Kapuas",
+            "en": "Kapuas River"
+        }
+    },
+    "fl-235": {
+        "nom": {
+            "fr": "Kasaï",
+            "en": "Kasaï River"
+        }
+    },
+    "fl-236": {
+        "nom": {
+            "fr": "Katherine",
+            "en": "Katherine River"
+        }
+    },
+    "fl-237": {
+        "nom": {
+            "fr": "Kayan River",
+            "en": "Kayan River"
+        }
+    },
+    "fl-238": {
+        "nom": {
+            "fr": "Kem",
+            "en": "Kem River"
+        }
+    },
+    "fl-239": {
+        "nom": {
+            "fr": "Kemijoki",
+            "en": "Kemijoki River"
+        }
+    },
+    "fl-240": {
+        "nom": {
+            "fr": "Khatanga",
+            "en": "Khatanga River"
+        }
+    },
+    "fl-241": {
+        "nom": {
+            "fr": "Cheta",
+            "en": "Kheta River"
+        }
+    },
+    "fl-242": {
+        "nom": {
+            "fr": "Kibali",
+            "en": "Kibali River"
+        }
+    },
+    "fl-243": {
+        "nom": {
+            "fr": "Klamath",
+            "en": "Klamath River"
+        }
+    },
+    "fl-244": {
+        "nom": {
+            "fr": "Kokemäenjoki",
+            "en": "Kokemäenjoki River"
+        }
+    },
+    "fl-245": {
+        "nom": {
+            "fr": "Kolyma",
+            "en": "Kolyma River"
+        }
+    },
+    "fl-246": {
+        "nom": {
+            "fr": "Konqi He",
+            "en": "Konqi River"
+        }
+    },
+    "fl-247": {
+        "nom": {
+            "fr": "Koukourou",
+            "en": "Koukourou River"
+        }
+    },
+    "fl-248": {
+        "nom": {
+            "fr": "Koyukuk",
+            "en": "Koyukuk River"
+        }
+    },
+    "fl-249": {
+        "nom": {
+            "fr": "Krishnâ",
+            "en": "Krishna River"
+        }
+    },
+    "fl-250": {
+        "nom": {
+            "fr": "Kuskokwim",
+            "en": "Kuskokwim River"
+        }
+    },
+    "fl-251": {
+        "nom": {
+            "fr": "Kwango",
+            "en": "Kwango River"
+        }
+    },
+    "fl-252": {
+        "nom": {
+            "fr": "Petit Ienisseï",
+            "en": "Little Yenisey"
+        }
+    },
+    "fl-253": {
+        "nom": {
+            "fr": "la Grande",
+            "en": "La Grande River"
+        }
+    },
+    "fl-254": {
+        "nom": {
+            "fr": "Mékong",
+            "en": "Mekong River"
+        }
+    },
+    "fl-255": {
+        "nom": {
+            "fr": "Lek",
+            "en": "Lek River"
+        }
+    },
+    "fl-256": {
+        "nom": {
+            "fr": "Léna",
+            "en": "Lena River"
+        }
+    },
+    "fl-257": {
+        "nom": {
+            "fr": "Liao",
+            "en": "Liao River"
+        }
+    },
+    "fl-258": {
+        "nom": {
+            "fr": "Liard",
+            "en": "Liard River"
+        }
+    },
+    "fl-259": {
+        "nom": {
+            "fr": "Limpopo",
+            "en": "Limpopo River"
+        }
+    },
+    "fl-260": {
+        "nom": {
+            "fr": "Lom",
+            "en": "Lom River"
+        }
+    },
+    "fl-261": {
+        "nom": {
+            "fr": "Toungouska Inférieure",
+            "en": "Lower Tunguska"
+        }
+    },
+    "fl-262": {
+        "nom": {
+            "fr": "Lualaba",
+            "en": "Lualaba River"
+        }
+    },
+    "fl-263": {
+        "nom": {
+            "fr": "Lualaba",
+            "en": "Lualaba River"
+        }
+    },
+    "fl-264": {
+        "nom": {
+            "fr": "fleuve Mackenzie",
+            "en": "Mackenzie River"
+        }
+    },
+    "fl-265": {
+        "nom": {
+            "fr": "Madeira",
+            "en": "Madeira River"
+        }
+    },
+    "fl-266": {
+        "nom": {
+            "fr": "Madison",
+            "en": "Madison River"
+        }
+    },
+    "fl-267": {
+        "nom": {
+            "fr": "Madre de Dios",
+            "en": "Madre de Dios River"
+        }
+    },
+    "fl-268": {
+        "nom": {
+            "fr": "Magdalena",
+            "en": "Magdalena River"
+        }
+    },
+    "fl-269": {
+        "nom": {
+            "fr": "Mahana River",
+            "en": "Mahana River"
+        }
+    },
+    "fl-270": {
+        "nom": {
+            "fr": "Petit Ienisseï",
+            "en": "Little Yenisey"
+        }
+    },
+    "fl-271": {
+        "nom": {
+            "fr": "Mamberamo",
+            "en": "Mamberamo River"
+        }
+    },
+    "fl-272": {
+        "nom": {
+            "fr": "Mamoré",
+            "en": "Mamoré River"
+        }
+    },
+    "fl-273": {
+        "nom": {
+            "fr": "Mananantanana",
+            "en": "Mananantanana River"
+        }
+    },
+    "fl-274": {
+        "nom": {
+            "fr": "Mangoky",
+            "en": "Mangoky River"
+        }
+    },
+    "fl-275": {
+        "nom": {
+            "fr": "Maquan",
+            "en": "Maquan River"
+        }
+    },
+    "fl-276": {
+        "nom": {
+            "fr": "Marañón",
+            "en": "Marañón River"
+        }
+    },
+    "fl-277": {
+        "nom": {
+            "fr": "Mékong",
+            "en": "Mekong River"
+        }
+    },
+    "fl-278": {
+        "nom": {
+            "fr": "Mendoza",
+            "en": "Mendoza River"
+        }
+    },
+    "fl-279": {
+        "nom": {
+            "fr": "Meta",
+            "en": "Meta River"
+        }
+    },
+    "fl-280": {
+        "nom": {
+            "fr": "Min",
+            "en": "Min River"
+        }
+    },
+    "fl-281": {
+        "nom": {
+            "fr": "Mississippi",
+            "en": "Mississippi River"
+        }
+    },
+    "fl-282": {
+        "nom": {
+            "fr": "Missouri",
+            "en": "Missouri River"
+        }
+    },
+    "fl-283": {
+        "nom": {
+            "fr": "Mitchell",
+            "en": "Mitchell River"
+        }
+    },
+    "fl-284": {
+        "nom": {
+            "fr": "Volta Noire",
+            "en": "Black Volta"
+        }
+    },
+    "fl-285": {
+        "nom": {
+            "fr": "Murray",
+            "en": "Murray River"
+        }
+    },
+    "fl-286": {
+        "nom": {
+            "fr": "North Fork Kuskokwim",
+            "en": "North Fork Kuskokwim River"
+        }
+    },
+    "fl-287": {
+        "nom": {
+            "fr": "Volta Blanche",
+            "en": "White Volta"
+        }
+    },
+    "fl-288": {
+        "nom": {
+            "fr": "Nanpan",
+            "en": "Nanpan River"
+        }
+    },
+    "fl-289": {
+        "nom": {
+            "fr": "Narmadâ",
+            "en": "Narmada River"
+        }
+    },
+    "fl-290": {
+        "nom": {
+            "fr": "Naryn",
+            "en": "Naryn River"
+        }
+    },
+    "fl-291": {
+        "nom": {
+            "fr": "Rhin inférieur",
+            "en": "Lower Rhine"
+        }
+    },
+    "fl-292": {
+        "nom": {
+            "fr": "Negro",
+            "en": "Negro River"
+        }
+    },
+    "fl-293": {
+        "nom": {
+            "fr": "fleuve Nelson",
+            "en": "Nelson River"
+        }
+    },
+    "fl-294": {
+        "nom": {
+            "fr": "Neuquén",
+            "en": "Neuquén River"
+        }
+    },
+    "fl-295": {
+        "nom": {
+            "fr": "Neva",
+            "en": "Neva River"
+        }
+    },
+    "fl-296": {
+        "nom": {
+            "fr": "Niagara",
+            "en": "Niagara River"
+        }
+    },
+    "fl-297": {
+        "nom": {
+            "fr": "Niger",
+            "en": "Niger River"
+        }
+    },
+    "fl-298": {
+        "nom": {
+            "fr": "Nil",
+            "en": "Nile"
+        }
+    },
+    "fl-299": {
+        "nom": {
+            "fr": "N'Mai",
+            "en": "N'Mai River"
+        }
+    },
+    "fl-300": {
+        "nom": {
+            "fr": "Saskatchewan Nord",
+            "en": "North Saskatchewan River"
+        }
+    },
+    "fl-301": {
+        "nom": {
+            "fr": "Salouen",
+            "en": "Salween River"
+        }
+    },
+    "fl-302": {
+        "nom": {
+            "fr": "Salouen",
+            "en": "Salween River"
+        }
+    },
+    "fl-303": {
+        "nom": {
+            "fr": "Ob",
+            "en": "Ob River"
+        }
+    },
+    "fl-304": {
+        "nom": {
+            "fr": "Ob",
+            "en": "Ob River"
+        }
+    },
+    "fl-305": {
+        "nom": {
+            "fr": "Ob",
+            "en": "Ob River"
+        }
+    },
+    "fl-306": {
+        "nom": {
+            "fr": "Oder",
+            "en": "Oder River"
+        }
+    },
+    "fl-307": {
+        "nom": {
+            "fr": "Ohio",
+            "en": "Ohio River"
+        }
+    },
+    "fl-308": {
+        "nom": {
+            "fr": "Okavango",
+            "en": "Okavango River"
+        }
+    },
+    "fl-309": {
+        "nom": {
+            "fr": "Olenekskaya Protoka",
+            "en": "Olenyok Channel"
+        }
+    },
+    "fl-310": {
+        "nom": {
+            "fr": "Oleniok",
+            "en": "Olenyok River"
+        }
+    },
+    "fl-311": {
+        "nom": {
+            "fr": "Omo",
+            "en": "Omo River"
+        }
+    },
+    "fl-312": {
+        "nom": {
+            "fr": "Orange",
+            "en": "Orange River"
+        }
+    },
+    "fl-313": {
+        "nom": {
+            "fr": "Ord",
+            "en": "Ord River"
+        }
+    },
+    "fl-314": {
+        "nom": {
+            "fr": "Orénoque",
+            "en": "Orinoco River"
+        }
+    },
+    "fl-315": {
+        "nom": {
+            "fr": "Outaouais",
+            "en": "Ottawa River"
+        }
+    },
+    "fl-316": {
+        "nom": {
+            "fr": "Bahr Sara",
+            "en": "Bahr Sara River"
+        }
+    },
+    "fl-317": {
+        "nom": {
+            "fr": "Pamir",
+            "en": "Pamir River"
+        }
+    },
+    "fl-318": {
+        "nom": {
+            "fr": "canal de Panama",
+            "en": "Panama Canal"
+        }
+    },
+    "fl-319": {
+        "nom": {
+            "fr": "Piandj",
+            "en": "Panj River"
+        }
+    },
+    "fl-320": {
+        "nom": {
+            "fr": "Paraíba",
+            "en": "Paraíba River"
+        }
+    },
+    "fl-321": {
+        "nom": {
+            "fr": "Paranaíba",
+            "en": "Paranaíba River"
+        }
+    },
+    "fl-322": {
+        "nom": {
+            "fr": "Paraná",
+            "en": "Paraná River"
+        }
+    },
+    "fl-323": {
+        "nom": {
+            "fr": "Paix",
+            "en": "Peace River"
+        }
+    },
+    "fl-324": {
+        "nom": {
+            "fr": "Petchora",
+            "en": "Pechora River"
+        }
+    },
+    "fl-325": {
+        "nom": {
+            "fr": "Pend Oreille",
+            "en": "Pend Oreille River"
+        }
+    },
+    "fl-326": {
+        "nom": {
+            "fr": "Pilcomayo",
+            "en": "Pilcomayo River"
+        }
+    },
+    "fl-327": {
+        "nom": {
+            "fr": "Pit",
+            "en": "Pit River"
+        }
+    },
+    "fl-328": {
+        "nom": {
+            "fr": "Pô",
+            "en": "Po"
+        }
+    },
+    "fl-329": {
+        "nom": {
+            "fr": "Porcupine",
+            "en": "Porcupine River"
+        }
+    },
+    "fl-330": {
+        "nom": {
+            "fr": "Potomac",
+            "en": "Potomac River"
+        }
+    },
+    "fl-331": {
+        "nom": {
+            "fr": "Purari",
+            "en": "Purari River"
+        }
+    },
+    "fl-332": {
+        "nom": {
+            "fr": "Purus",
+            "en": "Purus River"
+        }
+    },
+    "fl-333": {
+        "nom": {
+            "fr": "Pánuco",
+            "en": "Pánuco River"
+        }
+    },
+    "fl-334": {
+        "nom": {
+            "fr": "Qian",
+            "en": "Qian River"
+        }
+    },
+    "fl-335": {
+        "nom": {
+            "fr": "Rivière des Outaouais",
+            "en": "Ottawa River"
+        }
+    },
+    "fl-336": {
+        "nom": {
+            "fr": "Pluie",
+            "en": "Rainy River"
+        }
+    },
+    "fl-337": {
+        "nom": {
+            "fr": "Rhin",
+            "en": "Rhine"
+        }
+    },
+    "fl-338": {
+        "nom": {
+            "fr": "Rhin",
+            "en": "Rhine"
+        }
+    },
+    "fl-339": {
+        "nom": {
+            "fr": "Rhin",
+            "en": "Rhine"
+        }
+    },
+    "fl-340": {
+        "nom": {
+            "fr": "Rhône",
+            "en": "Rhône"
+        }
+    },
+    "fl-341": {
+        "nom": {
+            "fr": "Grande",
+            "en": "Grande River"
+        }
+    },
+    "fl-342": {
+        "nom": {
+            "fr": "Rosetta Branch",
+            "en": "Rosetta Branch"
+        }
+    },
+    "fl-343": {
+        "nom": {
+            "fr": "Tshwapa",
+            "en": "Tshuapa River"
+        }
+    },
+    "fl-344": {
+        "nom": {
+            "fr": "Rupert",
+            "en": "Rupert River"
+        }
+    },
+    "fl-345": {
+        "nom": {
+            "fr": "Ruvuma",
+            "en": "Ruvuma River"
+        }
+    },
+    "fl-346": {
+        "nom": {
+            "fr": "Santiago",
+            "en": "Santiago River"
+        }
+    },
+    "fl-347": {
+        "nom": {
+            "fr": "Potomac",
+            "en": "Potomac River"
+        }
+    },
+    "fl-348": {
+        "nom": {
+            "fr": "Sacramento",
+            "en": "Sacramento River"
+        }
+    },
+    "fl-349": {
+        "nom": {
+            "fr": "fleuve Saint-Jean",
+            "en": "Saint John River"
+        }
+    },
+    "fl-350": {
+        "nom": {
+            "fr": "Salado del Norte",
+            "en": "Salado del Norte River"
+        }
+    },
+    "fl-351": {
+        "nom": {
+            "fr": "Salouen",
+            "en": "Salween River"
+        }
+    },
+    "fl-352": {
+        "nom": {
+            "fr": "San Joaquin",
+            "en": "San Joaquin River"
+        }
+    },
+    "fl-353": {
+        "nom": {
+            "fr": "San Juan",
+            "en": "San Juan River"
+        }
+    },
+    "fl-354": {
+        "nom": {
+            "fr": "Sanaga",
+            "en": "Sanaga River"
+        }
+    },
+    "fl-355": {
+        "nom": {
+            "fr": "Sangha",
+            "en": "Sangha River"
+        }
+    },
+    "fl-356": {
+        "nom": {
+            "fr": "Santa Cruz",
+            "en": "Santa Cruz River"
+        }
+    },
+    "fl-357": {
+        "nom": {
+            "fr": "Saskatchewan",
+            "en": "Saskatchewan River"
+        }
+    },
+    "fl-358": {
+        "nom": {
+            "fr": "Sassandra",
+            "en": "Sassandra River"
+        }
+    },
+    "fl-359": {
+        "nom": {
+            "fr": "Savannah",
+            "en": "Savannah River"
+        }
+    },
+    "fl-360": {
+        "nom": {
+            "fr": "Seine",
+            "en": "Seine River"
+        }
+    },
+    "fl-361": {
+        "nom": {
+            "fr": "Selenga",
+            "en": "Selenga River"
+        }
+    },
+    "fl-362": {
+        "nom": {
+            "fr": "Semliki",
+            "en": "Semliki River"
+        }
+    },
+    "fl-363": {
+        "nom": {
+            "fr": "Tekezé",
+            "en": "Tekezé River"
+        }
+    },
+    "fl-364": {
+        "nom": {
+            "fr": "Chatt-el-Arab",
+            "en": "Shatt al-Arab"
+        }
+    },
+    "fl-365": {
+        "nom": {
+            "fr": "Shiquan",
+            "en": "Shiquan River"
+        }
+    },
+    "fl-366": {
+        "nom": {
+            "fr": "Shire",
+            "en": "Shire River"
+        }
+    },
+    "fl-367": {
+        "nom": {
+            "fr": "Shishged",
+            "en": "Shishged River"
+        }
+    },
+    "fl-368": {
+        "nom": {
+            "fr": "Skeena",
+            "en": "Skeena River"
+        }
+    },
+    "fl-369": {
+        "nom": {
+            "fr": "Esclaves",
+            "en": "Slave River"
+        }
+    },
+    "fl-370": {
+        "nom": {
+            "fr": "Snake",
+            "en": "Snake River"
+        }
+    },
+    "fl-371": {
+        "nom": {
+            "fr": "Songhua",
+            "en": "Songhua River"
+        }
+    },
+    "fl-372": {
+        "nom": {
+            "fr": "Ráckevei-Duna",
+            "en": "Ráckeve Danube"
+        }
+    },
+    "fl-373": {
+        "nom": {
+            "fr": "Saskatchewan Sud",
+            "en": "South Saskatchewan River"
+        }
+    },
+    "fl-374": {
+        "nom": {
+            "fr": "Sprague",
+            "en": "Sprague River"
+        }
+    },
+    "fl-375": {
+        "nom": {
+            "fr": "Sainte-Claire",
+            "en": "St. Clair River"
+        }
+    },
+    "fl-376": {
+        "nom": {
+            "fr": "fleuve Saint-Laurent",
+            "en": "St. Lawrence River"
+        }
+    },
+    "fl-377": {
+        "nom": {
+            "fr": "Stikine",
+            "en": "Stikine River"
+        }
+    },
+    "fl-378": {
+        "nom": {
+            "fr": "canal de Suez",
+            "en": "Suez Canal"
+        }
+    },
+    "fl-379": {
+        "nom": {
+            "fr": "Soukhona",
+            "en": "Sukhona River"
+        }
+    },
+    "fl-380": {
+        "nom": {
+            "fr": "Susitna",
+            "en": "Susitna River"
+        }
+    },
+    "fl-381": {
+        "nom": {
+            "fr": "Sutlej",
+            "en": "Sutlej River"
+        }
+    },
+    "fl-382": {
+        "nom": {
+            "fr": "Dvina septentrionale",
+            "en": "Northern Dvina"
+        }
+    },
+    "fl-383": {
+        "nom": {
+            "fr": "Svir",
+            "en": "Svir River"
+        }
+    },
+    "fl-384": {
+        "nom": {
+            "fr": "Syr-Daria",
+            "en": "Syr Darya"
+        }
+    },
+    "fl-385": {
+        "nom": {
+            "fr": "São Francisco",
+            "en": "São Francisco River"
+        }
+    },
+    "fl-386": {
+        "nom": {
+            "fr": "Sénégal",
+            "en": "Senegal River"
+        }
+    },
+    "fl-387": {
+        "nom": {
+            "fr": "Tage",
+            "en": "Tagus"
+        }
+    },
+    "fl-388": {
+        "nom": {
+            "fr": "Tanana",
+            "en": "Tanana River"
+        }
+    },
+    "fl-389": {
+        "nom": {
+            "fr": "Tapajós",
+            "en": "Tapajós River"
+        }
+    },
+    "fl-390": {
+        "nom": {
+            "fr": "Tarim",
+            "en": "Tarim River"
+        }
+    },
+    "fl-391": {
+        "nom": {
+            "fr": "Taritatu",
+            "en": "Taritatu River"
+        }
+    },
+    "fl-392": {
+        "nom": {
+            "fr": "Taz",
+            "en": "Taz River"
+        }
+    },
+    "fl-393": {
+        "nom": {
+            "fr": "Tage",
+            "en": "Tagus"
+        }
+    },
+    "fl-394": {
+        "nom": {
+            "fr": "Tennessee",
+            "en": "Tennessee River"
+        }
+    },
+    "fl-395": {
+        "nom": {
+            "fr": "Teslin",
+            "en": "Teslin River"
+        }
+    },
+    "fl-396": {
+        "nom": {
+            "fr": "Tamise",
+            "en": "Thames"
+        }
+    },
+    "fl-397": {
+        "nom": {
+            "fr": "Thelon",
+            "en": "Thelon River"
+        }
+    },
+    "fl-398": {
+        "nom": {
+            "fr": "Tigre",
+            "en": "Tigris River"
+        }
+    },
+    "fl-399": {
+        "nom": {
+            "fr": "Tisza",
+            "en": "Tisza River"
+        }
+    },
+    "fl-400": {
+        "nom": {
+            "fr": "Tisza",
+            "en": "Tisza River"
+        }
+    },
+    "fl-401": {
+        "nom": {
+            "fr": "Tobol",
+            "en": "Tobol River"
+        }
+    },
+    "fl-402": {
+        "nom": {
+            "fr": "Tocantins",
+            "en": "Tocantins River"
+        }
+    },
+    "fl-403": {
+        "nom": {
+            "fr": "Tom",
+            "en": "Tom River"
+        }
+    },
+    "fl-404": {
+        "nom": {
+            "fr": "Fleuve Tongtian",
+            "en": "Tongtian River"
+        }
+    },
+    "fl-405": {
+        "nom": {
+            "fr": "Trofimovskaya Protoka",
+            "en": "Trofimovskaya Channel"
+        }
+    },
+    "fl-406": {
+        "nom": {
+            "fr": "Tshwapa",
+            "en": "Tshuapa River"
+        }
+    },
+    "fl-407": {
+        "nom": {
+            "fr": "Tugaloo",
+            "en": "Tugaloo River"
+        }
+    },
+    "fl-408": {
+        "nom": {
+            "fr": "Tumatskaya Protoka",
+            "en": "Tumatskaya Channel"
+        }
+    },
+    "fl-409": {
+        "nom": {
+            "fr": "Tuotuo",
+            "en": "Tuotuo River"
+        }
+    },
+    "fl-410": {
+        "nom": {
+            "fr": "Oubangui",
+            "en": "Ubangi River"
+        }
+    },
+    "fl-411": {
+        "nom": {
+            "fr": "Ucayali",
+            "en": "Ucayali River"
+        }
+    },
+    "fl-412": {
+        "nom": {
+            "fr": "Uele",
+            "en": "Uele River"
+        }
+    },
+    "fl-413": {
+        "nom": {
+            "fr": "Oural",
+            "en": "Ural River"
+        }
+    },
+    "fl-414": {
+        "nom": {
+            "fr": "Uruguay",
+            "en": "Uruguay River"
+        }
+    },
+    "fl-415": {
+        "nom": {
+            "fr": "Usumacinta",
+            "en": "Usumacinta River"
+        }
+    },
+    "fl-416": {
+        "nom": {
+            "fr": "Vaal",
+            "en": "Vaal River"
+        }
+    },
+    "fl-417": {
+        "nom": {
+            "fr": "Verde",
+            "en": "Verde River"
+        }
+    },
+    "fl-418": {
+        "nom": {
+            "fr": "Grand Ienisseï",
+            "en": "Great Yenisey"
+        }
+    },
+    "fl-419": {
+        "nom": {
+            "fr": "Nil Blanc",
+            "en": "White Nile"
+        }
+    },
+    "fl-420": {
+        "nom": {
+            "fr": "Viliouï",
+            "en": "Vilyuy River"
+        }
+    },
+    "fl-421": {
+        "nom": {
+            "fr": "Vistule",
+            "en": "Vistula"
+        }
+    },
+    "fl-422": {
+        "nom": {
+            "fr": "Volga",
+            "en": "Volga River"
+        }
+    },
+    "fl-423": {
+        "nom": {
+            "fr": "Volta",
+            "en": "Volta River"
+        }
+    },
+    "fl-424": {
+        "nom": {
+            "fr": "Vorma",
+            "en": "Vorma River"
+        }
+    },
+    "fl-425": {
+        "nom": {
+            "fr": "Vuoksi",
+            "en": "Vuoksi River"
+        }
+    },
+    "fl-426": {
+        "nom": {
+            "fr": "Vytchegda",
+            "en": "Vychegda River"
+        }
+    },
+    "fl-427": {
+        "nom": {
+            "fr": "Waal",
+            "en": "Waal"
+        }
+    },
+    "fl-428": {
+        "nom": {
+            "fr": "Wabash",
+            "en": "Wabash River"
+        }
+    },
+    "fl-429": {
+        "nom": {
+            "fr": "Waikato",
+            "en": "Waikato River"
+        }
+    },
+    "fl-430": {
+        "nom": {
+            "fr": "Waitaki",
+            "en": "Waitaki River"
+        }
+    },
+    "fl-431": {
+        "nom": {
+            "fr": "Weir",
+            "en": "Weir River"
+        }
+    },
+    "fl-432": {
+        "nom": {
+            "fr": "Willamette",
+            "en": "Willamette River"
+        }
+    },
+    "fl-433": {
+        "nom": {
+            "fr": "Winnipeg",
+            "en": "Winnipeg River"
+        }
+    },
+    "fl-434": {
+        "nom": {
+            "fr": "Shira Mören",
+            "en": "Xar Moron River"
+        }
+    },
+    "fl-435": {
+        "nom": {
+            "fr": "Xi",
+            "en": "Xi River"
+        }
+    },
+    "fl-436": {
+        "nom": {
+            "fr": "Xiliao",
+            "en": "Xiliao River"
+        }
+    },
+    "fl-437": {
+        "nom": {
+            "fr": "Xingu",
+            "en": "Xingu River"
+        }
+    },
+    "fl-438": {
+        "nom": {
+            "fr": "Xunjiang",
+            "en": "Xun River"
+        }
+    },
+    "fl-439": {
+        "nom": {
+            "fr": "Yadkin",
+            "en": "Yadkin River"
+        }
+    },
+    "fl-440": {
+        "nom": {
+            "fr": "Yamunâ",
+            "en": "Yamuna River"
+        }
+    },
+    "fl-441": {
+        "nom": {
+            "fr": "Yangzi",
+            "en": "Yangtze River"
+        }
+    },
+    "fl-442": {
+        "nom": {
+            "fr": "Yarkand",
+            "en": "Yarkand River"
+        }
+    },
+    "fl-443": {
+        "nom": {
+            "fr": "Yarlung Tsanpo",
+            "en": "Yarlung Tsangpo"
+        }
+    },
+    "fl-444": {
+        "nom": {
+            "fr": "Ienisseï",
+            "en": "Yenisey River"
+        }
+    },
+    "fl-445": {
+        "nom": {
+            "fr": "Yuan",
+            "en": "Yuan River"
+        }
+    },
+    "fl-446": {
+        "nom": {
+            "fr": "Yukon",
+            "en": "Yukon River"
+        }
+    },
+    "fl-447": {
+        "nom": {
+            "fr": "Za",
+            "en": "Za River"
+        }
+    },
+    "fl-448": {
+        "nom": {
+            "fr": "Zambèze",
+            "en": "Zambezi River"
+        }
+    },
+    "fl-449": {
+        "nom": {
+            "fr": "grande l'Ours",
+            "en": "Great Bear River"
+        }
+    },
+    "fl-450": {
+        "nom": {
+            "fr": "grande l'Ours",
+            "en": "Great Bear River"
+        }
+    },
+    "fl-451": {
+        "nom": {
+            "fr": "grande l'Ours",
+            "en": "Great Bear River"
+        }
+    },
+    "fl-452": {
+        "nom": {
+            "fr": "grande l'Ours",
+            "en": "Great Bear River"
+        }
+    },
+    "fl-453": {
+        "nom": {
+            "fr": "grande l'Ours",
+            "en": "Great Bear River"
+        }
+    },
+    "fl-454": {
+        "nom": {
+            "fr": "grande l'Ours",
+            "en": "Great Bear River"
+        }
+    },
+    "fl-455": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "fl-456": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "fl-457": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "fl-458": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "fl-459": {
+        "nom": {
+            "fr": "Garonne",
+            "en": "Garonne River"
+        }
+    },
+    "fl-460": {
+        "nom": {
+            "fr": "Loire",
+            "en": "Loire River"
+        }
+    },
+    "fl-461": {
+        "nom": {
+            "fr": "Souda",
+            "en": "Suda River"
+        }
+    },
+    "fl-462": {
+        "nom": {
+            "fr": "Cheksna",
+            "en": "Sheksna River"
+        }
+    },
+    "fl-463": {
+        "nom": {
+            "fr": "Cheksna",
+            "en": "Sheksna River"
+        }
+    },
+    "fl-464": {
+        "nom": {
+            "fr": "Cheksna",
+            "en": "Sheksna River"
+        }
+    },
+    "fl-465": {
+        "nom": {
+            "fr": "Kovja",
+            "en": "Kovzha River"
+        }
+    },
+    "fl-466": {
+        "nom": {
+            "fr": "Kovja",
+            "en": "Kovzha River"
+        }
+    },
+    "fl-467": {
+        "nom": {
+            "fr": "Kovja",
+            "en": "Kovzha River"
+        }
+    },
+    "fl-468": {
+        "nom": {
+            "fr": "Svir",
+            "en": "Svir River"
+        }
+    },
+    "fl-469": {
+        "nom": {
+            "fr": "canal de la mer Blanche",
+            "en": "White Sea-Baltic Canal"
+        }
+    },
+    "fl-470": {
+        "nom": {
+            "fr": "canal de la mer Blanche",
+            "en": "White Sea-Baltic Canal"
+        }
+    },
+    "fl-471": {
+        "nom": {
+            "fr": "canal de la mer Blanche",
+            "en": "White Sea-Baltic Canal"
+        }
+    },
+    "fl-472": {
+        "nom": {
+            "fr": "canal de la mer Blanche",
+            "en": "White Sea-Baltic Canal"
+        }
+    },
+    "fl-473": {
+        "nom": {
+            "fr": "canal de la mer Blanche",
+            "en": "White Sea-Baltic Canal"
+        }
+    },
+    "fl-474": {
+        "nom": {
+            "fr": "canal Don-Volga",
+            "en": "Volga-Don Canal"
+        }
+    },
+    "fl-475": {
+        "nom": {
+            "fr": "canal Don-Volga",
+            "en": "Volga-Don Canal"
+        }
+    },
+    "fl-476": {
+        "nom": {
+            "fr": "canal de la mer Blanche",
+            "en": "White Sea-Baltic Canal"
+        }
+    }
+},
+
+"deserts" : {
+    "ds-sahara": {
+        "nom": {
+            "fr": "Sahara",
+            "en": "Sahara"
+        }
+    },
+    "ds-desert-libyque": {
+        "nom": {
+            "fr": "Désert libyque",
+            "en": "Libyan Desert"
+        }
+    },
+    "ds-desert-de-gobi": {
+        "nom": {
+            "fr": "Désert de Gobi",
+            "en": "Gobi Desert"
+        }
+    },
+    "ds-desert-du-kalahari": {
+        "nom": {
+            "fr": "Désert du Kalahari",
+            "en": "Kalahari Desert"
+        }
+    },
+    "ds-rub-al-khali": {
+        "nom": {
+            "fr": "Rub al-Khali",
+            "en": "Rub' al Khali"
+        }
+    },
+    "ds-tenere": {
+        "nom": {
+            "fr": "Ténéré",
+            "en": "Ténéré"
+        }
+    },
+    "ds-desert-de-chihuahua": {
+        "nom": {
+            "fr": "Désert de Chihuahua",
+            "en": "Chihuahuan Desert"
+        }
+    },
+    "ds-kyzylkoum": {
+        "nom": {
+            "fr": "Kyzylkoum",
+            "en": "Kyzylkum Desert"
+        }
+    },
+    "ds-karakoum": {
+        "nom": {
+            "fr": "Karakoum",
+            "en": "Karakum Desert"
+        }
+    },
+    "ds-desert-occidental": {
+        "nom": {
+            "fr": "Désert occidental",
+            "en": "Western Desert"
+        }
+    },
+    "ds-el-djouf": {
+        "nom": {
+            "fr": "El Djouf",
+            "en": "El Djouf"
+        }
+    },
+    "ds-grand-desert-de-sable": {
+        "nom": {
+            "fr": "Grand désert de sable",
+            "en": "Great Sandy Desert"
+        }
+    },
+    "ds-desert-du-thar": {
+        "nom": {
+            "fr": "Désert du Thar",
+            "en": "Thar Desert"
+        }
+    },
+    "ds-grand-desert-de-victoria": {
+        "nom": {
+            "fr": "Grand désert de Victoria",
+            "en": "Great Victoria Desert"
+        }
+    },
+    "ds-desert-de-nubie": {
+        "nom": {
+            "fr": "Désert de Nubie",
+            "en": "Nubian Desert"
+        }
+    },
+    "ds-desert-de-sonora": {
+        "nom": {
+            "fr": "Désert de Sonora",
+            "en": "Sonoran Desert"
+        }
+    },
+    "ds-desert-du-taklamakan": {
+        "nom": {
+            "fr": "Désert du Taklamakan",
+            "en": "Taklamakan Desert"
+        }
+    },
+    "ds-desert-de-syrie": {
+        "nom": {
+            "fr": "Désert de Syrie",
+            "en": "Syrian Desert"
+        }
+    },
+    "ds-desert-d-atacama": {
+        "nom": {
+            "fr": "Désert d'Atacama",
+            "en": "Atacama Desert"
+        }
+    },
+    "ds-erg-chech": {
+        "nom": {
+            "fr": "Erg Chech",
+            "en": "Erg Chech"
+        }
+    },
+    "ds-desert-du-namib": {
+        "nom": {
+            "fr": "Désert du Namib",
+            "en": "Namib Desert"
+        }
+    },
+    "ds-grand-erg-oriental": {
+        "nom": {
+            "fr": "Grand Erg oriental",
+            "en": "Grand Erg Oriental"
+        }
+    },
+    "ds-tassili-n-ajjer": {
+        "nom": {
+            "fr": "Tassili n'Ajjer",
+            "en": "Tassili n'Ajjer"
+        }
+    },
+    "ds-desert-de-gibson": {
+        "nom": {
+            "fr": "Désert de Gibson",
+            "en": "Gibson Desert"
+        }
+    },
+    "ds-grand-erg-occidental": {
+        "nom": {
+            "fr": "Grand Erg occidental",
+            "en": "Grand Erg Occidental"
+        }
+    },
+    "ds-dasht-e-lut": {
+        "nom": {
+            "fr": "Dasht-e Lut",
+            "en": "Lut Desert"
+        }
+    },
+    "ds-mourzouq": {
+        "nom": {
+            "fr": "Mourzouq",
+            "en": "Murzuq Desert"
+        }
+    },
+    "ds-great-salt-lake-desert": {
+        "nom": {
+            "fr": "Désert du Grand Lac Salé",
+            "en": "Great Salt Lake Desert"
+        }
+    }
+},
+"lacs" : {
+    "lac-0": {
+        "nom": {
+            "fr": "Mälar",
+            "en": "Lake Mälar"
+        }
+    },
+    "lac-1": {
+        "nom": {
+            "fr": "Ladoga",
+            "en": "Lake Ladoga"
+        }
+    },
+    "lac-2": {
+        "nom": {
+            "fr": "Albert",
+            "en": "Lake Albert"
+        }
+    },
+    "lac-3": {
+        "nom": {
+            "fr": "Érié",
+            "en": "Lake Erie"
+        }
+    },
+    "lac-4": {
+        "nom": {
+            "fr": "Tchad",
+            "en": "Lake Chad"
+        }
+    },
+    "lac-5": {
+        "nom": {
+            "fr": "Malawi",
+            "en": "Lake Malawi"
+        }
+    },
+    "lac-6": {
+        "nom": {
+            "fr": "Victoria",
+            "en": "Lake Victoria"
+        }
+    },
+    "lac-7": {
+        "nom": {
+            "fr": "Baïkal",
+            "en": "Lake Baikal"
+        }
+    },
+    "lac-8": {
+        "nom": {
+            "fr": "Winnipeg",
+            "en": "Lake Winnipeg"
+        }
+    },
+    "lac-9": {
+        "nom": {
+            "fr": "Grand Esclaves",
+            "en": "Great Slave Lake"
+        }
+    },
+    "lac-10": {
+        "nom": {
+            "fr": "Ontario",
+            "en": "Lake Ontario"
+        }
+    },
+    "lac-11": {
+        "nom": {
+            "fr": "grand l'Ours",
+            "en": "Great Bear Lake"
+        }
+    },
+    "lac-12": {
+        "nom": {
+            "fr": "Sainte-Claire",
+            "en": "Lake St. Clair"
+        }
+    },
+    "lac-13": {
+        "nom": {
+            "fr": "Vänern",
+            "en": "Lake Vänern"
+        }
+    },
+    "lac-14": {
+        "nom": {
+            "fr": "Okeechobee",
+            "en": "Lake Okeechobee"
+        }
+    },
+    "lac-15": {
+        "nom": {
+            "fr": "Nicaragua",
+            "en": "Lake Nicaragua"
+        }
+    },
+    "lac-16": {
+        "nom": {
+            "fr": "Tana",
+            "en": "Lake Tana"
+        }
+    },
+    "lac-17": {
+        "nom": {
+            "fr": "Titicaca",
+            "en": "Lake Titicaca"
+        }
+    },
+    "lac-18": {
+        "nom": {
+            "fr": "Cèdres",
+            "en": "Cedar Lake"
+        }
+    },
+    "lac-19": {
+        "nom": {
+            "fr": "Onega",
+            "en": "Lake Onega"
+        }
+    },
+    "lac-20": {
+        "nom": {
+            "fr": "Grand Salé",
+            "en": "Great Salt Lake"
+        }
+    },
+    "lac-21": {
+        "nom": {
+            "fr": "Michigan",
+            "en": "Lake Michigan"
+        }
+    },
+    "lac-22": {
+        "nom": {
+            "fr": "Supérieur",
+            "en": "Lake Superior"
+        }
+    },
+    "lac-23": {
+        "nom": {
+            "fr": "Huron",
+            "en": "Lake Huron"
+        }
+    },
+    "lac-24": {
+        "nom": {
+            "fr": "Laguna Madre",
+            "en": "Laguna Madre"
+        }
+    },
+    "lac-25": {
+        "nom": {
+            "fr": "Wollaston",
+            "en": "Lake Wollaston"
+        }
+    },
+    "lac-26": {
+        "nom": {
+            "fr": "Athabasca",
+            "en": "Lake Athabasca"
+        }
+    },
+    "lac-27": {
+        "nom": {
+            "fr": "Mistassini",
+            "en": "Lake Mistassini"
+        }
+    },
+    "lac-28": {
+        "nom": {
+            "fr": "IJsselmeer",
+            "en": "IJsselmeer"
+        }
+    },
+    "lac-29": {
+        "nom": {
+            "fr": "Rybinsk",
+            "en": "Rybinsk Reservoir"
+        }
+    },
+    "lac-30": {
+        "nom": {
+            "fr": "Yssyk Koul",
+            "en": "Issyk-Kul"
+        }
+    },
+    "lac-31": {
+        "nom": {
+            "fr": "Bois",
+            "en": "Lake of the Woods"
+        }
+    },
+    "lac-32": {
+        "nom": {
+            "fr": "Nipigon",
+            "en": "Lake Nipigon"
+        }
+    },
+    "lac-33": {
+        "nom": {
+            "fr": "Reindeer",
+            "en": "Reindeer Lake"
+        }
+    },
+    "lac-34": {
+        "nom": {
+            "fr": "Oneida",
+            "en": "Lake Oneida"
+        }
+    },
+    "lac-35": {
+        "nom": {
+            "fr": "Iliamna",
+            "en": "Lake Iliamna"
+        }
+    },
+    "lac-36": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-37": {
+        "nom": {
+            "fr": "Tahoe",
+            "en": "Lake Tahoe"
+        }
+    },
+    "lac-38": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-39": {
+        "nom": {
+            "fr": "Zaïssan",
+            "en": "Lake Zaysan"
+        }
+    },
+    "lac-40": {
+        "nom": {
+            "fr": "Winnebago",
+            "en": "Lake Winnebago"
+        }
+    },
+    "lac-41": {
+        "nom": {
+            "fr": "Nettilling",
+            "en": "Lake Nettilling"
+        }
+    },
+    "lac-42": {
+        "nom": {
+            "fr": "Turkana",
+            "en": "Lake Turkana"
+        }
+    },
+    "lac-43": {
+        "nom": {
+            "fr": "Dubawnt",
+            "en": "Lake Dubawnt"
+        }
+    },
+    "lac-44": {
+        "nom": {
+            "fr": "Baker",
+            "en": "Lake Baker"
+        }
+    },
+    "lac-45": {
+        "nom": {
+            "fr": "Lagune de la Vistule",
+            "en": "Vistula Lagoon"
+        }
+    },
+    "lac-46": {
+        "nom": {
+            "fr": "Lagune de la Vistule",
+            "en": "Vistula Lagoon"
+        }
+    },
+    "lac-47": {
+        "nom": {
+            "fr": "Champlain",
+            "en": "Lake Champlain"
+        }
+    },
+    "lac-48": {
+        "nom": {
+            "fr": "Salton Sea",
+            "en": "Salton Sea"
+        }
+    },
+    "lac-49": {
+        "nom": {
+            "fr": "Martre",
+            "en": "Lac la Martre"
+        }
+    },
+    "lac-50": {
+        "nom": {
+            "fr": "Llanquihue",
+            "en": "Lake Llanquihue"
+        }
+    },
+    "lac-51": {
+        "nom": {
+            "fr": "Lac Hongze",
+            "en": "Hongze Lake"
+        }
+    },
+    "lac-52": {
+        "nom": {
+            "fr": "Khövsgöl",
+            "en": "Lake Khövsgöl"
+        }
+    },
+    "lac-53": {
+        "nom": {
+            "fr": "Uvs nuur",
+            "en": "Uvs Lake"
+        }
+    },
+    "lac-54": {
+        "nom": {
+            "fr": "Moero",
+            "en": "Lake Mweru"
+        }
+    },
+    "lac-55": {
+        "nom": {
+            "fr": "Khanka",
+            "en": "Lake Khanka"
+        }
+    },
+    "lac-56": {
+        "nom": {
+            "fr": "Tonlé Sap",
+            "en": "Tonlé Sap"
+        }
+    },
+    "lac-57": {
+        "nom": {
+            "fr": "Qinghai",
+            "en": "Qinghai Lake"
+        }
+    },
+    "lac-58": {
+        "nom": {
+            "fr": "Ozero Yarroto Vtoroye",
+            "en": "Lake Yarroto Vtoroye"
+        }
+    },
+    "lac-59": {
+        "nom": {
+            "fr": "du Thartar",
+            "en": "Lake Tharthar"
+        }
+    },
+    "lac-60": {
+        "nom": {
+            "fr": "Lake Milh",
+            "en": "Lake Milh"
+        }
+    },
+    "lac-61": {
+        "nom": {
+            "fr": "mer Morte",
+            "en": "Dead Sea"
+        }
+    },
+    "lac-62": {
+        "nom": {
+            "fr": "Pihkva",
+            "en": "Lake Pskov"
+        }
+    },
+    "lac-63": {
+        "nom": {
+            "fr": "Saint-Jean",
+            "en": "Lake Saint-Jean"
+        }
+    },
+    "lac-64": {
+        "nom": {
+            "fr": "Keuka",
+            "en": "Lake Keuka"
+        }
+    },
+    "lac-65": {
+        "nom": {
+            "fr": "Seneca",
+            "en": "Lake Seneca"
+        }
+    },
+    "lac-66": {
+        "nom": {
+            "fr": "Cayuga",
+            "en": "Lake Cayuga"
+        }
+    },
+    "lac-67": {
+        "nom": {
+            "fr": "Kainji",
+            "en": "Lake Kainji"
+        }
+    },
+    "lac-68": {
+        "nom": {
+            "fr": "Ourmia",
+            "en": "Lake Urmia"
+        }
+    },
+    "lac-69": {
+        "nom": {
+            "fr": "Cree",
+            "en": "Lake Cree"
+        }
+    },
+    "lac-70": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-71": {
+        "nom": {
+            "fr": "Kasba",
+            "en": "Lake Kasba"
+        }
+    },
+    "lac-72": {
+        "nom": {
+            "fr": "Sary Kamysh",
+            "en": "Lake Sary Kamysh"
+        }
+    },
+    "lac-73": {
+        "nom": {
+            "fr": "Tchany",
+            "en": "Lake Tchany"
+        }
+    },
+    "lac-74": {
+        "nom": {
+            "fr": "Alakol",
+            "en": "Lake Alakol"
+        }
+    },
+    "lac-75": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-76": {
+        "nom": {
+            "fr": "Wiyâshâkimî",
+            "en": "Lake Wiyâshâkimî"
+        }
+    },
+    "lac-77": {
+        "nom": {
+            "fr": "Nipissing",
+            "en": "Lake Nipissing"
+        }
+    },
+    "lac-78": {
+        "nom": {
+            "fr": "Hulun",
+            "en": "Lake Hulun"
+        }
+    },
+    "lac-79": {
+        "nom": {
+            "fr": "Bangwelo",
+            "en": "Lake Bangweulu"
+        }
+    },
+    "lac-80": {
+        "nom": {
+            "fr": "Inari",
+            "en": "Lake Inari"
+        }
+    },
+    "lac-81": {
+        "nom": {
+            "fr": "Oulu",
+            "en": "Lake Oulu"
+        }
+    },
+    "lac-82": {
+        "nom": {
+            "fr": "Peïpous",
+            "en": "Lake Peipus"
+        }
+    },
+    "lac-83": {
+        "nom": {
+            "fr": "Kivu",
+            "en": "Lake Kivu"
+        }
+    },
+    "lac-84": {
+        "nom": {
+            "fr": "Édouard",
+            "en": "Lake Edward"
+        }
+    },
+    "lac-85": {
+        "nom": {
+            "fr": "Tai",
+            "en": "Lake Tai"
+        }
+    },
+    "lac-86": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-87": {
+        "nom": {
+            "fr": "Mar Chiquita",
+            "en": "Mar Chiquita"
+        }
+    },
+    "lac-88": {
+        "nom": {
+            "fr": "Krementchouk",
+            "en": "Kremenchuk Reservoir"
+        }
+    },
+    "lac-89": {
+        "nom": {
+            "fr": "La Grande 3",
+            "en": "La Grande 3 Reservoir"
+        }
+    },
+    "lac-90": {
+        "nom": {
+            "fr": "Robert-Bourassa",
+            "en": "Robert-Bourassa Reservoir"
+        }
+    },
+    "lac-91": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-92": {
+        "nom": {
+            "fr": "Enriquillo",
+            "en": "Lake Enriquillo"
+        }
+    },
+    "lac-93": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-94": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-95": {
+        "nom": {
+            "fr": "Sakami",
+            "en": "Lake Sakami"
+        }
+    },
+    "lac-96": {
+        "nom": {
+            "fr": "Argentino",
+            "en": "Argentino Lake"
+        }
+    },
+    "lac-97": {
+        "nom": {
+            "fr": "Namtso",
+            "en": "Lake Namtso"
+        }
+    },
+    "lac-98": {
+        "nom": {
+            "fr": "Tuz",
+            "en": "Lake Tuz"
+        }
+    },
+    "lac-99": {
+        "nom": {
+            "fr": "Scott",
+            "en": "Lake Scott"
+        }
+    },
+    "lac-100": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-101": {
+        "nom": {
+            "fr": "Rikkavesi",
+            "en": "Lake Rikkavesi"
+        }
+    },
+    "lac-102": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-103": {
+        "nom": {
+            "fr": "Ozero Nerpich'ye",
+            "en": "Lake Nerpichye"
+        }
+    },
+    "lac-104": {
+        "nom": {
+            "fr": "Ozero Yarroto Pervoye",
+            "en": "Lake Yarroto Pervoye"
+        }
+    },
+    "lac-105": {
+        "nom": {
+            "fr": "Ozero Neyto",
+            "en": "Lake Neyto"
+        }
+    },
+    "lac-106": {
+        "nom": {
+            "fr": "Ozero Yambuto",
+            "en": "Lake Yambuto"
+        }
+    },
+    "lac-107": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-108": {
+        "nom": {
+            "fr": "Vygozero",
+            "en": "Lake Vygozero"
+        }
+    },
+    "lac-109": {
+        "nom": {
+            "fr": "Segozero",
+            "en": "Lake Segozero"
+        }
+    },
+    "lac-110": {
+        "nom": {
+            "fr": "Koitere",
+            "en": "Lake Koitere"
+        }
+    },
+    "lac-111": {
+        "nom": {
+            "fr": "Pielinen",
+            "en": "Lake Pielinen"
+        }
+    },
+    "lac-112": {
+        "nom": {
+            "fr": "Piaozero",
+            "en": "Lake Piaozero"
+        }
+    },
+    "lac-113": {
+        "nom": {
+            "fr": "Topozero",
+            "en": "Lake Topozero"
+        }
+    },
+    "lac-114": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-115": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-116": {
+        "nom": {
+            "fr": "Bosten",
+            "en": "Lake Bosten"
+        }
+    },
+    "lac-117": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-118": {
+        "nom": {
+            "fr": "Ilmen",
+            "en": "Lake Ilmen"
+        }
+    },
+    "lac-119": {
+        "nom": {
+            "fr": "Poyang",
+            "en": "Lake Poyang"
+        }
+    },
+    "lac-120": {
+        "nom": {
+            "fr": "Daguan Lake",
+            "en": "Daguan Lake"
+        }
+    },
+    "lac-121": {
+        "nom": {
+            "fr": "Longhu",
+            "en": "Longhu Lake"
+        }
+    },
+    "lac-122": {
+        "nom": {
+            "fr": "Lac Liangzi",
+            "en": "Liangzi Lake"
+        }
+    },
+    "lac-123": {
+        "nom": {
+            "fr": "Siling",
+            "en": "Lake Siling"
+        }
+    },
+    "lac-124": {
+        "nom": {
+            "fr": "Khar-Us",
+            "en": "Lake Khar-Us"
+        }
+    },
+    "lac-125": {
+        "nom": {
+            "fr": "Taupo",
+            "en": "Lake Taupo"
+        }
+    },
+    "lac-126": {
+        "nom": {
+            "fr": "Léman",
+            "en": "Lake Geneva"
+        }
+    },
+    "lac-127": {
+        "nom": {
+            "fr": "Neagh",
+            "en": "Lake Neagh"
+        }
+    },
+    "lac-128": {
+        "nom": {
+            "fr": "Vättern",
+            "en": "Lake Vättern"
+        }
+    },
+    "lac-129": {
+        "nom": {
+            "fr": "Van",
+            "en": "Lake Van"
+        }
+    },
+    "lac-130": {
+        "nom": {
+            "fr": "Yellowstone",
+            "en": "Lake Yellowstone"
+        }
+    },
+    "lac-131": {
+        "nom": {
+            "fr": "Teshekpuk",
+            "en": "Lake Teshekpuk"
+        }
+    },
+    "lac-132": {
+        "nom": {
+            "fr": "Flathead",
+            "en": "Lake Flathead"
+        }
+    },
+    "lac-133": {
+        "nom": {
+            "fr": "Mead",
+            "en": "Lake Mead"
+        }
+    },
+    "lac-134": {
+        "nom": {
+            "fr": "Claire",
+            "en": "Lake Claire"
+        }
+    },
+    "lac-135": {
+        "nom": {
+            "fr": "Smallwood",
+            "en": "Lake Smallwood"
+        }
+    },
+    "lac-136": {
+        "nom": {
+            "fr": "Taïmyr",
+            "en": "Lake Taymyr"
+        }
+    },
+    "lac-137": {
+        "nom": {
+            "fr": "Izabal",
+            "en": "Lake Izabal"
+        }
+    },
+    "lac-138": {
+        "nom": {
+            "fr": "Ozero Mogotoyevo",
+            "en": "Lake Mogotoyevo"
+        }
+    },
+    "lac-139": {
+        "nom": {
+            "fr": "Lake Ayakum",
+            "en": "Ayakum Lake"
+        }
+    },
+    "lac-140": {
+        "nom": {
+            "fr": "Storsjön",
+            "en": "Lake Storsjön"
+        }
+    },
+    "lac-141": {
+        "nom": {
+            "fr": "Saint-Joseph",
+            "en": "Lake Saint-Joseph"
+        }
+    },
+    "lac-142": {
+        "nom": {
+            "fr": "Rukwa",
+            "en": "Lake Rukwa"
+        }
+    },
+    "lac-143": {
+        "nom": {
+            "fr": "Barrage Nam Ngum",
+            "en": "Nam Ngum Reservoir"
+        }
+    },
+    "lac-144": {
+        "nom": {
+            "fr": "Gouin",
+            "en": "Lake Gouin"
+        }
+    },
+    "lac-145": {
+        "nom": {
+            "fr": "Gaoyou Lake",
+            "en": "Gaoyou Lake"
+        }
+    },
+    "lac-146": {
+        "nom": {
+            "fr": "Piassino",
+            "en": "Lake Pyasino"
+        }
+    },
+    "lac-147": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-148": {
+        "nom": {
+            "fr": "Hjälmaren",
+            "en": "Lake Hjälmaren"
+        }
+    },
+    "lac-149": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-150": {
+        "nom": {
+            "fr": "Bienville",
+            "en": "Lake Bienville"
+        }
+    },
+    "lac-151": {
+        "nom": {
+            "fr": "Beloïe",
+            "en": "Lake Beloye"
+        }
+    },
+    "lac-152": {
+        "nom": {
+            "fr": "Brokopondo",
+            "en": "Brokopondo Reservoir"
+        }
+    },
+    "lac-153": {
+        "nom": {
+            "fr": "Manyara",
+            "en": "Lake Manyara"
+        }
+    },
+    "lac-154": {
+        "nom": {
+            "fr": "Abaya",
+            "en": "Lake Abaya"
+        }
+    },
+    "lac-155": {
+        "nom": {
+            "fr": "Akkajaure",
+            "en": "Lake Akkajaure"
+        }
+    },
+    "lac-156": {
+        "nom": {
+            "fr": "Balaton",
+            "en": "Lake Balaton"
+        }
+    },
+    "lac-157": {
+        "nom": {
+            "fr": "Canandaigua",
+            "en": "Lake Canandaigua"
+        }
+    },
+    "lac-158": {
+        "nom": {
+            "fr": "Owasco",
+            "en": "Lake Owasco"
+        }
+    },
+    "lac-159": {
+        "nom": {
+            "fr": "Skaneateles",
+            "en": "Lake Skaneateles"
+        }
+    },
+    "lac-160": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-161": {
+        "nom": {
+            "fr": "Bear",
+            "en": "Lake Bear"
+        }
+    },
+    "lac-162": {
+        "nom": {
+            "fr": "Utah",
+            "en": "Lake Utah"
+        }
+    },
+    "lac-163": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-164": {
+        "nom": {
+            "fr": "Leech",
+            "en": "Lake Leech"
+        }
+    },
+    "lac-165": {
+        "nom": {
+            "fr": "Mille Lacs",
+            "en": "Mille Lacs Lake"
+        }
+    },
+    "lac-166": {
+        "nom": {
+            "fr": "Baskatong",
+            "en": "Lake Baskatong"
+        }
+    },
+    "lac-167": {
+        "nom": {
+            "fr": "Ranco",
+            "en": "Lake Ranco"
+        }
+    },
+    "lac-168": {
+        "nom": {
+            "fr": "Lac Trout",
+            "en": "Trout Lake"
+        }
+    },
+    "lac-169": {
+        "nom": {
+            "fr": "Viedma",
+            "en": "Lake Viedma"
+        }
+    },
+    "lac-170": {
+        "nom": {
+            "fr": "Tumba",
+            "en": "Lake Tumba"
+        }
+    },
+    "lac-171": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-172": {
+        "nom": {
+            "fr": "Pohu",
+            "en": "Lake Pohu"
+        }
+    },
+    "lac-173": {
+        "nom": {
+            "fr": "Buir",
+            "en": "Lake Buir"
+        }
+    },
+    "lac-174": {
+        "nom": {
+            "fr": "Ngangla Ringeo",
+            "en": "Lake Ngangla Ringeo"
+        }
+    },
+    "lac-175": {
+        "nom": {
+            "fr": "Tangra Yumco",
+            "en": "Lake Tangra Yumco"
+        }
+    },
+    "lac-176": {
+        "nom": {
+            "fr": "Koulounda",
+            "en": "Lake Kulunda"
+        }
+    },
+    "lac-177": {
+        "nom": {
+            "fr": "Siletitengiz Koli",
+            "en": "Lake Siletiteniz"
+        }
+    },
+    "lac-178": {
+        "nom": {
+            "fr": "Lac Ubinskoye",
+            "en": "Lake Ubinskoye"
+        }
+    },
+    "lac-179": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-180": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-181": {
+        "nom": {
+            "fr": "Oumbozero",
+            "en": "Lake Umbozero"
+        }
+    },
+    "lac-182": {
+        "nom": {
+            "fr": "Kovdozero",
+            "en": "Lake Kovdozero"
+        }
+    },
+    "lac-183": {
+        "nom": {
+            "fr": "Tekapo",
+            "en": "Lake Tekapo"
+        }
+    },
+    "lac-184": {
+        "nom": {
+            "fr": "Ozero Bustakh",
+            "en": "Lake Bustakh"
+        }
+    },
+    "lac-185": {
+        "nom": {
+            "fr": "Yamdrok-Tso",
+            "en": "Lake Yamdrok-Tso"
+        }
+    },
+    "lac-186": {
+        "nom": {
+            "fr": "Ozero Tenis",
+            "en": "Lake Tenis"
+        }
+    },
+    "lac-187": {
+        "nom": {
+            "fr": "Ozero Chërnoye",
+            "en": "Lake Chyornoye"
+        }
+    },
+    "lac-188": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-189": {
+        "nom": {
+            "fr": "Ozero Bol'šoe Morskoe",
+            "en": "Lake Bolshoye Morskoye"
+        }
+    },
+    "lac-190": {
+        "nom": {
+            "fr": "Ozero Chukochye",
+            "en": "Lake Chukochye"
+        }
+    },
+    "lac-191": {
+        "nom": {
+            "fr": "Lac Shijiu",
+            "en": "Shijiu Lake"
+        }
+    },
+    "lac-192": {
+        "nom": {
+            "fr": "Hong",
+            "en": "Hong Lake"
+        }
+    },
+    "lac-193": {
+        "nom": {
+            "fr": "Võrtsjärv",
+            "en": "Lake Võrtsjärv"
+        }
+    },
+    "lac-194": {
+        "nom": {
+            "fr": "Chao",
+            "en": "Lake Chao"
+        }
+    },
+    "lac-195": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-196": {
+        "nom": {
+            "fr": "Rossignol",
+            "en": "Lake Rossignol"
+        }
+    },
+    "lac-197": {
+        "nom": {
+            "fr": "Grand Lake",
+            "en": "Grand Lake"
+        }
+    },
+    "lac-198": {
+        "nom": {
+            "fr": "Goose",
+            "en": "Goose Lake"
+        }
+    },
+    "lac-199": {
+        "nom": {
+            "fr": "Pyramid",
+            "en": "Pyramid Lake"
+        }
+    },
+    "lac-200": {
+        "nom": {
+            "fr": "Sevan",
+            "en": "Lake Sevan"
+        }
+    },
+    "lac-201": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-202": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-203": {
+        "nom": {
+            "fr": "Lac de Weishan",
+            "en": "Weishan Lake"
+        }
+    },
+    "lac-204": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-205": {
+        "nom": {
+            "fr": "Huangtanghu",
+            "en": "Huangtang Lake"
+        }
+    },
+    "lac-206": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-207": {
+        "nom": {
+            "fr": "Millerton",
+            "en": "Lake Millerton"
+        }
+    },
+    "lac-208": {
+        "nom": {
+            "fr": "Bluenose",
+            "en": "Lake Bluenose"
+        }
+    },
+    "lac-209": {
+        "nom": {
+            "fr": "Pipmuacan",
+            "en": "Lake Pipmuacan"
+        }
+    },
+    "lac-210": {
+        "nom": {
+            "fr": "Grand Lake",
+            "en": "Grand Lake"
+        }
+    },
+    "lac-211": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-212": {
+        "nom": {
+            "fr": "Colville",
+            "en": "Lake Colville"
+        }
+    },
+    "lac-213": {
+        "nom": {
+            "fr": "Hottah",
+            "en": "Lake Hottah"
+        }
+    },
+    "lac-214": {
+        "nom": {
+            "fr": "Big Trout",
+            "en": "Big Trout Lake"
+        }
+    },
+    "lac-215": {
+        "nom": {
+            "fr": "Lac Trout",
+            "en": "Trout Lake"
+        }
+    },
+    "lac-216": {
+        "nom": {
+            "fr": "Island",
+            "en": "Island Lake"
+        }
+    },
+    "lac-217": {
+        "nom": {
+            "fr": "Naococane",
+            "en": "Lake Naococane"
+        }
+    },
+    "lac-218": {
+        "nom": {
+            "fr": "Ronge",
+            "en": "Lac La Ronge"
+        }
+    },
+    "lac-219": {
+        "nom": {
+            "fr": "Mille Lacs",
+            "en": "Mille Lacs Lake"
+        }
+    },
+    "lac-220": {
+        "nom": {
+            "fr": "Winnipesaukee",
+            "en": "Lake Winnipesaukee"
+        }
+    },
+    "lac-221": {
+        "nom": {
+            "fr": "Simcoe",
+            "en": "Lake Simcoe"
+        }
+    },
+    "lac-222": {
+        "nom": {
+            "fr": "Gods",
+            "en": "Gods Lake"
+        }
+    },
+    "lac-223": {
+        "nom": {
+            "fr": "Hoh Xil Lake",
+            "en": "Hoh Xil Lake"
+        }
+    },
+    "lac-224": {
+        "nom": {
+            "fr": "Al-hammar",
+            "en": "Hammar Marshes"
+        }
+    },
+    "lac-225": {
+        "nom": {
+            "fr": "Malheur",
+            "en": "Lake Malheur"
+        }
+    },
+    "lac-226": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-227": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-228": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-229": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-230": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-231": {
+        "nom": {
+            "fr": "Tikchik Lakes",
+            "en": "Tikchik Lakes"
+        }
+    },
+    "lac-232": {
+        "nom": {
+            "fr": "Tikchik Lakes",
+            "en": "Tikchik Lakes"
+        }
+    },
+    "lac-233": {
+        "nom": {
+            "fr": "Tikchik Lakes",
+            "en": "Tikchik Lakes"
+        }
+    },
+    "lac-234": {
+        "nom": {
+            "fr": "Tikchik Lakes",
+            "en": "Tikchik Lakes"
+        }
+    },
+    "lac-235": {
+        "nom": {
+            "fr": "Khyargas",
+            "en": "Lake Khyargas"
+        }
+    },
+    "lac-236": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-237": {
+        "nom": {
+            "fr": "Assal",
+            "en": "Lake Assal"
+        }
+    },
+    "lac-238": {
+        "nom": {
+            "fr": "Pluie",
+            "en": "Rainy Lake"
+        }
+    },
+    "lac-239": {
+        "nom": {
+            "fr": "Williston",
+            "en": "Williston Lake"
+        }
+    },
+    "lac-240": {
+        "nom": {
+            "fr": "Split",
+            "en": "Split Lake"
+        }
+    },
+    "lac-241": {
+        "nom": {
+            "fr": "Fort Peck",
+            "en": "Fort Peck Lake"
+        }
+    },
+    "lac-242": {
+        "nom": {
+            "fr": "Sakakawea",
+            "en": "Lake Sakakawea"
+        }
+    },
+    "lac-243": {
+        "nom": {
+            "fr": "Teslin",
+            "en": "Lake Teslin"
+        }
+    },
+    "lac-244": {
+        "nom": {
+            "fr": "lacs Arrow",
+            "en": "Arrow Lakes"
+        }
+    },
+    "lac-245": {
+        "nom": {
+            "fr": "Pend Oreille",
+            "en": "Lake Pend Oreille"
+        }
+    },
+    "lac-246": {
+        "nom": {
+            "fr": "Chelan",
+            "en": "Lake Chelan"
+        }
+    },
+    "lac-247": {
+        "nom": {
+            "fr": "Black",
+            "en": "Black Lake"
+        }
+    },
+    "lac-248": {
+        "nom": {
+            "fr": "Louise",
+            "en": "Lake Louise"
+        }
+    },
+    "lac-249": {
+        "nom": {
+            "fr": "Red",
+            "en": "Red Lake"
+        }
+    },
+    "lac-250": {
+        "nom": {
+            "fr": "Red",
+            "en": "Red Lake"
+        }
+    },
+    "lac-251": {
+        "nom": {
+            "fr": "Yathkyed",
+            "en": "Lake Yathkyed"
+        }
+    },
+    "lac-252": {
+        "nom": {
+            "fr": "Amadjuak",
+            "en": "Lake Amadjuak"
+        }
+    },
+    "lac-253": {
+        "nom": {
+            "fr": "Amistad Reservoir",
+            "en": "Amistad Reservoir"
+        }
+    },
+    "lac-254": {
+        "nom": {
+            "fr": "Cabonga",
+            "en": "Lake Cabonga"
+        }
+    },
+    "lac-255": {
+        "nom": {
+            "fr": "Chapala",
+            "en": "Lake Chapala"
+        }
+    },
+    "lac-256": {
+        "nom": {
+            "fr": "Managua",
+            "en": "Lake Managua"
+        }
+    },
+    "lac-257": {
+        "nom": {
+            "fr": "Barrage d'Itaipu",
+            "en": "Itaipu Reservoir"
+        }
+    },
+    "lac-258": {
+        "nom": {
+            "fr": "Gatún",
+            "en": "Gatun Lake"
+        }
+    },
+    "lac-259": {
+        "nom": {
+            "fr": "Kariba",
+            "en": "Lake Kariba"
+        }
+    },
+    "lac-260": {
+        "nom": {
+            "fr": "Kyoga",
+            "en": "Lake Kyoga"
+        }
+    },
+    "lac-261": {
+        "nom": {
+            "fr": "Koubenskoïe",
+            "en": "Lake Kubenskoye"
+        }
+    },
+    "lac-262": {
+        "nom": {
+            "fr": "Constance",
+            "en": "Lake Constance"
+        }
+    },
+    "lac-263": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-264": {
+        "nom": {
+            "fr": "mer Morte",
+            "en": "Dead Sea"
+        }
+    },
+    "lac-265": {
+        "nom": {
+            "fr": "Tibériade",
+            "en": "Sea of Galilee"
+        }
+    },
+    "lac-266": {
+        "nom": {
+            "fr": "Argyle",
+            "en": "Lake Argyle"
+        }
+    },
+    "lac-267": {
+        "nom": {
+            "fr": "Lac Ngoring",
+            "en": "Ngoring Lake"
+        }
+    },
+    "lac-268": {
+        "nom": {
+            "fr": "Gyaring",
+            "en": "Gyaring Lake"
+        }
+    },
+    "lac-269": {
+        "nom": {
+            "fr": "Toktogoul",
+            "en": "Toktogul Reservoir"
+        }
+    },
+    "lac-270": {
+        "nom": {
+            "fr": "Rakshastal",
+            "en": "Lake Rakshastal"
+        }
+    },
+    "lac-271": {
+        "nom": {
+            "fr": "Manasarovar",
+            "en": "Lake Manasarovar"
+        }
+    },
+    "lac-272": {
+        "nom": {
+            "fr": "Volta",
+            "en": "Lake Volta"
+        }
+    },
+    "lac-273": {
+        "nom": {
+            "fr": "Grande Aral",
+            "en": "Large Aral Sea"
+        }
+    },
+    "lac-274": {
+        "nom": {
+            "fr": "Petite mer d'Aral",
+            "en": "Small Aral Sea"
+        }
+    },
+    "lac-275": {
+        "nom": {
+            "fr": "Barsakelmes Lake",
+            "en": "Barsakelmes Lake"
+        }
+    },
+    "lac-276": {
+        "nom": {
+            "fr": "Balkhach",
+            "en": "Lake Balkhash"
+        }
+    },
+    "lac-277": {
+        "nom": {
+            "fr": "Tanganyika",
+            "en": "Lake Tanganyika"
+        }
+    },
+    "lac-278": {
+        "nom": {
+            "fr": "Lagoa Mirim",
+            "en": "Mirim Lagoon"
+        }
+    },
+    "lac-279": {
+        "nom": {
+            "fr": "Manitoba",
+            "en": "Lake Manitoba"
+        }
+    },
+    "lac-280": {
+        "nom": {
+            "fr": "Winnipegosis",
+            "en": "Lake Winnipegosis"
+        }
+    },
+    "lac-281": {
+        "nom": {
+            "fr": "Manicouagan",
+            "en": "Lake Manicouagan"
+        }
+    },
+    "lac-282": {
+        "nom": {
+            "fr": "Syvach",
+            "en": "Syvash"
+        }
+    },
+    "lac-283": {
+        "nom": {
+            "fr": "Saimaa",
+            "en": "Lake Saimaa"
+        }
+    },
+    "lac-284": {
+        "nom": {
+            "fr": "Zaïssan",
+            "en": "Lake Zaysan"
+        }
+    },
+    "lac-285": {
+        "nom": {
+            "fr": "Churchill",
+            "en": "Lake Churchill"
+        }
+    },
+    "lac-286": {
+        "nom": {
+            "fr": "Buenos Aires/General Carrera",
+            "en": "Lake Buenos Aires/General Carrera"
+        }
+    },
+    "lac-287": {
+        "nom": {
+            "fr": "Päijänne",
+            "en": "Lake Päijänne"
+        }
+    },
+    "lac-288": {
+        "nom": {
+            "fr": "Lake Srednye Kuyto",
+            "en": "Lake Sredneye Kuito"
+        }
+    },
+    "lac-289": {
+        "nom": {
+            "fr": "Kakhovka",
+            "en": "Kakhovka Reservoir"
+        }
+    },
+    "lac-290": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-291": {
+        "nom": {
+            "fr": "Kouïbychev",
+            "en": "Kuybyshev Reservoir"
+        }
+    },
+    "lac-292": {
+        "nom": {
+            "fr": "Mead",
+            "en": "Lake Mead"
+        }
+    },
+    "lac-293": {
+        "nom": {
+            "fr": "Powell",
+            "en": "Lake Powell"
+        }
+    },
+    "lac-294": {
+        "nom": {
+            "fr": "Southern Indian",
+            "en": "Southern Indian Lake"
+        }
+    },
+    "lac-295": {
+        "nom": {
+            "fr": "Sobradinho",
+            "en": "Sobradinho Reservoir"
+        }
+    },
+    "lac-296": {
+        "nom": {
+            "fr": "Toba",
+            "en": "Lake Toba"
+        }
+    },
+    "lac-297": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-298": {
+        "nom": {
+            "fr": "Pukaki",
+            "en": "Lake Pukaki"
+        }
+    },
+    "lac-299": {
+        "nom": {
+            "fr": "Lake Ohau",
+            "en": "Lake Ohau"
+        }
+    },
+    "lac-300": {
+        "nom": {
+            "fr": "Abitibi",
+            "en": "Lake Abitibi"
+        }
+    },
+    "lac-301": {
+        "nom": {
+            "fr": "Fort Peck",
+            "en": "Fort Peck Lake"
+        }
+    },
+    "lac-302": {
+        "nom": {
+            "fr": "Oahe",
+            "en": "Lake Oahe"
+        }
+    },
+    "lac-303": {
+        "nom": {
+            "fr": "Teslin",
+            "en": "Lake Teslin"
+        }
+    },
+    "lac-304": {
+        "nom": {
+            "fr": "lacs Arrow",
+            "en": "Arrow Lakes"
+        }
+    },
+    "lac-305": {
+        "nom": {
+            "fr": "Nasser",
+            "en": "Lake Nasser"
+        }
+    },
+    "lac-306": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-307": {
+        "nom": {
+            "fr": "Pyhä",
+            "en": "Lake Pyhä"
+        }
+    },
+    "lac-308": {
+        "nom": {
+            "fr": "Volta",
+            "en": "Lake Volta"
+        }
+    },
+    "lac-309": {
+        "nom": {
+            "fr": "Bratsk",
+            "en": "Bratsk Reservoir"
+        }
+    },
+    "lac-310": {
+        "nom": {
+            "fr": "Khantaï",
+            "en": "Lake Khantayskoye"
+        }
+    },
+    "lac-311": {
+        "nom": {
+            "fr": "Keta",
+            "en": "Lake Keta"
+        }
+    },
+    "lac-312": {
+        "nom": {
+            "fr": "Lama",
+            "en": "Lake Lama"
+        }
+    },
+    "lac-313": {
+        "nom": {
+            "fr": "Uddjaure",
+            "en": "Lake Uddjaure"
+        }
+    },
+    "lac-314": {
+        "nom": {
+            "fr": "Storavan",
+            "en": "Lake Storavan"
+        }
+    },
+    "lac-315": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-316": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-317": {
+        "nom": {
+            "fr": "Habbaniya",
+            "en": "Lake Habbaniya"
+        }
+    },
+    "lac-318": {
+        "nom": {
+            "fr": "Skadar",
+            "en": "Lake Skadar"
+        }
+    },
+    "lac-319": {
+        "nom": {
+            "fr": "Aylmer",
+            "en": "Lake Aylmer"
+        }
+    },
+    "lac-320": {
+        "nom": {
+            "fr": "Clinton-Colden",
+            "en": "Lake Clinton-Colden"
+        }
+    },
+    "lac-321": {
+        "nom": {
+            "fr": "Francis Case",
+            "en": "Lake Francis Case"
+        }
+    },
+    "lac-322": {
+        "nom": {
+            "fr": "Falcon International",
+            "en": "Falcon International Reservoir"
+        }
+    },
+    "lac-323": {
+        "nom": {
+            "fr": "Île-à-la-Crosse",
+            "en": "Lake Île-à-la-Crosse"
+        }
+    },
+    "lac-324": {
+        "nom": {
+            "fr": "Wholdaia",
+            "en": "Lake Wholdaia"
+        }
+    },
+    "lac-325": {
+        "nom": {
+            "fr": "Lac Tehek",
+            "en": "Tehek Lake"
+        }
+    },
+    "lac-326": {
+        "nom": {
+            "fr": "Caniapiscau",
+            "en": "Caniapiscau Reservoir"
+        }
+    },
+    "lac-327": {
+        "nom": {
+            "fr": "Bermen",
+            "en": "Lake Bermen"
+        }
+    },
+    "lac-328": {
+        "nom": {
+            "fr": "Caniapiscau",
+            "en": "Caniapiscau Reservoir"
+        }
+    },
+    "lac-329": {
+        "nom": {
+            "fr": "Kentucky",
+            "en": "Lake Kentucky"
+        }
+    },
+    "lac-330": {
+        "nom": {
+            "fr": "Clarks Hill Lake",
+            "en": "Clarks Hill Lake"
+        }
+    },
+    "lac-331": {
+        "nom": {
+            "fr": "Kinbasket",
+            "en": "Lake Kinbasket"
+        }
+    },
+    "lac-332": {
+        "nom": {
+            "fr": "George",
+            "en": "Lake George"
+        }
+    },
+    "lac-333": {
+        "nom": {
+            "fr": "Havasu",
+            "en": "Lake Havasu"
+        }
+    },
+    "lac-334": {
+        "nom": {
+            "fr": "Shasta",
+            "en": "Lake Shasta"
+        }
+    },
+    "lac-335": {
+        "nom": {
+            "fr": "Point",
+            "en": "Lake Point"
+        }
+    },
+    "lac-336": {
+        "nom": {
+            "fr": "Klamath supérieur",
+            "en": "Upper Klamath Lake"
+        }
+    },
+    "lac-337": {
+        "nom": {
+            "fr": "Harney",
+            "en": "Lake Harney"
+        }
+    },
+    "lac-338": {
+        "nom": {
+            "fr": "lacs Chiputneticook",
+            "en": "Chiputneticook Lakes"
+        }
+    },
+    "lac-339": {
+        "nom": {
+            "fr": "Tucuruí",
+            "en": "Tucuruí Reservoir"
+        }
+    },
+    "lac-340": {
+        "nom": {
+            "fr": "Barrage de Três Marias",
+            "en": "Três Marias Reservoir"
+        }
+    },
+    "lac-341": {
+        "nom": {
+            "fr": "Barrage de Jupiá",
+            "en": "Jupiá Reservoir"
+        }
+    },
+    "lac-342": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-343": {
+        "nom": {
+            "fr": "Lac Colhué Huapi",
+            "en": "Lake Colhué Huapí"
+        }
+    },
+    "lac-344": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-345": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-346": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-347": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-348": {
+        "nom": {
+            "fr": "Imandra",
+            "en": "Lake Imandra"
+        }
+    },
+    "lac-349": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-350": {
+        "nom": {
+            "fr": "Shardara Bgeni",
+            "en": "Shardara Reservoir"
+        }
+    },
+    "lac-351": {
+        "nom": {
+            "fr": "Barrage de Viliouï",
+            "en": "Vilyuy Reservoir"
+        }
+    },
+    "lac-352": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-353": {
+        "nom": {
+            "fr": "Ozero Krasnoye",
+            "en": "Lake Krasnoye"
+        }
+    },
+    "lac-354": {
+        "nom": {
+            "fr": "Biwa",
+            "en": "Lake Biwa"
+        }
+    },
+    "lac-355": {
+        "nom": {
+            "fr": "Aishihik",
+            "en": "Lake Aishihik"
+        }
+    },
+    "lac-356": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-357": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-358": {
+        "nom": {
+            "fr": "Clark",
+            "en": "Lake Clark"
+        }
+    },
+    "lac-359": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-360": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-361": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-362": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-363": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-364": {
+        "nom": {
+            "fr": "Wheeler",
+            "en": "Lake Wheeler"
+        }
+    },
+    "lac-365": {
+        "nom": {
+            "fr": "Üüreg",
+            "en": "Lake Üüreg"
+        }
+    },
+    "lac-366": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-367": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-368": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-369": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-370": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-371": {
+        "nom": {
+            "fr": "Pangong",
+            "en": "Pangong Lake"
+        }
+    },
+    "lac-372": {
+        "nom": {
+            "fr": "Tengiz",
+            "en": "Lake Tengiz"
+        }
+    },
+    "lac-373": {
+        "nom": {
+            "fr": "Qusmuryn Koli",
+            "en": "Lake Kusmuryn"
+        }
+    },
+    "lac-374": {
+        "nom": {
+            "fr": "Femunden",
+            "en": "Lake Femunden"
+        }
+    },
+    "lac-375": {
+        "nom": {
+            "fr": "Femunden",
+            "en": "Lake Femunden"
+        }
+    },
+    "lac-376": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-377": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-378": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-379": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-380": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-381": {
+        "nom": {
+            "fr": "Dozois",
+            "en": "Lake Dozois"
+        }
+    },
+    "lac-382": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-383": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-384": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-385": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-386": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-387": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-388": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-389": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-390": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-391": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-392": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-393": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-394": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-395": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-396": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-397": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-398": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-399": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-400": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-401": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-402": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-403": {
+        "nom": {
+            "fr": "",
+            "en": ""
+        }
+    },
+    "lac-404": {
+        "nom": {
+            "fr": "Disappointment",
+            "en": "Lake Disappointment"
+        }
+    },
+    "lac-405": {
+        "nom": {
+            "fr": "Mackay",
+            "en": "Lake Mackay"
+        }
+    },
+    "lac-406": {
+        "nom": {
+            "fr": "Gairdner",
+            "en": "Lake Gairdner"
+        }
+    },
+    "lac-407": {
+        "nom": {
+            "fr": "Torrens",
+            "en": "Lake Torrens"
+        }
+    },
+    "lac-408": {
+        "nom": {
+            "fr": "Barlee",
+            "en": "Lake Barlee"
+        }
+    },
+    "lac-409": {
+        "nom": {
+            "fr": "Frome",
+            "en": "Lake Frome"
+        }
+    },
+    "lac-410": {
+        "nom": {
+            "fr": "Eyre South",
+            "en": "Lake Eyre South"
+        }
+    },
+    "lac-411": {
+        "nom": {
+            "fr": "Eyre North",
+            "en": "Lake Eyre North"
+        }
+    }
+},
+"zonesmontagnes" : {
+    "mt-andes": {
+        "nom": {
+            "fr": "Andes",
+            "en": "Andes"
+        }
+    },
+    "mt-rocheuses": {
+        "nom": {
+            "fr": "Rocheuses",
+            "en": "Rocky Mountains"
+        }
+    },
+    "mt-appalaches": {
+        "nom": {
+            "fr": "Appalaches",
+            "en": "Appalachian Mountains"
+        }
+    },
+    "mt-cordillere-australienne": {
+        "nom": {
+            "fr": "Cordillère australienne",
+            "en": "Great Dividing Range"
+        }
+    },
+    "mt-atlas": {
+        "nom": {
+            "fr": "Atlas",
+            "en": "Atlas Mountains"
+        }
+    },
+    "mt-hautes-terres-d-ethiopie": {
+        "nom": {
+            "fr": "Hautes terres d'Éthiopie",
+            "en": "Ethiopian Highlands"
+        }
+    },
+    "mt-himalaya": {
+        "nom": {
+            "fr": "Himalaya",
+            "en": "Himalayas"
+        }
+    },
+    "mt-altai": {
+        "nom": {
+            "fr": "Altaï",
+            "en": "Altai Mountains"
+        }
+    },
+    "mt-tian-shan": {
+        "nom": {
+            "fr": "Tian Shan",
+            "en": "Tian Shan"
+        }
+    },
+    "mt-plateau-des-guyanes": {
+        "nom": {
+            "fr": "Plateau des Guyanes",
+            "en": "Guiana Shield"
+        }
+    },
+    "mt-chaine-brooks": {
+        "nom": {
+            "fr": "Chaîne Brooks",
+            "en": "Brooks Range"
+        }
+    },
+    "mt-grand-khingan": {
+        "nom": {
+            "fr": "Grand Khingan",
+            "en": "Greater Khingan"
+        }
+    },
+    "mt-iablonovy": {
+        "nom": {
+            "fr": "Iablonovy",
+            "en": "Yablonovy Mountains"
+        }
+    },
+    "mt-monts-mackenzie": {
+        "nom": {
+            "fr": "Monts Mackenzie",
+            "en": "Mackenzie Mountains"
+        }
+    },
+    "mt-chaine-annamitique": {
+        "nom": {
+            "fr": "Chaîne annamitique",
+            "en": "Annamite Range"
+        }
+    },
+    "mt-sierra-madre-occidentale": {
+        "nom": {
+            "fr": "Sierra Madre occidentale",
+            "en": "Sierra Madre Occidental"
+        }
+    },
+    "mt-kunlun": {
+        "nom": {
+            "fr": "Kunlun",
+            "en": "Kunlun Mountains"
+        }
+    },
+    "mt-drakensberg": {
+        "nom": {
+            "fr": "Drakensberg",
+            "en": "Drakensberg"
+        }
+    },
+    "mt-sierra-madre-del-sur": {
+        "nom": {
+            "fr": "Sierra Madre del Sur",
+            "en": "Sierra Madre del Sur"
+        }
+    },
+    "mt-zagros": {
+        "nom": {
+            "fr": "Zagros",
+            "en": "Zagros Mountains"
+        }
+    },
+    "mt-hindou-kouch": {
+        "nom": {
+            "fr": "Hindou Kouch",
+            "en": "Hindu Kush"
+        }
+    },
+    "mt-chaine-centrale-nouvelle-guinee": {
+        "nom": {
+            "fr": "Chaîne Centrale (Nouvelle-Guinée)",
+            "en": "Central Range (New Guinea)"
+        }
+    },
+    "mt-carpates": {
+        "nom": {
+            "fr": "Carpates",
+            "en": "Carpathian Mountains"
+        }
+    },
+    "mt-stanovoi": {
+        "nom": {
+            "fr": "Stanovoï",
+            "en": "Stanovoy Range"
+        }
+    },
+    "mt-alpes-scandinaves": {
+        "nom": {
+            "fr": "Alpes scandinaves",
+            "en": "Scandinavian Mountains"
+        }
+    },
+    "mt-oural": {
+        "nom": {
+            "fr": "Oural",
+            "en": "Ural Mountains"
+        }
+    },
+    "mt-chaine-cotiere": {
+        "nom": {
+            "fr": "Chaîne Côtière",
+            "en": "Coast Mountains"
+        }
+    },
+    "mt-sierra-madre-orientale": {
+        "nom": {
+            "fr": "Sierra Madre orientale",
+            "en": "Sierra Madre Oriental"
+        }
+    },
+    "mt-saian-oriental": {
+        "nom": {
+            "fr": "Saïan oriental",
+            "en": "Eastern Sayan"
+        }
+    },
+    "mt-ghats-orientaux": {
+        "nom": {
+            "fr": "Ghâts orientaux",
+            "en": "Eastern Ghats"
+        }
+    },
+    "mt-ahaggar": {
+        "nom": {
+            "fr": "Ahaggar",
+            "en": "Hoggar Mountains"
+        }
+    },
+    "mt-qilian": {
+        "nom": {
+            "fr": "Qilian",
+            "en": "Qilian Mountains"
+        }
+    },
+    "mt-alpes": {
+        "nom": {
+            "fr": "Alpes",
+            "en": "Alps"
+        }
+    },
+    "mt-monts-de-cristal": {
+        "nom": {
+            "fr": "Monts de Cristal",
+            "en": "Crystal Mountains"
+        }
+    },
+    "mt-sikhote-alin": {
+        "nom": {
+            "fr": "Sikhote-Alin",
+            "en": "Sikhote-Alin"
+        }
+    },
+    "mt-verkhoiansk": {
+        "nom": {
+            "fr": "Verkhoïansk",
+            "en": "Verkhoyansk Range"
+        }
+    },
+    "mt-chaines-cotieres-du-pacifique": {
+        "nom": {
+            "fr": "Chaînes côtières du Pacifique",
+            "en": "Pacific Coast Ranges"
+        }
+    },
+    "mt-caucase": {
+        "nom": {
+            "fr": "Caucase",
+            "en": "Caucasus Mountains"
+        }
+    },
+    "mt-columbia": {
+        "nom": {
+            "fr": "Columbia",
+            "en": "Columbia Mountains"
+        }
+    },
+    "mt-cascades": {
+        "nom": {
+            "fr": "Cascades",
+            "en": "Cascade Range"
+        }
+    },
+    "mt-qinling": {
+        "nom": {
+            "fr": "Qinling",
+            "en": "Qinling Mountains"
+        }
+    },
+    "mt-ghats-occidentaux": {
+        "nom": {
+            "fr": "Ghâts occidentaux",
+            "en": "Western Ghats"
+        }
+    },
+    "mt-khangai": {
+        "nom": {
+            "fr": "Khangaï",
+            "en": "Khangai Mountains"
+        }
+    },
+    "mt-alpes-dinariques": {
+        "nom": {
+            "fr": "Alpes dinariques",
+            "en": "Dinaric Alps"
+        }
+    },
+    "mt-tibesti": {
+        "nom": {
+            "fr": "Tibesti",
+            "en": "Tibesti Mountains"
+        }
+    },
+    "mt-petit-khingan": {
+        "nom": {
+            "fr": "Petit Khingan",
+            "en": "Lesser Khingan"
+        }
+    },
+    "mt-selwyn": {
+        "nom": {
+            "fr": "Selwyn",
+            "en": "Selwyn Mountains"
+        }
+    },
+    "mt-karakoram": {
+        "nom": {
+            "fr": "Karakoram",
+            "en": "Karakoram"
+        }
+    },
+    "mt-chaine-d-alaska": {
+        "nom": {
+            "fr": "Chaîne d'Alaska",
+            "en": "Alaska Range"
+        }
+    },
+    "mt-monts-du-hedjaz": {
+        "nom": {
+            "fr": "Monts du Hedjaz",
+            "en": "Hijaz Mountains"
+        }
+    },
+    "mt-pamir": {
+        "nom": {
+            "fr": "Pamir",
+            "en": "Pamir Mountains"
+        }
+    },
+    "mt-nanling": {
+        "nom": {
+            "fr": "Nanling",
+            "en": "Nanling Mountains"
+        }
+    },
+    "mt-altyn-tagh": {
+        "nom": {
+            "fr": "Altyn-Tagh",
+            "en": "Altyn-Tagh"
+        }
+    },
+    "mt-muchinga": {
+        "nom": {
+            "fr": "Muchinga",
+            "en": "Muchinga Mountains"
+        }
+    },
+    "mt-taihang": {
+        "nom": {
+            "fr": "Taihang",
+            "en": "Taihang Mountains"
+        }
+    },
+    "mt-koriakie": {
+        "nom": {
+            "fr": "Koriakie",
+            "en": "Koryak Mountains"
+        }
+    },
+    "mt-anti-atlas": {
+        "nom": {
+            "fr": "Anti-Atlas",
+            "en": "Anti-Atlas"
+        }
+    },
+    "mt-abakan": {
+        "nom": {
+            "fr": "Abakan",
+            "en": "Abakan Range"
+        }
+    },
+    "mt-sierra-nevada": {
+        "nom": {
+            "fr": "Sierra Nevada",
+            "en": "Sierra Nevada"
+        }
+    },
+    "mt-asir": {
+        "nom": {
+            "fr": "Asir",
+            "en": "Asir Mountains"
+        }
+    },
+    "mt-vindhya": {
+        "nom": {
+            "fr": "Vindhya",
+            "en": "Vindhya Range"
+        }
+    },
+    "mt-siwaliks": {
+        "nom": {
+            "fr": "Siwaliks",
+            "en": "Sivalik Hills"
+        }
+    },
+    "mt-tarbagatai": {
+        "nom": {
+            "fr": "Tarbagataï",
+            "en": "Tarbagatai Mountains"
+        }
+    },
+    "mt-monts-mitumba": {
+        "nom": {
+            "fr": "Monts Mitumba",
+            "en": "Mitumba Mountains"
+        }
+    },
+    "mt-tcherski": {
+        "nom": {
+            "fr": "Tcherski",
+            "en": "Chersky Range"
+        }
+    },
+    "mt-satpura": {
+        "nom": {
+            "fr": "Satpura",
+            "en": "Satpura Range"
+        }
+    },
+    "mt-petit-caucase": {
+        "nom": {
+            "fr": "Petit Caucase",
+            "en": "Lesser Caucasus"
+        }
+    },
+    "mt-serra-do-mar": {
+        "nom": {
+            "fr": "Serra do Mar",
+            "en": "Serra do Mar"
+        }
+    },
+    "mt-apennins": {
+        "nom": {
+            "fr": "Apennins",
+            "en": "Apennine Mountains"
+        }
+    },
+    "mt-elbourz": {
+        "nom": {
+            "fr": "Elbourz",
+            "en": "Alborz"
+        }
+    },
+    "mt-atlas-saharien": {
+        "nom": {
+            "fr": "Atlas saharien",
+            "en": "Saharan Atlas"
+        }
+    },
+    "mt-saian-occidental": {
+        "nom": {
+            "fr": "Saïan occidental",
+            "en": "Western Sayan"
+        }
+    },
+    "mt-chugach": {
+        "nom": {
+            "fr": "Chugach",
+            "en": "Chugach Mountains"
+        }
+    },
+    "mt-chaine-pontique": {
+        "nom": {
+            "fr": "Chaîne pontique",
+            "en": "Pontic Mountains"
+        }
+    },
+    "mt-kolyma": {
+        "nom": {
+            "fr": "Kolyma",
+            "en": "Kolyma Mountains"
+        }
+    },
+    "mt-borohoro": {
+        "nom": {
+            "fr": "Borohoro",
+            "en": "Borohoro Mountains"
+        }
+    },
+    "mt-haut-atlas": {
+        "nom": {
+            "fr": "Haut Atlas",
+            "en": "High Atlas"
+        }
+    },
+    "mt-massif-de-l-air": {
+        "nom": {
+            "fr": "Massif de l'Aïr",
+            "en": "Aïr Mountains"
+        }
+    },
+    "mt-alpes-neo-zelandaises": {
+        "nom": {
+            "fr": "Alpes néo-zélandaises",
+            "en": "Southern Alps"
+        }
+    },
+    "mt-arakan": {
+        "nom": {
+            "fr": "Arakan",
+            "en": "Arakan Mountains"
+        }
+    },
+    "mt-pyrenees": {
+        "nom": {
+            "fr": "Pyrénées",
+            "en": "Pyrenees"
+        }
+    },
+    "mt-khasi": {
+        "nom": {
+            "fr": "Khasi",
+            "en": "Khasi Hills"
+        }
+    },
+    "mt-balkans": {
+        "nom": {
+            "fr": "Balkans",
+            "en": "Balkan Mountains"
+        }
+    },
+    "mt-sierra-morena": {
+        "nom": {
+            "fr": "Sierra Morena",
+            "en": "Sierra Morena"
+        }
+    },
+    "mt-cordillere-cantabrique": {
+        "nom": {
+            "fr": "Cordillère Cantabrique",
+            "en": "Cantabrian Mountains"
+        }
+    },
+    "mt-torngat": {
+        "nom": {
+            "fr": "Torngat",
+            "en": "Torngat Mountains"
+        }
+    }
+},
+'sommets' : {
+    "mt-everest": {
+        "nom": {
+            "fr": "Everest",
+            "en": "Mount Everest"
+        },
+        "info": "altitude",
+        "val": 8848
+    },
+    "mt-k2": {
+        "nom": {
+            "fr": "K2",
+            "en": "K2"
+        },
+        "info": "altitude",
+        "val": 8611
+    },
+    "mt-dhaulagiri": {
+        "nom": {
+            "fr": "Dhaulagiri",
+            "en": "Dhaulagiri"
+        },
+        "info": "altitude",
+        "val": 8172
+    },
+    "mt-nanda-devi": {
+        "nom": {
+            "fr": "Nanda Devi",
+            "en": "Nanda Devi"
+        },
+        "info": "altitude",
+        "val": 7817
+    },
+    "mt-minya-konka": {
+        "nom": {
+            "fr": "Minya Konka",
+            "en": "Mount Gongga"
+        },
+        "info": "altitude",
+        "val": 7556
+    },
+    "mt-aconcagua": {
+        "nom": {
+            "fr": "Aconcagua",
+            "en": "Aconcagua"
+        },
+        "info": "altitude",
+        "val": 6959
+    },
+    "mt-kailash": {
+        "nom": {
+            "fr": "Kailash",
+            "en": "Mount Kailash"
+        },
+        "info": "altitude",
+        "val": 6638
+    },
+    "mt-volcan-chimborazo": {
+        "nom": {
+            "fr": "Volcan Chimborazo",
+            "en": "Chimborazo"
+        },
+        "info": "altitude",
+        "val": 6267
+    },
+    "mt-denali": {
+        "nom": {
+            "fr": "Denali",
+            "en": "Denali"
+        },
+        "info": "altitude",
+        "val": 6194
+    },
+    "mt-kilimanjaro": {
+        "nom": {
+            "fr": "Kilimanjaro",
+            "en": "Mount Kilimanjaro"
+        },
+        "info": "altitude",
+        "val": 5895
+    },
+    "mt-elbrouz": {
+        "nom": {
+            "fr": "Elbrouz",
+            "en": "Mount Elbrus"
+        },
+        "info": "altitude",
+        "val": 5642
+    },
+    "mt-mont-kenya": {
+        "nom": {
+            "fr": "mont Kenya",
+            "en": "Mount Kenya"
+        },
+        "info": "altitude",
+        "val": 5199
+    },
+    "mt-pico-bolívar": {
+        "nom" : { "fr": "Pico Bolívar", "en": "Pico Bolívar" },
+        "info": "altitude",
+        "val": 4980,
+
+    },
+    "mt-puncak-jaya": {
+        "nom": {
+            "fr": "Puncak Jaya",
+            "en": "Puncak Jaya"
+        },
+        "info": "altitude",
+        "val": 4884
+    },
+    "mt-mont-blanc": {
+        "nom": {
+            "fr": "mont Blanc",
+            "en": "Mont Blanc"
+        },
+        "info": "altitude",
+        "val": 4807
+    },
+    "mt-klioutchevskoï": {
+        "nom" : { "fr": "Klioutchevskoï", "en": "Klyuchevskaya Sopka" },
+        "info": "altitude",
+        "val": 4750,
+    },
+    "mt-ras-dashan": {
+        "nom": {
+            "fr": "Ras Dashan",
+            "en": "Ras Dashen"
+        },
+        "info": "altitude",
+        "val": 4533
+    },
+    "mt-mont-béloukha": {
+        "nom" : { "fr": "mont Béloukha", "en": "Belukha Mountain" },
+        "info": "altitude",
+        "val": 4506,
+    },
+    "mt-mont-whitney": {
+        "nom": {
+            "fr": "mont Whitney",
+            "en": "Mount Whitney"
+        },
+        "info": "altitude",
+        "val": 4421
+    },
+    "mt-mont-elbert": {
+        "nom": {
+            "fr": "mont Elbert",
+            "en": "Mount Elbert"
+        },
+        "info": "altitude",
+        "val": 4402
+    },
+    "mt-mont-shasta": {
+        "nom": {
+            "fr": "mont Shasta",
+            "en": "Mount Shasta"
+        },
+        "info": "altitude",
+        "val": 4322
+    },
+    "mt-mont-elgon": {
+        "nom": {
+            "fr": "mont Elgon",
+            "en": "Mount Elgon"
+        },
+        "info": "altitude",
+        "val": 4321
+    },
+    "mt-jbel-toubkal": {
+        "nom": {
+            "fr": "Jbel Toubkal",
+            "en": "Toubkal"
+        },
+        "info": "altitude",
+        "val": 4165
+    },
+    "mt-mont-kinabalu": {
+        "nom": {
+            "fr": "mont Kinabalu",
+            "en": "Mount Kinabalu"
+        },
+        "info": "altitude",
+        "val": 4101
+    },
+    "mt-thabana-ntlenyana": {
+        "nom": {
+            "fr": "Thabana Ntlenyana",
+            "en": "Thabana Ntlenyana"
+        },
+        "info": "altitude",
+        "val": 3482
+    },
+    "mt-mont-hood": {
+        "nom": {
+            "fr": "mont Hood",
+            "en": "Mount Hood"
+        },
+        "info": "altitude",
+        "val": 3426
+    }
+},
+"plaques" :{
+    "plaque-AN": {
+        "nom": {
+            "fr": "Plaque antarctique",
+            "en": "Antarctic Plate"
+        }
+    },
+    "plaque-PA": {
+        "nom": {
+            "fr": "Plaque pacifique",
+            "en": "Pacific Plate"
+        }
+    },
+    "plaque-SU": {
+        "nom": {
+            "fr": "Plaque de la Sonde",
+            "en": "Sunda Plate"
+        }
+    },
+    "plaque-TI": {
+        "nom": {
+            "fr": "Plaque de Timor",
+            "en": "Timor Plate"
+        }
+    },
+    "plaque-KE": {
+        "nom": {
+            "fr": "Plaque des Kermadec",
+            "en": "Kermadec Plate"
+        }
+    },
+    "plaque-TO": {
+        "nom": {
+            "fr": "Plaque des Tonga",
+            "en": "Tonga Plate"
+        }
+    },
+    "plaque-NI": {
+        "nom": {
+            "fr": "Plaque de Niuafo’ou",
+            "en": "Niuafo’ou Plate"
+        }
+    },
+    "plaque-WL": {
+        "nom": {
+            "fr": "Plaque de Woodlark",
+            "en": "Woodlark Plate"
+        }
+    },
+    "plaque-MO": {
+        "nom": {
+            "fr": "Plaque Maoke",
+            "en": "Maoke Plate"
+        }
+    },
+    "plaque-SB": {
+        "nom": {
+            "fr": "Plaque de Bismarck Sud",
+            "en": "South Bismarck Plate"
+        }
+    },
+    "plaque-SS": {
+        "nom": {
+            "fr": "Plaque de la mer des Salomon",
+            "en": "Solomon Sea Plate"
+        }
+    },
+    "plaque-NB": {
+        "nom": {
+            "fr": "Plaque de Bismarck Nord",
+            "en": "North Bismarck Plate"
+        }
+    },
+    "plaque-NH": {
+        "nom": {
+            "fr": "Plaque des Nouvelles-Hébrides",
+            "en": "New Hebrides Plate"
+        }
+    },
+    "plaque-CO": {
+        "nom": {
+            "fr": "Plaque de Cocos",
+            "en": "Cocos Plate"
+        }
+    },
+    "plaque-OK": {
+        "nom": {
+            "fr": "Plaque d’Okhotsk",
+            "en": "Okhotsk Plate"
+        }
+    },
+    "plaque-JF": {
+        "nom": {
+            "fr": "Plaque Juan de Fuca",
+            "en": "Juan de Fuca Plate"
+        }
+    },
+    "plaque-ON": {
+        "nom": {
+            "fr": "Plaque d’Okinawa",
+            "en": "Okinawa Plate"
+        }
+    },
+    "plaque-PS": {
+        "nom": {
+            "fr": "Plaque de la mer des Philippines",
+            "en": "Philippine Sea Plate"
+        }
+    },
+    "plaque-AM": {
+        "nom": {
+            "fr": "Plaque de l’Amour",
+            "en": "Amur Plate"
+        }
+    },
+    "plaque-CL": {
+        "nom": {
+            "fr": "Plaque des Carolines",
+            "en": "Caroline Plate"
+        }
+    },
+    "plaque-MA": {
+        "nom": {
+            "fr": "Plaque des Mariannes",
+            "en": "Mariana Plate"
+        }
+    },
+    "plaque-FT": {
+        "nom": {
+            "fr": "Plaque de Futuna",
+            "en": "Futuna Plate"
+        }
+    },
+    "plaque-SL": {
+        "nom": {
+            "fr": "Plaque des Shetland",
+            "en": "Shetland Plate"
+        }
+    },
+    "plaque-YA": {
+        "nom": {
+            "fr": "Plaque du Yangtsé",
+            "en": "Yangtze Plate"
+        }
+    },
+    "plaque-BU": {
+        "nom": {
+            "fr": "Plaque birmane",
+            "en": "Burma Plate"
+        }
+    },
+    "plaque-RI": {
+        "nom": {
+            "fr": "Plaque de Rivera",
+            "en": "Rivera Plate"
+        }
+    },
+    "plaque-BH": {
+        "nom": {
+            "fr": "Plaque de la Tête d’Oiseau",
+            "en": "Bird’s Head Plate"
+        }
+    },
+    "plaque-MS": {
+        "nom": {
+            "fr": "Plaque de la mer des Moluques",
+            "en": "Molucca Sea Plate"
+        }
+    },
+    "plaque-BS": {
+        "nom": {
+            "fr": "Plaque de la mer de Banda",
+            "en": "Banda Sea Plate"
+        }
+    },
+    "plaque-MN": {
+        "nom": {
+            "fr": "Plaque de Manus",
+            "en": "Manus Plate"
+        }
+    },
+    "plaque-CR": {
+        "nom": {
+            "fr": "Plaque du récif Conway",
+            "en": "Conway Reef Plate"
+        }
+    },
+    "plaque-BR": {
+        "nom": {
+            "fr": "Plaque du récif Balmoral",
+            "en": "Balmoral Reef Plate"
+        }
+    },
+    "plaque-EA": {
+        "nom": {
+            "fr": "Plaque de l’île de Pâques",
+            "en": "Easter Plate"
+        }
+    },
+    "plaque-JZ": {
+        "nom": {
+            "fr": "Plaque Juan Fernández",
+            "en": "Juan Fernández Plate"
+        }
+    },
+    "plaque-GP": {
+        "nom": {
+            "fr": "Plaque des Galápagos",
+            "en": "Galápagos Plate"
+        }
+    },
+    "plaque-SW": {
+        "nom": {
+            "fr": "Plaque des Sandwich",
+            "en": "Sandwich Plate"
+        }
+    },
+    "plaque-EU": {
+        "nom": {
+            "fr": "Plaque eurasienne",
+            "en": "Eurasian Plate"
+        }
+    },
+    "plaque-SA": {
+        "nom": {
+            "fr": "Plaque sud-américaine",
+            "en": "South American Plate"
+        }
+    },
+    "plaque-NZ": {
+        "nom": {
+            "fr": "Plaque de Nazca",
+            "en": "Nazca Plate"
+        }
+    },
+    "plaque-NA": {
+        "nom": {
+            "fr": "Plaque nord-américaine",
+            "en": "North American Plate"
+        }
+    },
+    "plaque-SC": {
+        "nom": {
+            "fr": "Plaque Scotia",
+            "en": "Scotia Plate"
+        }
+    },
+    "plaque-AP": {
+        "nom": {
+            "fr": "Plaque de l’Altiplano",
+            "en": "Altiplano Plate"
+        }
+    },
+    "plaque-ND": {
+        "nom": {
+            "fr": "Plaque des Andes du Nord",
+            "en": "North Andes Plate"
+        }
+    },
+    "plaque-PM": {
+        "nom": {
+            "fr": "Plaque de Panama",
+            "en": "Panama Plate"
+        }
+    },
+    "plaque-CA": {
+        "nom": {
+            "fr": "Plaque caraïbe",
+            "en": "Caribbean Plate"
+        }
+    },
+    "plaque-AF": {
+        "nom": {
+            "fr": "Plaque africaine",
+            "en": "African Plate"
+        }
+    },
+    "plaque-AR": {
+        "nom": {
+            "fr": "Plaque arabique",
+            "en": "Arabian Plate"
+        }
+    },
+    "plaque-AT": {
+        "nom": {
+            "fr": "Plaque anatolienne",
+            "en": "Anatolian Plate"
+        }
+    },
+    "plaque-AS": {
+        "nom": {
+            "fr": "Plaque de la mer Égée",
+            "en": "Aegean Sea Plate"
+        }
+    },
+    "plaque-AU": {
+        "nom": {
+            "fr": "Plaque australienne",
+            "en": "Australian Plate"
+        }
+    },
+    "plaque-SO": {
+        "nom": {
+            "fr": "Plaque somalienne",
+            "en": "Somali Plate"
+        }
+    },
+    "plaque-IN": {
+        "nom": {
+            "fr": "Plaque indienne",
+            "en": "Indian Plate"
+        }
+    }
+},
+"mers" : {
+    "mr-ocean-arctique": {
+        "nom": {
+            "fr": "Océan Arctique",
+            "en": "Arctic Ocean"
+        }
+    },
+    "mr-ocean-austral": {
+        "nom": {
+            "fr": "Océan Austral",
+            "en": "Southern Ocean"
+        }
+    },
+    "mr-ocean-atlantique": {
+        "nom": {
+            "fr": "Océan Atlantique",
+            "en": "Atlantic Ocean"
+        }
+    },
+    "mr-ocean-pacifique": {
+        "nom": {
+            "fr": "Océan Pacifique",
+            "en": "Pacific Ocean"
+        }
+    },
+    "mr-ocean-indien": {
+        "nom": {
+            "fr": "Océan Indien",
+            "en": "Indian Ocean"
+        }
+    },
+    "mr-mer-noire": {
+        "nom": {
+            "fr": "Mer Noire",
+            "en": "Black Sea"
+        }
+    },
+    "mr-mer-des-philippines": {
+        "nom": {
+            "fr": "Mer des Philippines",
+            "en": "Philippine Sea"
+        }
+    },
+    "mr-mer-de-tasman": {
+        "nom": {
+            "fr": "Mer de Tasman",
+            "en": "Tasman Sea"
+        }
+    },
+    "mr-golfe-du-bengale": {
+        "nom": {
+            "fr": "Golfe du Bengale",
+            "en": "Bay of Bengal"
+        }
+    },
+    "mr-mer-de-chine-meridionale": {
+        "nom": {
+            "fr": "Mer de Chine méridionale",
+            "en": "South China Sea"
+        }
+    },
+    "mr-mer-d-arabie": {
+        "nom": {
+            "fr": "Mer d'Arabie",
+            "en": "Arabian Sea"
+        }
+    },
+    "mr-mer-de-beaufort": {
+        "nom": {
+            "fr": "Mer de Beaufort",
+            "en": "Beaufort Sea"
+        }
+    },
+    "mr-mer-des-caraibes": {
+        "nom": {
+            "fr": "Mer des Caraïbes",
+            "en": "Caribbean Sea"
+        }
+    },
+    "mr-golfe-du-mexique": {
+        "nom": {
+            "fr": "Golfe du Mexique",
+            "en": "Gulf of Mexico"
+        }
+    },
+    "mr-mer-du-labrador": {
+        "nom": {
+            "fr": "Mer du Labrador",
+            "en": "Labrador Sea"
+        }
+    },
+    "mr-baie-d-hudson": {
+        "nom": {
+            "fr": "Baie d'Hudson",
+            "en": "Hudson Bay"
+        }
+    },
+    "mr-mer-caspienne": {
+        "nom": {
+            "fr": "Mer Caspienne",
+            "en": "Caspian Sea"
+        }
+    },
+    "mr-mer-de-baffin": {
+        "nom": {
+            "fr": "Mer de Baffin",
+            "en": "Baffin Bay"
+        }
+    },
+    "mr-golfe-d-alaska": {
+        "nom": {
+            "fr": "Golfe d'Alaska",
+            "en": "Gulf of Alaska"
+        }
+    },
+    "mr-mer-rouge": {
+        "nom": {
+            "fr": "Mer Rouge",
+            "en": "Red Sea"
+        }
+    },
+    "mr-mer-d-okhotsk": {
+        "nom": {
+            "fr": "Mer d'Okhotsk",
+            "en": "Sea of Okhotsk"
+        }
+    },
+    "mr-mer-de-weddell": {
+        "nom": {
+            "fr": "Mer de Weddell",
+            "en": "Weddell Sea"
+        }
+    },
+    "mr-golfe-persique": {
+        "nom": {
+            "fr": "Golfe Persique",
+            "en": "Persian Gulf"
+        }
+    },
+    "mr-mer-mediterranee": {
+        "nom": {
+            "fr": "Mer Méditerranée",
+            "en": "Mediterranean Sea"
+        }
+    },
+    "mr-mer-de-ross": {
+        "nom": {
+            "fr": "Mer de Ross",
+            "en": "Ross Sea"
+        }
+    },
+    "mr-mer-de-corail": {
+        "nom": {
+            "fr": "Mer de Corail",
+            "en": "Coral Sea"
+        }
+    },
+    "mr-mer-du-japon": {
+        "nom": {
+            "fr": "Mer du Japon",
+            "en": "Sea of Japan"
+        }
+    },
+    "mr-mer-de-celebes": {
+        "nom": {
+            "fr": "Mer de Célèbes",
+            "en": "Celebes Sea"
+        }
+    },
+    "mr-mer-de-sulu": {
+        "nom": {
+            "fr": "Mer de Sulu",
+            "en": "Sulu Sea"
+        }
+    },
+    "mr-mer-de-norvege": {
+        "nom": {
+            "fr": "Mer de Norvège",
+            "en": "Norwegian Sea"
+        }
+    },
+    "mr-mer-du-groenland": {
+        "nom": {
+            "fr": "Mer du Groenland",
+            "en": "Greenland Sea"
+        }
+    },
+    "mr-mer-de-banda": {
+        "nom": {
+            "fr": "Mer de Banda",
+            "en": "Banda Sea"
+        }
+    },
+    "mr-golfe-de-gascogne": {
+        "nom": {
+            "fr": "Golfe de Gascogne",
+            "en": "Bay of Biscay"
+        }
+    },
+    "mr-canal-du-mozambique": {
+        "nom": {
+            "fr": "Canal du Mozambique",
+            "en": "Mozambique Channel"
+        }
+    },
+    "mr-golfe-de-guinee": {
+        "nom": {
+            "fr": "Golfe de Guinée",
+            "en": "Gulf of Guinea"
+        }
+    },
+    "mr-mer-baltique": {
+        "nom": {
+            "fr": "Mer Baltique",
+            "en": "Baltic Sea"
+        }
+    },
+    "mr-mer-de-barents": {
+        "nom": {
+            "fr": "Mer de Barents",
+            "en": "Barents Sea"
+        }
+    },
+    "mr-mer-du-nord": {
+        "nom": {
+            "fr": "Mer du Nord",
+            "en": "North Sea"
+        }
+    },
+    "mr-mer-d-irlande": {
+        "nom": {
+            "fr": "Mer d'Irlande",
+            "en": "Irish Sea"
+        }
+    },
+    "mr-mer-de-java": {
+        "nom": {
+            "fr": "Mer de Java",
+            "en": "Java Sea"
+        }
+    },
+    "mr-mer-d-andaman": {
+        "nom": {
+            "fr": "Mer d'Andaman",
+            "en": "Andaman Sea"
+        }
+    },
+    "mr-mer-jaune": {
+        "nom": {
+            "fr": "Mer Jaune",
+            "en": "Yellow Sea"
+        }
+    },
+    "mr-mer-de-chine-orientale": {
+        "nom": {
+            "fr": "Mer de Chine orientale",
+            "en": "East China Sea"
+        }
+    },
+    "mr-mer-des-tchouktches": {
+        "nom": {
+            "fr": "Mer des Tchouktches",
+            "en": "Chukchi Sea"
+        }
+    },
+    "mr-baie-de-campeche": {
+        "nom": {
+            "fr": "Baie de Campêche",
+            "en": "Bay of Campeche"
+        }
+    },
+    "mr-mer-d-arafura": {
+        "nom": {
+            "fr": "Mer d'Arafura",
+            "en": "Arafura Sea"
+        }
+    },
+    "mr-mer-de-timor": {
+        "nom": {
+            "fr": "Mer de Timor",
+            "en": "Timor Sea"
+        }
+    },
+    "mr-golfe-de-thailande": {
+        "nom": {
+            "fr": "Golfe de Thaïlande",
+            "en": "Gulf of Thailand"
+        }
+    },
+    "mr-mer-des-laquedives": {
+        "nom": {
+            "fr": "Mer des Laquedives",
+            "en": "Laccadive Sea"
+        }
+    },
+    "mr-mer-de-bellingshausen": {
+        "nom": {
+            "fr": "Mer de Bellingshausen",
+            "en": "Bellingshausen Sea"
+        }
+    },
+    "mr-mer-d-amundsen": {
+        "nom": {
+            "fr": "Mer d'Amundsen",
+            "en": "Amundsen Sea"
+        }
+    },
+    "mr-detroit-de-davis": {
+        "nom": {
+            "fr": "Détroit de Davis",
+            "en": "Davis Strait"
+        }
+    },
+    "mr-mer-de-kara": {
+        "nom": {
+            "fr": "Mer de Kara",
+            "en": "Kara Sea"
+        }
+    },
+    "mr-mer-de-laptev": {
+        "nom": {
+            "fr": "Mer de Laptev",
+            "en": "Laptev Sea"
+        }
+    },
+    "mr-mer-de-bering": {
+        "nom": {
+            "fr": "Mer de Béring",
+            "en": "Bering Sea"
+        }
+    },
+    "mr-mer-des-sargasses": {
+        "nom": {
+            "fr": "Mer des Sargasses",
+            "en": "Sargasso Sea"
+        }
+    },
+    "mr-grande-baie-australienne": {
+        "nom": {
+            "fr": "Grande baie australienne",
+            "en": "Great Australian Bight"
+        }
+    },
+    "mr-golfe-d-aden": {
+        "nom": {
+            "fr": "Golfe d'Aden",
+            "en": "Gulf of Aden"
+        }
+    },
+    "mr-golfe-d-oman": {
+        "nom": {
+            "fr": "Golfe d'Oman",
+            "en": "Gulf of Oman"
+        }
+    },
+    "mr-mer-tyrrhenienne": {
+        "nom": {
+            "fr": "Mer Tyrrhénienne",
+            "en": "Tyrrhenian Sea"
+        }
+    },
+    "mr-mer-blanche": {
+        "nom": {
+            "fr": "Mer Blanche",
+            "en": "White Sea"
+        }
+    },
+    "mr-baie-james": {
+        "nom": {
+            "fr": "Baie James",
+            "en": "James Bay"
+        }
+    },
+    "mr-golfe-de-carpentarie": {
+        "nom": {
+            "fr": "Golfe de Carpentarie",
+            "en": "Gulf of Carpentaria"
+        }
+    },
+    "mr-golfe-de-californie": {
+        "nom": {
+            "fr": "Golfe de Californie",
+            "en": "Gulf of California"
+        }
+    },
+    "mr-detroit-d-hudson": {
+        "nom": {
+            "fr": "Détroit d'Hudson",
+            "en": "Hudson Strait"
+        }
+    },
+    "mr-manche": {
+        "nom": {
+            "fr": "Manche",
+            "en": "English Channel"
+        }
+    },
+    "mr-golfe-du-honduras": {
+        "nom": {
+            "fr": "Golfe du Honduras",
+            "en": "Gulf of Honduras"
+        }
+    },
+    "mr-golfe-de-botnie": {
+        "nom": {
+            "fr": "Golfe de Botnie",
+            "en": "Gulf of Bothnia"
+        }
+    },
+    "mr-mer-adriatique": {
+        "nom": {
+            "fr": "Mer Adriatique",
+            "en": "Adriatic Sea"
+        }
+    },
+    "mr-grande-barriere-de-corail": {
+        "nom": {
+            "fr": "Grande barrière de corail",
+            "en": "Great Barrier Reef"
+        }
+    },
+    "mr-canal-de-bristol": {
+        "nom": {
+            "fr": "Canal de Bristol",
+            "en": "Bristol Channel"
+        }
+    },
+    "mr-mer-des-hebrides": {
+        "nom": {
+            "fr": "Mer des Hébrides",
+            "en": "Sea of the Hebrides"
+        }
+    },
+    "mr-golfe-de-finlande": {
+        "nom": {
+            "fr": "Golfe de Finlande",
+            "en": "Gulf of Finland"
+        }
+    },
+    "mr-golfe-du-lion": {
+        "nom": {
+            "fr": "Golfe du Lion",
+            "en": "Gulf of Lion"
+        }
+    },
+    "mr-detroit-de-floride": {
+        "nom": {
+            "fr": "Détroit de Floride",
+            "en": "Florida Strait"
+        }
+    },
+    "mr-baie-de-l-abondance": {
+        "nom": {
+            "fr": "Baie de l'Abondance",
+            "en": "Bay of Plenty"
+        }
+    },
+    "mr-passage-du-nord-ouest": {
+        "nom": {
+            "fr": "Passage du Nord-Ouest",
+            "en": "Northwest Passage"
+        }
+    },
+    "mr-mer-ionienne": {
+        "nom": {
+            "fr": "Mer Ionienne",
+            "en": "Ionian Sea"
+        }
+    },
+    "mr-golfe-du-saint-laurent": {
+        "nom": {
+            "fr": "Golfe du Saint-Laurent",
+            "en": "Gulf of Saint Lawrence"
+        }
+    },
+    "mr-mer-des-moluques": {
+        "nom": {
+            "fr": "Mer des Moluques",
+            "en": "Molucca Sea"
+        }
+    },
+    "mr-mer-de-bismarck": {
+        "nom": {
+            "fr": "Mer de Bismarck",
+            "en": "Bismarck Sea"
+        }
+    },
+    "mr-mer-des-salomon": {
+        "nom": {
+            "fr": "Mer des Salomon",
+            "en": "Solomon Sea"
+        }
+    },
+    "mr-golfe-du-tonkin": {
+        "nom": {
+            "fr": "Golfe du Tonkin",
+            "en": "Gulf of Tonkin"
+        }
+    },
+    "mr-baie-de-fundy": {
+        "nom": {
+            "fr": "Baie de Fundy",
+            "en": "Bay of Fundy"
+        }
+    },
+    "mr-rio-de-la-plata": {
+        "nom": {
+            "fr": "Río de la Plata",
+            "en": "Río de la Plata"
+        }
+    },
+    "mr-detroit-de-malacca": {
+        "nom": {
+            "fr": "Détroit de Malacca",
+            "en": "Strait of Malacca"
+        }
+    },
+    "mr-detroit-de-singapour": {
+        "nom": {
+            "fr": "Détroit de Singapour",
+            "en": "Singapore Strait"
+        }
+    },
+    "mr-detroit-de-macassar": {
+        "nom": {
+            "fr": "Détroit de Macassar",
+            "en": "Makassar Strait"
+        }
+    },
+    "mr-mer-de-seram": {
+        "nom": {
+            "fr": "Mer de Seram",
+            "en": "Ceram Sea"
+        }
+    },
+    "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse": {
+        "nom": {
+            "fr": "Mer intérieure de Seto",
+            "en": "Seto Inland Sea"
+        }
+    },
+    "mr-detroit-de-taiwan": {
+        "nom": {
+            "fr": "Détroit de Taïwan",
+            "en": "Taiwan Strait"
+        }
+    },
+    "mr-golfe-de-cook": {
+        "nom": {
+            "fr": "Golfe de Cook",
+            "en": "Tikahtnu Inlet"
+        }
+    },
+    "mr-baie-de-bristol": {
+        "nom": {
+            "fr": "Baie de Bristol",
+            "en": "Bristol Bay"
+        }
+    },
+    "mr-baie-de-melville": {
+        "nom": {
+            "fr": "Baie de Melville",
+            "en": "Melville Bay"
+        }
+    },
+    "mr-golfe-du-maine": {
+        "nom": {
+            "fr": "Golfe du Maine",
+            "en": "Gulf of Maine"
+        }
+    },
+    "mr-baie-de-chesapeake": {
+        "nom": {
+            "fr": "Baie de Chesapeake",
+            "en": "Chesapeake Bay"
+        }
+    },
+    "mr-golfe-san-jorge": {
+        "nom": {
+            "fr": "Golfe San Jorge",
+            "en": "San Jorge Gulf"
+        }
+    },
+    "mr-mer-des-baleares": {
+        "nom": {
+            "fr": "Mer des Baléares",
+            "en": "Balearic Sea"
+        }
+    },
+    "mr-mer-egee": {
+        "nom": {
+            "fr": "Mer Égée",
+            "en": "Aegean Sea"
+        }
+    },
+    "mr-golfe-de-mannar": {
+        "nom": {
+            "fr": "Golfe de Mannar",
+            "en": "Gulf of Mannar"
+        }
+    },
+    "mr-golfe-de-chelikhov": {
+        "nom": {
+            "fr": "Golfe de Chelikhov",
+            "en": "Shelikhov Gulf"
+        }
+    },
+    "mr-mer-de-bohai": {
+        "nom": {
+            "fr": "Mer de Bohai",
+            "en": "Bohai Sea"
+        }
+    },
+    "mr-golfe-de-kutch": {
+        "nom": {
+            "fr": "Golfe de Kutch",
+            "en": "Gulf of Kutch"
+        }
+    },
+    "mr-golfe-de-panama": {
+        "nom": {
+            "fr": "Golfe de Panama",
+            "en": "Gulf of Panama"
+        }
+    },
+    "mr-golfe-d-amundsen": {
+        "nom": {
+            "fr": "Golfe d'Amundsen",
+            "en": "Amundsen Gulf"
+        }
+    },
+    "mr-detroit-du-vicomte-melville": {
+        "nom": {
+            "fr": "Détroit du Vicomte Melville",
+            "en": "Viscount Melville Sound"
+        }
+    },
+    "mr-baie-d-ungava": {
+        "nom": {
+            "fr": "Baie d'Ungava",
+            "en": "Ungava Bay"
+        }
+    },
+    "mr-amazone": {
+        "nom": {
+            "fr": "Amazone",
+            "en": "Amazon"
+        }
+    },
+    "mr-yangzi-jiang": {
+        "nom": {
+            "fr": "Yangzi Jiang",
+            "en": "Yangtze"
+        }
+    },
+    "mr-detroit-de-coree": {
+        "nom": {
+            "fr": "Détroit de Corée",
+            "en": "Korea Strait"
+        }
+    }
+},
+"boats" : {
+    "b-Shanghai": {
+        "nom": {
+            "fr": "Shanghai",
+            "en": "Shanghai"
+        }
+    },
+    "b-Singapour": {
+        "nom": {
+            "fr": "Singapour",
+            "en": "Singapore"
+        }
+    },
+    "b-Ningbo": {
+        "nom": {
+            "fr": "Ningbo",
+            "en": "Ningbo"
+        }
+    },
+    "b-Hong-Kong": {
+        "nom": {
+            "fr": "Hong Kong",
+            "en": "Hong Kong"
+        }
+    },
+    "b-Qingdao": {
+        "nom": {
+            "fr": "Qingdao",
+            "en": "Qingdao"
+        }
+    },
+    "b-Canton": {
+        "nom": {
+            "fr": "Canton",
+            "en": "Guangzhou"
+        }
+    },
+    "b-Dalian": {
+        "nom": {
+            "fr": "Dalian",
+            "en": "Dalian"
+        }
+    },
+    "b-Tianjin": {
+        "nom": {
+            "fr": "Tianjin",
+            "en": "Tianjin"
+        }
+    },
+    "b-Xiamen": {
+        "nom": {
+            "fr": "Xiamen",
+            "en": "Xiamen"
+        }
+    },
+    "b-Kaohsiung": {
+        "nom": {
+            "fr": "Kaohsiung",
+            "en": "Kaohsiung"
+        }
+    },
+    "b-Tokyo": {
+        "nom": {
+            "fr": "Tokyo",
+            "en": "Tokyo"
+        }
+    },
+    "b-Yokohama": {
+        "nom": {
+            "fr": "Yokohama",
+            "en": "Yokohama"
+        }
+    },
+    "b-Kobe": {
+        "nom": {
+            "fr": "Kobe",
+            "en": "Kobe"
+        }
+    },
+    "b-Osaka": {
+        "nom": {
+            "fr": "Osaka",
+            "en": "Osaka"
+        }
+    },
+    "b-Manille": {
+        "nom": {
+            "fr": "Manille",
+            "en": "Manila"
+        }
+    },
+    "b-Hô-Chi-Minh-Ville": {
+        "nom": {
+            "fr": "Hô Chi Minh-Ville",
+            "en": "Ho Chi Minh City"
+        }
+    },
+    "b-Bangkok": {
+        "nom": {
+            "fr": "Bangkok",
+            "en": "Bangkok"
+        }
+    },
+    "b-Surabaya": {
+        "nom": {
+            "fr": "Surabaya",
+            "en": "Surabaya"
+        }
+    },
+    "b-Colombo": {
+        "nom": {
+            "fr": "Colombo",
+            "en": "Colombo"
+        }
+    },
+    "b-Karachi": {
+        "nom": {
+            "fr": "Karachi",
+            "en": "Karachi"
+        }
+    },
+    "b-Chittagong": {
+        "nom": {
+            "fr": "Chittagong",
+            "en": "Chittagong"
+        }
+    },
+    "b-Dubaï": {
+        "nom": {
+            "fr": "Dubaï",
+            "en": "Dubai"
+        }
+    },
+    "b-Djeddah": {
+        "nom": {
+            "fr": "Djeddah",
+            "en": "Jeddah"
+        }
+    },
+    "b-Bandar-Abbas": {
+        "nom": {
+            "fr": "Bandar Abbas",
+            "en": "Bandar Abbas"
+        }
+    },
+    "b-Port-Saïd": {
+        "nom": {
+            "fr": "Port-Saïd",
+            "en": "Port Said"
+        }
+    },
+    "b-Haïfa": {
+        "nom": {
+            "fr": "Haïfa",
+            "en": "Haifa"
+        }
+    },
+    "b-Istanbul": {
+        "nom": {
+            "fr": "Istanbul",
+            "en": "Istanbul"
+        }
+    },
+    "b-Rotterdam": {
+        "nom": {
+            "fr": "Rotterdam",
+            "en": "Rotterdam"
+        }
+    },
+    "b-Anvers": {
+        "nom": {
+            "fr": "Anvers",
+            "en": "Antwerp"
+        }
+    },
+    "b-Hambourg": {
+        "nom": {
+            "fr": "Hambourg",
+            "en": "Hamburg"
+        }
+    },
+    "b-Le-Havre": {
+        "nom": {
+            "fr": "Le Havre",
+            "en": "Le Havre"
+        }
+    },
+    "b-Marseille": {
+        "nom": {
+            "fr": "Marseille",
+            "en": "Marseille"
+        }
+    },
+    "b-Barcelone": {
+        "nom": {
+            "fr": "Barcelone",
+            "en": "Barcelona"
+        }
+    },
+    "b-Valence": {
+        "nom": {
+            "fr": "Valence",
+            "en": "Valencia"
+        }
+    },
+    "b-Gibraltar": {
+        "nom": {
+            "fr": "Gibraltar",
+            "en": "Gibraltar"
+        }
+    },
+    "b-Southampton": {
+        "nom": {
+            "fr": "Southampton",
+            "en": "Southampton"
+        }
+    },
+    "b-Londres": {
+        "nom": {
+            "fr": "Londres",
+            "en": "London"
+        }
+    },
+    "b-Oslo": {
+        "nom": {
+            "fr": "Oslo",
+            "en": "Oslo"
+        }
+    },
+    "b-Stockholm": {
+        "nom": {
+            "fr": "Stockholm",
+            "en": "Stockholm"
+        }
+    },
+    "b-Saint-Pétersbourg": {
+        "nom": {
+            "fr": "Saint-Pétersbourg",
+            "en": "Saint Petersburg"
+        }
+    },
+    "b-Mourmansk": {
+        "nom": {
+            "fr": "Mourmansk",
+            "en": "Murmansk"
+        }
+    },
+    "b-Vladivostok": {
+        "nom": {
+            "fr": "Vladivostok",
+            "en": "Vladivostok"
+        }
+    },
+    "b-Odessa": {
+        "nom": {
+            "fr": "Odessa",
+            "en": "Odessa"
+        }
+    },
+    "b-Reykjavik": {
+        "nom": {
+            "fr": "Reykjavik",
+            "en": "Reykjavik"
+        }
+    },
+    "b-Casablanca": {
+        "nom": {
+            "fr": "Casablanca",
+            "en": "Casablanca"
+        }
+    },
+    "b-Dakar": {
+        "nom": {
+            "fr": "Dakar",
+            "en": "Dakar"
+        }
+    },
+    "b-Abidjan": {
+        "nom": {
+            "fr": "Abidjan",
+            "en": "Abidjan"
+        }
+    },
+    "b-Lomé": {
+        "nom": {
+            "fr": "Lomé",
+            "en": "Lome"
+        }
+    },
+    "b-Douala": {
+        "nom": {
+            "fr": "Douala",
+            "en": "Douala"
+        }
+    },
+    "b-Luanda": {
+        "nom": {
+            "fr": "Luanda",
+            "en": "Luanda"
+        }
+    },
+    "b-Le-Cap": {
+        "nom": {
+            "fr": "Le Cap",
+            "en": "Cape Town"
+        }
+    },
+    "b-Durban": {
+        "nom": {
+            "fr": "Durban",
+            "en": "Durban"
+        }
+    },
+    "b-Maputo": {
+        "nom": {
+            "fr": "Maputo",
+            "en": "Maputo"
+        }
+    },
+    "b-Dar-es-Salam": {
+        "nom": {
+            "fr": "Dar es Salam",
+            "en": "Dar es Salaam"
+        }
+    },
+    "b-Mombasa": {
+        "nom": {
+            "fr": "Mombasa",
+            "en": "Mombasa"
+        }
+    },
+    "b-Djibouti": {
+        "nom": {
+            "fr": "Djibouti",
+            "en": "Djibouti"
+        }
+    },
+    "b-New-York": {
+        "nom": {
+            "fr": "New York",
+            "en": "New York"
+        }
+    },
+    "b-Los-Angeles": {
+        "nom": {
+            "fr": "Los Angeles",
+            "en": "Los Angeles"
+        }
+    },
+    "b-Long-Beach": {
+        "nom": {
+            "fr": "Long Beach",
+            "en": "Long Beach"
+        }
+    },
+    "b-San-Francisco": {
+        "nom": {
+            "fr": "San Francisco",
+            "en": "San Francisco"
+        }
+    },
+    "b-Seattle": {
+        "nom": {
+            "fr": "Seattle",
+            "en": "Seattle"
+        }
+    },
+    "b-Houston": {
+        "nom": {
+            "fr": "Houston",
+            "en": "Houston"
+        }
+    },
+    "b-Miami": {
+        "nom": {
+            "fr": "Miami",
+            "en": "Miami"
+        }
+    },
+    "b-Savannah": {
+        "nom": {
+            "fr": "Savannah",
+            "en": "Savannah"
+        }
+    },
+    "b-Montréal": {
+        "nom": {
+            "fr": "Montréal",
+            "en": "Montreal"
+        }
+    },
+    "b-Vancouver": {
+        "nom": {
+            "fr": "Vancouver",
+            "en": "Vancouver"
+        }
+    },
+    "b-Veracruz": {
+        "nom": {
+            "fr": "Veracruz",
+            "en": "Veracruz"
+        }
+    },
+    "b-Colón": {
+        "nom": {
+            "fr": "Colón",
+            "en": "Colon"
+        }
+    },
+    "b-Carthagène-des-Indes": {
+        "nom": {
+            "fr": "Carthagène des Indes",
+            "en": "Cartagena"
+        }
+    },
+    "b-Santos": {
+        "nom": {
+            "fr": "Santos",
+            "en": "Santos"
+        }
+    },
+    "b-Rio-de-Janeiro": {
+        "nom": {
+            "fr": "Rio de Janeiro",
+            "en": "Rio de Janeiro"
+        }
+    },
+    "b-Buenos-Aires": {
+        "nom": {
+            "fr": "Buenos Aires",
+            "en": "Buenos Aires"
+        }
+    },
+    "b-Valparaíso": {
+        "nom": {
+            "fr": "Valparaíso",
+            "en": "Valparaiso"
+        }
+    },
+    "b-Guayaquil": {
+        "nom": {
+            "fr": "Guayaquil",
+            "en": "Guayaquil"
+        }
+    },
+    "b-Sydney": {
+        "nom": {
+            "fr": "Sydney",
+            "en": "Sydney"
+        }
+    },
+    "b-Melbourne": {
+        "nom": {
+            "fr": "Melbourne",
+            "en": "Melbourne"
+        }
+    },
+    "b-Port-Hedland": {
+        "nom": {
+            "fr": "Port Hedland",
+            "en": "Port Hedland"
+        }
+    },
+    "b-Auckland": {
+        "nom": {
+            "fr": "Auckland",
+            "en": "Auckland"
+        }
+    },
+    "b-Honolulu": {
+        "nom": {
+            "fr": "Honolulu",
+            "en": "Honolulu"
+        }
+    },
+    "b-Fort-de-France": {
+        "nom": {
+            "fr": "Fort-de-France",
+            "en": "Fort-de-France"
+        }
+    },
+    "b-Pointe-à-Pitre": {
+        "nom": {
+            "fr": "Pointe-à-Pitre",
+            "en": "Pointe-a-Pitre"
+        }
+    }
+},
+"airports" : {
+    "atl": {
+        "nom": {
+            "fr": "Aéroport international Hartsfield-Jackson d'Atlanta",
+            "en": "Hartsfield–Jackson Atlanta International Airport"
+        }
+    },
+    "dxb": {
+        "nom": {
+            "fr": "Aéroport international de Dubaï",
+            "en": "Dubai International Airport"
+        }
+    },
+    "hnd": {
+        "nom": {
+            "fr": "Aéroport international de Tokyo-Haneda",
+            "en": "Tokyo International Airport"
+        }
+    },
+    "dfw": {
+        "nom": {
+            "fr": "Aéroport international de Dallas-Fort Worth",
+            "en": "Dallas/Fort Worth International Airport"
+        }
+    },
+    "pvg": {
+        "nom": {
+            "fr": "Aéroport international de Shanghai-Pudong",
+            "en": "Shanghai Pudong International Airport"
+        }
+    },
+    "den": {
+        "nom": {
+            "fr": "Aéroport international de Denver",
+            "en": "Denver International Airport"
+        }
+    },
+    "ord": {
+        "nom": {
+            "fr": "Aéroport international O'Hare de Chicago",
+            "en": "O'Hare International Airport"
+        }
+    },
+    "lhr": {
+        "nom": {
+            "fr": "Aéroport de Londres Heathrow",
+            "en": "Heathrow Airport"
+        }
+    },
+    "ist": {
+        "nom": {
+            "fr": "Aéroport d'Istanbul",
+            "en": "Istanbul Airport"
+        }
+    },
+    "lax": {
+        "nom": {
+            "fr": "Aéroport international de Los Angeles",
+            "en": "Los Angeles International Airport"
+        }
+    },
+    "pek": {
+        "nom": {
+            "fr": "Aéroport international de Pékin-Capitale",
+            "en": "Beijing Capital International Airport"
+        }
+    },
+    "cdg": {
+        "nom": {
+            "fr": "Aéroport Paris-Charles-de-Gaulle",
+            "en": "Paris-Charles de Gaulle Airport"
+        }
+    },
+    "del": {
+        "nom": {
+            "fr": "Aéroport international Indira-Gandhi",
+            "en": "Indira Gandhi International Airport"
+        }
+    },
+    "can": {
+        "nom": {
+            "fr": "Aéroport international de Canton Baiyun",
+            "en": "Guangzhou Baiyun International Airport"
+        }
+    },
+    "icn": {
+        "nom": {
+            "fr": "Aéroport international d'Incheon",
+            "en": "Incheon International Airport"
+        }
+    },
+    "ams": {
+        "nom": {
+            "fr": "Aéroport d'Amsterdam-Schiphol",
+            "en": "Amsterdam Airport Schiphol"
+        }
+    },
+    "jfk": {
+        "nom": {
+            "fr": "Aéroport international John-F.-Kennedy de New York",
+            "en": "John F. Kennedy International Airport"
+        }
+    },
+    "fra": {
+        "nom": {
+            "fr": "Aéroport international de Francfort / Rhein-Main",
+            "en": "Frankfurt Airport"
+        }
+    },
+    "sin": {
+        "nom": {
+            "fr": "Aéroport Changi de Singapour",
+            "en": "Singapore Changi Airport"
+        }
+    },
+    "hkg": {
+        "nom": {
+            "fr": "Aéroport international de Hong Kong",
+            "en": "Hong Kong International Airport"
+        }
+    },
+    "bkk": {
+        "nom": {
+            "fr": "Aéroport de Bangkok-Suvarnabhumi",
+            "en": "Suvarnabhumi Airport"
+        }
+    },
+    "kul": {
+        "nom": {
+            "fr": "Aéroport international de Kuala Lumpur",
+            "en": "Kuala Lumpur International Airport"
+        }
+    },
+    "mad": {
+        "nom": {
+            "fr": "Aéroport Adolfo-Suárez de Madrid-Barajas",
+            "en": "Adolfo Suarez Madrid-Barajas Airport"
+        }
+    },
+    "sfo": {
+        "nom": {
+            "fr": "Aéroport international de San Francisco",
+            "en": "San Francisco International Airport"
+        }
+    },
+    "las": {
+        "nom": {
+            "fr": "Aéroport international Harry-Reid",
+            "en": "Harry Reid International Airport"
+        }
+    },
+    "mia": {
+        "nom": {
+            "fr": "Aéroport international de Miami",
+            "en": "Miami International Airport"
+        }
+    },
+    "sea": {
+        "nom": {
+            "fr": "Aéroport international de Seattle-Tacoma",
+            "en": "Seattle–Tacoma International Airport"
+        }
+    },
+    "muc": {
+        "nom": {
+            "fr": "Aéroport international Franz-Josef-Strauss de Munich",
+            "en": "Munich Airport"
+        }
+    },
+    "bcn": {
+        "nom": {
+            "fr": "Aéroport international de Barcelone-El Prat",
+            "en": "Josep Tarradellas Airport Barcelona-El Prat"
+        }
+    },
+    "fco": {
+        "nom": {
+            "fr": "Aéroport Léonard-da-Vinci de Rome Fiumicino",
+            "en": "Leonardo da Vinci–Fiumicino Airport"
+        }
+    },
+    "syd": {
+        "nom": {
+            "fr": "Aéroport de Sydney",
+            "en": "Sydney Airport"
+        }
+    },
+    "gru": {
+        "nom": {
+            "fr": "Aéroport de São Paulo-Guarulhos",
+            "en": "São Paulo-Guarulhos International Airport"
+        }
+    },
+    "mex": {
+        "nom": {
+            "fr": "Aéroport international de Mexico",
+            "en": "Mexico City International Airport"
+        }
+    },
+    "yyz": {
+        "nom": {
+            "fr": "Aéroport international Pearson de Toronto",
+            "en": "Toronto Pearson International Airport"
+        }
+    },
+    "jnb": {
+        "nom": {
+            "fr": "Aéroport international OR Tambo",
+            "en": "OR Tambo International Airport"
+        }
+    },
+    "cai": {
+        "nom": {
+            "fr": "Aéroport international du Caire",
+            "en": "Cairo International Airport"
+        }
+    },
+    "doh": {
+        "nom": {
+            "fr": "Aéroport international de Doha",
+            "en": "Doha International Airport"
+        }
+    },
+    "nrt": {
+        "nom": {
+            "fr": "Aéroport international de Narita",
+            "en": "Narita International Airport"
+        }
+    },
+    "tpe": {
+        "nom": {
+            "fr": "Aéroport international Taïwan-Taoyuan",
+            "en": "Taoyuan International Airport"
+        }
+    },
+    "bom": {
+        "nom": {
+            "fr": "Aéroport international Chhatrapati-Shivaji",
+            "en": "Chhatrapati Shivaji Maharaj International Airport"
+        }
+    },
+    "add": {
+        "nom": {
+            "fr": "Aéroport international de Bole",
+            "en": "Addis Ababa Bole International Airport"
+        }
+    },
+    "nbo": {
+        "nom": {
+            "fr": "Aéroport international Jomo-Kenyatta",
+            "en": "Jomo Kenyatta International Airport"
+        }
+    },
+    "bog": {
+        "nom": {
+            "fr": "Aéroport international El Dorado",
+            "en": "El Dorado International Airport Luis Carlos Galán Sarmiento"
+        }
+    },
+    "scl": {
+        "nom": {
+            "fr": "Aéroport international Arturo-Merino-Benítez",
+            "en": "Arturo Merino Benítez International Airport"
+        }
+    },
+    "eze": {
+        "nom": {
+            "fr": "Aéroport international Ezeiza",
+            "en": "Ministro Pistarini International Airport"
+        }
+    },
+    "lim": {
+        "nom": {
+            "fr": "Aéroport international Jorge Chávez",
+            "en": "Jorge Chávez International Airport"
+        }
+    },
+    "mel": {
+        "nom": {
+            "fr": "Aéroport de Melbourne-Tullamarine",
+            "en": "Melbourne Airport"
+        }
+    },
+    "akl": {
+        "nom": {
+            "fr": "Aéroport d'Auckland",
+            "en": "Auckland Airport"
+        }
+    },
+    "cgk": {
+        "nom": {
+            "fr": "Aéroport international de Jakarta",
+            "en": "Soekarno–Hatta International Airport"
+        }
+    },
+    "jed": {
+        "nom": {
+            "fr": "Aéroport international Roi-Abdelaziz",
+            "en": "King Abdulaziz International Airport"
+        }
+    }
+},
+"volcans" : {
+    "tharsis-tholus": {
+        "nom": {
+            "fr": "Tharsis Tholus",
+            "en": "Tharsis Tholus"
+        },
+        "info": "altitude",
+        "val": 8930,
+        "type": ""
+    },
+    "ceraunius-tholus": {
+        "nom": {
+            "fr": "Ceraunius Tholus",
+            "en": "Ceraunius Tholus"
+        },
+        "info": "altitude",
+        "val": 8500,
+        "type": ""
+    },
+    "isanotski-peaks": {
+        "nom": {
+            "fr": "Isanotski Peaks",
+            "en": "Isanotski Peaks"
+        },
+        "info": "altitude",
+        "val": 8106,
+        "type": "États-Unis"
+    },
+    "maat-mons": {
+        "nom": {
+            "fr": "Maat Mons",
+            "en": "Maat Mons"
+        },
+        "info": "altitude",
+        "val": 8000,
+        "type": ""
+    },
+    "medicine-lake-volcano": {
+        "nom": {
+            "fr": "Medicine Lake",
+            "en": "Medicine Lake Volcano"
+        },
+        "info": "altitude",
+        "val": 7921,
+        "type": "États-Unis"
+    },
+    "rainbow-mountain": {
+        "nom": {
+            "fr": "Rainbow Mountain",
+            "en": "Rainbow Mountain"
+        },
+        "info": "altitude",
+        "val": 7619,
+        "type": "États-Unis"
+    },
+    "mount-denison": {
+        "nom": {
+            "fr": "mont Denison",
+            "en": "Mount Denison"
+        },
+        "info": "altitude",
+        "val": 7606,
+        "type": "États-Unis"
+    },
+    "mount-steller": {
+        "nom": {
+            "fr": "Mount Steller",
+            "en": "Mount Steller"
+        },
+        "info": "altitude",
+        "val": 7454,
+        "type": "États-Unis"
+    },
+    "old-caves-crater": {
+        "nom": {
+            "fr": "Old Caves Crater",
+            "en": "Old Caves Crater"
+        },
+        "info": "altitude",
+        "val": 7183,
+        "type": "États-Unis"
+    },
+    "snowy-mountain": {
+        "nom": {
+            "fr": "Snowy Mountain",
+            "en": "Snowy Mountain"
+        },
+        "info": "altitude",
+        "val": 7093,
+        "type": "États-Unis"
+    },
+    "pavlof-sister": {
+        "nom": {
+            "fr": "Pavlof Sister",
+            "en": "Pavlof Sister"
+        },
+        "info": "altitude",
+        "val": 7027,
+        "type": "États-Unis"
+    },
+    "s-p-crater": {
+        "nom": {
+            "fr": "S P Crater",
+            "en": "S P Crater"
+        },
+        "info": "altitude",
+        "val": 7021,
+        "type": "États-Unis"
+    },
+    "odell-butte": {
+        "nom": {
+            "fr": "Odell Butte",
+            "en": "Odell Butte"
+        },
+        "info": "altitude",
+        "val": 6982,
+        "type": "États-Unis"
+    },
+    "fourpeaked-mountain": {
+        "nom": {
+            "fr": "mont Fourpeaked",
+            "en": "Fourpeaked Mountain"
+        },
+        "info": "altitude",
+        "val": 6903,
+        "type": "États-Unis"
+    },
+    "dotsero": {
+        "nom": {
+            "fr": "Dotsero",
+            "en": "Dotsero"
+        },
+        "info": "altitude",
+        "val": 6783,
+        "type": "États-Unis"
+    },
+    "mount-kukak": {
+        "nom": {
+            "fr": "Mount Kukak",
+            "en": "Mount Kukak"
+        },
+        "info": "altitude",
+        "val": 6703,
+        "type": "États-Unis"
+    },
+    "tupungato-volcano": {
+        "nom": {
+            "fr": "Tupungato",
+            "en": "Tupungato Volcano"
+        },
+        "info": "altitude",
+        "val": 6635,
+        "type": "Argentine"
+    },
+    "incahuasi": {
+        "nom": {
+            "fr": "Nevado de Incahuasi",
+            "en": "Incahuasi"
+        },
+        "info": "altitude",
+        "val": 6621,
+        "type": "Chili"
+    },
+    "frosty-volcano": {
+        "nom": {
+            "fr": "Frosty Volcano",
+            "en": "Frosty Volcano"
+        },
+        "info": "altitude",
+        "val": 6601,
+        "type": "États-Unis"
+    },
+    "pogromni-volcano": {
+        "nom": {
+            "fr": "Pogromni Volcano",
+            "en": "Pogromni Volcano"
+        },
+        "info": "altitude",
+        "val": 6531,
+        "type": "États-Unis"
+    },
+    "cerro-del-nacimiento": {
+        "nom": {
+            "fr": "Cerro Nacimientos del Cazaredo",
+            "en": "Cerro del Nacimiento"
+        },
+        "info": "altitude",
+        "val": 6436,
+        "type": "Argentine"
+    },
+    "antofalla": {
+        "nom": {
+            "fr": "Antofalla",
+            "en": "Antofalla"
+        },
+        "info": "altitude",
+        "val": 6409,
+        "type": "Argentine"
+    },
+    "parinacota": {
+        "nom": {
+            "fr": "Parinacota",
+            "en": "Parinacota"
+        },
+        "info": "altitude",
+        "val": 6348,
+        "type": "Chili"
+    },
+    "cold-bay-volcano": {
+        "nom": {
+            "fr": "Cold Bay Volcano",
+            "en": "Cold Bay Volcano"
+        },
+        "info": "altitude",
+        "val": 6299,
+        "type": "États-Unis"
+    },
+    "pomerape": {
+        "nom": {
+            "fr": "Pomerape",
+            "en": "Pomerape"
+        },
+        "info": "altitude",
+        "val": 6282,
+        "type": "Chili"
+    },
+    "los-patos": {
+        "nom": {
+            "fr": "Los Patos",
+            "en": "Los Patos"
+        },
+        "info": "altitude",
+        "val": 6239,
+        "type": "Chili"
+    },
+    "cerro-solo": {
+        "nom": {
+            "fr": "Solo",
+            "en": "Cerro Solo"
+        },
+        "info": "altitude",
+        "val": 6190,
+        "type": "Chili"
+    },
+    "aucanquilcha": {
+        "nom": {
+            "fr": "Aucanquilcha",
+            "en": "Aucanquilcha"
+        },
+        "info": "altitude",
+        "val": 6176,
+        "type": "Chili"
+    },
+    "el-ermitano": {
+        "nom": {
+            "fr": "El Ermitaño",
+            "en": "El Ermitaño"
+        },
+        "info": "altitude",
+        "val": 6146,
+        "type": "Chili"
+    },
+    "san-pedro": {
+        "nom": {
+            "fr": "San Pedro",
+            "en": "San Pedro"
+        },
+        "info": "altitude",
+        "val": 6145,
+        "type": "Chili"
+    },
+    "marmolejo": {
+        "nom": {
+            "fr": "Marmolejo",
+            "en": "Marmolejo"
+        },
+        "info": "altitude",
+        "val": 6108,
+        "type": "Chili"
+    },
+    "solimana": {
+        "nom": {
+            "fr": "Sulimana",
+            "en": "Solimana"
+        },
+        "info": "altitude",
+        "val": 6093,
+        "type": "Pérou"
+    },
+    "san-pablo": {
+        "nom": {
+            "fr": "San Pablo",
+            "en": "San Pablo"
+        },
+        "info": "altitude",
+        "val": 6092,
+        "type": "Chili"
+    },
+    "aracar": {
+        "nom": {
+            "fr": "Aracar",
+            "en": "Aracar"
+        },
+        "info": "altitude",
+        "val": 6082,
+        "type": "Argentine"
+    },
+    "guallatiri-chile": {
+        "nom": {
+            "fr": "Guallatiri",
+            "en": "Guallatiri, Chile"
+        },
+        "info": "altitude",
+        "val": 6071,
+        "type": "Chili"
+    },
+    "chachani": {
+        "nom": {
+            "fr": "Chachani",
+            "en": "Chachani"
+        },
+        "info": "altitude",
+        "val": 6057,
+        "type": "Pérou"
+    },
+    "acotango": {
+        "nom": {
+            "fr": "Acotango",
+            "en": "Acotango"
+        },
+        "info": "altitude",
+        "val": 6052,
+        "type": "Chili"
+    },
+    "copiapo-volcano": {
+        "nom": {
+            "fr": "Copiapó",
+            "en": "Copiapó volcano"
+        },
+        "info": "altitude",
+        "val": 6052,
+        "type": "Chili"
+    },
+    "socompa": {
+        "nom": {
+            "fr": "Socompa",
+            "en": "Socompa"
+        },
+        "info": "altitude",
+        "val": 6051,
+        "type": "Chili"
+    },
+    "acamarachi": {
+        "nom": {
+            "fr": "Acamarachi",
+            "en": "Acamarachi"
+        },
+        "info": "altitude",
+        "val": 6046,
+        "type": "Chili"
+    },
+    "hualca-hualca": {
+        "nom": {
+            "fr": "Hualca Hualca",
+            "en": "Hualca Hualca"
+        },
+        "info": "altitude",
+        "val": 6025,
+        "type": "Pérou"
+    },
+    "palpana": {
+        "nom": {
+            "fr": "Palpana",
+            "en": "Palpana"
+        },
+        "info": "altitude",
+        "val": 6023,
+        "type": "Chili"
+    },
+    "salin": {
+        "nom": {
+            "fr": "Salín",
+            "en": "Salín"
+        },
+        "info": "altitude",
+        "val": 6022,
+        "type": "Argentine"
+    },
+    "nevado-san-francisco": {
+        "nom": {
+            "fr": "San Francisco",
+            "en": "Nevado San Francisco"
+        },
+        "info": "altitude",
+        "val": 6016,
+        "type": "Chili"
+    },
+    "uturuncu": {
+        "nom": {
+            "fr": "Uturuncu",
+            "en": "Uturuncu"
+        },
+        "info": "altitude",
+        "val": 6008,
+        "type": "Bolivie"
+    },
+    "sairecabur": {
+        "nom": {
+            "fr": "Sairecabur",
+            "en": "Sairecabur"
+        },
+        "info": "altitude",
+        "val": 5980,
+        "type": "Chili"
+    },
+    "cerro-paniri": {
+        "nom": {
+            "fr": "Cerro Paniri",
+            "en": "Cerro Paniri"
+        },
+        "info": "altitude",
+        "val": 5946,
+        "type": "Chili"
+    },
+    "spiral-butte": {
+        "nom": {
+            "fr": "Spiral Butte",
+            "en": "Spiral Butte"
+        },
+        "info": "altitude",
+        "val": 5929,
+        "type": "États-Unis"
+    },
+    "licancabur": {
+        "nom": {
+            "fr": "Licancabur",
+            "en": "Licancabur"
+        },
+        "info": "altitude",
+        "val": 5920,
+        "type": "Chili"
+    },
+    "falso-azufre": {
+        "nom": {
+            "fr": "Falso Azufre",
+            "en": "Falso Azufre"
+        },
+        "info": "altitude",
+        "val": 5906,
+        "type": "Chili"
+    },
+    "mount-kibo": {
+        "nom": {
+            "fr": "Kibo",
+            "en": "Mount Kibo"
+        },
+        "info": "altitude",
+        "val": 5895,
+        "type": "Tanzanie"
+    },
+    "mount-kilimanjaro": {
+        "nom": {
+            "fr": "Kilimandjaro",
+            "en": "Mount Kilimanjaro"
+        },
+        "info": "altitude",
+        "val": 5895,
+        "type": "Tanzanie"
+    },
+    "volcan-puntas-negras": {
+        "nom": {
+            "fr": "Volcan Puntas Negras",
+            "en": "Volcan Puntas Negras"
+        },
+        "info": "altitude",
+        "val": 5884,
+        "type": "Chili"
+    },
+    "cabaray": {
+        "nom": {
+            "fr": "Cabaray",
+            "en": "Cabaray"
+        },
+        "info": "altitude",
+        "val": 5869,
+        "type": "Bolivie"
+    },
+    "san-jose": {
+        "nom": {
+            "fr": "San José",
+            "en": "San José"
+        },
+        "info": "altitude",
+        "val": 5856,
+        "type": "Chili"
+    },
+    "cerro-del-azufre": {
+        "nom": {
+            "fr": "Cerro del Azufre",
+            "en": "Cerro del Azufre"
+        },
+        "info": "altitude",
+        "val": 5846,
+        "type": "Chili"
+    },
+    "tutupaca": {
+        "nom": {
+            "fr": "Tutupaca",
+            "en": "Tutupaca"
+        },
+        "info": "altitude",
+        "val": 5815,
+        "type": "Pérou"
+    },
+    "pastos-grandes": {
+        "nom": {
+            "fr": "Pastos Grandes",
+            "en": "Pastos Grandes"
+        },
+        "info": "altitude",
+        "val": 5802,
+        "type": "Bolivie"
+    },
+    "chupiquina": {
+        "nom": {
+            "fr": "Chupiquiña",
+            "en": "Chupiquiña"
+        },
+        "info": "altitude",
+        "val": 5789,
+        "type": "Chili"
+    },
+    "west-maui-mountains": {
+        "nom": {
+            "fr": "Mauna Kahalawai",
+            "en": "West Maui Mountains"
+        },
+        "info": "altitude",
+        "val": 5788,
+        "type": "États-Unis"
+    },
+    "olca-paruma": {
+        "nom": {
+            "fr": "Olca-Paruma",
+            "en": "Olca-Paruma"
+        },
+        "info": "altitude",
+        "val": 5762,
+        "type": "Chili"
+    },
+    "antisana-volcano": {
+        "nom": {
+            "fr": "Antisana",
+            "en": "Antisana volcano"
+        },
+        "info": "altitude",
+        "val": 5758,
+        "type": "Équateur"
+    },
+    "cerro-colorado": {
+        "nom": {
+            "fr": "volcan Colorado",
+            "en": "Cerro Colorado"
+        },
+        "info": "altitude",
+        "val": 5748,
+        "type": "Chili"
+    },
+    "pahvant-butte": {
+        "nom": {
+            "fr": "Pahvant Butte",
+            "en": "Pahvant Butte"
+        },
+        "info": "altitude",
+        "val": 5741,
+        "type": "États-Unis"
+    },
+    "juriques": {
+        "nom": {
+            "fr": "Juriques",
+            "en": "Juriques"
+        },
+        "info": "altitude",
+        "val": 5704,
+        "type": "Chili"
+    },
+    "espiritu-santo-volcano": {
+        "nom": {
+            "fr": "Espíritu Santo (volcano)",
+            "en": "Espíritu Santo (volcano)"
+        },
+        "info": "altitude",
+        "val": 5692,
+        "type": "Chili"
+    },
+    "linzor": {
+        "nom": {
+            "fr": "Linzor",
+            "en": "Linzor"
+        },
+        "info": "altitude",
+        "val": 5680,
+        "type": "Chili"
+    },
+    "pichu-pichu": {
+        "nom": {
+            "fr": "Pichu Pichu",
+            "en": "Pichu Pichu"
+        },
+        "info": "altitude",
+        "val": 5665,
+        "type": "Pérou"
+    },
+    "cerro-tumisa": {
+        "nom": {
+            "fr": "Cerro Tumisa",
+            "en": "Cerro Tumisa"
+        },
+        "info": "altitude",
+        "val": 5658,
+        "type": "Chili"
+    },
+    "casiri": {
+        "nom": {
+            "fr": "Casiri",
+            "en": "Casiri"
+        },
+        "info": "altitude",
+        "val": 5650,
+        "type": "Pérou"
+    },
+    "mount-damavand": {
+        "nom": {
+            "fr": "mont Damavand",
+            "en": "Mount Damavand"
+        },
+        "info": "altitude",
+        "val": 5628,
+        "type": "Iran"
+    },
+    "arintica": {
+        "nom": {
+            "fr": "Arintica",
+            "en": "Arintica"
+        },
+        "info": "altitude",
+        "val": 5597,
+        "type": "Chili"
+    },
+    "lascar": {
+        "nom": {
+            "fr": "Láscar",
+            "en": "Lascar"
+        },
+        "info": "altitude",
+        "val": 5592,
+        "type": "Chili"
+    },
+    "yucamane": {
+        "nom": {
+            "fr": "Yucamane",
+            "en": "Yucamane"
+        },
+        "info": "altitude",
+        "val": 5550,
+        "type": "Pérou"
+    },
+    "mount-kialagvik": {
+        "nom": {
+            "fr": "Mount Kialagvik",
+            "en": "Mount Kialagvik"
+        },
+        "info": "altitude",
+        "val": 5502,
+        "type": "États-Unis"
+    },
+    "tunupa-volcano": {
+        "nom": {
+            "fr": "Tunupa",
+            "en": "Tunupa volcano"
+        },
+        "info": "altitude",
+        "val": 5432,
+        "type": "Bolivie"
+    },
+    "nevado-del-ruiz": {
+        "nom": {
+            "fr": "Nevado del Ruiz",
+            "en": "Nevado del Ruiz"
+        },
+        "info": "altitude",
+        "val": 5389,
+        "type": "Colombie"
+    },
+    "michincha": {
+        "nom": {
+            "fr": "Cerro Michincha",
+            "en": "Michincha"
+        },
+        "info": "altitude",
+        "val": 5305,
+        "type": "Chili"
+    },
+    "iztaccihuatl": {
+        "nom": {
+            "fr": "Ixtaccíhuatl",
+            "en": "Iztaccihuatl"
+        },
+        "info": "altitude",
+        "val": 5230,
+        "type": "Mexique"
+    },
+    "greater-ararat": {
+        "nom": {
+            "fr": "Greater Ararat",
+            "en": "Greater Ararat"
+        },
+        "info": "altitude",
+        "val": 5165,
+        "type": "Turquie"
+    },
+    "mawenzi": {
+        "nom": {
+            "fr": "Mawenzi",
+            "en": "Mawenzi"
+        },
+        "info": "altitude",
+        "val": 5148,
+        "type": "Tanzanie"
+    },
+    "mount-ararat": {
+        "nom": {
+            "fr": "mont Ararat",
+            "en": "Mount Ararat"
+        },
+        "info": "altitude",
+        "val": 5137,
+        "type": "Turquie"
+    },
+    "mount-kazbek": {
+        "nom": {
+            "fr": "mont Kazbek",
+            "en": "Mount Kazbek"
+        },
+        "info": "altitude",
+        "val": 5033,
+        "type": "Russie"
+    },
+    "cerro-alto-del-volcan": {
+        "nom": {
+            "fr": "Cerro Alto del Volcán",
+            "en": "Cerro Alto del Volcán"
+        },
+        "info": "altitude",
+        "val": 4889,
+        "type": "Argentine"
+    },
+    "uranius-mons": {
+        "nom": {
+            "fr": "Uranius Mons",
+            "en": "Uranius Mons"
+        },
+        "info": "altitude",
+        "val": 4853,
+        "type": ""
+    },
+    "klyuchevskaya-sopka": {
+        "nom": {
+            "fr": "Klioutchevskoï",
+            "en": "Klyuchevskaya Sopka"
+        },
+        "info": "altitude",
+        "val": 4800,
+        "type": "Russie"
+    },
+    "chiles-volcano": {
+        "nom": {
+            "fr": "Chiles",
+            "en": "Chiles volcano"
+        },
+        "info": "altitude",
+        "val": 4723,
+        "type": "Colombie"
+    },
+    "hecates-tholus": {
+        "nom": {
+            "fr": "Hecates Tholus",
+            "en": "Hecates Tholus"
+        },
+        "info": "altitude",
+        "val": 4720,
+        "type": ""
+    },
+    "kyatwa": {
+        "nom": {
+            "fr": "Kyatwa",
+            "en": "Kyatwa"
+        },
+        "info": "altitude",
+        "val": 4692,
+        "type": "Ouganda"
+    },
+    "kamen": {
+        "nom": {
+            "fr": "Kamen",
+            "en": "Kamen"
+        },
+        "info": "altitude",
+        "val": 4579,
+        "type": "Russie"
+    },
+    "mount-karisimbi": {
+        "nom": {
+            "fr": "mont Karisimbi",
+            "en": "Mount Karisimbi"
+        },
+        "info": "altitude",
+        "val": 4507,
+        "type": "République démocratique du Congo"
+    },
+    "albor-tholus": {
+        "nom": {
+            "fr": "Albor Tholus",
+            "en": "Albor Tholus"
+        },
+        "info": "altitude",
+        "val": 4500,
+        "type": ""
+    },
+    "mount-mikeno": {
+        "nom": {
+            "fr": "mont Mikeno",
+            "en": "Mount Mikeno"
+        },
+        "info": "altitude",
+        "val": 4437,
+        "type": "République démocratique du Congo"
+    },
+    "yantarni-volcano": {
+        "nom": {
+            "fr": "Yantarni Volcano",
+            "en": "Yantarni Volcano"
+        },
+        "info": "altitude",
+        "val": 4383,
+        "type": "États-Unis"
+    },
+    "mount-elgon": {
+        "nom": {
+            "fr": "mont Elgon",
+            "en": "Mount Elgon"
+        },
+        "info": "altitude",
+        "val": 4321,
+        "type": "Ouganda"
+    },
+    "uranius-tholus": {
+        "nom": {
+            "fr": "Uranius Tholus",
+            "en": "Uranius Tholus"
+        },
+        "info": "altitude",
+        "val": 4290,
+        "type": ""
+    },
+    "volcan-tajumulco": {
+        "nom": {
+            "fr": "Tajumulco",
+            "en": "Volcán Tajumulco"
+        },
+        "info": "altitude",
+        "val": 4203,
+        "type": "Guatemala"
+    },
+    "mount-suphan": {
+        "nom": {
+            "fr": "Süphan Daği",
+            "en": "Mount Süphan"
+        },
+        "info": "altitude",
+        "val": 4058,
+        "type": "Turquie"
+    },
+    "mount-cameroon": {
+        "nom": {
+            "fr": "mont Cameroun",
+            "en": "Mount Cameroon"
+        },
+        "info": "altitude",
+        "val": 4040,
+        "type": "Cameroun"
+    },
+    "shira": {
+        "nom": {
+            "fr": "mont Shira",
+            "en": "Shira"
+        },
+        "info": "altitude",
+        "val": 3962,
+        "type": "Tanzanie"
+    },
+    "mount-taftan": {
+        "nom": {
+            "fr": "Taftan",
+            "en": "Mount Taftan"
+        },
+        "info": "altitude",
+        "val": 3941,
+        "type": "Iran"
+    },
+    "mount-erciyes": {
+        "nom": {
+            "fr": "mont Erciyes",
+            "en": "Mount Erciyes"
+        },
+        "info": "altitude",
+        "val": 3916,
+        "type": "Turquie"
+    },
+    "mount-kerinci": {
+        "nom": {
+            "fr": "Kerinci",
+            "en": "Mount Kerinci"
+        },
+        "info": "altitude",
+        "val": 3805,
+        "type": "Indonésie"
+    },
+    "mount-erebus": {
+        "nom": {
+            "fr": "mont Erebus",
+            "en": "Mount Erebus"
+        },
+        "info": "altitude",
+        "val": 3794,
+        "type": ""
+    },
+    "mount-hagen": {
+        "nom": {
+            "fr": "mont Hagen",
+            "en": "Mount Hagen"
+        },
+        "info": "altitude",
+        "val": 3778,
+        "type": "Papouasie-Nouvelle-Guinée"
+    },
+    "mount-fuji": {
+        "nom": {
+            "fr": "mont Fuji",
+            "en": "Mount Fuji"
+        },
+        "info": "altitude",
+        "val": 3777,
+        "type": "Japon"
+    },
+    "volcan-de-fuego": {
+        "nom": {
+            "fr": "Volcán de Fuego",
+            "en": "Volcán de Fuego"
+        },
+        "info": "altitude",
+        "val": 3765,
+        "type": "Guatemala"
+    },
+    "mount-adams": {
+        "nom": {
+            "fr": "mont Adams",
+            "en": "Mount Adams"
+        },
+        "info": "altitude",
+        "val": 3743,
+        "type": "États-Unis"
+    },
+    "rinjani": {
+        "nom": {
+            "fr": "mont Rinjani",
+            "en": "Rinjani"
+        },
+        "info": "altitude",
+        "val": 3726,
+        "type": "Indonésie"
+    },
+    "teide": {
+        "nom": {
+            "fr": "Teide",
+            "en": "Teide"
+        },
+        "info": "altitude",
+        "val": 3715,
+        "type": "Espagne"
+    },
+    "mount-bisoke": {
+        "nom": {
+            "fr": "Visoke",
+            "en": "Mount Bisoke"
+        },
+        "info": "altitude",
+        "val": 3711,
+        "type": "République démocratique du Congo"
+    },
+    "didi-mepiskalo": {
+        "nom": {
+            "fr": "Didi Mepiskalo",
+            "en": "Didi Mepiskalo"
+        },
+        "info": "altitude",
+        "val": 3695,
+        "type": "Géorgie"
+    },
+    "tolbachik": {
+        "nom": {
+            "fr": "Tolbatchik",
+            "en": "Tolbachik"
+        },
+        "info": "altitude",
+        "val": 3682,
+        "type": "Russie"
+    },
+    "semeru": {
+        "nom": {
+            "fr": "Semeru",
+            "en": "Semeru"
+        },
+        "info": "altitude",
+        "val": 3676,
+        "type": "Indonésie"
+    },
+    "mount-sabyinyo": {
+        "nom": {
+            "fr": "Sabyinyo",
+            "en": "Mount Sabyinyo"
+        },
+        "info": "altitude",
+        "val": 3645,
+        "type": "République démocratique du Congo"
+    },
+    "ichinsky": {
+        "nom": {
+            "fr": "Itchinski",
+            "en": "Ichinsky"
+        },
+        "info": "altitude",
+        "val": 3621,
+        "type": "Russie"
+    },
+    "azhdahak": {
+        "nom": {
+            "fr": "Ajdahak",
+            "en": "Azhdahak"
+        },
+        "info": "altitude",
+        "val": 3598,
+        "type": "Arménie"
+    },
+    "mets-ishkhanasar": {
+        "nom": {
+            "fr": "Mets Ishkhanasar",
+            "en": "Mets Ishkhanasar"
+        },
+        "info": "altitude",
+        "val": 3552,
+        "type": "Arménie"
+    },
+    "mount-tendurek": {
+        "nom": {
+            "fr": "Mount Tendürek",
+            "en": "Mount Tendürek"
+        },
+        "info": "altitude",
+        "val": 3533,
+        "type": "Turquie"
+    },
+    "harras-of-dhamar": {
+        "nom": {
+            "fr": "Harras de Dhamar",
+            "en": "Harras of Dhamar"
+        },
+        "info": "altitude",
+        "val": 3500,
+        "type": "Yémen"
+    },
+    "kronotsky": {
+        "nom": {
+            "fr": "Kronotski",
+            "en": "Kronotsky"
+        },
+        "info": "altitude",
+        "val": 3482,
+        "type": "Russie"
+    },
+    "volcan-baru": {
+        "nom": {
+            "fr": "Barú",
+            "en": "Volcan Baru"
+        },
+        "info": "altitude",
+        "val": 3475,
+        "type": "Panama"
+    },
+    "mount-gahinga": {
+        "nom": {
+            "fr": "Gahinga",
+            "en": "Mount Gahinga"
+        },
+        "info": "altitude",
+        "val": 3474,
+        "type": "Ouganda"
+    },
+    "mount-nyiragongo": {
+        "nom": {
+            "fr": "Nyiragongo",
+            "en": "Mount Nyiragongo"
+        },
+        "info": "altitude",
+        "val": 3470,
+        "type": "République démocratique du Congo"
+    },
+    "koryaksky": {
+        "nom": {
+            "fr": "Koriakski",
+            "en": "Koryaksky"
+        },
+        "info": "altitude",
+        "val": 3456,
+        "type": "Russie"
+    },
+    "wonchi": {
+        "nom": {
+            "fr": "Wonchi",
+            "en": "Wonchi"
+        },
+        "info": "altitude",
+        "val": 3450,
+        "type": "Éthiopie"
+    },
+    "emi-koussi": {
+        "nom": {
+            "fr": "Emi Koussi",
+            "en": "Emi Koussi"
+        },
+        "info": "altitude",
+        "val": 3445,
+        "type": "Tchad"
+    },
+    "mount-taylor": {
+        "nom": {
+            "fr": "mont Taylor",
+            "en": "Mount Taylor"
+        },
+        "info": "altitude",
+        "val": 3440,
+        "type": "États-Unis"
+    },
+    "mountain-slamet": {
+        "nom": {
+            "fr": "Slamet",
+            "en": "Mountain Slamet"
+        },
+        "info": "altitude",
+        "val": 3432,
+        "type": "Indonésie"
+    },
+    "mount-hood": {
+        "nom": {
+            "fr": "mont Hood",
+            "en": "Mount Hood"
+        },
+        "info": "altitude",
+        "val": 3425,
+        "type": "États-Unis"
+    },
+    "mount-etna": {
+        "nom": {
+            "fr": "Etna",
+            "en": "Mount Etna"
+        },
+        "info": "altitude",
+        "val": 3403,
+        "type": "Italie"
+    },
+    "mount-overlord": {
+        "nom": {
+            "fr": "Mount Overlord",
+            "en": "Mount Overlord"
+        },
+        "info": "altitude",
+        "val": 3395,
+        "type": ""
+    },
+    "mount-spurr": {
+        "nom": {
+            "fr": "mont Spurr",
+            "en": "Mount Spurr"
+        },
+        "info": "altitude",
+        "val": 3374,
+        "type": "États-Unis"
+    },
+    "mount-sumbing": {
+        "nom": {
+            "fr": "Mount Sumbing",
+            "en": "Mount Sumbing"
+        },
+        "info": "altitude",
+        "val": 3371,
+        "type": "Indonésie"
+    },
+    "mountain-sumbing": {
+        "nom": {
+            "fr": "Sumbing",
+            "en": "Mountain Sumbing"
+        },
+        "info": "altitude",
+        "val": 3371,
+        "type": "Indonésie"
+    },
+    "vulkan-ushkovskiy": {
+        "nom": {
+            "fr": "Vulkan Ushkovskiy",
+            "en": "Vulkan Ushkovskiy"
+        },
+        "info": "altitude",
+        "val": 3358,
+        "type": "Russie"
+    },
+    "arjuno-welirang": {
+        "nom": {
+            "fr": "Arjuno-Welirang",
+            "en": "Arjuno-Welirang"
+        },
+        "info": "altitude",
+        "val": 3339,
+        "type": "Indonésie"
+    },
+    "volcan-tulmiac": {
+        "nom": {
+            "fr": "Volcán Tulmiac",
+            "en": "Volcán Tulmiac"
+        },
+        "info": "altitude",
+        "val": 3316,
+        "type": "Mexique"
+    },
+    "tarso-tousside": {
+        "nom": {
+            "fr": "Tarso Toussidé",
+            "en": "Tarso Toussidé"
+        },
+        "info": "altitude",
+        "val": 3315,
+        "type": "Tchad"
+    },
+    "shadil-khokh-volcano": {
+        "nom": {
+            "fr": "Shadil-Khokh volcano",
+            "en": "Shadil-Khokh volcano"
+        },
+        "info": "altitude",
+        "val": 3296,
+        "type": "Ossétie du Sud-Alanie"
+    },
+    "shiveluch": {
+        "nom": {
+            "fr": "Chiveloutch",
+            "en": "Shiveluch"
+        },
+        "info": "altitude",
+        "val": 3283,
+        "type": "Russie"
+    },
+    "mount-hasan": {
+        "nom": {
+            "fr": "mont Hasan",
+            "en": "Mount Hasan"
+        },
+        "info": "altitude",
+        "val": 3268,
+        "type": "Turquie"
+    },
+    "lawu-mountain": {
+        "nom": {
+            "fr": "Lawu",
+            "en": "Lawu Mountain"
+        },
+        "info": "altitude",
+        "val": 3265,
+        "type": "Indonésie"
+    },
+    "gunung-raung": {
+        "nom": {
+            "fr": "Raung",
+            "en": "Gunung Raung"
+        },
+        "info": "altitude",
+        "val": 3260,
+        "type": "Indonésie"
+    },
+    "aknasar": {
+        "nom": {
+            "fr": "Aknasar",
+            "en": "Aknasar"
+        },
+        "info": "altitude",
+        "val": 3258,
+        "type": "Arménie"
+    },
+    "volcan-manteca": {
+        "nom": {
+            "fr": "Volcán Manteca",
+            "en": "Volcán Manteca"
+        },
+        "info": "altitude",
+        "val": 3231,
+        "type": "Mexique"
+    },
+    "mount-terror": {
+        "nom": {
+            "fr": "mont Terror",
+            "en": "Mount Terror"
+        },
+        "info": "altitude",
+        "val": 3230,
+        "type": ""
+    },
+    "cerro-blanco": {
+        "nom": {
+            "fr": "Cerro Blanco",
+            "en": "Cerro Blanco"
+        },
+        "info": "altitude",
+        "val": 3212,
+        "type": ""
+    },
+    "volcan-tetzacoatl": {
+        "nom": {
+            "fr": "Volcán Tetzacoatl",
+            "en": "Volcán Tetzacoatl"
+        },
+        "info": "altitude",
+        "val": 3209,
+        "type": "Mexique"
+    },
+    "lassen-peak": {
+        "nom": {
+            "fr": "pic Lassen",
+            "en": "Lassen Peak"
+        },
+        "info": "altitude",
+        "val": 3189,
+        "type": "États-Unis"
+    },
+    "dempo": {
+        "nom": {
+            "fr": "Dempo",
+            "en": "Dempo"
+        },
+        "info": "altitude",
+        "val": 3173,
+        "type": "Indonésie"
+    },
+    "volcan-chalchihuites": {
+        "nom": {
+            "fr": "Volcán Chalchihuites",
+            "en": "Volcán Chalchihuites"
+        },
+        "info": "altitude",
+        "val": 3159,
+        "type": "Mexique"
+    },
+    "mountain-welirang": {
+        "nom": {
+            "fr": "Welirang",
+            "en": "Mountain Welirang"
+        },
+        "info": "altitude",
+        "val": 3156,
+        "type": "Indonésie"
+    },
+    "volcan-san-bartolo": {
+        "nom": {
+            "fr": "Volcán San Bartolo",
+            "en": "Volcán San Bartolo"
+        },
+        "info": "altitude",
+        "val": 3145,
+        "type": "Mexique"
+    },
+    "mount-agung": {
+        "nom": {
+            "fr": "Agung",
+            "en": "Mount Agung"
+        },
+        "info": "altitude",
+        "val": 3142,
+        "type": "Indonésie"
+    },
+    "mountain-merbabu": {
+        "nom": {
+            "fr": "Merbabu",
+            "en": "Mountain Merbabu"
+        },
+        "info": "altitude",
+        "val": 3142,
+        "type": "Indonésie"
+    },
+    "tskhouk-karckar": {
+        "nom": {
+            "fr": "Tskhouk-Karckar",
+            "en": "Tskhouk-Karckar"
+        },
+        "info": "altitude",
+        "val": 3139,
+        "type": "Arménie"
+    },
+    "mount-khabarjina": {
+        "nom": {
+            "fr": "mont Khabarjina",
+            "en": "Mount Khabarjina"
+        },
+        "info": "altitude",
+        "val": 3136,
+        "type": "Géorgie"
+    },
+    "mount-sindoro": {
+        "nom": {
+            "fr": "Sundoro",
+            "en": "Mount Sindoro"
+        },
+        "info": "altitude",
+        "val": 3136,
+        "type": "Indonésie"
+    },
+    "pico-viejo": {
+        "nom": {
+            "fr": "Pico Viejo",
+            "en": "Pico viejo"
+        },
+        "info": "altitude",
+        "val": 3135,
+        "type": "Espagne"
+    },
+    "mount-redoubt": {
+        "nom": {
+            "fr": "mont Redoubt",
+            "en": "Mount Redoubt"
+        },
+        "info": "altitude",
+        "val": 3108,
+        "type": "États-Unis"
+    },
+    "volcan-el-hoyo": {
+        "nom": {
+            "fr": "Volcán El Hoyo",
+            "en": "Volcán El Hoyo"
+        },
+        "info": "altitude",
+        "val": 3107,
+        "type": "Mexique"
+    },
+    "volcan-la-comalera": {
+        "nom": {
+            "fr": "Volcán La Comalera",
+            "en": "Volcán La Comalera"
+        },
+        "info": "altitude",
+        "val": 3102,
+        "type": "Mexique"
+    },
+    "harra-of-arhab": {
+        "nom": {
+            "fr": "Harra de Arhab",
+            "en": "Harra of Arhab"
+        },
+        "info": "altitude",
+        "val": 3100,
+        "type": "Yémen"
+    },
+    "iyang-argapura": {
+        "nom": {
+            "fr": "Iyang-Argapura",
+            "en": "Iyang-Argapura"
+        },
+        "info": "altitude",
+        "val": 3088,
+        "type": "Indonésie"
+    },
+    "fremrinamar": {
+        "nom": {
+            "fr": "Fremrinámur",
+            "en": "Fremrinámar"
+        },
+        "info": "altitude",
+        "val": 3081,
+        "type": "Islande"
+    },
+    "volcan-ocusacayo": {
+        "nom": {
+            "fr": "Volcán Ocusacayo",
+            "en": "Volcán Ocusacayo"
+        },
+        "info": "altitude",
+        "val": 3080,
+        "type": "Mexique"
+    },
+    "mount-cereme": {
+        "nom": {
+            "fr": "Ciremai",
+            "en": "Mount Cereme"
+        },
+        "info": "altitude",
+        "val": 3078,
+        "type": "Indonésie"
+    },
+    "north-sister": {
+        "nom": {
+            "fr": "North Sister",
+            "en": "North Sister"
+        },
+        "info": "altitude",
+        "val": 3074,
+        "type": "États-Unis"
+    },
+    "piton-des-neiges": {
+        "nom": {
+            "fr": "piton des Neiges",
+            "en": "Piton des Neiges"
+        },
+        "info": "altitude",
+        "val": 3070,
+        "type": "France"
+    },
+    "mount-ontake": {
+        "nom": {
+            "fr": "mont Ontake",
+            "en": "Mount Ontake"
+        },
+        "info": "altitude",
+        "val": 3067,
+        "type": "Japon"
+    },
+    "nyamuragira": {
+        "nom": {
+            "fr": "Nyamuragira",
+            "en": "Nyamuragira"
+        },
+        "info": "altitude",
+        "val": 3058,
+        "type": "République démocratique du Congo"
+    },
+    "mount-iliamna": {
+        "nom": {
+            "fr": "mont Iliamna",
+            "en": "Mount Iliamna"
+        },
+        "info": "altitude",
+        "val": 3053,
+        "type": "États-Unis"
+    },
+    "lemagrut": {
+        "nom": {
+            "fr": "Lemagrut",
+            "en": "Lemagrut"
+        },
+        "info": "altitude",
+        "val": 3050,
+        "type": "Tanzanie"
+    },
+    "nemrut": {
+        "nom": {
+            "fr": "Nemrut",
+            "en": "Nemrut"
+        },
+        "info": "altitude",
+        "val": 3050,
+        "type": "Turquie"
+    },
+    "volcan-xictontle": {
+        "nom": {
+            "fr": "Volcán Xictontle",
+            "en": "Volcán Xictontle"
+        },
+        "info": "altitude",
+        "val": 3030,
+        "type": "Mexique"
+    },
+    "mount-norikura": {
+        "nom": {
+            "fr": "mont Norikura",
+            "en": "Mount Norikura"
+        },
+        "info": "altitude",
+        "val": 3026,
+        "type": "Japon"
+    },
+    "mount-pangrango": {
+        "nom": {
+            "fr": "Pangrango",
+            "en": "Mount Pangrango"
+        },
+        "info": "altitude",
+        "val": 3019,
+        "type": "Indonésie"
+    },
+    "volcan-tomasquillo": {
+        "nom": {
+            "fr": "Volcán Tomasquillo",
+            "en": "Volcán Tomasquillo"
+        },
+        "info": "altitude",
+        "val": 3017,
+        "type": "Mexique"
+    },
+    "timi": {
+        "nom": {
+            "fr": "Timi",
+            "en": "Timi"
+        },
+        "info": "altitude",
+        "val": 3012,
+        "type": "Tchad"
+    },
+    "pico-basile": {
+        "nom": {
+            "fr": "Pico Basilé",
+            "en": "Pico Basilé"
+        },
+        "info": "altitude",
+        "val": 3011,
+        "type": "Guinée équatoriale"
+    },
+    "mount-oku": {
+        "nom": {
+            "fr": "mont Oku",
+            "en": "Mount Oku"
+        },
+        "info": "altitude",
+        "val": 3011,
+        "type": "Cameroun"
+    },
+    "jovis-tholus": {
+        "nom": {
+            "fr": "Jovis Tholus",
+            "en": "Jovis Tholus"
+        },
+        "info": "altitude",
+        "val": 2990,
+        "type": ""
+    },
+    "unnamed-volcano": {
+        "nom": {
+            "fr": "Unnamed volcano",
+            "en": "Unnamed volcano"
+        },
+        "info": "altitude",
+        "val": 2987,
+        "type": ""
+    },
+    "tarso-yega": {
+        "nom": {
+            "fr": "Tarso Yega",
+            "en": "Tarso Yega"
+        },
+        "info": "altitude",
+        "val": 2972,
+        "type": "Tchad"
+    },
+    "mount-merapi": {
+        "nom": {
+            "fr": "Merapi",
+            "en": "Mount Merapi"
+        },
+        "info": "altitude",
+        "val": 2968,
+        "type": "Indonésie"
+    },
+    "mount-gede": {
+        "nom": {
+            "fr": "mont Gede",
+            "en": "Mount Gede"
+        },
+        "info": "altitude",
+        "val": 2958,
+        "type": "Indonésie"
+    },
+    "mount-apo": {
+        "nom": {
+            "fr": "mont Apo",
+            "en": "Mount Apo"
+        },
+        "info": "altitude",
+        "val": 2954,
+        "type": "Philippines"
+    },
+    "tyrrhenus-mons": {
+        "nom": {
+            "fr": "Tyrrhenus Mons",
+            "en": "Tyrrhenus Mons"
+        },
+        "info": "altitude",
+        "val": 2930,
+        "type": ""
+    },
+    "washiba-kumonotaira": {
+        "nom": {
+            "fr": "Washiba-Kumonotaira",
+            "en": "Washiba-Kumonotaira"
+        },
+        "info": "altitude",
+        "val": 2924,
+        "type": "Japon"
+    },
+    "zhupanovsky": {
+        "nom": {
+            "fr": "Joupanovski",
+            "en": "Zhupanovsky"
+        },
+        "info": "altitude",
+        "val": 2923,
+        "type": "Russie"
+    },
+    "udina": {
+        "nom": {
+            "fr": "Oudina",
+            "en": "Udina"
+        },
+        "info": "altitude",
+        "val": 2920,
+        "type": "Russie"
+    },
+    "mount-talamau": {
+        "nom": {
+            "fr": "Talakmau",
+            "en": "Mount Talamau"
+        },
+        "info": "altitude",
+        "val": 2919,
+        "type": "Indonésie"
+    },
+    "volcan-toxtepec": {
+        "nom": {
+            "fr": "Volcán Toxtepec",
+            "en": "Volcán Toxtepec"
+        },
+        "info": "altitude",
+        "val": 2909,
+        "type": "Mexique"
+    },
+    "marapi": {
+        "nom": {
+            "fr": "Marapi",
+            "en": "Marapi"
+        },
+        "info": "altitude",
+        "val": 2891,
+        "type": "Indonésie"
+    },
+    "geureudong": {
+        "nom": {
+            "fr": "Geureudong",
+            "en": "Geureudong"
+        },
+        "info": "altitude",
+        "val": 2885,
+        "type": "Indonésie"
+    },
+    "singgalang": {
+        "nom": {
+            "fr": "Singgalang",
+            "en": "Singgalang"
+        },
+        "info": "altitude",
+        "val": 2877,
+        "type": "Indonésie"
+    },
+    "mount-butak": {
+        "nom": {
+            "fr": "Butak",
+            "en": "Mount Butak"
+        },
+        "info": "altitude",
+        "val": 2868,
+        "type": "Indonésie"
+    },
+    "kawi-butak": {
+        "nom": {
+            "fr": "Kawi-Butak",
+            "en": "Kawi-Butak"
+        },
+        "info": "altitude",
+        "val": 2868,
+        "type": "Indonésie"
+    },
+    "kitumbeine-volcano": {
+        "nom": {
+            "fr": "mont Kitumbeine",
+            "en": "Kitumbeine Volcano"
+        },
+        "info": "altitude",
+        "val": 2865,
+        "type": "Tanzanie"
+    }
+},
+"city" : {
+    "c-tokyo": {
+        "nom": {
+            "fr": "Tokyo",
+            "en": "Tokyo"
+        },
+        "type": "capitale"
+    },
+    "c-new-york": {
+        "nom": {
+            "fr": "New York",
+            "en": "New York"
+        }
+    },
+    "c-mexico-city": {
+        "nom": {
+            "fr": "Mexico",
+            "en": "Mexico City"
+        },
+        "type": "capitale"
+    },
+    "c-mumbai": {
+        "nom": {
+            "fr": "Bombay",
+            "en": "Mumbai"
+        }
+    },
+    "c-são-paulo": {
+        "nom": {
+            "fr": "São Paulo",
+            "en": "São Paulo"
+        }
+    },
+    "c-delhi": {
+        "nom": {
+            "fr": "Delhi",
+            "en": "Delhi"
+        }
+    },
+    "c-shanghai": {
+        "nom": {
+            "fr": "Shanghai",
+            "en": "Shanghai"
+        }
+    },
+    "c-kolkata": {
+        "nom": {
+            "fr": "Calcutta",
+            "en": "Kolkata"
+        }
+    },
+    "c-dhaka": {
+        "nom": {
+            "fr": "Dacca",
+            "en": "Dhaka"
+        },
+        "type": "capitale"
+    },
+    "c-buenos-aires": {
+        "nom": {
+            "fr": "Buenos Aires",
+            "en": "Buenos Aires"
+        },
+        "type": "capitale"
+    },
+    "c-los-angeles": {
+        "nom": {
+            "fr": "Los Angeles",
+            "en": "Los Angeles"
+        }
+    },
+    "c-karachi": {
+        "nom": {
+            "fr": "Karachi",
+            "en": "Karachi"
+        }
+    },
+    "c-cairo": {
+        "nom": {
+            "fr": "Le Caire",
+            "en": "Cairo"
+        },
+        "type": "capitale"
+    },
+    "c-rio-de-janeiro": {
+        "nom": {
+            "fr": "Rio de Janeiro",
+            "en": "Rio de Janeiro"
+        }
+    },
+    "c-ōsaka": {
+        "nom": {
+            "fr": "Osaka",
+            "en": "Osaka"
+        }
+    },
+    "c-beijing": {
+        "nom": {
+            "fr": "Pékin",
+            "en": "Beijing"
+        },
+        "type": "capitale"
+    },
+    "c-manila": {
+        "nom": {
+            "fr": "Manille",
+            "en": "Manila"
+        },
+        "type": "capitale"
+    },
+    "c-moscow": {
+        "nom": {
+            "fr": "Moscou",
+            "en": "Moscow"
+        },
+        "type": "capitale"
+    },
+    "c-istanbul": {
+        "nom": {
+            "fr": "Istanbul",
+            "en": "Istanbul"
+        }
+    },
+    "c-paris": {
+        "nom": {
+            "fr": "Paris",
+            "en": "Paris"
+        },
+        "type": "capitale"
+    },
+    "c-seoul": {
+        "nom": {
+            "fr": "Séoul",
+            "en": "Seoul"
+        },
+        "type": "capitale"
+    },
+    "c-lagos": {
+        "nom": {
+            "fr": "Lagos",
+            "en": "Lagos"
+        }
+    },
+    "c-jakarta": {
+        "nom": {
+            "fr": "Jakarta",
+            "en": "Jakarta"
+        },
+        "type": "capitale"
+    },
+    "c-chicago": {
+        "nom": {
+            "fr": "Chicago",
+            "en": "Chicago"
+        }
+    },
+    "c-guangzhou": {
+        "nom": {
+            "fr": "Canton",
+            "en": "Guangzhou"
+        }
+    },
+    "c-london": {
+        "nom": {
+            "fr": "Londres",
+            "en": "London"
+        },
+        "type": "capitale"
+    },
+    "c-lima": {
+        "nom": {
+            "fr": "Lima",
+            "en": "Lima"
+        },
+        "type": "capitale"
+    },
+    "c-tehran": {
+        "nom": {
+            "fr": "Téhéran",
+            "en": "Tehran"
+        },
+        "type": "capitale"
+    },
+    "c-kinshasa": {
+        "nom": {
+            "fr": "Kinshasa",
+            "en": "Kinshasa"
+        },
+        "type": "capitale"
+    },
+    "c-bogota": {
+        "nom": {
+            "fr": "Bogota",
+            "en": "Bogotá"
+        },
+        "type": "capitale"
+    },
+    "c-shenzhen": {
+        "nom": {
+            "fr": "Shenzhen",
+            "en": "Shenzhen"
+        }
+    },
+    "c-wuhan": {
+        "nom": {
+            "fr": "Wuhan",
+            "en": "Wuhan"
+        }
+    },
+    "c-hong-kong": {
+        "nom": {
+            "fr": "Hong Kong",
+            "en": "Hong Kong"
+        }
+    },
+    "c-tianjin": {
+        "nom": {
+            "fr": "Tianjin",
+            "en": "Tianjin"
+        }
+    },
+    "c-chennai": {
+        "nom": {
+            "fr": "Chennai",
+            "en": "Chennai"
+        }
+    },
+    "c-taipei": {
+        "nom": {
+            "fr": "Taipei",
+            "en": "Taipei"
+        },
+        "type": "capitale"
+    },
+    "c-bengaluru": {
+        "nom": {
+            "fr": "Bangalore",
+            "en": "Bengaluru"
+        }
+    },
+    "c-bangkok": {
+        "nom": {
+            "fr": "Bangkok",
+            "en": "Bangkok"
+        },
+        "type": "capitale"
+    },
+    "c-lahore": {
+        "nom": {
+            "fr": "Lahore",
+            "en": "Lahore"
+        }
+    },
+    "c-chongqing": {
+        "nom": {
+            "fr": "Chongqing",
+            "en": "Chongqing"
+        }
+    },
+    "c-hyderabad": {
+        "nom": {
+            "fr": "Hyderabad",
+            "en": "Hyderabad"
+        }
+    },
+    "c-amaravati": {
+        "nom": {
+            "fr": "Amaravati",
+            "en": "Amaravati"
+        }
+    },
+    "c-santiago": {
+        "nom": {
+            "fr": "Santiago",
+            "en": "Santiago"
+        }
+    },
+    "c-miami": {
+        "nom": {
+            "fr": "Miami",
+            "en": "Miami"
+        }
+    },
+    "c-belo-horizonte": {
+        "nom": {
+            "fr": "Belo Horizonte",
+            "en": "Belo Horizonte"
+        }
+    },
+    "c-madrid": {
+        "nom": {
+            "fr": "Madrid",
+            "en": "Madrid"
+        },
+        "type": "capitale"
+    },
+    "c-philadelphia": {
+        "nom": {
+            "fr": "Philadelphie",
+            "en": "Philadelphia"
+        }
+    },
+    "c-ahmedabad": {
+        "nom": {
+            "fr": "Ahmedabad",
+            "en": "Ahmedabad"
+        }
+    },
+    "c-ho-chi-minh-city": {
+        "nom": {
+            "fr": "Hô Chi Minh-Ville",
+            "en": "Ho Chi Minh City"
+        }
+    },
+    "c-toronto": {
+        "nom": {
+            "fr": "Toronto",
+            "en": "Toronto"
+        }
+    },
+    "c-singapore": {
+        "nom": {
+            "fr": "Singapour",
+            "en": "Singapore"
+        },
+        "type": "capitale"
+    },
+    "c-luanda": {
+        "nom": {
+            "fr": "Luanda",
+            "en": "Luanda"
+        },
+        "type": "capitale"
+    },
+    "c-baghdad": {
+        "nom": {
+            "fr": "Bagdad",
+            "en": "Baghdad"
+        },
+        "type": "capitale"
+    },
+    "c-barcelona": {
+        "nom": {
+            "fr": "Barcelone",
+            "en": "Barcelona"
+        }
+    },
+    "c-dallas": {
+        "nom": {
+            "fr": "Dallas",
+            "en": "Dallas"
+        }
+    },
+    "c-shenyeng": {
+        "nom": {
+            "fr": "Shenyang",
+            "en": "Shenyang"
+        }
+    },
+    "c-khartoum": {
+        "nom": {
+            "fr": "Khartoum",
+            "en": "Khartoum"
+        },
+        "type": "capitale"
+    },
+    "c-pune": {
+        "nom": {
+            "fr": "Pune",
+            "en": "Pune"
+        }
+    },
+    "c-sydney": {
+        "nom": {
+            "fr": "Sydney",
+            "en": "Sydney"
+        }
+    },
+    "c-st.--petersburg": {
+        "nom": {
+            "fr": "Saint-Pétersbourg",
+            "en": "Saint Petersburg"
+        }
+    },
+    "c-chattogram": {
+        "nom": {
+            "fr": "Chattogram",
+            "en": "Chattogram"
+        }
+    },
+    "c-dongguan": {
+        "nom": {
+            "fr": "Dongguan",
+            "en": "Dongguan"
+        }
+    },
+    "c-atlanta": {
+        "nom": {
+            "fr": "Atlanta",
+            "en": "Atlanta"
+        }
+    },
+    "c-boston": {
+        "nom": {
+            "fr": "Boston",
+            "en": "Boston"
+        }
+    },
+    "c-riyadh": {
+        "nom": {
+            "fr": "Riyad",
+            "en": "Riyadh"
+        },
+        "type": "capitale"
+    },
+    "c-houston": {
+        "nom": {
+            "fr": "Houston",
+            "en": "Houston"
+        }
+    },
+    "c-hanoi": {
+        "nom": {
+            "fr": "Hanoï",
+            "en": "Hanoi"
+        },
+        "type": "capitale"
+    },
+    "c-washington,-d.c.": {
+        "nom": {
+            "fr": "Washington",
+            "en": "Washington, D.C."
+        },
+        "type": "capitale"
+    },
+    "c-guadalajara": {
+        "nom": {
+            "fr": "Guadalajara",
+            "en": "Guadalajara"
+        }
+    },
+    "c-melbourne": {
+        "nom": {
+            "fr": "Melbourne",
+            "en": "Melbourne"
+        }
+    },
+    "c-alexandria": {
+        "nom": {
+            "fr": "Alexandrie",
+            "en": "Alexandria"
+        }
+    },
+    "c-chengdu": {
+        "nom": {
+            "fr": "Chengdu",
+            "en": "Chengdu"
+        }
+    },
+    "c-detroit": {
+        "nom": {
+            "fr": "Detroit",
+            "en": "Detroit"
+        }
+    },
+    "c-yangon": {
+        "nom": {
+            "fr": "Rangoun",
+            "en": "Yangon"
+        }
+    },
+    "c-xian": {
+        "nom": {
+            "fr": "Xi'an",
+            "en": "Xi'an"
+        }
+    },
+    "c-porto-alegre": {
+        "nom": {
+            "fr": "Porto Alegre",
+            "en": "Porto Alegre"
+        }
+    },
+    "c-surat": {
+        "nom": {
+            "fr": "Surat",
+            "en": "Surat"
+        }
+    },
+    "c-abidjan": {
+        "nom": {
+            "fr": "Abidjan",
+            "en": "Abidjan"
+        },
+        "type": "capitale"
+    },
+    "c-brasília": {
+        "nom": {
+            "fr": "Brasília",
+            "en": "Brasília"
+        },
+        "type": "capitale"
+    },
+    "c-ankara": {
+        "nom": {
+            "fr": "Ankara",
+            "en": "Ankara"
+        },
+        "type": "capitale"
+    },
+    "c-monterrey": {
+        "nom": {
+            "fr": "Monterrey",
+            "en": "Monterrey"
+        }
+    },
+    "c-nanjing": {
+        "nom": {
+            "fr": "Nanjing",
+            "en": "Nanjing"
+        }
+    },
+    "c-montréal": {
+        "nom": {
+            "fr": "Montréal",
+            "en": "Montreal"
+        }
+    },
+    "c-guiyang": {
+        "nom": {
+            "fr": "Guiyang",
+            "en": "Guiyang"
+        }
+    },
+    "c-recife": {
+        "nom": {
+            "fr": "Recife",
+            "en": "Recife"
+        }
+    },
+    "c-harbin": {
+        "nom": {
+            "fr": "Harbin",
+            "en": "Harbin"
+        }
+    },
+    "c-fortaleza": {
+        "nom": {
+            "fr": "Fortaleza",
+            "en": "Fortaleza"
+        }
+    },
+    "c-ürümqi": {
+        "nom": {
+            "fr": "Ürümqi",
+            "en": "Ürümqi"
+        }
+    },
+    "c-phoenix": {
+        "nom": {
+            "fr": "Phoenix",
+            "en": "Phoenix"
+        }
+    },
+    "c-salvador": {
+        "nom": {
+            "fr": "Salvador",
+            "en": "Salvador"
+        }
+    },
+    "c-busan": {
+        "nom": {
+            "fr": "Busan",
+            "en": "Busan"
+        }
+    },
+    "c-san-francisco": {
+        "nom": {
+            "fr": "San Francisco",
+            "en": "San Francisco"
+        }
+    },
+    "c-johannesburg": {
+        "nom": {
+            "fr": "Johannesburg",
+            "en": "Johannesburg"
+        }
+    },
+    "c-berlin": {
+        "nom": {
+            "fr": "Berlin",
+            "en": "Berlin"
+        },
+        "type": "capitale"
+    },
+    "c-algiers": {
+        "nom": {
+            "fr": "Alger",
+            "en": "Algiers"
+        },
+        "type": "capitale"
+    },
+    "c-rome": {
+        "nom": {
+            "fr": "Rome",
+            "en": "Rome"
+        },
+        "type": "capitale"
+    },
+    "c-pyongyang": {
+        "nom": {
+            "fr": "Pyongyang",
+            "en": "Pyongyang"
+        },
+        "type": "capitale"
+    },
+    "c-medellín": {
+        "nom": {
+            "fr": "Medellín",
+            "en": "Medellín"
+        }
+    },
+    "c-kabul": {
+        "nom": {
+            "fr": "Kaboul",
+            "en": "Kabul"
+        },
+        "type": "capitale"
+    },
+    "c-athens": {
+        "nom": {
+            "fr": "Athènes",
+            "en": "Athens"
+        },
+        "type": "capitale"
+    },
+    "c-nagoya": {
+        "nom": {
+            "fr": "Nagoya",
+            "en": "Nagoya"
+        }
+    },
+    "c-cape-town": {
+        "nom": {
+            "fr": "Le Cap",
+            "en": "Cape Town"
+        },
+        "type": "capitale"
+    },
+    "c-changchun": {
+        "nom": {
+            "fr": "Changchun",
+            "en": "Changchun"
+        }
+    },
+    "c-casablanca": {
+        "nom": {
+            "fr": "Casablanca",
+            "en": "Casablanca"
+        }
+    },
+    "c-dalian": {
+        "nom": {
+            "fr": "Dalian",
+            "en": "Dalian"
+        }
+    },
+    "c-kanpur": {
+        "nom": {
+            "fr": "Kanpur",
+            "en": "Kanpur"
+        }
+    },
+    "c-kano": {
+        "nom": {
+            "fr": "Kano",
+            "en": "Kano"
+        }
+    },
+    "c-tel-aviv": {
+        "nom": {
+            "fr": "Tel-Aviv",
+            "en": "Tel Aviv"
+        }
+    },
+    "c-addis-ababa": {
+        "nom": {
+            "fr": "Addis-Abeba",
+            "en": "Addis Ababa"
+        },
+        "type": "capitale"
+    },
+    "c-curitiba": {
+        "nom": {
+            "fr": "Curitiba",
+            "en": "Curitiba"
+        }
+    },
+    "c-seattle": {
+        "nom": {
+            "fr": "Seattle",
+            "en": "Seattle"
+        }
+    },
+    "c-zibo": {
+        "nom": {
+            "fr": "Zibo",
+            "en": "Zibo"
+        }
+    },
+    "c-jeddah": {
+        "nom": {
+            "fr": "Djeddah",
+            "en": "Jeddah"
+        }
+    },
+    "c-nairobi": {
+        "nom": {
+            "fr": "Nairobi",
+            "en": "Nairobi"
+        },
+        "type": "capitale"
+    },
+    "c-hangzhou": {
+        "nom": {
+            "fr": "Hangzhou",
+            "en": "Hangzhou"
+        }
+    },
+    "c-caracas": {
+        "nom": {
+            "fr": "Caracas",
+            "en": "Caracas"
+        },
+        "type": "capitale"
+    },
+    "c-milan": {
+        "nom": {
+            "fr": "Milan",
+            "en": "Milan"
+        }
+    },
+    "c-kunming": {
+        "nom": {
+            "fr": "Kunming",
+            "en": "Kunming"
+        }
+    },
+    "c-dar-es-salaam": {
+        "nom": {
+            "fr": "Dar es Salam",
+            "en": "Dar es Salaam"
+        },
+        "type": "capitale"
+    },
+    "c-jaipur": {
+        "nom": {
+            "fr": "Jaipur",
+            "en": "Jaipur"
+        }
+    },
+    "c-san-diego": {
+        "nom": {
+            "fr": "San Diego",
+            "en": "San Diego"
+        }
+    },
+    "c-taiyuan": {
+        "nom": {
+            "fr": "Taiyuan",
+            "en": "Taiyuan"
+        }
+    },
+    "c-frankfurt": {
+        "nom": {
+            "fr": "Francfort",
+            "en": "Frankfurt"
+        }
+    },
+    "c-qingdao": {
+        "nom": {
+            "fr": "Qingdao",
+            "en": "Qingdao"
+        }
+    },
+    "c-surabaya": {
+        "nom": {
+            "fr": "Surabaya",
+            "en": "Surabaya"
+        }
+    },
+    "c-lisbon": {
+        "nom": {
+            "fr": "Lisbonne",
+            "en": "Lisbon"
+        },
+        "type": "capitale"
+    },
+    "c-jinan": {
+        "nom": {
+            "fr": "Jinan",
+            "en": "Jinan"
+        }
+    },
+    "c-fukuoka": {
+        "nom": {
+            "fr": "Fukuoka",
+            "en": "Fukuoka"
+        }
+    },
+    "c-campinas": {
+        "nom": {
+            "fr": "Campinas",
+            "en": "Campinas"
+        }
+    },
+    "c-kaohsiung": {
+        "nom": {
+            "fr": "Kaohsiung",
+            "en": "Kaohsiung"
+        }
+    },
+    "c-aleppo": {
+        "nom": {
+            "fr": "Alep",
+            "en": "Aleppo"
+        }
+    },
+    "c-durban": {
+        "nom": {
+            "fr": "Durban",
+            "en": "Durban"
+        }
+    },
+    "c-kyiv": {
+        "nom": {
+            "fr": "Kiev",
+            "en": "Kyiv"
+        },
+        "type": "capitale"
+    },
+    "c-lucknow": {
+        "nom": {
+            "fr": "Lucknow",
+            "en": "Lucknow"
+        }
+    },
+    "c-zhengzhou": {
+        "nom": {
+            "fr": "Zhengzhou",
+            "en": "Zhengzhou"
+        }
+    },
+    "c-taichung": {
+        "nom": {
+            "fr": "Taichung",
+            "en": "Taichung"
+        }
+    },
+    "c-ibadan": {
+        "nom": {
+            "fr": "Ibadan",
+            "en": "Ibadan"
+        }
+    },
+    "c-minneapolis": {
+        "nom": {
+            "fr": "Minneapolis",
+            "en": "Minneapolis"
+        }
+    },
+    "c-fuzhou": {
+        "nom": {
+            "fr": "Fuzhou",
+            "en": "Fuzhou"
+        }
+    },
+    "c-changsha": {
+        "nom": {
+            "fr": "Changsha",
+            "en": "Changsha"
+        }
+    },
+    "c-dakar": {
+        "nom": {
+            "fr": "Dakar",
+            "en": "Dakar"
+        },
+        "type": "capitale"
+    },
+    "c-i̇zmir": {
+        "nom": {
+            "fr": "Izmir",
+            "en": "Izmir"
+        }
+    },
+    "c-lanzhou": {
+        "nom": {
+            "fr": "Lanzhou",
+            "en": "Lanzhou"
+        }
+    },
+    "c-incheon": {
+        "nom": {
+            "fr": "Incheon",
+            "en": "Incheon"
+        }
+    },
+    "c-sapporo": {
+        "nom": {
+            "fr": "Sapporo",
+            "en": "Sapporo"
+        }
+    },
+    "c-xiamen": {
+        "nom": {
+            "fr": "Xiamen",
+            "en": "Xiamen"
+        }
+    },
+    "c-guayaquil": {
+        "nom": {
+            "fr": "Guayaquil",
+            "en": "Guayaquil"
+        }
+    },
+    "c-george-town": {
+        "nom": {
+            "fr": "George Town",
+            "en": "George Town"
+        }
+    },
+    "c-san-juan": {
+        "nom": {
+            "fr": "San Juan",
+            "en": "San Juan"
+        }
+    },
+    "c-mashhad": {
+        "nom": {
+            "fr": "Mashhad",
+            "en": "Mashhad"
+        }
+    },
+    "c-damascus": {
+        "nom": {
+            "fr": "Damas",
+            "en": "Damascus"
+        },
+        "type": "capitale"
+    },
+    "c-nagpur": {
+        "nom": {
+            "fr": "Nagpur",
+            "en": "Nagpur"
+        }
+    },
+    "c-jinxi": {
+        "nom": {
+            "fr": "Jinxi",
+            "en": "Jinxi"
+        }
+    },
+    "c-shijiazhuang": {
+        "nom": {
+            "fr": "Shijiazhuang",
+            "en": "Shijiazhuang"
+        }
+    },
+    "c-tunis": {
+        "nom": {
+            "fr": "Tunis",
+            "en": "Tunis"
+        },
+        "type": "capitale"
+    },
+    "c-vienna": {
+        "nom": {
+            "fr": "Vienne",
+            "en": "Vienna"
+        },
+        "type": "capitale"
+    },
+    "c-jilin": {
+        "nom": {
+            "fr": "Jilin",
+            "en": "Jilin"
+        }
+    },
+    "c-omdurman": {
+        "nom": {
+            "fr": "Omdourman",
+            "en": "Omdurman"
+        }
+    },
+    "c-bandung": {
+        "nom": {
+            "fr": "Bandung",
+            "en": "Bandung"
+        }
+    },
+    "c-wenzhou": {
+        "nom": {
+            "fr": "Wenzhou",
+            "en": "Wenzhou"
+        }
+    },
+    "c-nanchang": {
+        "nom": {
+            "fr": "Nanchang",
+            "en": "Nanchang"
+        }
+    },
+    "c-tampa": {
+        "nom": {
+            "fr": "Tampa",
+            "en": "Tampa"
+        }
+    },
+    "c-vancouver": {
+        "nom": {
+            "fr": "Vancouver",
+            "en": "Vancouver"
+        }
+    },
+    "c-denver": {
+        "nom": {
+            "fr": "Denver",
+            "en": "Denver"
+        }
+    },
+    "c-birmingham": {
+        "nom": {
+            "fr": "Birmingham",
+            "en": "Birmingham"
+        }
+    },
+    "c-baltimore": {
+        "nom": {
+            "fr": "Baltimore",
+            "en": "Baltimore"
+        }
+    },
+    "c-cali": {
+        "nom": {
+            "fr": "Cali",
+            "en": "Cali"
+        }
+    },
+    "c-sendai": {
+        "nom": {
+            "fr": "Sendai",
+            "en": "Sendai"
+        }
+    },
+    "c-naples": {
+        "nom": {
+            "fr": "Naples",
+            "en": "Naples"
+        }
+    },
+    "c-manchester": {
+        "nom": {
+            "fr": "Manchester",
+            "en": "Manchester"
+        }
+    },
+    "c-st.-louis": {
+        "nom": {
+            "fr": "St. Louis",
+            "en": "St. Louis"
+        }
+    },
+    "c-puebla": {
+        "nom": {
+            "fr": "Puebla",
+            "en": "Puebla"
+        }
+    },
+    "c-tripoli": {
+        "nom": {
+            "fr": "Tripoli",
+            "en": "Tripoli"
+        },
+        "type": "capitale"
+    },
+    "c-tashkent": {
+        "nom": {
+            "fr": "Tachkent",
+            "en": "Tashkent"
+        },
+        "type": "capitale"
+    },
+    "c-nanchong": {
+        "nom": {
+            "fr": "Nanchong",
+            "en": "Nanchong"
+        }
+    },
+    "c-havana": {
+        "nom": {
+            "fr": "La Havane",
+            "en": "Havana"
+        },
+        "type": "capitale"
+    },
+    "c-nanning": {
+        "nom": {
+            "fr": "Nanning",
+            "en": "Nanning"
+        }
+    },
+    "c-belém": {
+        "nom": {
+            "fr": "Belém",
+            "en": "Belém"
+        }
+    },
+    "c-patna": {
+        "nom": {
+            "fr": "Patna",
+            "en": "Patna"
+        }
+    },
+    "c-santo-domingo": {
+        "nom": {
+            "fr": "Saint-Domingue",
+            "en": "Santo Domingo"
+        },
+        "type": "capitale"
+    },
+    "c-zaozhuang": {
+        "nom": {
+            "fr": "Zaozhuang",
+            "en": "Zaozhuang"
+        }
+    },
+    "c-baku": {
+        "nom": {
+            "fr": "Bakou",
+            "en": "Baku"
+        },
+        "type": "capitale"
+    },
+    "c-accra": {
+        "nom": {
+            "fr": "Accra",
+            "en": "Accra"
+        },
+        "type": "capitale"
+    },
+    "c-yantai": {
+        "nom": {
+            "fr": "Yantai",
+            "en": "Yantai"
+        }
+    },
+    "c-medan": {
+        "nom": {
+            "fr": "Medan",
+            "en": "Medan"
+        }
+    },
+    "c-santa-cruz": {
+        "nom": {
+            "fr": "Santa Cruz",
+            "en": "Santa Cruz"
+        }
+    },
+    "c-xuzhou": {
+        "nom": {
+            "fr": "Xuzhou",
+            "en": "Xuzhou"
+        }
+    },
+    "c-linyi": {
+        "nom": {
+            "fr": "Linyi",
+            "en": "Linyi"
+        }
+    },
+    "c-maracaibo": {
+        "nom": {
+            "fr": "Maracaibo",
+            "en": "Maracaibo"
+        }
+    },
+    "c-kuwait-city": {
+        "nom": {
+            "fr": "Koweït",
+            "en": "Kuwait City"
+        },
+        "type": "capitale"
+    },
+    "c-hiroshima": {
+        "nom": {
+            "fr": "Hiroshima",
+            "en": "Hiroshima"
+        }
+    },
+    "c-baotou": {
+        "nom": {
+            "fr": "Baotou",
+            "en": "Baotou"
+        }
+    },
+    "c-hefei": {
+        "nom": {
+            "fr": "Hefei",
+            "en": "Hefei"
+        }
+    },
+    "c-indore": {
+        "nom": {
+            "fr": "Indore",
+            "en": "Indore"
+        }
+    },
+    "c-goiânia": {
+        "nom": {
+            "fr": "Goiânia",
+            "en": "Goiânia"
+        }
+    },
+    "c-sanaa": {
+        "nom": {
+            "fr": "Sanaa",
+            "en": "Sana'a"
+        },
+        "type": "capitale"
+    },
+    "c-port-au-prince": {
+        "nom": {
+            "fr": "Port-au-Prince",
+            "en": "Port-au-Prince"
+        },
+        "type": "capitale"
+    },
+    "c-haiphong": {
+        "nom": {
+            "fr": "Haiphong",
+            "en": "Haiphong"
+        }
+    },
+    "c-suzhou": {
+        "nom": {
+            "fr": "Suzhou",
+            "en": "Suzhou"
+        }
+    },
+    "c-nanyang": {
+        "nom": {
+            "fr": "Nanyang",
+            "en": "Nanyang"
+        }
+    },
+    "c-bucharest": {
+        "nom": {
+            "fr": "Bucarest",
+            "en": "Bucharest"
+        },
+        "type": "capitale"
+    },
+    "c-ningbo": {
+        "nom": {
+            "fr": "Ningbo",
+            "en": "Ningbo"
+        }
+    },
+    "c-douala": {
+        "nom": {
+            "fr": "Douala",
+            "en": "Douala"
+        }
+    },
+    "c-cleveland": {
+        "nom": {
+            "fr": "Cleveland",
+            "en": "Cleveland"
+        }
+    },
+    "c-portland": {
+        "nom": {
+            "fr": "Portland",
+            "en": "Portland"
+        }
+    },
+    "c-asunción": {
+        "nom": {
+            "fr": "Asunción",
+            "en": "Asunción"
+        },
+        "type": "capitale"
+    },
+    "c-brisbane": {
+        "nom": {
+            "fr": "Brisbane",
+            "en": "Brisbane"
+        }
+    },
+    "c-beirut": {
+        "nom": {
+            "fr": "Beyrouth",
+            "en": "Beirut"
+        },
+        "type": "capitale"
+    },
+    "c-pittsburgh": {
+        "nom": {
+            "fr": "Pittsburgh",
+            "en": "Pittsburgh"
+        }
+    },
+    "c-las-vegas": {
+        "nom": {
+            "fr": "Las Vegas",
+            "en": "Las Vegas"
+        }
+    },
+    "c-kyoto": {
+        "nom": {
+            "fr": "Kyoto",
+            "en": "Kyoto"
+        }
+    },
+    "c-minsk": {
+        "nom": {
+            "fr": "Minsk",
+            "en": "Minsk"
+        },
+        "type": "capitale"
+    },
+    "c-barranquilla": {
+        "nom": {
+            "fr": "Barranquilla",
+            "en": "Barranquilla"
+        }
+    },
+    "c-valencia": {
+        "nom": {
+            "fr": "Valence",
+            "en": "Valencia"
+        }
+    },
+    "c-hamburg": {
+        "nom": {
+            "fr": "Hambourg",
+            "en": "Hamburg"
+        }
+    },
+    "c-vadodara": {
+        "nom": {
+            "fr": "Vadodara",
+            "en": "Vadodara"
+        }
+    },
+    "c-manaus": {
+        "nom": {
+            "fr": "Manaus",
+            "en": "Manaus"
+        }
+    },
+    "c-wuxi": {
+        "nom": {
+            "fr": "Wuxi",
+            "en": "Wuxi"
+        }
+    },
+    "c-palembang": {
+        "nom": {
+            "fr": "Palembang",
+            "en": "Palembang"
+        }
+    },
+    "c-san-bernardino": {
+        "nom": {
+            "fr": "San Bernardino",
+            "en": "San Bernardino"
+        }
+    },
+    "c-brussels": {
+        "nom": {
+            "fr": "Bruxelles",
+            "en": "Brussels"
+        },
+        "type": "capitale"
+    },
+    "c-bhopal": {
+        "nom": {
+            "fr": "Bhopal",
+            "en": "Bhopal"
+        }
+    },
+    "c-hohhot": {
+        "nom": {
+            "fr": "Hohhot",
+            "en": "Hohhot"
+        }
+    },
+    "c-warsaw": {
+        "nom": {
+            "fr": "Varsovie",
+            "en": "Warsaw"
+        },
+        "type": "capitale"
+    },
+    "c-rabat": {
+        "nom": {
+            "fr": "Rabat",
+            "en": "Rabat"
+        },
+        "type": "capitale"
+    },
+    "c-quito": {
+        "nom": {
+            "fr": "Quito",
+            "en": "Quito"
+        },
+        "type": "capitale"
+    },
+    "c-antananarivo": {
+        "nom": {
+            "fr": "Antananarivo",
+            "en": "Antananarivo"
+        },
+        "type": "capitale"
+    },
+    "c-coimbatore": {
+        "nom": {
+            "fr": "Coimbatore",
+            "en": "Coimbatore"
+        }
+    },
+    "c-daqing": {
+        "nom": {
+            "fr": "Daqing",
+            "en": "Daqing"
+        }
+    },
+    "c-budapest": {
+        "nom": {
+            "fr": "Budapest",
+            "en": "Budapest"
+        },
+        "type": "capitale"
+    },
+    "c-san-jose": {
+        "nom": {
+            "fr": "San Jose",
+            "en": "San Jose"
+        }
+    },
+    "c-turin": {
+        "nom": {
+            "fr": "Turin",
+            "en": "Turin"
+        }
+    },
+    "c-ludhiana": {
+        "nom": {
+            "fr": "Ludhiana",
+            "en": "Ludhiana"
+        }
+    },
+    "c-qiqihar": {
+        "nom": {
+            "fr": "Qiqihar",
+            "en": "Qiqihar"
+        }
+    },
+    "c-anshan": {
+        "nom": {
+            "fr": "Anshan",
+            "en": "Anshan"
+        }
+    },
+    "c-cincinnati": {
+        "nom": {
+            "fr": "Cincinnati",
+            "en": "Cincinnati"
+        }
+    },
+    "c-handan": {
+        "nom": {
+            "fr": "Handan",
+            "en": "Handan"
+        }
+    },
+    "c-isfahan": {
+        "nom": {
+            "fr": "Ispahan",
+            "en": "Isfahan"
+        }
+    },
+    "c-yaoundé": {
+        "nom": {
+            "fr": "Yaoundé",
+            "en": "Yaoundé"
+        },
+        "type": "capitale"
+    },
+    "c-sacramento": {
+        "nom": {
+            "fr": "Sacramento",
+            "en": "Sacramento"
+        }
+    },
+    "c-shantou": {
+        "nom": {
+            "fr": "Shantou",
+            "en": "Shantou"
+        }
+    },
+    "c-agra": {
+        "nom": {
+            "fr": "Agra",
+            "en": "Agra"
+        }
+    },
+    "c-zhanjiang": {
+        "nom": {
+            "fr": "Zhanjiang",
+            "en": "Zhanjiang"
+        }
+    },
+    "c-la-paz": {
+        "nom": {
+            "fr": "La Paz",
+            "en": "La Paz"
+        },
+        "type": "capitale"
+    },
+    "c-abuja": {
+        "nom": {
+            "fr": "Abuja",
+            "en": "Abuja"
+        },
+        "type": "capitale"
+    },
+    "c-harare": {
+        "nom": {
+            "fr": "Harare",
+            "en": "Harare"
+        },
+        "type": "capitale"
+    },
+    "c-khulna": {
+        "nom": {
+            "fr": "Khulna",
+            "en": "Khulna"
+        }
+    },
+    "c-tijuana": {
+        "nom": {
+            "fr": "Tijuana",
+            "en": "Tijuana"
+        }
+    },
+    "c-perth": {
+        "nom": {
+            "fr": "Perth",
+            "en": "Perth"
+        }
+    },
+    "c-vishakhapatnam": {
+        "nom": {
+            "fr": "Vishakhapatnam",
+            "en": "Vishakhapatnam"
+        }
+    },
+    "c-multan": {
+        "nom": {
+            "fr": "Multan",
+            "en": "Multan"
+        }
+    },
+    "c-kochi": {
+        "nom": {
+            "fr": "Kochi",
+            "en": "Kochi"
+        }
+    },
+    "c-gujranwala": {
+        "nom": {
+            "fr": "Gujranwala",
+            "en": "Gujranwala"
+        }
+    },
+    "c-montevideo": {
+        "nom": {
+            "fr": "Montevideo",
+            "en": "Montevideo"
+        },
+        "type": "capitale"
+    },
+    "c-florence": {
+        "nom": {
+            "fr": "Florence",
+            "en": "Florence"
+        }
+    },
+    "c-bamako": {
+        "nom": {
+            "fr": "Bamako",
+            "en": "Bamako"
+        },
+        "type": "capitale"
+    },
+    "c-conakry": {
+        "nom": {
+            "fr": "Conakry",
+            "en": "Conakry"
+        },
+        "type": "capitale"
+    },
+    "c-bursa": {
+        "nom": {
+            "fr": "Bursa",
+            "en": "Bursa"
+        }
+    },
+    "c-león": {
+        "nom": {
+            "fr": "León",
+            "en": "León"
+        }
+    },
+    "c-nasik": {
+        "nom": {
+            "fr": "Nasik",
+            "en": "Nasik"
+        }
+    },
+    "c-san-antonio": {
+        "nom": {
+            "fr": "San Antonio",
+            "en": "San Antonio"
+        }
+    },
+    "c-kansas-city": {
+        "nom": {
+            "fr": "Kansas City",
+            "en": "Kansas City"
+        }
+    },
+    "c-daejeon": {
+        "nom": {
+            "fr": "Daejeon",
+            "en": "Daejeon"
+        }
+    },
+    "c-neijiang": {
+        "nom": {
+            "fr": "Neijiang",
+            "en": "Neijiang"
+        }
+    },
+    "c-phnom-penh": {
+        "nom": {
+            "fr": "Phnom Penh",
+            "en": "Phnom Penh"
+        },
+        "type": "capitale"
+    },
+    "c-quanzhou": {
+        "nom": {
+            "fr": "Quanzhou",
+            "en": "Quanzhou"
+        }
+    },
+    "c-kharkiv": {
+        "nom": {
+            "fr": "Kharkiv",
+            "en": "Kharkiv"
+        }
+    },
+    "c-lomé": {
+        "nom": {
+            "fr": "Lomé",
+            "en": "Lomé"
+        },
+        "type": "capitale"
+    },
+    "c-córdoba": {
+        "nom": {
+            "fr": "Córdoba",
+            "en": "Córdoba"
+        }
+    },
+    "c-huainan": {
+        "nom": {
+            "fr": "Huainan",
+            "en": "Huainan"
+        }
+    },
+    "c-doha": {
+        "nom": {
+            "fr": "Doha",
+            "en": "Doha"
+        },
+        "type": "capitale"
+    },
+    "c-kuala-lumpur": {
+        "nom": {
+            "fr": "Kuala Lumpur",
+            "en": "Kuala Lumpur"
+        },
+        "type": "capitale"
+    },
+    "c-maputo": {
+        "nom": {
+            "fr": "Maputo",
+            "en": "Maputo"
+        },
+        "type": "capitale"
+    },
+    "c-kaduna": {
+        "nom": {
+            "fr": "Kaduna",
+            "en": "Kaduna"
+        }
+    },
+    "c-ft.-worth": {
+        "nom": {
+            "fr": "Fort Worth",
+            "en": "Fort Worth"
+        }
+    },
+    "c-gwangju": {
+        "nom": {
+            "fr": "Gwangju",
+            "en": "Gwangju"
+        }
+    },
+    "c-indianapolis": {
+        "nom": {
+            "fr": "Indianapolis",
+            "en": "Indianapolis"
+        }
+    },
+    "c-san-salvador": {
+        "nom": {
+            "fr": "San Salvador",
+            "en": "San Salvador"
+        },
+        "type": "capitale"
+    },
+    "c-lyon": {
+        "nom": {
+            "fr": "Lyon",
+            "en": "Lyon"
+        }
+    },
+    "c-kampala": {
+        "nom": {
+            "fr": "Kampala",
+            "en": "Kampala"
+        },
+        "type": "capitale"
+    },
+    "c-tabriz": {
+        "nom": {
+            "fr": "Tabriz",
+            "en": "Tabriz"
+        }
+    },
+    "c-the-hague": {
+        "nom": {
+            "fr": "La Haye",
+            "en": "The Hague"
+        }
+    },
+    "c-davao": {
+        "nom": {
+            "fr": "Davao",
+            "en": "Davao"
+        }
+    },
+    "c-marseille": {
+        "nom": {
+            "fr": "Marseille",
+            "en": "Marseille"
+        }
+    },
+    "c-meerut": {
+        "nom": {
+            "fr": "Meerut",
+            "en": "Meerut"
+        }
+    },
+    "c-mianyang": {
+        "nom": {
+            "fr": "Mianyang",
+            "en": "Mianyang"
+        }
+    },
+    "c-semarang": {
+        "nom": {
+            "fr": "Semarang",
+            "en": "Semarang"
+        }
+    },
+    "c-faridabad": {
+        "nom": {
+            "fr": "Faridabad",
+            "en": "Faridabad"
+        }
+    },
+    "c-novosibirsk": {
+        "nom": {
+            "fr": "Novossibirsk",
+            "en": "Novosibirsk"
+        }
+    },
+    "c-milwaukee": {
+        "nom": {
+            "fr": "Milwaukee",
+            "en": "Milwaukee"
+        }
+    },
+    "c-makkah": {
+        "nom": {
+            "fr": "La Mecque",
+            "en": "Mecca"
+        }
+    },
+    "c-dubai": {
+        "nom": {
+            "fr": "Dubaï",
+            "en": "Dubai"
+        }
+    },
+    "c-auckland": {
+        "nom": {
+            "fr": "Auckland",
+            "en": "Auckland"
+        }
+    },
+    "c-brazzaville": {
+        "nom": {
+            "fr": "Brazzaville",
+            "en": "Brazzaville"
+        },
+        "type": "capitale"
+    },
+    "c-lubumbashi": {
+        "nom": {
+            "fr": "Lubumbashi",
+            "en": "Lubumbashi"
+        }
+    },
+    "c-varanasi": {
+        "nom": {
+            "fr": "Varanasi",
+            "en": "Varanasi"
+        }
+    },
+    "c-orlando": {
+        "nom": {
+            "fr": "Orlando",
+            "en": "Orlando"
+        }
+    },
+    "c-ghaziabad": {
+        "nom": {
+            "fr": "Ghaziabad",
+            "en": "Ghaziabad"
+        }
+    },
+    "c-pretoria": {
+        "nom": {
+            "fr": "Pretoria",
+            "en": "Pretoria"
+        },
+        "type": "capitale"
+    },
+    "c-lusaka": {
+        "nom": {
+            "fr": "Lusaka",
+            "en": "Lusaka"
+        },
+        "type": "capitale"
+    },
+    "c-asansol": {
+        "nom": {
+            "fr": "Asansol",
+            "en": "Asansol"
+        }
+    },
+    "c-mosul": {
+        "nom": {
+            "fr": "Mossoul",
+            "en": "Mosul"
+        }
+    },
+    "c-yekaterinburg": {
+        "nom": {
+            "fr": "Iekaterinbourg",
+            "en": "Yekaterinburg"
+        }
+    },
+    "c-peshawar": {
+        "nom": {
+            "fr": "Peshawar",
+            "en": "Peshawar"
+        }
+    },
+    "c-mandalay": {
+        "nom": {
+            "fr": "Mandalay",
+            "en": "Mandalay"
+        }
+    },
+    "c-jamshedpur": {
+        "nom": {
+            "fr": "Jamshedpur",
+            "en": "Jamshedpur"
+        }
+    },
+    "c-mbuji-mayi": {
+        "nom": {
+            "fr": "Mbuji-Mayi",
+            "en": "Mbuji-Mayi"
+        }
+    },
+    "c-madurai": {
+        "nom": {
+            "fr": "Madurai",
+            "en": "Madurai"
+        }
+    },
+    "c-adana": {
+        "nom": {
+            "fr": "Adana",
+            "en": "Adana"
+        }
+    },
+    "c-jabalpur": {
+        "nom": {
+            "fr": "Jabalpur",
+            "en": "Jabalpur"
+        }
+    },
+    "c-san-josé": {
+        "nom": {
+            "fr": "San José",
+            "en": "San José"
+        },
+        "type": "capitale"
+    },
+    "c-panama-city": {
+        "nom": {
+            "fr": "Panama",
+            "en": "Panama City"
+        },
+        "type": "capitale"
+    },
+    "c-nizhny-novgorod": {
+        "nom": {
+            "fr": "Nijni Novgorod",
+            "en": "Nizhny Novgorod"
+        }
+    },
+    "c-chifeng": {
+        "nom": {
+            "fr": "Chifeng",
+            "en": "Chifeng"
+        }
+    },
+    "c-munich": {
+        "nom": {
+            "fr": "Munich",
+            "en": "Munich"
+        }
+    },
+    "c-huaiyin": {
+        "nom": {
+            "fr": "Huaiyin",
+            "en": "Huaiyin"
+        }
+    },
+    "c-stockholm": {
+        "nom": {
+            "fr": "Stockholm",
+            "en": "Stockholm"
+        },
+        "type": "capitale"
+    },
+    "c-makassar": {
+        "nom": {
+            "fr": "Makassar",
+            "en": "Makassar"
+        }
+    },
+    "c-rajkot": {
+        "nom": {
+            "fr": "Rajkot",
+            "en": "Rajkot"
+        }
+    },
+    "c-dhanbad": {
+        "nom": {
+            "fr": "Dhanbad",
+            "en": "Dhanbad"
+        }
+    },
+    "c-shiraz": {
+        "nom": {
+            "fr": "Shiraz",
+            "en": "Shiraz"
+        }
+    },
+    "c-geneva": {
+        "nom": {
+            "fr": "Genève",
+            "en": "Geneva"
+        }
+    },
+    "c-tianshui": {
+        "nom": {
+            "fr": "Tianshui",
+            "en": "Tianshui"
+        }
+    },
+    "c-liupanshui": {
+        "nom": {
+            "fr": "Liupanshui",
+            "en": "Liupanshui"
+        }
+    },
+    "c-seville": {
+        "nom": {
+            "fr": "Séville",
+            "en": "Seville"
+        }
+    },
+    "c-amritsar": {
+        "nom": {
+            "fr": "Amritsar",
+            "en": "Amritsar"
+        }
+    },
+    "c-vila-velha": {
+        "nom": {
+            "fr": "Vila Velha",
+            "en": "Vila Velha"
+        }
+    },
+    "c-almaty": {
+        "nom": {
+            "fr": "Almaty",
+            "en": "Almaty"
+        }
+    },
+    "c-rosario": {
+        "nom": {
+            "fr": "Rosario",
+            "en": "Rosario"
+        }
+    },
+    "c-allahabad": {
+        "nom": {
+            "fr": "Allahabad",
+            "en": "Allahabad"
+        }
+    },
+    "c-benin-city": {
+        "nom": {
+            "fr": "Benin City",
+            "en": "Benin City"
+        }
+    },
+    "c-maceió": {
+        "nom": {
+            "fr": "Maceió",
+            "en": "Maceió"
+        }
+    },
+    "c-sofia": {
+        "nom": {
+            "fr": "Sofia",
+            "en": "Sofia"
+        },
+        "type": "capitale"
+    },
+    "c-banghazi": {
+        "nom": {
+            "fr": "Benghazi",
+            "en": "Benghazi"
+        }
+    },
+    "c-raleigh": {
+        "nom": {
+            "fr": "Raleigh",
+            "en": "Raleigh"
+        }
+    },
+    "c-prague": {
+        "nom": {
+            "fr": "Prague",
+            "en": "Prague"
+        },
+        "type": "capitale"
+    },
+    "c-austin": {
+        "nom": {
+            "fr": "Austin",
+            "en": "Austin"
+        }
+    },
+    "c-glasgow": {
+        "nom": {
+            "fr": "Glasgow",
+            "en": "Glasgow"
+        }
+    },
+    "c-ouagadougou": {
+        "nom": {
+            "fr": "Ouagadougou",
+            "en": "Ouagadougou"
+        },
+        "type": "capitale"
+    },
+    "c-ottawa": {
+        "nom": {
+            "fr": "Ottawa",
+            "en": "Ottawa"
+        },
+        "type": "capitale"
+    },
+    "c-adelaide": {
+        "nom": {
+            "fr": "Adelaide",
+            "en": "Adelaide"
+        }
+    },
+    "c-torreón": {
+        "nom": {
+            "fr": "Torreón",
+            "en": "Torreón"
+        }
+    },
+    "c-srinagar": {
+        "nom": {
+            "fr": "Srinagar",
+            "en": "Srinagar"
+        }
+    },
+    "c-vijayawada": {
+        "nom": {
+            "fr": "Vijayawada",
+            "en": "Vijayawada"
+        }
+    },
+    "c-samara": {
+        "nom": {
+            "fr": "Samara",
+            "en": "Samara"
+        }
+    },
+    "c-omsk": {
+        "nom": {
+            "fr": "Omsk",
+            "en": "Omsk"
+        }
+    },
+    "c-yulin": {
+        "nom": {
+            "fr": "Yulin",
+            "en": "Yulin"
+        }
+    },
+    "c-kazan": {
+        "nom": {
+            "fr": "Kazan",
+            "en": "Kazan"
+        }
+    },
+    "c-helsinki": {
+        "nom": {
+            "fr": "Helsinki",
+            "en": "Helsinki"
+        },
+        "type": "capitale"
+    },
+    "c-aurangabad": {
+        "nom": {
+            "fr": "Aurangabad",
+            "en": "Aurangabad"
+        }
+    },
+    "c-calgary": {
+        "nom": {
+            "fr": "Calgary",
+            "en": "Calgary"
+        }
+    },
+    "c-zürich": {
+        "nom": {
+            "fr": "Zürich",
+            "en": "Zurich"
+        }
+    },
+    "c-yerevan": {
+        "nom": {
+            "fr": "Erevan",
+            "en": "Yerevan"
+        },
+        "type": "capitale"
+    },
+    "c-ankang": {
+        "nom": {
+            "fr": "Ankang",
+            "en": "Ankang"
+        }
+    },
+    "c-mogadishu": {
+        "nom": {
+            "fr": "Mogadiscio",
+            "en": "Mogadishu"
+        },
+        "type": "capitale"
+    },
+    "c-tbilisi": {
+        "nom": {
+            "fr": "Tbilissi",
+            "en": "Tbilisi"
+        },
+        "type": "capitale"
+    },
+    "c-huambo": {
+        "nom": {
+            "fr": "Huambo",
+            "en": "Huambo"
+        }
+    },
+    "c-belgrade": {
+        "nom": {
+            "fr": "Belgrade",
+            "en": "Belgrade"
+        },
+        "type": "capitale"
+    },
+    "c-bhilai": {
+        "nom": {
+            "fr": "Bhilai",
+            "en": "Bhilai"
+        }
+    },
+    "c-chelyabinsk": {
+        "nom": {
+            "fr": "Tcheliabinsk",
+            "en": "Chelyabinsk"
+        }
+    },
+    "c-natal": {
+        "nom": {
+            "fr": "Natal",
+            "en": "Natal"
+        }
+    },
+    "c-dushanbe": {
+        "nom": {
+            "fr": "Douchanbé",
+            "en": "Dushanbe"
+        },
+        "type": "capitale"
+    },
+    "c-københavn": {
+        "nom": {
+            "fr": "Copenhague",
+            "en": "Copenhagen"
+        },
+        "type": "capitale"
+    },
+    "c-memphis": {
+        "nom": {
+            "fr": "Memphis",
+            "en": "Memphis"
+        }
+    },
+    "c-amman": {
+        "nom": {
+            "fr": "Amman",
+            "en": "Amman"
+        },
+        "type": "capitale"
+    },
+    "c-dublin": {
+        "nom": {
+            "fr": "Dublin",
+            "en": "Dublin"
+        },
+        "type": "capitale"
+    },
+    "c-edmonton": {
+        "nom": {
+            "fr": "Edmonton",
+            "en": "Edmonton"
+        }
+    },
+    "c-sholapur": {
+        "nom": {
+            "fr": "Sholapur",
+            "en": "Sholapur"
+        }
+    },
+    "c-rostov": {
+        "nom": {
+            "fr": "Rostov-sur-le-Don",
+            "en": "Rostov-on-Don"
+        }
+    },
+    "c-dnipro": {
+        "nom": {
+            "fr": "Dnipro",
+            "en": "Dnipro"
+        }
+    },
+    "c-xining": {
+        "nom": {
+            "fr": "Xining",
+            "en": "Xining"
+        }
+    },
+    "c-norfolk": {
+        "nom": {
+            "fr": "Norfolk",
+            "en": "Norfolk"
+        }
+    },
+    "c-lille": {
+        "nom": {
+            "fr": "Lille",
+            "en": "Lille"
+        }
+    },
+    "c-ranchi": {
+        "nom": {
+            "fr": "Ranchi",
+            "en": "Ranchi"
+        }
+    },
+    "c-monrovia": {
+        "nom": {
+            "fr": "Monrovia",
+            "en": "Monrovia"
+        },
+        "type": "capitale"
+    },
+    "c-são-luís": {
+        "nom": {
+            "fr": "São Luís",
+            "en": "São Luís"
+        }
+    },
+    "c-amsterdam": {
+        "nom": {
+            "fr": "Amsterdam",
+            "en": "Amsterdam"
+        },
+        "type": "capitale"
+    },
+    "c-jerusalem": {
+        "nom": {
+            "fr": "Jérusalem",
+            "en": "Jerusalem"
+        },
+        "type": "capitale"
+    },
+    "c-guatemala-city": {
+        "nom": {
+            "fr": "Guatemala",
+            "en": "Guatemala City"
+        },
+        "type": "capitale"
+    },
+    "c-florianópolis": {
+        "nom": {
+            "fr": "Florianópolis",
+            "en": "Florianópolis"
+        }
+    },
+    "c-port-elizabeth": {
+        "nom": {
+            "fr": "Port Elizabeth",
+            "en": "Port Elizabeth"
+        }
+    },
+    "c-port-harcourt": {
+        "nom": {
+            "fr": "Port Harcourt",
+            "en": "Port Harcourt"
+        }
+    },
+    "c-jiamusi": {
+        "nom": {
+            "fr": "Jiamusi",
+            "en": "Jiamusi"
+        }
+    },
+    "c-bridgeport": {
+        "nom": {
+            "fr": "Bridgeport",
+            "en": "Bridgeport"
+        }
+    },
+    "c-ufa": {
+        "nom": {
+            "fr": "Oufa",
+            "en": "Ufa"
+        }
+    },
+    "c-hengyang": {
+        "nom": {
+            "fr": "Hengyang",
+            "en": "Hengyang"
+        }
+    },
+    "c-buffalo": {
+        "nom": {
+            "fr": "Buffalo",
+            "en": "Buffalo"
+        }
+    },
+    "c-medina": {
+        "nom": {
+            "fr": "Médine",
+            "en": "Medina"
+        }
+    },
+    "c-fez": {
+        "nom": {
+            "fr": "Fès",
+            "en": "Fez"
+        }
+    },
+    "c-da-nang": {
+        "nom": {
+            "fr": "Da Nang",
+            "en": "Da Nang"
+        }
+    },
+    "c-baoshan": {
+        "nom": {
+            "fr": "Baoshan",
+            "en": "Baoshan"
+        }
+    },
+    "c-aden": {
+        "nom": {
+            "fr": "Aden",
+            "en": "Aden"
+        }
+    }
+},
+}
+
+
+
+const L_d = []
+
+const nrs = {}
+
+const nr = {}    
+    
+    
+/* 
+for(const id in L){
+    const nom = L[id]
+    nr[id] = {nom : nom}*/
