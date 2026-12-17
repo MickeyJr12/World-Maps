@@ -147318,7 +147318,7 @@ const D_infosC = {
     },
     "fl-292": {
         "nom": {
-            "fr": "Negro",
+            "fr": "Rio Negro",
             "en": "Negro River"
         }
     },
