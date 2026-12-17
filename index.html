@@ -59792,6 +59792,11 @@ g[data-id].active .halo { opacity: 1; }
         L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
       })
 
+      Object.values(D_groupesDeserts).forEach(L=>{
+        L.forEach(id=>getId(id).style.strokeDasharray = "5 5")
+      })
+
+
 
 
       const M_dMaps = new Map(); // stock la variable fleuves et lacs, pour les rajouter après
@@ -60018,6 +60023,11 @@ function setTailleRepere(s, taille) {
           }
            cadreBCouches.classList.add('oneInfo')
             t(name,ldata(el))
+        }
+        else if(crtCouche === "deserts"){
+           if(el.id in D_groupesDeserts){
+            D_groupesDeserts[el.id].forEach(id=>getId(id).classList.add('active',"asaChild"))
+          }
         }
       }
     
