@@ -1061,12 +1061,12 @@ g[data-id].active .halo { opacity: 1; }
       .target{
         stroke : blue;
         opacity : 0;
-        stroke-width : 6px;
+        stroke-width : 7.5px;
       }
       .target.active{
         stroke : #4eb8e9;
         stroke-width : 3px;
-        opacity : 1;
+        visibility : visible;
       }
       }
        @keyframes lacsSelection {
@@ -57577,7 +57577,7 @@ svgMonde.addEventListener('click', e => {
     desactiver();
     cadreBCouches.classList.remove('active')
     majTaillePoints()
-  if(crtCouche === "mers")forcerRendu()
+    forcerRendu()
     return;
   }
 
@@ -71084,7 +71084,7 @@ volc.setVisible(false)
 
 
 
-play.style.display = "none"
+play.style.display = ""
 
 
 
