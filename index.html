@@ -5067,7 +5067,7 @@
         }
       }
 
-      .wrapperTool.calquing {
+      .wrapperTool.calquing,.openSearch.calquing  {
         opacity: 0;
         pointer-events: none;
         transform: translateX(calc(100% + 1rem));
@@ -5077,12 +5077,6 @@
         opacity: 0;
         pointer-events: none;
         transform: translateX(calc(-100% - 1rem));
-      }
-
-      .openSearch.calquing {
-        opacity: 0;
-        pointer-events: none;
-        transform: translateX(calc(100% + 1rem));
       }
 
       #cadreCalque {
@@ -51026,6 +51020,7 @@
         apercucouche: { fr: "Aperçu", en: "Preview" },
         affichercouche: { fr: "Afficher", en: "Show" },
         terreferme: { fr: "Terre ferme", en: "Dry land" },
+        ville: { fr: "Ville", en: "City" },
 
         altitude: { fr: "Altitude", en: "Elevation" },
         // Langue cadrevue
@@ -65326,15 +65321,19 @@
      
       
       const D_lbl = {} // stocke les variables des lbl pour les .destroy() après
-
+      const maj = (txt) => txt.slice(0, 1).toUpperCase() + txt.slice(1);
       const setLbl = {
         "airports" : ()=>{
-          const L_lblAirports = Object.keys(D_infosC.airports).map(id=>({nom : D_infosC.airports[id].nom[currentIlg], x : L_airports.find(el=>el.id === id).x, y : L_airports.find(el=>el.id === id).y}))
+
+          const L_lblAirports = Object.keys(D_infosC.airports).map(id=>{
+            const el = L_airports.find(el=>el.id === id);
+            return {nom : maj(D_infosC.airports[id].nom[currentIlg]), x : projeter(el.lat,el.lng)[0], y : projeter(el.lat,el.lgn)[1], scalerank : el.scalerank}
+          })
         D_lbl.airports = createCityLabels(svgMonde, L_lblAirports, {
         group: groupe,
         priority: 12,
         nameKey: "nom",
-        criterionKey: null,
+        criterionKey: "scalerank",
         capitalKey: null,
         sizes: [10, 10, 8.5],
         className: "lbl-airport",
@@ -65342,7 +65341,7 @@
       
         },
         "boats" : ()=>{
-           const L_lblBoats = Object.keys(D_infosC.boats).map(id=>({nom : D_infosC.boats[id].nom[currentIlg], x : L_boats.find(el=>el.id === id).x, y : L_boats.find(el=>el.id === id).y}))
+           const L_lblBoats = Object.keys(D_infosC.boats).map(id=>({nom : maj(D_infosC.boats[id].nom[currentIlg]), x : L_boats.find(el=>el.id === id).x, y : L_boats.find(el=>el.id === id).y}))
       D_lbl.boats = createCityLabels(svgMonde, L_lblBoats, {
         group: groupe,
         priority: 12,
@@ -65372,7 +65371,7 @@
         "city" : ()=>{
           const L_lblCity = Object.keys(D_infosC.city).map(id=>{
              const el = L_city.find(el=>el.id === id);
-             return {nom : D_infosC.city[id].nom[currentIlg], x : el.x, y : el.y, population : el.population, cap : el.capitale}
+             return {nom : maj(D_infosC.city[id].nom[currentIlg]), x : el.x, y : el.y, population : el.population, cap : el.capitale}
           }
           )
           D_lbl.city = createCityLabels(svgMonde, L_lblCity, {
@@ -65862,14 +65861,14 @@ svgMonde.addEventListener('click', e => {
         }
         cadreBCouches.classList.remove("oneInfo");
         const L = D_infosC[crtCouche][repereTF ? p.dataset.id : p.id];
-        // L.type ? t(type,L.type[currentIlg]) :  type.style.display = "none"
-        L.type ? (type.style.display = "none") : (type.style.display = "none");
+        L.type ? t(type,L.type[currentIlg] ?? L.type) :  type.style.display = "none"
+        // L.type ? (type.style.display = "none") : (type.style.display = "none");
         L.nom ? t(name, maj(L.nom[currentIlg])) : ((name.style.display = "none"),cadreBCouches.classList.remove('active'));
         L.info
           ? t(info, D_ilg[L.info][currentIlg])
           : (bottom.style.display = "none");
         L.val
-          ? (t(val, L.val), (val.textContent = val.textContent + " m"))
+          ? (t(val, L.val[currentIlg] ?? L.val), (val.textContent = val.textContent + (L.info ==="ville" ? "" : " m")))
           : (bottom.style.display = "none");
         if (
           [...cadreBCouches.children].filter((el) => el.style.display === "")
@@ -79606,6 +79605,8 @@ console.log(`${removed} paths supprimés`, rt); */
 
       //** script ephemere
       /*Appeler TaillePoint quand on resize le svg, et placerPoint quand on clique sur le svg*/
+
+     
     </script>
 
     <script src="ads.js"></script>

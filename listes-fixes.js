@@ -139821,7 +139821,4255 @@ const L_volcans = [
 
 
 
-const L_airports = [
+const L_airports =
+[
+  {
+    "id": "akl",
+    "iata": "AKL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport d'Auckland",
+      "en": "Auckland Airport"
+    },
+    "ville": {
+      "fr": "Auckland",
+      "en": "Auckland"
+    },
+    "lat": -37.0064,
+    "lng": 174.7917
+  },
+  {
+    "id": "ams",
+    "iata": "AMS",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport d'Amsterdam-Schiphol",
+      "en": "Amsterdam Airport Schiphol"
+    },
+    "ville": {
+      "fr": "Amsterdam",
+      "en": "Amsterdam"
+    },
+    "lat": 52.3089,
+    "lng": 4.7644
+  },
+  {
+    "id": "anc",
+    "iata": "ANC",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international d'Anchorage Ted-Stevens",
+      "en": "Ted Stevens Anchorage International Airport"
+    },
+    "ville": {
+      "fr": "Anchorage",
+      "en": "Anchorage"
+    },
+    "lat": 61.1729,
+    "lng": -149.9817
+  },
+  {
+    "id": "arn",
+    "iata": "ARN",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Stockholm-Arlanda",
+      "en": "Stockholm Arlanda Airport"
+    },
+    "ville": {
+      "fr": "Uppsala",
+      "en": "Uppsala"
+    },
+    "lat": 59.6511,
+    "lng": 17.9307
+  },
+  {
+    "id": "ath",
+    "iata": "ATH",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international d'Athènes Elefthérios-Venizélos",
+      "en": "Athens International Airport"
+    },
+    "ville": {
+      "fr": "Athènes",
+      "en": "Athens"
+    },
+    "lat": 37.9362,
+    "lng": 23.9471
+  },
+  {
+    "id": "atl",
+    "iata": "ATL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Hartsfield-Jackson d'Atlanta",
+      "en": "Hartsfield–Jackson Atlanta International Airport"
+    },
+    "ville": {
+      "fr": "Atlanta",
+      "en": "Atlanta"
+    },
+    "lat": 33.6405,
+    "lng": -84.4254
+  },
+  {
+    "id": "bkk",
+    "iata": "BKK",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Bangkok-Suvarnabhumi",
+      "en": "Suvarnabhumi Airport"
+    },
+    "ville": {
+      "fr": "Bangkok",
+      "en": "Bangkok"
+    },
+    "lat": 13.6926,
+    "lng": 100.7509
+  },
+  {
+    "id": "bog",
+    "iata": "BOG",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international El Dorado",
+      "en": "El Dorado International Airport Luis Carlos Galán Sarmiento"
+    },
+    "ville": {
+      "fr": "Bogota",
+      "en": "Bogotá"
+    },
+    "lat": 4.6988,
+    "lng": -74.1434
+  },
+  {
+    "id": "bom",
+    "iata": "BOM",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Chhatrapati-Shivaji",
+      "en": "Chhatrapati Shivaji Maharaj International Airport"
+    },
+    "ville": {
+      "fr": "Bombay",
+      "en": "Mumbai"
+    },
+    "lat": 19.0951,
+    "lng": 72.8746
+  },
+  {
+    "id": "bos",
+    "iata": "BOS",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Logan",
+      "en": "Logan International Airport"
+    },
+    "ville": {
+      "fr": "Boston",
+      "en": "Boston"
+    },
+    "lat": 42.3666,
+    "lng": -71.0164
+  },
+  {
+    "id": "bsb",
+    "iata": "BSB",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Brasília",
+      "en": "Brasília International Airport"
+    },
+    "ville": {
+      "fr": "Brasilia",
+      "en": "Brasília"
+    },
+    "lat": -15.87,
+    "lng": -47.9208
+  },
+  {
+    "id": "bwi",
+    "iata": "BWI",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Thurgood Marshall de Baltimore-Washington",
+      "en": "Baltimore/Washington International Thurgood Marshall Airport"
+    },
+    "ville": {
+      "fr": "Baltimore",
+      "en": "Baltimore"
+    },
+    "lat": 39.1794,
+    "lng": -76.6686
+  },
+  {
+    "id": "cai",
+    "iata": "CAI",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international du Caire",
+      "en": "Cairo International Airport"
+    },
+    "ville": {
+      "fr": "Le Caire",
+      "en": "Cairo"
+    },
+    "lat": 30.112,
+    "lng": 31.3997
+  },
+  {
+    "id": "cas",
+    "iata": "CAS",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Casablanca-Anfa",
+      "en": "Casablanca-Anfa Airport"
+    },
+    "ville": {
+      "fr": "Casablanca",
+      "en": "Casablanca"
+    },
+    "lat": 33.5628,
+    "lng": -7.6632
+  },
+  {
+    "id": "ccs",
+    "iata": "CCS",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Maiquetía ~ Simón Bolívar",
+      "en": "Simón Bolívar International Airport"
+    },
+    "ville": {
+      "fr": "Caracas",
+      "en": "Caracas"
+    },
+    "lat": 10.5974,
+    "lng": -67.0057
+  },
+  {
+    "id": "cdg",
+    "iata": "CDG",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport Paris-Charles-de-Gaulle",
+      "en": "Paris-Charles de Gaulle Airport"
+    },
+    "ville": {
+      "fr": "Paris",
+      "en": "Paris"
+    },
+    "lat": 49.0144,
+    "lng": 2.5419
+  },
+  {
+    "id": "cgh",
+    "iata": "CGH",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Congonhas-São Paulo",
+      "en": "Congonhas-São Paulo Airport"
+    },
+    "ville": {
+      "fr": "São Paulo",
+      "en": "São Paulo"
+    },
+    "lat": -23.6269,
+    "lng": -46.6591
+  },
+  {
+    "id": "cgk",
+    "iata": "CGK",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Jakarta",
+      "en": "Soekarno–Hatta International Airport"
+    },
+    "ville": {
+      "fr": "Jakarta",
+      "en": "Jakarta"
+    },
+    "lat": -6.1266,
+    "lng": 106.6543
+  },
+  {
+    "id": "cpt",
+    "iata": "CPT",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international du Cap",
+      "en": "Cape Town International Airport"
+    },
+    "ville": {
+      "fr": "Le Cap",
+      "en": "Cape Town"
+    },
+    "lat": -33.9704,
+    "lng": 18.5977
+  },
+  {
+    "id": "ctu",
+    "iata": "CTU",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Chengdu-Shuangliu",
+      "en": "Chengdu Shuangliu International Airport"
+    },
+    "ville": {
+      "fr": "Chengdu",
+      "en": "Chengdu"
+    },
+    "lat": 30.5811,
+    "lng": 103.9561
+  },
+  {
+    "id": "del",
+    "iata": "DEL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Indira-Gandhi",
+      "en": "Indira Gandhi International Airport"
+    },
+    "ville": {
+      "fr": "Delhi",
+      "en": "Delhi"
+    },
+    "lat": 28.5592,
+    "lng": 77.0878
+  },
+  {
+    "id": "den",
+    "iata": "DEN",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Denver",
+      "en": "Denver International Airport"
+    },
+    "ville": {
+      "fr": "Denver",
+      "en": "Denver"
+    },
+    "lat": 39.8495,
+    "lng": -104.6738
+  },
+  {
+    "id": "dfw",
+    "iata": "DFW",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Dallas-Fort Worth",
+      "en": "Dallas/Fort Worth International Airport"
+    },
+    "ville": {
+      "fr": "Dallas",
+      "en": "Dallas"
+    },
+    "lat": 32.9002,
+    "lng": -97.0404
+  },
+  {
+    "id": "dmk",
+    "iata": "DMK",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Don Muang",
+      "en": "Don Mueang International Airport"
+    },
+    "ville": {
+      "fr": "Bangkok",
+      "en": "Bangkok"
+    },
+    "lat": 13.9203,
+    "lng": 100.6026
+  },
+  {
+    "id": "dxb",
+    "iata": "DXB",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Dubaï",
+      "en": "Dubai International Airport"
+    },
+    "ville": {
+      "fr": "Dubaï",
+      "en": "Dubai"
+    },
+    "lat": 25.2526,
+    "lng": 55.3541
+  },
+  {
+    "id": "ewr",
+    "iata": "EWR",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Newark Liberty",
+      "en": "Newark Liberty International Airport"
+    },
+    "ville": {
+      "fr": "New York",
+      "en": "New York City"
+    },
+    "lat": 40.6905,
+    "lng": -74.1771
+  },
+  {
+    "id": "eze",
+    "iata": "EZE",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Ezeiza",
+      "en": "Ministro Pistarini International Airport"
+    },
+    "ville": {
+      "fr": "Buenos Aires",
+      "en": "Buenos Aires"
+    },
+    "lat": -34.8136,
+    "lng": -58.5412
+  },
+  {
+    "id": "fco",
+    "iata": "FCO",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport Léonard-da-Vinci de Rome Fiumicino",
+      "en": "Leonardo da Vinci–Fiumicino Airport"
+    },
+    "ville": {
+      "fr": "Rome",
+      "en": "Rome"
+    },
+    "lat": 41.7951,
+    "lng": 12.2501
+  },
+  {
+    "id": "fll",
+    "iata": "FLL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Fort Lauderdale-Hollywood",
+      "en": "Fort Lauderdale–Hollywood International Airport"
+    },
+    "ville": {
+      "fr": "Fort Lauderdale",
+      "en": "Fort Lauderdale"
+    },
+    "lat": 26.0717,
+    "lng": -80.1453
+  },
+  {
+    "id": "fra",
+    "iata": "FRA",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Francfort / Rhein-Main",
+      "en": "Frankfurt Airport"
+    },
+    "ville": {
+      "fr": "Francfort",
+      "en": "Frankfurt"
+    },
+    "lat": 50.0507,
+    "lng": 8.5718
+  },
+  {
+    "id": "gig",
+    "iata": "GIG",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Rio de Janeiro/Galeão",
+      "en": "Rio de Janeiro/Galeão – Antonio Carlos Jobim International Airport"
+    },
+    "ville": {
+      "fr": "Rio de Janeiro",
+      "en": "Rio de Janeiro"
+    },
+    "lat": -22.8123,
+    "lng": -43.2484
+  },
+  {
+    "id": "gmp",
+    "iata": "GMP",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Gimpo",
+      "en": "Gimpo International Airport"
+    },
+    "ville": {
+      "fr": "Séoul",
+      "en": "Seoul"
+    },
+    "lat": 37.5573,
+    "lng": 126.8024
+  },
+  {
+    "id": "hel",
+    "iata": "HEL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport d'Helsinki-Vantaa",
+      "en": "Helsinki Airport"
+    },
+    "ville": {
+      "fr": "Helsinki",
+      "en": "Helsinki"
+    },
+    "lat": 60.3187,
+    "lng": 24.9682
+  },
+  {
+    "id": "hkg",
+    "iata": "HKG",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Hong Kong",
+      "en": "Hong Kong International Airport"
+    },
+    "ville": {
+      "fr": "Hong Kong",
+      "en": "Hong Kong"
+    },
+    "lat": 22.3153,
+    "lng": 113.935
+  },
+  {
+    "id": "hnd",
+    "iata": "HND",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Tokyo-Haneda",
+      "en": "Tokyo International Airport"
+    },
+    "ville": {
+      "fr": "Tokyo",
+      "en": "Tokyo"
+    },
+    "lat": 35.5491,
+    "lng": 139.784
+  },
+  {
+    "id": "hnl",
+    "iata": "HNL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international d'Honolulu",
+      "en": "Daniel K. Inouye International Airport"
+    },
+    "ville": {
+      "fr": "Honolulu",
+      "en": "Honolulu"
+    },
+    "lat": 21.332,
+    "lng": -157.9198
+  },
+  {
+    "id": "iah",
+    "iata": "IAH",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport intercontinental George-Bush de Houston",
+      "en": "George Bush Intercontinental Airport"
+    },
+    "ville": {
+      "fr": "Houston",
+      "en": "Houston"
+    },
+    "lat": 29.9866,
+    "lng": -95.3337
+  },
+  {
+    "id": "ist",
+    "iata": "IST",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport Atatürk d'Istanbul",
+      "en": "Atatürk International Airport"
+    },
+    "ville": {
+      "fr": "Istanbul",
+      "en": "Istanbul"
+    },
+    "lat": 40.9778,
+    "lng": 28.8195
+  },
+  {
+    "id": "itm",
+    "iata": "ITM",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international d'Osaka",
+      "en": "Osaka International Airport"
+    },
+    "ville": {
+      "fr": "Osaka",
+      "en": "Osaka"
+    },
+    "lat": 34.7902,
+    "lng": 135.4425
+  },
+  {
+    "id": "jnb",
+    "iata": "JNB",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international OR Tambo",
+      "en": "OR Tambo International Airport"
+    },
+    "ville": {
+      "fr": "Johannesbourg",
+      "en": "Johannesburg"
+    },
+    "lat": -26.1321,
+    "lng": 28.232
+  },
+  {
+    "id": "jnu",
+    "iata": "JNU",
+    "scalerank": 2,
+    "nom": {
+      "fr": "Aéroport international de Juneau",
+      "en": "Juneau International Airport"
+    },
+    "ville": {
+      "fr": "Juneau",
+      "en": "Juneau"
+    },
+    "lat": 58.3589,
+    "lng": -134.5836
+  },
+  {
+    "id": "lax",
+    "iata": "LAX",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Los Angeles",
+      "en": "Los Angeles International Airport"
+    },
+    "ville": {
+      "fr": "Los Angeles",
+      "en": "Los Angeles"
+    },
+    "lat": 33.9442,
+    "lng": -118.4025
+  },
+  {
+    "id": "lhr",
+    "iata": "LHR",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Londres Heathrow",
+      "en": "Heathrow Airport"
+    },
+    "ville": {
+      "fr": "Londres",
+      "en": "London"
+    },
+    "lat": 51.471,
+    "lng": -0.4532
+  },
+  {
+    "id": "lin",
+    "iata": "LIN",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Milan Linate",
+      "en": "Linate Airport"
+    },
+    "ville": {
+      "fr": "Milan",
+      "en": "Milan"
+    },
+    "lat": 45.4604,
+    "lng": 9.28
+  },
+  {
+    "id": "mad",
+    "iata": "MAD",
+    "scalerank": 2,
+    "nom": {
+      "fr": "Aéroport Adolfo-Suárez de Madrid-Barajas",
+      "en": "Adolfo Suarez Madrid-Barajas Airport"
+    },
+    "ville": {
+      "fr": "Madrid",
+      "en": "Madrid"
+    },
+    "lat": 40.4681,
+    "lng": -3.569
+  },
+  {
+    "id": "mel",
+    "iata": "MEL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Melbourne-Tullamarine",
+      "en": "Melbourne Airport"
+    },
+    "ville": {
+      "fr": "Melbourne",
+      "en": "Melbourne"
+    },
+    "lat": -37.6699,
+    "lng": 144.849
+  },
+  {
+    "id": "mex",
+    "iata": "MEX",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Mexico",
+      "en": "Mexico City International Airport"
+    },
+    "ville": {
+      "fr": "Mexico",
+      "en": "Mexico City"
+    },
+    "lat": 19.4355,
+    "lng": -99.0826
+  },
+  {
+    "id": "mnl",
+    "iata": "MNL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Ninoy-Aquino",
+      "en": "Ninoy Aquino International Airport"
+    },
+    "ville": {
+      "fr": "Manille",
+      "en": "Manila"
+    },
+    "lat": 14.5068,
+    "lng": 121.0041
+  },
+  {
+    "id": "nbo",
+    "iata": "NBO",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Jomo-Kenyatta",
+      "en": "Jomo Kenyatta International Airport"
+    },
+    "ville": {
+      "fr": "Nairobi",
+      "en": "Nairobi"
+    },
+    "lat": -1.3305,
+    "lng": 36.9251
+  },
+  {
+    "id": "ord",
+    "iata": "ORD",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international O'Hare de Chicago",
+      "en": "O'Hare International Airport"
+    },
+    "ville": {
+      "fr": "Chicago",
+      "en": "Chicago"
+    },
+    "lat": 41.9765,
+    "lng": -87.9051
+  },
+  {
+    "id": "osl",
+    "iata": "OSL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international d'Oslo-Gardermoen",
+      "en": "Oslo Airport"
+    },
+    "ville": {
+      "fr": "Bærum",
+      "en": "Bærum"
+    },
+    "lat": 60.1936,
+    "lng": 11.0991
+  },
+  {
+    "id": "pek",
+    "iata": "PEK",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Pékin-Capitale",
+      "en": "Beijing Capital International Airport"
+    },
+    "ville": {
+      "fr": "Pékin",
+      "en": "Beijing"
+    },
+    "lat": 40.0788,
+    "lng": 116.5882
+  },
+  {
+    "id": "ruh",
+    "iata": "RUH",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international du roi Khaled",
+      "en": "King Khalid International Airport"
+    },
+    "ville": {
+      "fr": "Riyad",
+      "en": "Riyadh"
+    },
+    "lat": 24.959,
+    "lng": 46.7018
+  },
+  {
+    "id": "scl",
+    "iata": "SCL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Arturo-Merino-Benítez",
+      "en": "Arturo Merino Benítez International Airport"
+    },
+    "ville": {
+      "fr": "Santiago",
+      "en": "Santiago"
+    },
+    "lat": -33.3968,
+    "lng": -70.7937
+  },
+  {
+    "id": "sea",
+    "iata": "SEA",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Seattle-Tacoma",
+      "en": "Seattle–Tacoma International Airport"
+    },
+    "ville": {
+      "fr": "Seattle",
+      "en": "Seattle"
+    },
+    "lat": 47.4436,
+    "lng": -122.3023
+  },
+  {
+    "id": "sfo",
+    "iata": "SFO",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de San Francisco",
+      "en": "San Francisco International Airport"
+    },
+    "ville": {
+      "fr": "San Francisco",
+      "en": "San Francisco"
+    },
+    "lat": 37.617,
+    "lng": -122.3835
+  },
+  {
+    "id": "sha",
+    "iata": "SHA",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international de Shanghai Hongqiao",
+      "en": "Shanghai Hongqiao International Airport"
+    },
+    "ville": {
+      "fr": "Shanghai",
+      "en": "Shanghai"
+    },
+    "lat": 31.1873,
+    "lng": 121.3412
+  },
+  {
+    "id": "sin",
+    "iata": "SIN",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport Changi de Singapour",
+      "en": "Singapore Changi Airport"
+    },
+    "ville": {
+      "fr": "Singapour",
+      "en": "Singapore"
+    },
+    "lat": 1.3562,
+    "lng": 103.9864
+  },
+  {
+    "id": "sju",
+    "iata": "SJU",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Luis-Muñoz-Marín",
+      "en": "Luis Muñoz Marín International Airport"
+    },
+    "ville": {
+      "fr": "San Juan",
+      "en": "San Juan"
+    },
+    "lat": 18.4381,
+    "lng": -66.0042
+  },
+  {
+    "id": "svo",
+    "iata": "SVO",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Chérémétiévo",
+      "en": "Sheremetyevo International Airport"
+    },
+    "ville": {
+      "fr": "Moscou",
+      "en": "Moscow"
+    },
+    "lat": 55.9664,
+    "lng": 37.416
+  },
+  {
+    "id": "syd",
+    "iata": "SYD",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Sydney",
+      "en": "Sydney Airport"
+    },
+    "ville": {
+      "fr": "Sydney",
+      "en": "Sydney"
+    },
+    "lat": -33.9366,
+    "lng": 151.1661
+  },
+  {
+    "id": "tpe",
+    "iata": "TPE",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Taïwan-Taoyuan",
+      "en": "Taoyuan International Airport"
+    },
+    "ville": {
+      "fr": "Nouveau Taipei",
+      "en": "New Taipei"
+    },
+    "lat": 25.0767,
+    "lng": 121.2314
+  },
+  {
+    "id": "txl",
+    "iata": "TXL",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Berlin-Tegel",
+      "en": "Berlin Tegel Airport"
+    },
+    "ville": {
+      "fr": "Berlin",
+      "en": "Berlin"
+    },
+    "lat": 52.5544,
+    "lng": 13.2903
+  },
+  {
+    "id": "vie",
+    "iata": "VIE",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport de Vienne-Schwechat",
+      "en": "Wien-Schwechat Airport"
+    },
+    "ville": {
+      "fr": "Vienne",
+      "en": "Vienna"
+    },
+    "lat": 48.1198,
+    "lng": 16.5608
+  },
+  {
+    "id": "yyz",
+    "iata": "YYZ",
+    "scalerank": 2,
+    "nom": {
+      "fr": "aéroport international Pearson de Toronto",
+      "en": "Toronto Pearson International Airport"
+    },
+    "ville": {
+      "fr": "Toronto",
+      "en": "Toronto"
+    },
+    "lat": 43.681,
+    "lng": -79.6114
+  },
+  {
+    "id": "bbu",
+    "iata": "BBU",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international Aurel-Vlaicu",
+      "en": "Aurel Vlaicu International Airport"
+    },
+    "ville": {
+      "fr": "Bucarest",
+      "en": "Bucharest"
+    },
+    "lat": 44.497,
+    "lng": 26.0857
+  },
+  {
+    "id": "bcn",
+    "iata": "BCN",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Barcelone-El Prat",
+      "en": "Josep Tarradellas Airport Barcelona-El Prat"
+    },
+    "ville": {
+      "fr": "Barcelone",
+      "en": "Barcelona"
+    },
+    "lat": 41.3032,
+    "lng": 2.078
+  },
+  {
+    "id": "bud",
+    "iata": "BUD",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Budapest-Ferenc Liszt",
+      "en": "Budapest Ferenc Liszt International Airport"
+    },
+    "ville": {
+      "fr": "Budapest",
+      "en": "Budapest"
+    },
+    "lat": 47.4333,
+    "lng": 19.2622
+  },
+  {
+    "id": "ckg",
+    "iata": "CKG",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Chongqing",
+      "en": "Chongqing Jiangbei International Airport"
+    },
+    "ville": {
+      "fr": "Chongqing",
+      "en": "Chongqing"
+    },
+    "lat": 29.724,
+    "lng": 106.638
+  },
+  {
+    "id": "clt",
+    "iata": "CLT",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international Charlotte-Douglas",
+      "en": "Charlotte/Douglas International Airport"
+    },
+    "ville": {
+      "fr": "Charlotte",
+      "en": "Charlotte"
+    },
+    "lat": 35.2204,
+    "lng": -80.9439
+  },
+  {
+    "id": "cph",
+    "iata": "CPH",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport de Copenhague",
+      "en": "Copenhagen Airport"
+    },
+    "ville": {
+      "fr": "Copenhague",
+      "en": "Copenhagen"
+    },
+    "lat": 55.6285,
+    "lng": 12.6494
+  },
+  {
+    "id": "crl",
+    "iata": "CRL",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport de Charleroi Bruxelles-Sud",
+      "en": "Brussels South Charleroi Airport"
+    },
+    "ville": {
+      "fr": "Charleroi",
+      "en": "Charleroi"
+    },
+    "lat": 50.4571,
+    "lng": 4.4544
+  },
+  {
+    "id": "dtw",
+    "iata": "DTW",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport métropolitain de Détroit",
+      "en": "Detroit Metropolitan Wayne County Airport"
+    },
+    "ville": {
+      "fr": "Détroit",
+      "en": "Detroit"
+    },
+    "lat": 42.2257,
+    "lng": -83.3479
+  },
+  {
+    "id": "dub",
+    "iata": "DUB",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Dublin",
+      "en": "Dublin Airport"
+    },
+    "ville": {
+      "fr": "Dublin",
+      "en": "Dublin"
+    },
+    "lat": 53.427,
+    "lng": -6.2439
+  },
+  {
+    "id": "fai",
+    "iata": "FAI",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Fairbanks",
+      "en": "Fairbanks International Airport"
+    },
+    "ville": {
+      "fr": "Fairbanks",
+      "en": "Fairbanks"
+    },
+    "lat": 64.8181,
+    "lng": -147.8657
+  },
+  {
+    "id": "ham",
+    "iata": "HAM",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport de Hambourg",
+      "en": "Hamburg Airport"
+    },
+    "ville": {
+      "fr": "Hambourg",
+      "en": "Hamburg"
+    },
+    "lat": 53.632,
+    "lng": 10.0056
+  },
+  {
+    "id": "kmg",
+    "iata": "KMG",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Kunming Changshui",
+      "en": "Kunming Changshui International Airport"
+    },
+    "ville": {
+      "fr": "Kunming",
+      "en": "Kunming"
+    },
+    "lat": 25.1012,
+    "lng": 102.9285
+  },
+  {
+    "id": "kul",
+    "iata": "KUL",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Kuala Lumpur",
+      "en": "Kuala Lumpur International Airport"
+    },
+    "ville": {
+      "fr": "Seremban",
+      "en": "Seremban"
+    },
+    "lat": 2.7475,
+    "lng": 101.7139
+  },
+  {
+    "id": "las",
+    "iata": "LAS",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international McCarran",
+      "en": "McCarran International Airport"
+    },
+    "ville": {
+      "fr": "Las Vegas",
+      "en": "Las Vegas"
+    },
+    "lat": 36.085,
+    "lng": -115.1513
+  },
+  {
+    "id": "mco",
+    "iata": "MCO",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international d'Orlando",
+      "en": "Orlando International Airport"
+    },
+    "ville": {
+      "fr": "Orlando",
+      "en": "Orlando"
+    },
+    "lat": 28.4312,
+    "lng": -81.3074
+  },
+  {
+    "id": "msp",
+    "iata": "MSP",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Minneapolis-Saint-Paul",
+      "en": "Minneapolis–Saint Paul International Airport"
+    },
+    "ville": {
+      "fr": "Minneapolis",
+      "en": "Minneapolis"
+    },
+    "lat": 44.882,
+    "lng": -93.2081
+  },
+  {
+    "id": "muc",
+    "iata": "MUC",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international Franz-Josef-Strauss de Munich",
+      "en": "Munich Airport"
+    },
+    "ville": {
+      "fr": "Munich",
+      "en": "Munich"
+    },
+    "lat": 48.3538,
+    "lng": 11.7881
+  },
+  {
+    "id": "phl",
+    "iata": "PHL",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Philadelphie",
+      "en": "Philadelphia International Airport"
+    },
+    "ville": {
+      "fr": "Philadelphie",
+      "en": "Philadelphia"
+    },
+    "lat": 39.8761,
+    "lng": -75.243
+  },
+  {
+    "id": "phx",
+    "iata": "PHX",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international Sky Harbor de Phoenix",
+      "en": "Phoenix Sky Harbor International Airport"
+    },
+    "ville": {
+      "fr": "Phoenix",
+      "en": "Phoenix"
+    },
+    "lat": 33.4359,
+    "lng": -112.0136
+  },
+  {
+    "id": "prg",
+    "iata": "PRG",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport de Prague-Václav-Havel",
+      "en": "Prague Václav Havel Airport"
+    },
+    "ville": {
+      "fr": "Prague",
+      "en": "Prague"
+    },
+    "lat": 50.1077,
+    "lng": 14.2675
+  },
+  {
+    "id": "slc",
+    "iata": "SLC",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Salt Lake City",
+      "en": "Salt Lake City International Airport"
+    },
+    "ville": {
+      "fr": "Salt Lake City",
+      "en": "Salt Lake City"
+    },
+    "lat": 40.7867,
+    "lng": -111.982
+  },
+  {
+    "id": "stl",
+    "iata": "STL",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Lambert-Saint-Louis",
+      "en": "Lambert–St. Louis International Airport"
+    },
+    "ville": {
+      "fr": "Saint-Louis",
+      "en": "St. Louis"
+    },
+    "lat": 38.7427,
+    "lng": -90.366
+  },
+  {
+    "id": "waw",
+    "iata": "WAW",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport de Varsovie-Chopin",
+      "en": "Warsaw Chopin Airport"
+    },
+    "ville": {
+      "fr": "Varsovie",
+      "en": "Warsaw"
+    },
+    "lat": 52.171,
+    "lng": 20.9727
+  },
+  {
+    "id": "zrh",
+    "iata": "ZRH",
+    "scalerank": 3,
+    "nom": {
+      "fr": "aéroport international de Zurich",
+      "en": "Zurich Airport"
+    },
+    "ville": {
+      "fr": "Zurich",
+      "en": "Zürich"
+    },
+    "lat": 47.4524,
+    "lng": 8.5622
+  },
+  {
+    "id": "abj",
+    "iata": "ABJ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Félix-Houphouët-Boigny",
+      "en": "Port Bouet Airport"
+    },
+    "ville": {
+      "fr": "Abidjan",
+      "en": "Abidjan"
+    },
+    "lat": 5.2544,
+    "lng": -3.9322
+  },
+  {
+    "id": "aca",
+    "iata": "ACA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international général Juan N. Álvarez",
+      "en": "General Juan N. Álvarez International Airport"
+    },
+    "ville": {
+      "fr": "Acapulco",
+      "en": "Acapulco de Juárez"
+    },
+    "lat": 16.762,
+    "lng": -99.7545
+  },
+  {
+    "id": "acc",
+    "iata": "ACC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Kotoka",
+      "en": "Kotoka International Airport"
+    },
+    "ville": {
+      "fr": "Accra",
+      "en": "Accra"
+    },
+    "lat": 5.607,
+    "lng": -0.1714
+  },
+  {
+    "id": "add",
+    "iata": "ADD",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Bole",
+      "en": "Addis Ababa Bole International Airport"
+    },
+    "ville": {
+      "fr": "Addis-Abeba",
+      "en": "Addis Ababa"
+    },
+    "lat": 8.9817,
+    "lng": 38.7932
+  },
+  {
+    "id": "ade",
+    "iata": "ADE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport d'Aden",
+      "en": "Aden International Airport"
+    },
+    "ville": {
+      "fr": "Aden",
+      "en": "Aden"
+    },
+    "lat": 12.8278,
+    "lng": 45.0306
+  },
+  {
+    "id": "adj",
+    "iata": "ADJ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport civil d'Amman",
+      "en": "Amman Civil Airport"
+    },
+    "ville": {
+      "fr": "Amman",
+      "en": "Amman"
+    },
+    "lat": 31.9742,
+    "lng": 35.9841
+  },
+  {
+    "id": "adl",
+    "iata": "ADL",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international d'Adélaïde",
+      "en": "Adelaide Airport"
+    },
+    "ville": {
+      "fr": "Adélaïde",
+      "en": "Adelaide"
+    },
+    "lat": -34.9406,
+    "lng": 138.5321
+  },
+  {
+    "id": "ala",
+    "iata": "ALA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international d'Almaty",
+      "en": "Almaty International Airport"
+    },
+    "ville": {
+      "fr": "Almaty",
+      "en": "Almaty"
+    },
+    "lat": 43.3465,
+    "lng": 77.012
+  },
+  {
+    "id": "alg",
+    "iata": "ALG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Houari-Boumédiène",
+      "en": "Algiers Houari Boumediene Airport"
+    },
+    "ville": {
+      "fr": "Alger",
+      "en": "Algiers"
+    },
+    "lat": 36.6997,
+    "lng": 3.2121
+  },
+  {
+    "id": "alp",
+    "iata": "ALP",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international d'Alep",
+      "en": "Aleppo International Airport"
+    },
+    "ville": {
+      "fr": "Alep",
+      "en": "Aleppo"
+    },
+    "lat": 36.1846,
+    "lng": 37.2273
+  },
+  {
+    "id": "amd",
+    "iata": "AMD",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Sardar Vallabhbhai Patel",
+      "en": "Sardar Vallabhbhai Patel International Airport"
+    },
+    "ville": {
+      "fr": "Ahmedabad",
+      "en": "Ahmedabad"
+    },
+    "lat": 23.0707,
+    "lng": 72.6209
+  },
+  {
+    "id": "anf",
+    "iata": "ANF",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport d'Antofagasta",
+      "en": "Andrés Sabella Airport"
+    },
+    "ville": {
+      "fr": "Antofagasta",
+      "en": "Antofagasta"
+    },
+    "lat": -23.449,
+    "lng": -70.441
+  },
+  {
+    "id": "arh",
+    "iata": "ARH",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Talagi",
+      "en": "Talagi Airport"
+    },
+    "ville": {
+      "fr": "Arkhangelsk",
+      "en": "Arkhangelsk"
+    },
+    "lat": 64.5967,
+    "lng": 40.7133
+  },
+  {
+    "id": "asb",
+    "iata": "ASB",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport d'Achgabat",
+      "en": "Ashgabat International Airport"
+    },
+    "ville": {
+      "fr": "Achgabat",
+      "en": "Ashgabat"
+    },
+    "lat": 37.9849,
+    "lng": 58.364
+  },
+  {
+    "id": "asm",
+    "iata": "ASM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international d'Asmara",
+      "en": "Asmara International Airport"
+    },
+    "ville": {
+      "fr": "Asmara",
+      "en": "Asmara"
+    },
+    "lat": 15.2936,
+    "lng": 38.9064
+  },
+  {
+    "id": "asu",
+    "iata": "ASU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Silvio Pettirossi",
+      "en": "Silvio Pettirossi International Airport"
+    },
+    "ville": {
+      "fr": "Asuncion",
+      "en": "Asunción"
+    },
+    "lat": -25.2417,
+    "lng": -57.5139
+  },
+  {
+    "id": "bda",
+    "iata": "BDA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international L.F. Wade",
+      "en": "L.F. Wade International Airport"
+    },
+    "ville": {
+      "fr": "Hamilton",
+      "en": "Hamilton"
+    },
+    "lat": 32.3592,
+    "lng": -64.7028
+  },
+  {
+    "id": "beg",
+    "iata": "BEG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Nikola-Tesla de Belgrade",
+      "en": "Belgrade Nikola Tesla Airport"
+    },
+    "ville": {
+      "fr": "Belgrade",
+      "en": "Belgrade"
+    },
+    "lat": 44.8191,
+    "lng": 20.2913
+  },
+  {
+    "id": "bel",
+    "iata": "BEL",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Belém",
+      "en": "Val de Cans International Airport"
+    },
+    "ville": {
+      "fr": "Belém",
+      "en": "Belém"
+    },
+    "lat": -1.3897,
+    "lng": -48.4796
+  },
+  {
+    "id": "bey",
+    "iata": "BEY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Beyrouth - Rafic Hariri",
+      "en": "Beirut–Rafic Hariri International Airport"
+    },
+    "ville": {
+      "fr": "Beyrouth",
+      "en": "Beirut"
+    },
+    "lat": 33.8254,
+    "lng": 35.4931
+  },
+  {
+    "id": "bgo",
+    "iata": "BGO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Flesland de Bergen",
+      "en": "Bergen Airport"
+    },
+    "ville": {
+      "fr": "Bergen",
+      "en": "Bergen"
+    },
+    "lat": 60.2891,
+    "lng": 5.2273
+  },
+  {
+    "id": "bho",
+    "iata": "BHO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Raja Bhoja de Bhopal",
+      "en": "Raja Bhoj Airport"
+    },
+    "ville": {
+      "fr": "Bhopal",
+      "en": "Bhopal"
+    },
+    "lat": 23.2856,
+    "lng": 77.3409
+  },
+  {
+    "id": "bko",
+    "iata": "BKO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Bamako-Sénou",
+      "en": "Bamako-Sénou International Airport"
+    },
+    "ville": {
+      "fr": "Bamako",
+      "en": "Bamako"
+    },
+    "lat": 12.5393,
+    "lng": -7.9473
+  },
+  {
+    "id": "bna",
+    "iata": "BNA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Nashville",
+      "en": "Nashville International Airport"
+    },
+    "ville": {
+      "fr": "Nashville",
+      "en": "Nashville"
+    },
+    "lat": 36.1315,
+    "lng": -86.6693
+  },
+  {
+    "id": "bne",
+    "iata": "BNE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Brisbane",
+      "en": "Brisbane Airport"
+    },
+    "ville": {
+      "fr": "Brisbane",
+      "en": "Brisbane"
+    },
+    "lat": -27.3854,
+    "lng": 153.1203
+  },
+  {
+    "id": "boi",
+    "iata": "BOI",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Boise",
+      "en": "Boise Airport"
+    },
+    "ville": {
+      "fr": "Boise",
+      "en": "Boise"
+    },
+    "lat": 43.569,
+    "lng": -116.2218
+  },
+  {
+    "id": "brw",
+    "iata": "BRW",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aérodrome de Wiley Post-Will Rogers Memorial",
+      "en": "Wiley Post–Will Rogers Memorial Airport"
+    },
+    "ville": {
+      "fr": "Utqiagvik",
+      "en": "Utqiagvik"
+    },
+    "lat": 71.2893,
+    "lng": -156.7718
+  },
+  {
+    "id": "buf",
+    "iata": "BUF",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Buffalo-Niagara",
+      "en": "Buffalo Niagara International Airport"
+    },
+    "ville": {
+      "fr": "Buffalo",
+      "en": "Buffalo"
+    },
+    "lat": 42.934,
+    "lng": -78.732
+  },
+  {
+    "id": "buq",
+    "iata": "BUQ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Bulawayo",
+      "en": "Joshua Mqabuko Nkomo International Airport"
+    },
+    "ville": {
+      "fr": "Bulawayo",
+      "en": "Bulawayo"
+    },
+    "lat": -20.0156,
+    "lng": 28.6226
+  },
+  {
+    "id": "bwn",
+    "iata": "BWN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Bandar Seri Begawan",
+      "en": "Brunei International Airport"
+    },
+    "ville": {
+      "fr": "Bandar Seri Begawan",
+      "en": "Bandar Seri Begawan"
+    },
+    "lat": 4.9455,
+    "lng": 114.9331
+  },
+  {
+    "id": "can",
+    "iata": "CAN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Canton Baiyun",
+      "en": "Guangzhou Baiyun International Airport"
+    },
+    "ville": {
+      "fr": "Canton",
+      "en": "Guangzhou"
+    },
+    "lat": 23.3892,
+    "lng": 113.2975
+  },
+  {
+    "id": "ccp",
+    "iata": "CCP",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Carriel Sur",
+      "en": "Carriel Sur International Airport"
+    },
+    "ville": {
+      "fr": "Concepción",
+      "en": "Concepción"
+    },
+    "lat": -36.7764,
+    "lng": -73.0621
+  },
+  {
+    "id": "ccu",
+    "iata": "CCU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Netaji-Subhash-Chandra-Bose",
+      "en": "Netaji Subhas Chandra Bose International Airport"
+    },
+    "ville": {
+      "fr": "Calcutta",
+      "en": "Kolkata"
+    },
+    "lat": 22.6454,
+    "lng": 88.44
+  },
+  {
+    "id": "ceb",
+    "iata": "CEB",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Mactan-Cebu",
+      "en": "Mactan–Cebu International Airport"
+    },
+    "ville": {
+      "fr": "Cebu",
+      "en": "Cebu City"
+    },
+    "lat": 10.3159,
+    "lng": 123.9791
+  },
+  {
+    "id": "cgp",
+    "iata": "CGP",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Shah Amanat",
+      "en": "Shah Amanat International Airport"
+    },
+    "ville": {
+      "fr": "Chittagong",
+      "en": "Chattogram"
+    },
+    "lat": 22.2456,
+    "lng": 91.8147
+  },
+  {
+    "id": "cgr",
+    "iata": "CGR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Campo Grande",
+      "en": "Campo Grande International Airport"
+    },
+    "ville": {
+      "fr": "Campo Grande",
+      "en": "Campo Grande"
+    },
+    "lat": -20.4573,
+    "lng": -54.669
+  },
+  {
+    "id": "chc",
+    "iata": "CHC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Christchurch",
+      "en": "Christchurch International Airport"
+    },
+    "ville": {
+      "fr": "Christchurch",
+      "en": "Christchurch"
+    },
+    "lat": -43.4885,
+    "lng": 172.5387
+  },
+  {
+    "id": "cky",
+    "iata": "CKY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Conakry",
+      "en": "Conakry International Airport"
+    },
+    "ville": {
+      "fr": "Conakry",
+      "en": "Conakry"
+    },
+    "lat": 9.5742,
+    "lng": -13.6211
+  },
+  {
+    "id": "cle",
+    "iata": "CLE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Cleveland-Hopkins",
+      "en": "Cleveland Hopkins International Airport"
+    },
+    "ville": {
+      "fr": "Cleveland",
+      "en": "Cleveland"
+    },
+    "lat": 41.4112,
+    "lng": -81.8384
+  },
+  {
+    "id": "clo",
+    "iata": "CLO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Alfonso-Bonilla-Aragón",
+      "en": "Alfonso Bonilla Aragón International Airport"
+    },
+    "ville": {
+      "fr": "Cali",
+      "en": "Cali"
+    },
+    "lat": 3.5433,
+    "lng": -76.3851
+  },
+  {
+    "id": "coo",
+    "iata": "COO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Cotonou",
+      "en": "Cadjehoun Airport"
+    },
+    "ville": {
+      "fr": "Cotonou",
+      "en": "Cotonou"
+    },
+    "lat": 6.3582,
+    "lng": 2.3838
+  },
+  {
+    "id": "cor",
+    "iata": "COR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Cordoba",
+      "en": "Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport"
+    },
+    "ville": {
+      "fr": "Córdoba",
+      "en": "Córdoba"
+    },
+    "lat": -31.3157,
+    "lng": -64.2123
+  },
+  {
+    "id": "ctg",
+    "iata": "CTG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Rafael Núñez",
+      "en": "Rafael Núñez International Airport"
+    },
+    "ville": {
+      "fr": "Carthagène des Indes",
+      "en": "Cartagena"
+    },
+    "lat": 10.4449,
+    "lng": -75.5123
+  },
+  {
+    "id": "cun",
+    "iata": "CUN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Cancún",
+      "en": "Cancún International Airport"
+    },
+    "ville": {
+      "fr": "Cancún",
+      "en": "Cancun"
+    },
+    "lat": 21.0402,
+    "lng": -86.8744
+  },
+  {
+    "id": "cuu",
+    "iata": "CUU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international général Roberto Fierro Villalobos",
+      "en": "General Roberto Fierro Villalobos International Airport"
+    },
+    "ville": {
+      "fr": "Chihuahua",
+      "en": "Chihuahua City"
+    },
+    "lat": 28.704,
+    "lng": -105.9692
+  },
+  {
+    "id": "cwb",
+    "iata": "CWB",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Curitiba",
+      "en": "Afonso Pena International Airport"
+    },
+    "ville": {
+      "fr": "Curitiba",
+      "en": "Curitiba"
+    },
+    "lat": -25.536,
+    "lng": -49.1737
+  },
+  {
+    "id": "dac",
+    "iata": "DAC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Shah Jalal",
+      "en": "Shahjalal International Airport"
+    },
+    "ville": {
+      "fr": "Dacca",
+      "en": "Dhaka"
+    },
+    "lat": 23.8481,
+    "lng": 90.4049
+  },
+  {
+    "id": "dkr",
+    "iata": "DKR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Dakar-Léopold Sédar Senghor",
+      "en": "Léopold Sédar Senghor International Airport"
+    },
+    "ville": {
+      "fr": "Dakar",
+      "en": "Dakar"
+    },
+    "lat": 14.7456,
+    "lng": -17.4904
+  },
+  {
+    "id": "drw",
+    "iata": "DRW",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Darwin",
+      "en": "Darwin International Airport"
+    },
+    "ville": {
+      "fr": "Darwin",
+      "en": "Darwin"
+    },
+    "lat": -12.4081,
+    "lng": 130.8775
+  },
+  {
+    "id": "dur",
+    "iata": "DUR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "ancien aéroport international de Durban",
+      "en": "Durban International Airport"
+    },
+    "ville": {
+      "fr": "Durban",
+      "en": "Durban"
+    },
+    "lat": -29.9659,
+    "lng": 30.9457
+  },
+  {
+    "id": "dvo",
+    "iata": "DVO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Francisco Bangoy",
+      "en": "Francisco Bangoy International Airport"
+    },
+    "ville": {
+      "fr": "Davao",
+      "en": "Davao City"
+    },
+    "lat": 7.1305,
+    "lng": 125.6451
+  },
+  {
+    "id": "fbm",
+    "iata": "FBM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Lubumbashi",
+      "en": "Lubumbashi International Airport"
+    },
+    "ville": {
+      "fr": "Lubumbashi",
+      "en": "Lubumbashi"
+    },
+    "lat": -11.5908,
+    "lng": 27.5292
+  },
+  {
+    "id": "fez",
+    "iata": "FEZ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Fès - Saïss",
+      "en": "Fes-Saïss Airport"
+    },
+    "ville": {
+      "fr": "Fès",
+      "en": "Fez"
+    },
+    "lat": 33.9305,
+    "lng": -4.9821
+  },
+  {
+    "id": "fih",
+    "iata": "FIH",
+    "scalerank": 4,
+    "nom": {
+      "fr": "Aéroport international de Ndjili",
+      "en": "International airport of Ndjili"
+    },
+    "ville": {
+      "fr": "Kinshasa",
+      "en": "Kinshasa"
+    },
+    "lat": -4.3892,
+    "lng": 15.4465
+  },
+  {
+    "id": "fna",
+    "iata": "FNA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Lungi",
+      "en": "Lungi International Airport"
+    },
+    "ville": {
+      "fr": "Freetown",
+      "en": "Freetown"
+    },
+    "lat": 8.6154,
+    "lng": -13.2002
+  },
+  {
+    "id": "fnj",
+    "iata": "FNJ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Sunan",
+      "en": "Pyongyang International Airport"
+    },
+    "ville": {
+      "fr": "Pyongyang",
+      "en": "Pyongyang"
+    },
+    "lat": 39.2002,
+    "lng": 125.6753
+  },
+  {
+    "id": "for",
+    "iata": "FOR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Fortaleza",
+      "en": "Pinto Martins – Fortaleza International Airport"
+    },
+    "ville": {
+      "fr": "Fortaleza",
+      "en": "Fortaleza"
+    },
+    "lat": -3.7786,
+    "lng": -38.5407
+  },
+  {
+    "id": "fru",
+    "iata": "FRU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Manas",
+      "en": "Manas International Airport"
+    },
+    "ville": {
+      "fr": "Bichkek",
+      "en": "Bishkek"
+    },
+    "lat": 43.0555,
+    "lng": 74.4688
+  },
+  {
+    "id": "gbe",
+    "iata": "GBE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Gaborone",
+      "en": "Sir Seretse Khama International Airport"
+    },
+    "ville": {
+      "fr": "Gaborone",
+      "en": "Gaborone"
+    },
+    "lat": -24.5581,
+    "lng": 25.9244
+  },
+  {
+    "id": "gdl",
+    "iata": "GDL",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Guadalajara",
+      "en": "Miguel Hidalgo y Costilla Guadalajara International Airport"
+    },
+    "ville": {
+      "fr": "Guadalajara",
+      "en": "Guadalajara"
+    },
+    "lat": 20.5247,
+    "lng": -103.3008
+  },
+  {
+    "id": "gla",
+    "iata": "GLA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Glasgow",
+      "en": "Glasgow Airport"
+    },
+    "ville": {
+      "fr": "Glasgow",
+      "en": "Glasgow"
+    },
+    "lat": 55.8642,
+    "lng": -4.4317
+  },
+  {
+    "id": "gru",
+    "iata": "GRU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de São Paulo-Guarulhos",
+      "en": "São Paulo-Guarulhos International Airport"
+    },
+    "ville": {
+      "fr": "São Paulo",
+      "en": "São Paulo"
+    },
+    "lat": -23.4261,
+    "lng": -46.4818
+  },
+  {
+    "id": "gua",
+    "iata": "GUA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international La Aurora",
+      "en": "La Aurora International Airport"
+    },
+    "ville": {
+      "fr": "Guatemala-Ville",
+      "en": "Guatemala City"
+    },
+    "lat": 14.5882,
+    "lng": -90.5302
+  },
+  {
+    "id": "gye",
+    "iata": "GYE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international José Joaquín de Olmedo",
+      "en": "José Joaquín de Olmedo International Airport"
+    },
+    "ville": {
+      "fr": "Guayaquil",
+      "en": "Guayaquil"
+    },
+    "lat": -2.1583,
+    "lng": -79.887
+  },
+  {
+    "id": "gyn",
+    "iata": "GYN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Goiânia-Santa Genoveva",
+      "en": "Santa Genoveva Airport"
+    },
+    "ville": {
+      "fr": "Goiânia",
+      "en": "Goiânia"
+    },
+    "lat": -16.6324,
+    "lng": -49.2266
+  },
+  {
+    "id": "han",
+    "iata": "HAN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Nội Bài",
+      "en": "Noi Bai International Airport"
+    },
+    "ville": {
+      "fr": "Hanoï",
+      "en": "Hanoi"
+    },
+    "lat": 21.2146,
+    "lng": 105.8038
+  },
+  {
+    "id": "hav",
+    "iata": "HAV",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international José-Martí",
+      "en": "José Martí International Airport"
+    },
+    "ville": {
+      "fr": "La Havane",
+      "en": "Havana"
+    },
+    "lat": 22.9974,
+    "lng": -82.4074
+  },
+  {
+    "id": "hbe",
+    "iata": "HBE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Borg El Arab",
+      "en": "Borg El Arab Airport"
+    },
+    "ville": {
+      "fr": "Alexandrie",
+      "en": "Alexandria"
+    },
+    "lat": 30.9184,
+    "lng": 29.6927
+  },
+  {
+    "id": "hre",
+    "iata": "HRE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international d'Harare",
+      "en": "Harare International Airport"
+    },
+    "ville": {
+      "fr": "Harare",
+      "en": "Harare"
+    },
+    "lat": -17.9228,
+    "lng": 31.1014
+  },
+  {
+    "id": "ifn",
+    "iata": "IFN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Shahid Beheshti",
+      "en": "Isfahan International Airport"
+    },
+    "ville": {
+      "fr": "Ispahan",
+      "en": "Isfahan"
+    },
+    "lat": 32.7461,
+    "lng": 51.8764
+  },
+  {
+    "id": "jed",
+    "iata": "JED",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Roi-Abdelaziz",
+      "en": "King Abdulaziz International Airport"
+    },
+    "ville": {
+      "fr": "Djeddah",
+      "en": "Jeddah"
+    },
+    "lat": 21.6707,
+    "lng": 39.1505
+  },
+  {
+    "id": "kan",
+    "iata": "KAN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "Aéroport international de Mallam Aminu Kano",
+      "en": "Mallam Aminu Kano International Airport"
+    },
+    "ville": {
+      "fr": "Kano",
+      "en": "Kano"
+    },
+    "lat": 12.0457,
+    "lng": 8.5221
+  },
+  {
+    "id": "kbl",
+    "iata": "KBL",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Khwaja Rawash",
+      "en": "Hamid Karzai International Airport"
+    },
+    "ville": {
+      "fr": "Kaboul",
+      "en": "Kabul"
+    },
+    "lat": 34.5634,
+    "lng": 69.2101
+  },
+  {
+    "id": "khg",
+    "iata": "KHG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Kachgar",
+      "en": "Kashgar Airport"
+    },
+    "ville": {
+      "fr": "Kachgar",
+      "en": "Kashgar City"
+    },
+    "lat": 39.538,
+    "lng": 76.013
+  },
+  {
+    "id": "khh",
+    "iata": "KHH",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Kaohsiung",
+      "en": "Kaohsiung International Airport"
+    },
+    "ville": {
+      "fr": "Kaohsiung",
+      "en": "Kaohsiung"
+    },
+    "lat": 22.5717,
+    "lng": 120.3452
+  },
+  {
+    "id": "khi",
+    "iata": "KHI",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Jinnah",
+      "en": "Jinnah International Airport"
+    },
+    "ville": {
+      "fr": "Karachi",
+      "en": "Karachi"
+    },
+    "lat": 24.8985,
+    "lng": 67.1521
+  },
+  {
+    "id": "kin",
+    "iata": "KIN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Norman Manley de Kingston",
+      "en": "Norman Manley International Airport"
+    },
+    "ville": {
+      "fr": "Kingston",
+      "en": "Kingston"
+    },
+    "lat": 17.9376,
+    "lng": -76.7787
+  },
+  {
+    "id": "kiv",
+    "iata": "KIV",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Chișinău",
+      "en": "Chișinău International Airport"
+    },
+    "ville": {
+      "fr": "Chișinău",
+      "en": "Chișinău"
+    },
+    "lat": 46.9342,
+    "lng": 28.936
+  },
+  {
+    "id": "ktm",
+    "iata": "KTM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Tribhuvan de Katmandou",
+      "en": "Tribhuvan International Airport"
+    },
+    "ville": {
+      "fr": "Katmandou",
+      "en": "Kathmandu"
+    },
+    "lat": 27.7003,
+    "lng": 85.3571
+  },
+  {
+    "id": "kwi",
+    "iata": "KWI",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Koweït",
+      "en": "Kuwait International Airport"
+    },
+    "ville": {
+      "fr": "Koweït",
+      "en": "Kuwait City"
+    },
+    "lat": 29.2397,
+    "lng": 47.9715
+  },
+  {
+    "id": "kzn",
+    "iata": "KZN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Kazan",
+      "en": "Kazan International Airport"
+    },
+    "ville": {
+      "fr": "Kazan",
+      "en": "Kazan"
+    },
+    "lat": 55.6081,
+    "lng": 49.2984
+  },
+  {
+    "id": "lad",
+    "iata": "LAD",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Quatro de Fevereiro",
+      "en": "Quatro de Fevereiro Airport"
+    },
+    "ville": {
+      "fr": "Luanda",
+      "en": "Luanda"
+    },
+    "lat": -8.8483,
+    "lng": 13.2348
+  },
+  {
+    "id": "led",
+    "iata": "LED",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Pulkovo",
+      "en": "Pulkovo Airport"
+    },
+    "ville": {
+      "fr": "Saint-Pétersbourg",
+      "en": "Saint Petersburg"
+    },
+    "lat": 59.8054,
+    "lng": 30.3071
+  },
+  {
+    "id": "lhe",
+    "iata": "LHE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Allama Iqbal",
+      "en": "Allama Iqbal International Airport"
+    },
+    "ville": {
+      "fr": "Lahore",
+      "en": "Lahore"
+    },
+    "lat": 31.5206,
+    "lng": 74.4109
+  },
+  {
+    "id": "lim",
+    "iata": "LIM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Jorge Chávez",
+      "en": "Jorge Chávez International Airport"
+    },
+    "ville": {
+      "fr": "Lima",
+      "en": "Lima"
+    },
+    "lat": -12.0237,
+    "lng": -77.1076
+  },
+  {
+    "id": "llw",
+    "iata": "LLW",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Lilongwe",
+      "en": "Lilongwe International Airport"
+    },
+    "ville": {
+      "fr": "Lilongwe",
+      "en": "Lilongwe"
+    },
+    "lat": -13.7886,
+    "lng": 33.7828
+  },
+  {
+    "id": "los",
+    "iata": "LOS",
+    "scalerank": 4,
+    "nom": {
+      "fr": "Aéroport international Murtala-Muhammed",
+      "en": "Murtala Muhammed International Airport"
+    },
+    "ville": {
+      "fr": "Lagos",
+      "en": "Lagos"
+    },
+    "lat": 6.5783,
+    "lng": 3.3211
+  },
+  {
+    "id": "lpb",
+    "iata": "LPB",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international El Alto",
+      "en": "El Alto International Airport"
+    },
+    "ville": {
+      "fr": "La Paz",
+      "en": "La Paz"
+    },
+    "lat": -16.5099,
+    "lng": -68.178
+  },
+  {
+    "id": "lun",
+    "iata": "LUN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Lusaka",
+      "en": "Kenneth Kaunda International Airport"
+    },
+    "ville": {
+      "fr": "Lusaka",
+      "en": "Lusaka"
+    },
+    "lat": -15.3269,
+    "lng": 28.4455
+  },
+  {
+    "id": "lxr",
+    "iata": "LXR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Louxor",
+      "en": "Luxor International Airport"
+    },
+    "ville": {
+      "fr": "Louxor",
+      "en": "Luxor"
+    },
+    "lat": 25.673,
+    "lng": 32.7033
+  },
+  {
+    "id": "maa",
+    "iata": "MAA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Chennai",
+      "en": "Chennai International Airport"
+    },
+    "ville": {
+      "fr": "Chennai",
+      "en": "Chennai"
+    },
+    "lat": 12.9825,
+    "lng": 80.1638
+  },
+  {
+    "id": "mao",
+    "iata": "MAO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Manaus-Eduardo Gomes",
+      "en": "Manaus International Airport"
+    },
+    "ville": {
+      "fr": "Manaus",
+      "en": "Manaus"
+    },
+    "lat": -3.0321,
+    "lng": -60.0461
+  },
+  {
+    "id": "mar",
+    "iata": "MAR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international La Chinita",
+      "en": "La Chinita International Airport"
+    },
+    "ville": {
+      "fr": "Maracaibo",
+      "en": "Maracaibo"
+    },
+    "lat": 10.5558,
+    "lng": -71.7238
+  },
+  {
+    "id": "mba",
+    "iata": "MBA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Moi",
+      "en": "Moi International Airport"
+    },
+    "ville": {
+      "fr": "Mombasa",
+      "en": "Mombasa"
+    },
+    "lat": -4.0327,
+    "lng": 39.6027
+  },
+  {
+    "id": "mde",
+    "iata": "MDE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international José-María-Córdova",
+      "en": "José María Córdova International Airport"
+    },
+    "ville": {
+      "fr": "Medellín",
+      "en": "Medellin"
+    },
+    "lat": 6.171,
+    "lng": -75.427
+  },
+  {
+    "id": "mdz",
+    "iata": "MDZ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Governor Francisco Gabrielli",
+      "en": "Governor Francisco Gabrielli International Airport"
+    },
+    "ville": {
+      "fr": "Mendoza",
+      "en": "Mendoza"
+    },
+    "lat": -32.8278,
+    "lng": -68.7985
+  },
+  {
+    "id": "mem",
+    "iata": "MEM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Memphis",
+      "en": "Memphis International Airport"
+    },
+    "ville": {
+      "fr": "Memphis",
+      "en": "Memphis"
+    },
+    "lat": 35.0444,
+    "lng": -89.9816
+  },
+  {
+    "id": "mga",
+    "iata": "MGA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Managua",
+      "en": "Augusto C. Sandino International Airport"
+    },
+    "ville": {
+      "fr": "Managua",
+      "en": "Managua"
+    },
+    "lat": 12.1446,
+    "lng": -86.1713
+  },
+  {
+    "id": "mhd",
+    "iata": "MHD",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Shahid Hashemi Nejad",
+      "en": "Mashhad International Airport"
+    },
+    "ville": {
+      "fr": "Mechhed",
+      "en": "Mashhad"
+    },
+    "lat": 36.2276,
+    "lng": 59.6422
+  },
+  {
+    "id": "mia",
+    "iata": "MIA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Miami",
+      "en": "Miami International Airport"
+    },
+    "ville": {
+      "fr": "Miami",
+      "en": "Miami"
+    },
+    "lat": 25.7949,
+    "lng": -80.279
+  },
+  {
+    "id": "mid",
+    "iata": "MID",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Mérida Manuel Crecencio Rejón",
+      "en": "Manuel Crescencio Rejón International Airport"
+    },
+    "ville": {
+      "fr": "Mérida",
+      "en": "Mérida"
+    },
+    "lat": 20.9339,
+    "lng": -89.663
+  },
+  {
+    "id": "mla",
+    "iata": "MLA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Malte",
+      "en": "Malta International Airport"
+    },
+    "ville": {
+      "fr": "La Valette",
+      "en": "Valletta"
+    },
+    "lat": 35.8489,
+    "lng": 14.4953
+  },
+  {
+    "id": "mle",
+    "iata": "MLE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Malé",
+      "en": "Velana International Airport"
+    },
+    "ville": {
+      "fr": "Malé",
+      "en": "Malé"
+    },
+    "lat": 4.1887,
+    "lng": 73.5274
+  },
+  {
+    "id": "msu",
+    "iata": "MSU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Maseru",
+      "en": "Moshoeshoe I International Airport"
+    },
+    "ville": {
+      "fr": "Maseru",
+      "en": "Maseru"
+    },
+    "lat": -29.4556,
+    "lng": 27.5592
+  },
+  {
+    "id": "msy",
+    "iata": "MSY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Louis Armstrong de La Nouvelle-Orléans",
+      "en": "Louis Armstrong New Orleans International Airport"
+    },
+    "ville": {
+      "fr": "La Nouvelle-Orléans",
+      "en": "New Orleans"
+    },
+    "lat": 29.9851,
+    "lng": -90.2567
+  },
+  {
+    "id": "mux",
+    "iata": "MUX",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Multan",
+      "en": "Multan International Airport"
+    },
+    "ville": {
+      "fr": "Multan",
+      "en": "Multan"
+    },
+    "lat": 30.1951,
+    "lng": 71.419
+  },
+  {
+    "id": "mvd",
+    "iata": "MVD",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Carrasco",
+      "en": "Carrasco International Airport"
+    },
+    "ville": {
+      "fr": "Montevideo",
+      "en": "Montevideo"
+    },
+    "lat": -34.841,
+    "lng": -56.0266
+  },
+  {
+    "id": "mzt",
+    "iata": "MZT",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international général Rafael Buelna",
+      "en": "General Rafael Buelna International Airport"
+    },
+    "ville": {
+      "fr": "Mazatlán",
+      "en": "Juarez"
+    },
+    "lat": 23.1666,
+    "lng": -106.27
+  },
+  {
+    "id": "nas",
+    "iata": "NAS",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Lynden Pindling",
+      "en": "Lynden Pindling International Airport"
+    },
+    "ville": {
+      "fr": "Nassau",
+      "en": "Nassau"
+    },
+    "lat": 25.0487,
+    "lng": -77.4648
+  },
+  {
+    "id": "ndj",
+    "iata": "NDJ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de N'Djaména",
+      "en": "N'Djamena International Airport"
+    },
+    "ville": {
+      "fr": "N'Djaména",
+      "en": "N'Djamena"
+    },
+    "lat": 12.1295,
+    "lng": 15.033
+  },
+  {
+    "id": "ngo",
+    "iata": "NGO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international du Chūbu",
+      "en": "Chubu Centrair International Airport"
+    },
+    "ville": {
+      "fr": "Tsu",
+      "en": "Tsu"
+    },
+    "lat": 34.859,
+    "lng": 136.8148
+  },
+  {
+    "id": "nim",
+    "iata": "NIM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Diori Hamani",
+      "en": "Diori Hamani International Airport"
+    },
+    "ville": {
+      "fr": "Niamey",
+      "en": "Niamey"
+    },
+    "lat": 13.4768,
+    "lng": 2.1773
+  },
+  {
+    "id": "nov",
+    "iata": "NOV",
+    "scalerank": 4,
+    "nom": {
+      "fr": "Aéroport d'Albano Machado",
+      "en": "Albano Machado Airport"
+    },
+    "ville": {
+      "fr": "Huambo",
+      "en": "Huambo"
+    },
+    "lat": -12.8025,
+    "lng": 15.7498
+  },
+  {
+    "id": "nrt",
+    "iata": "NRT",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Narita",
+      "en": "Narita International Airport"
+    },
+    "ville": {
+      "fr": "Tokyo",
+      "en": "Tokyo"
+    },
+    "lat": 35.7641,
+    "lng": 140.3844
+  },
+  {
+    "id": "nsi",
+    "iata": "NSI",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Yaoundé-Nsimalen",
+      "en": "Yaoundé Nsimalen International Airport"
+    },
+    "ville": {
+      "fr": "Yaoundé",
+      "en": "Yaoundé"
+    },
+    "lat": 3.7148,
+    "lng": 11.548
+  },
+  {
+    "id": "ntr",
+    "iata": "NTR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "Aéroport International del Norte",
+      "en": "Del Norte International Airport"
+    },
+    "ville": {
+      "fr": "Monterrey",
+      "en": "Monterrey"
+    },
+    "lat": 25.8599,
+    "lng": -100.2384
+  },
+  {
+    "id": "okd",
+    "iata": "OKD",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport d'Okadama",
+      "en": "Okadama Airport"
+    },
+    "ville": {
+      "fr": "Sapporo",
+      "en": "Sapporo"
+    },
+    "lat": 43.1106,
+    "lng": 141.3821
+  },
+  {
+    "id": "oma",
+    "iata": "OMA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Eppley d'Omaha",
+      "en": "Eppley Airfield"
+    },
+    "ville": {
+      "fr": "Omaha",
+      "en": "Omaha"
+    },
+    "lat": 41.2997,
+    "lng": -95.8994
+  },
+  {
+    "id": "ome",
+    "iata": "OME",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aérodrome de Nome",
+      "en": "Nome Airport"
+    },
+    "ville": {
+      "fr": "Nome",
+      "en": "Nome"
+    },
+    "lat": 64.5072,
+    "lng": -165.4416
+  },
+  {
+    "id": "ory",
+    "iata": "ORY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Paris-Orly",
+      "en": "Orly Airport"
+    },
+    "ville": {
+      "fr": "Paris",
+      "en": "Paris"
+    },
+    "lat": 48.7313,
+    "lng": 2.3674
+  },
+  {
+    "id": "oua",
+    "iata": "OUA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Ouagadougou",
+      "en": "Ouagadougou Airport"
+    },
+    "ville": {
+      "fr": "Ouagadougou",
+      "en": "Ouagadougou"
+    },
+    "lat": 12.3536,
+    "lng": -1.5138
+  },
+  {
+    "id": "oxb",
+    "iata": "OXB",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Osvaldo Vieira de Bissau",
+      "en": "Osvaldo Vieira International Airport"
+    },
+    "ville": {
+      "fr": "Bissau",
+      "en": "Bissau"
+    },
+    "lat": 11.8889,
+    "lng": -15.6512
+  },
+  {
+    "id": "pap",
+    "iata": "PAP",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport International Toussaint Louverture",
+      "en": "Toussaint Louverture International Airport"
+    },
+    "ville": {
+      "fr": "Port-au-Prince",
+      "en": "Port-au-Prince"
+    },
+    "lat": 18.5757,
+    "lng": -72.2945
+  },
+  {
+    "id": "pbc",
+    "iata": "PBC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Puebla",
+      "en": "Hermanos Serdán International Airport"
+    },
+    "ville": {
+      "fr": "Puebla",
+      "en": "Puebla City"
+    },
+    "lat": 19.1638,
+    "lng": -98.3758
+  },
+  {
+    "id": "pdx",
+    "iata": "PDX",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Portland",
+      "en": "Portland International Airport"
+    },
+    "ville": {
+      "fr": "Portland",
+      "en": "Portland"
+    },
+    "lat": 45.589,
+    "lng": -122.5927
+  },
+  {
+    "id": "per",
+    "iata": "PER",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Perth",
+      "en": "Perth Airport"
+    },
+    "ville": {
+      "fr": "Perth",
+      "en": "Perth"
+    },
+    "lat": -31.9411,
+    "lng": 115.9742
+  },
+  {
+    "id": "plz",
+    "iata": "PLZ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Port Elizabeth",
+      "en": "Chief Dawid Stuurman International Airport"
+    },
+    "ville": {
+      "fr": "Port Elizabeth",
+      "en": "Port Elizabeth"
+    },
+    "lat": -33.9841,
+    "lng": 25.6118
+  },
+  {
+    "id": "pmc",
+    "iata": "PMC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport El Tepual de Puerto Montt",
+      "en": "El Tepual Airport"
+    },
+    "ville": {
+      "fr": "Puerto Montt",
+      "en": "Puerto Montt"
+    },
+    "lat": -41.4334,
+    "lng": -73.0984
+  },
+  {
+    "id": "pnh",
+    "iata": "PNH",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Phnom Penh",
+      "en": "Phnom Penh International Airport"
+    },
+    "ville": {
+      "fr": "Phnom Penh",
+      "en": "Phnom Penh"
+    },
+    "lat": 11.5526,
+    "lng": 104.845
+  },
+  {
+    "id": "pnq",
+    "iata": "PNQ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Pune",
+      "en": "Pune Airport"
+    },
+    "ville": {
+      "fr": "Pune",
+      "en": "Pune"
+    },
+    "lat": 18.5792,
+    "lng": 73.909
+  },
+  {
+    "id": "poa",
+    "iata": "POA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Salgado Filho",
+      "en": "Salgado Filho International Airport"
+    },
+    "ville": {
+      "fr": "Porto Alegre",
+      "en": "Porto Alegre"
+    },
+    "lat": -29.9902,
+    "lng": -51.177
+  },
+  {
+    "id": "pom",
+    "iata": "POM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport Jacksons de Port Moresby",
+      "en": "Jacksons International Airport"
+    },
+    "ville": {
+      "fr": "Port Moresby",
+      "en": "Port Moresby"
+    },
+    "lat": -9.4387,
+    "lng": 147.2113
+  },
+  {
+    "id": "pty",
+    "iata": "PTY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tocumen",
+      "en": "Tocumen International Airport"
+    },
+    "ville": {
+      "fr": "Panama",
+      "en": "Panama City"
+    },
+    "lat": 9.0669,
+    "lng": -79.3871
+  },
+  {
+    "id": "puq",
+    "iata": "PUQ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Presidente Carlos Ibáñez del Campo",
+      "en": "Presidente Carlos Ibáñez del Campo International Airport"
+    },
+    "ville": {
+      "fr": "Punta Arenas",
+      "en": "Punta Arenas"
+    },
+    "lat": -53.0051,
+    "lng": -70.8431
+  },
+  {
+    "id": "pvg",
+    "iata": "PVG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Shanghai-Pudong",
+      "en": "Shanghai Pudong International Airport"
+    },
+    "ville": {
+      "fr": "Shanghai",
+      "en": "Shanghai"
+    },
+    "lat": 31.1523,
+    "lng": 121.8015
+  },
+  {
+    "id": "pzu",
+    "iata": "PZU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Port-Soudan",
+      "en": "Port Sudan New International Airport"
+    },
+    "ville": {
+      "fr": "Port-Soudan",
+      "en": "Port Sudan"
+    },
+    "lat": 19.4341,
+    "lng": 37.2387
+  },
+  {
+    "id": "rdu",
+    "iata": "RDU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Raleigh-Durham",
+      "en": "Raleigh–Durham International Airport"
+    },
+    "ville": {
+      "fr": "Raleigh",
+      "en": "Raleigh"
+    },
+    "lat": 35.8752,
+    "lng": -78.7914
+  },
+  {
+    "id": "rec",
+    "iata": "REC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Recife",
+      "en": "Recife/Guararapes–Gilberto Freyre International Airport"
+    },
+    "ville": {
+      "fr": "Recife",
+      "en": "Recife"
+    },
+    "lat": -8.1316,
+    "lng": -34.9183
+  },
+  {
+    "id": "rek",
+    "iata": "REK",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Reykjavik",
+      "en": "Reykjavík Airport"
+    },
+    "ville": {
+      "fr": "Reykjavik",
+      "en": "Reykjavík"
+    },
+    "lat": 64.1319,
+    "lng": -21.9466
+  },
+  {
+    "id": "rgn",
+    "iata": "RGN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Yangon",
+      "en": "Yangon International Airport"
+    },
+    "ville": {
+      "fr": "Rangoun",
+      "en": "Yangon"
+    },
+    "lat": 16.9012,
+    "lng": 96.1342
+  },
+  {
+    "id": "rix",
+    "iata": "RIX",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Riga",
+      "en": "Riga International Airport"
+    },
+    "ville": {
+      "fr": "Riga",
+      "en": "Riga"
+    },
+    "lat": 56.922,
+    "lng": 23.9794
+  },
+  {
+    "id": "sah",
+    "iata": "SAH",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international El Rahaba",
+      "en": "Sana'a International Airport"
+    },
+    "ville": {
+      "fr": "Sanaa",
+      "en": "Sanaa"
+    },
+    "lat": 15.4739,
+    "lng": 44.2246
+  },
+  {
+    "id": "sda",
+    "iata": "SDA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Bagdad",
+      "en": "Baghdad International Airport"
+    },
+    "ville": {
+      "fr": "Bagdad",
+      "en": "Baghdad"
+    },
+    "lat": 33.2682,
+    "lng": 44.2289
+  },
+  {
+    "id": "sdq",
+    "iata": "SDQ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Las Américas",
+      "en": "Las Américas International Airport"
+    },
+    "ville": {
+      "fr": "Saint-Domingue",
+      "en": "Santo Domingo"
+    },
+    "lat": 18.4302,
+    "lng": -69.6765
+  },
+  {
+    "id": "sez",
+    "iata": "SEZ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international des Seychelles",
+      "en": "Seychelles International Airport"
+    },
+    "ville": {
+      "fr": "Victoria",
+      "en": "Victoria"
+    },
+    "lat": -4.6711,
+    "lng": 55.5116
+  },
+  {
+    "id": "sgn",
+    "iata": "SGN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tân Sơn Nhất",
+      "en": "Tan Son Nhat International Airport"
+    },
+    "ville": {
+      "fr": "Hô Chi Minh-Ville",
+      "en": "Ho Chi Minh City"
+    },
+    "lat": 10.8163,
+    "lng": 106.6642
+  },
+  {
+    "id": "skg",
+    "iata": "SKG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Thessalonique «Makédonia»",
+      "en": "Thessaloniki Airport \"Makedonia\""
+    },
+    "ville": {
+      "fr": "Thessalonique",
+      "en": "Thessaloniki"
+    },
+    "lat": 40.5239,
+    "lng": 22.9764
+  },
+  {
+    "id": "sko",
+    "iata": "SKO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "Aéroport international Sultan Aboubakar III",
+      "en": "Sadiq Abubakar III International Airport"
+    },
+    "ville": {
+      "fr": "Sokoto",
+      "en": "Sokoto"
+    },
+    "lat": 12.9175,
+    "lng": 5.2002
+  },
+  {
+    "id": "sof",
+    "iata": "SOF",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Sofia",
+      "en": "Sofia Airport"
+    },
+    "ville": {
+      "fr": "Sofia",
+      "en": "Sofia"
+    },
+    "lat": 42.6892,
+    "lng": 23.4025
+  },
+  {
+    "id": "ssa",
+    "iata": "SSA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Salvador",
+      "en": "Deputado Luís Eduardo Magalhães International Airport"
+    },
+    "ville": {
+      "fr": "Salvador",
+      "en": "Salvador"
+    },
+    "lat": -12.9144,
+    "lng": -38.3348
+  },
+  {
+    "id": "stv",
+    "iata": "STV",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aérodrome de Surat",
+      "en": "Surat Airport"
+    },
+    "ville": {
+      "fr": "Surate",
+      "en": "Surat"
+    },
+    "lat": 21.1205,
+    "lng": 72.7424
+  },
+  {
+    "id": "suv",
+    "iata": "SUV",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Suva-Nausori",
+      "en": "Nausori International Airport"
+    },
+    "ville": {
+      "fr": "Suva",
+      "en": "Suva"
+    },
+    "lat": -18.0459,
+    "lng": 178.56
+  },
+  {
+    "id": "syz",
+    "iata": "SYZ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Shahid Dastghaib",
+      "en": "Shiraz International Airport"
+    },
+    "ville": {
+      "fr": "Chiraz",
+      "en": "Shiraz"
+    },
+    "lat": 29.5458,
+    "lng": 52.5898
+  },
+  {
+    "id": "tam",
+    "iata": "TAM",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tampico",
+      "en": "General Francisco Javier Mina International Airport"
+    },
+    "ville": {
+      "fr": "Tampico",
+      "en": "Ciudad Madero Tamaulipas"
+    },
+    "lat": 22.2893,
+    "lng": -97.8698
+  },
+  {
+    "id": "tas",
+    "iata": "TAS",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tachkent",
+      "en": "Tashkent International Airport"
+    },
+    "ville": {
+      "fr": "Tachkent",
+      "en": "Tashkent"
+    },
+    "lat": 41.2622,
+    "lng": 69.2666
+  },
+  {
+    "id": "tbu",
+    "iata": "TBU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Fuaʻamotu",
+      "en": "Fuaʻamotu International Airport"
+    },
+    "ville": {
+      "fr": "Nukuʻalofa",
+      "en": "Nuku'alofa"
+    },
+    "lat": -21.2486,
+    "lng": -175.1356
+  },
+  {
+    "id": "tgu",
+    "iata": "TGU",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Toncontín",
+      "en": "Toncontín International Airport"
+    },
+    "ville": {
+      "fr": "Tegucigalpa",
+      "en": "Tegucigalpa"
+    },
+    "lat": 14.06,
+    "lng": -87.2192
+  },
+  {
+    "id": "thr",
+    "iata": "THR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Mehrabad",
+      "en": "Mehrabad International Airport"
+    },
+    "ville": {
+      "fr": "Téhéran",
+      "en": "Tehran"
+    },
+    "lat": 35.6914,
+    "lng": 51.3208
+  },
+  {
+    "id": "tia",
+    "iata": "TIA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tirana",
+      "en": "Tirana International Airport Nënë Tereza"
+    },
+    "ville": {
+      "fr": "Tirana",
+      "en": "Tirana"
+    },
+    "lat": 41.4209,
+    "lng": 19.715
+  },
+  {
+    "id": "tij",
+    "iata": "TIJ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tijuana",
+      "en": "Tijuana International Airport"
+    },
+    "ville": {
+      "fr": "Tijuana",
+      "en": "Tijuana"
+    },
+    "lat": 32.5461,
+    "lng": -116.9755
+  },
+  {
+    "id": "tlc",
+    "iata": "TLC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Adolfo López Mateos",
+      "en": "Lic. Adolfo López Mateos International Airport"
+    },
+    "ville": {
+      "fr": "Toluca",
+      "en": "Toluca"
+    },
+    "lat": 19.3387,
+    "lng": -99.5706
+  },
+  {
+    "id": "tll",
+    "iata": "TLL",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tallinn",
+      "en": "Tallinn Airport"
+    },
+    "ville": {
+      "fr": "Tallinn",
+      "en": "Tallinn"
+    },
+    "lat": 59.4165,
+    "lng": 24.799
+  },
+  {
+    "id": "tlv",
+    "iata": "TLV",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international David-Ben-Gourion",
+      "en": "Ben Gurion Airport"
+    },
+    "ville": {
+      "fr": "Tel Aviv",
+      "en": "Tel Aviv"
+    },
+    "lat": 32.0007,
+    "lng": 34.8708
+  },
+  {
+    "id": "tms",
+    "iata": "TMS",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Sao Tomé",
+      "en": "São Tomé International Airport"
+    },
+    "ville": {
+      "fr": "São Tomé",
+      "en": "São Tomé"
+    },
+    "lat": 0.3747,
+    "lng": 6.7128
+  },
+  {
+    "id": "tnr",
+    "iata": "TNR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport d'Ivato/Antananarivo",
+      "en": "Ivato Airport"
+    },
+    "ville": {
+      "fr": "Antananarivo",
+      "en": "Antananarivo"
+    },
+    "lat": -18.7993,
+    "lng": 47.4754
+  },
+  {
+    "id": "tos",
+    "iata": "TOS",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Tromsø",
+      "en": "Tromsø Airport"
+    },
+    "ville": {
+      "fr": "Tromsø",
+      "en": "Tromsø"
+    },
+    "lat": 69.6797,
+    "lng": 18.9073
+  },
+  {
+    "id": "tpa",
+    "iata": "TPA",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Tampa",
+      "en": "Tampa International Airport"
+    },
+    "ville": {
+      "fr": "Tampa",
+      "en": "Tampa"
+    },
+    "lat": 27.98,
+    "lng": -82.5348
+  },
+  {
+    "id": "uio",
+    "iata": "UIO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Mariscal Sucre",
+      "en": "Mariscal Sucre International Airport"
+    },
+    "ville": {
+      "fr": "Quito",
+      "en": "Quito"
+    },
+    "lat": -0.1456,
+    "lng": -78.49
+  },
+  {
+    "id": "ver",
+    "iata": "VER",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Véracruz",
+      "en": "General Heriberto Jara International Airport"
+    },
+    "ville": {
+      "fr": "Veracruz",
+      "en": "Veracruz"
+    },
+    "lat": 19.1424,
+    "lng": -96.1836
+  },
+  {
+    "id": "vln",
+    "iata": "VLN",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Arturo Michelena",
+      "en": "Arturo Michelena International Airport"
+    },
+    "ville": {
+      "fr": "Valencia",
+      "en": "Valencia"
+    },
+    "lat": 10.154,
+    "lng": -67.9224
+  },
+  {
+    "id": "vno",
+    "iata": "VNO",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Vilnius",
+      "en": "Vilnius Airport"
+    },
+    "ville": {
+      "fr": "Vilnius",
+      "en": "Vilnius"
+    },
+    "lat": 54.6431,
+    "lng": 25.2807
+  },
+  {
+    "id": "vog",
+    "iata": "VOG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Volgograd",
+      "en": "Volgograd International Airport"
+    },
+    "ville": {
+      "fr": "Volgograd",
+      "en": "Volgograd"
+    },
+    "lat": 48.7917,
+    "lng": 44.3548
+  },
+  {
+    "id": "vte",
+    "iata": "VTE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Wattay",
+      "en": "Wattay International Airport"
+    },
+    "ville": {
+      "fr": "Vientiane",
+      "en": "Vientiane"
+    },
+    "lat": 17.9755,
+    "lng": 102.5682
+  },
+  {
+    "id": "vvi",
+    "iata": "VVI",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Viru Viru",
+      "en": "Viru Viru International Airport"
+    },
+    "ville": {
+      "fr": "Santa Cruz de la Sierra",
+      "en": "Santa Cruz de la Sierra"
+    },
+    "lat": -17.6479,
+    "lng": -63.1404
+  },
+  {
+    "id": "wlg",
+    "iata": "WLG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Wellington",
+      "en": "Wellington International Airport"
+    },
+    "ville": {
+      "fr": "Wellington",
+      "en": "Wellington"
+    },
+    "lat": -41.329,
+    "lng": 174.8117
+  },
+  {
+    "id": "xiy",
+    "iata": "XIY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Xi'an Xianyang",
+      "en": "Xi'an Xianyang International Airport"
+    },
+    "ville": {
+      "fr": "Xi'an",
+      "en": "Xi'an"
+    },
+    "lat": 34.4429,
+    "lng": 108.7558
+  },
+  {
+    "id": "yow",
+    "iata": "YOW",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Macdonald-Cartier d'Ottawa",
+      "en": "Ottawa Macdonald-Cartier International Airport"
+    },
+    "ville": {
+      "fr": "Ottawa",
+      "en": "Ottawa"
+    },
+    "lat": 45.3201,
+    "lng": -75.6649
+  },
+  {
+    "id": "ypr",
+    "iata": "YPR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Prince Rupert",
+      "en": "Prince Rupert Airport"
+    },
+    "ville": {
+      "fr": "Prince Rupert",
+      "en": "Prince Rupert"
+    },
+    "lat": 54.292,
+    "lng": -130.4456
+  },
+  {
+    "id": "yqb",
+    "iata": "YQB",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Jean-Lesage de Québec",
+      "en": "Québec City Jean Lesage International Airport"
+    },
+    "ville": {
+      "fr": "Québec",
+      "en": "Quebec City"
+    },
+    "lat": 46.7916,
+    "lng": -71.3839
+  },
+  {
+    "id": "yqg",
+    "iata": "YQG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Windsor",
+      "en": "Windsor International Airport"
+    },
+    "ville": {
+      "fr": "Détroit",
+      "en": "Detroit"
+    },
+    "lat": 42.2659,
+    "lng": -82.9601
+  },
+  {
+    "id": "yqr",
+    "iata": "YQR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Regina",
+      "en": "Regina International Airport"
+    },
+    "ville": {
+      "fr": "Regina",
+      "en": "Regina"
+    },
+    "lat": 50.4332,
+    "lng": -104.6554
+  },
+  {
+    "id": "yqt",
+    "iata": "YQT",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Thunder Bay",
+      "en": "Thunder Bay International Airport"
+    },
+    "ville": {
+      "fr": "Thunder Bay",
+      "en": "Thunder Bay"
+    },
+    "lat": 48.3719,
+    "lng": -89.3121
+  },
+  {
+    "id": "yul",
+    "iata": "YUL",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international Pierre-Elliott-Trudeau de Montréal",
+      "en": "Montréal–Pierre Elliott Trudeau International Airport"
+    },
+    "ville": {
+      "fr": "Montréal",
+      "en": "Montreal"
+    },
+    "lat": 45.4584,
+    "lng": -73.7493
+  },
+  {
+    "id": "yvr",
+    "iata": "YVR",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Vancouver",
+      "en": "Vancouver International Airport"
+    },
+    "ville": {
+      "fr": "Vancouver",
+      "en": "Vancouver"
+    },
+    "lat": 49.1936,
+    "lng": -123.1809
+  },
+  {
+    "id": "ywg",
+    "iata": "YWG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international James Armstrong Richardson de Winnipeg",
+      "en": "Winnipeg James Armstrong Richardson International Airport"
+    },
+    "ville": {
+      "fr": "Winnipeg",
+      "en": "Winnipeg"
+    },
+    "lat": 49.9033,
+    "lng": -97.2268
+  },
+  {
+    "id": "yxe",
+    "iata": "YXE",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport John G. Diefenbaker",
+      "en": "Saskatoon John G. Diefenbaker International Airport"
+    },
+    "ville": {
+      "fr": "Saskatoon",
+      "en": "Saskatoon"
+    },
+    "lat": 52.1701,
+    "lng": -106.6902
+  },
+  {
+    "id": "yxy",
+    "iata": "YXY",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Whitehorse",
+      "en": "Erik Nielsen Whitehorse International Airport"
+    },
+    "ville": {
+      "fr": "Whitehorse",
+      "en": "Whitehorse"
+    },
+    "lat": 60.7142,
+    "lng": -135.0762
+  },
+  {
+    "id": "yyc",
+    "iata": "YYC",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Calgary",
+      "en": "Calgary International Airport"
+    },
+    "ville": {
+      "fr": "Calgary",
+      "en": "Calgary"
+    },
+    "lat": 51.1309,
+    "lng": -114.0106
+  },
+  {
+    "id": "yyg",
+    "iata": "YYG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Charlottetown",
+      "en": "Charlottetown Airport"
+    },
+    "ville": {
+      "fr": "Charlottetown",
+      "en": "Charlottetown"
+    },
+    "lat": 46.2858,
+    "lng": -63.1312
+  },
+  {
+    "id": "yyq",
+    "iata": "YYQ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Churchill",
+      "en": "Churchill Airport"
+    },
+    "ville": {
+      "fr": "Churchill",
+      "en": "Churchill"
+    },
+    "lat": 58.7497,
+    "lng": -94.0814
+  },
+  {
+    "id": "yyt",
+    "iata": "YYT",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de St. John's",
+      "en": "St. John's International Airport"
+    },
+    "ville": {
+      "fr": "Saint-Jean de Terre-Neuve",
+      "en": "St. John's"
+    },
+    "lat": 47.6131,
+    "lng": -52.7433
+  },
+  {
+    "id": "yzf",
+    "iata": "YZF",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Yellowknife",
+      "en": "Yellowknife Airport"
+    },
+    "ville": {
+      "fr": "Yellowknife",
+      "en": "Yellowknife"
+    },
+    "lat": 62.4707,
+    "lng": -114.4378
+  },
+  {
+    "id": "zag",
+    "iata": "ZAG",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport de Zagreb",
+      "en": "Zagreb Airport"
+    },
+    "ville": {
+      "fr": "Zagreb",
+      "en": "Zagreb"
+    },
+    "lat": 45.7333,
+    "lng": 16.0615
+  },
+  {
+    "id": "znz",
+    "iata": "ZNZ",
+    "scalerank": 4,
+    "nom": {
+      "fr": "aéroport international de Zanzibar",
+      "en": "Abeid Amani Karume International Airport"
+    },
+    "ville": {
+      "fr": "Zanzibar",
+      "en": "Zanzibar City"
+    },
+    "lat": -6.2186,
+    "lng": 39.2223
+  }
+]
+ /*[
   {id:"atl", iata:"ATL", nom_en:"Hartsfield–Jackson Atlanta International Airport", nom_fr:"Aéroport international Hartsfield-Jackson d'Atlanta", ville:"Atlanta", pays:"États-Unis", region:"Amérique du Nord", lat:33.6405, lng:-84.4254, x:569.0, y:243.0},
   {id:"dxb", iata:"DXB", nom_en:"Dubai International Airport", nom_fr:"Aéroport international de Dubaï", ville:"Dubaï", pays:"Émirats arabes unis", region:"Asie", lat:25.2526, lng:55.3541, x:1293.4, y:301.2},
   {id:"hnd", iata:"HND", nom_en:"Tokyo International Airport", nom_fr:"Aéroport international de Tokyo-Haneda", ville:"Tokyo", pays:"Japon", region:"Asie", lat:35.5491, lng:139.784, x:1706.5, y:230.1},
@@ -139872,7 +144120,7 @@ const L_airports = [
   {id:"akl", iata:"AKL", nom_en:"Auckland Airport", nom_fr:"Aéroport d'Auckland", ville:"Auckland", pays:"Nouvelle-Zélande", region:"Océanie", lat:-37.0064, lng:174.7917, x:1876.2, y:753.6},
   {id:"cgk", iata:"CGK", nom_en:"Soekarno–Hatta International Airport", nom_fr:"Aéroport international de Jakarta", ville:"Jakarta", pays:"Indonésie", region:"Asie", lat:-6.1266, lng:106.6543, x:1590.9, y:532.8},
   {id:"jed", iata:"JED", nom_en:"King Abdulaziz International Airport", nom_fr:"Aéroport international Roi-Abdelaziz", ville:"Djeddah", pays:"Arabie saoudite", region:"Asie", lat:21.6707, lng:39.1505, x:1210.1, y:326.8}
-]
+]*/
 
 
 const L_boats =  [
@@ -144983,221 +149231,6 @@ const L_sommets = [
   { "nom": "Thabana Ntlenyana", "lat": -29.4667, "lon": 29.2667, "id": "mt-thabana-ntlenyana", "alt_m": 3482 },
   { "nom": "mont Hood", "lat": 45.3736, "lon": -121.6959, "id": "mt-mont-hood", "alt_m": 3426 }
 ];
-
-
-function createCityLabels(svg, cities, opts = {}) {
-  const o = Object.assign({
-    nameKey: 'nom', xKey: 'x', yKey: 'y',
-    criterionKey: 'population', capitalKey: 'capitale',criterionOrder: 'desc',
-    sizes: [13, 11.5, 9.5],   // px écran : [capitale, palier 1, palier 2]
-    offset: 5,                // px entre le point et le bas du texte
-    pad: 3,                   // marge anti-chevauchement (px)
-    scale: 'log',             // 'log' | 'linear' pour définir les paliers
-    minInterval: 90,          // ms mini entre deux recalculs de collisions
-    fontFamily: null,         // null = hérite du SVG
-    fontWeight: 600,
-    parent: null              // <g> d'insertion (par défaut : svg)
-  }, opts);
-
-  // ---------- style (une seule fois) ----------
-  if (!document.getElementById('city-labels-css')) {
-    const st = document.createElement('style');
-    st.id = 'city-labels-css';
-    st.textContent = `
-.city-labels{pointer-events:none;user-select:none;-webkit-user-select:none}
-.city-labels text{
-  text-anchor:middle;
-  fill:var(--city-fill,#1b1b1b);
-  stroke:var(--city-halo,rgba(255,255,255,.9));
-  stroke-width:calc(3px / var(--k));
-  stroke-linejoin:round;paint-order:stroke fill;
-  transform:translateY(calc(-1 * var(--off) / var(--k)));
-  opacity:0;visibility:hidden;
-  transition:opacity .25s ease,visibility 0s linear .25s}
-.city-labels text.on{opacity:1;visibility:visible;transition:opacity .25s ease,visibility 0s}
-.city-labels .t0{font-size:calc(var(--fs0) / var(--k))}
-.city-labels .t1{font-size:calc(var(--fs1) / var(--k))}
-.city-labels .t2{font-size:calc(var(--fs2) / var(--k))}`;
-    document.head.appendChild(st);
-  }
-
-   // ---------- accès aux champs : clé, liste de clés (1re définie) ou fonction ----------
-  const getter = s =>
-    s == null ? () => undefined
-    : typeof s === 'function' ? s
-    : Array.isArray(s) ? c => { for (const k of s) if (c[k] != null && c[k] !== '') return c[k]; }
-    : c => c[s];
-
-  const gName = getter(o.nameKey), gX = getter(o.xKey), gY = getter(o.yKey);
-  const gCrit = getter(o.criterionKey), gCap = getter(o.capitalKey);
-
-  const num = v => (v == null || v === '' || !Number.isFinite(+v)) ? null : +v;   // 0 et négatifs OK
-  const truthy = v => v === true || v === 1 || v === 'true' || v === '1';
-
-  const asc = o.criterionOrder === 'asc';   // 'asc' : la plus petite valeur est prioritaire
-
-  const items = cities.map(c => {
-    const crit = num(gCrit(c));
-    return {
-      x: +gX(c), y: +gY(c),
-      name: String(gName(c)).replace(/\s+/g, ' ').trim(),
-      crit,
-      score: crit === null ? -Infinity : (asc ? -crit : crit),   // priorité de placement
-      cap: truthy(gCap(c)),                                      // clé absente -> false
-      rnd: Math.random(),
-      tier: 1, wEm: 0, on: false, el: null
-    };
-  }).filter(it => Number.isFinite(it.x) && Number.isFinite(it.y));
-
-  // paliers : capitales/"mis en avant" = 0 ; autres = 1 (gros) ou 2 (petit)
-  let cMin = Infinity, cMax = -Infinity;
-  for (const it of items) if (!it.cap && it.crit !== null) {
-    if (it.crit < cMin) cMin = it.crit;
-    if (it.crit > cMax) cMax = it.crit;
-  }
-  const useLog = o.scale === 'log' && cMin > 0;          // log impossible avec valeurs ≤ 0 -> linéaire
-  const f = useLog ? Math.log : v => v;
-  for (const it of items) {
-    if (it.cap) { it.tier = 0; continue; }
-    if (it.crit === null || !(cMax > cMin)) { it.tier = 1; continue; }   // pas de critère -> palier le plus gros
-    let t = (f(it.crit) - f(cMin)) / (f(cMax) - f(cMin));
-    if (asc) t = 1 - t;
-    it.tier = t >= 0.5 ? 1 : 2;
-  }
-
-  // priorité : meilleur score d'abord, sans critère à la fin, égalité -> aléatoire
-  const order = items.slice().sort((a, b) =>
-    a.score === b.score ? a.rnd - b.rnd : (b.score > a.score ? 1 : -1));
-
-
-  // ---------- DOM ----------
-  const NS = 'http://www.w3.org/2000/svg';
-  const g = document.createElementNS(NS, 'g');
-  g.setAttribute('class', 'city-labels');
-  g.style.setProperty('--k', 1);
-  g.style.setProperty('--off', o.offset + 'px');
-  o.sizes.forEach((s, i) => g.style.setProperty('--fs' + i, s + 'px'));
-  g.style.fontWeight = o.fontWeight;
-  if (o.fontFamily) g.style.fontFamily = o.fontFamily;
-
-  const frag = document.createDocumentFragment();
-  for (const it of items) {
-    const t = document.createElementNS(NS, 'text');
-    t.setAttribute('x', it.x);
-    t.setAttribute('y', it.y);
-    t.setAttribute('class', 't' + it.tier);
-    t.textContent = it.name;
-    it.el = t;
-    frag.appendChild(t);
-  }
-  g.appendChild(frag);
-  (o.parent || svg).appendChild(g);
-
-  // ---------- mesure du texte (canvas : pas de layout DOM) ----------
-  const ctx = document.createElement('canvas').getContext('2d');
-  function measure() {
-    ctx.font = `${o.fontWeight} 100px ${getComputedStyle(g).fontFamily}`;
-    for (const it of items) it.wEm = ctx.measureText(it.name).width / 100;
-  }
-  measure();
-
-  // ---------- échelle courante (sans lecture de layout) ----------
-  let W = svg.clientWidth, H = svg.clientHeight;
-  const ro = new ResizeObserver(e => {
-    W = e[0].contentRect.width; H = e[0].contentRect.height; kLay = 0; schedule();
-  });
-  ro.observe(svg);
-  function getK() {
-    const vb = svg.viewBox.baseVal;
-    if (!vb || !vb.width) return 0;
-    const slice = svg.preserveAspectRatio.baseVal.meetOrSlice === 2;
-    const a = W / vb.width, b = H / vb.height;
-    return slice ? Math.max(a, b) : Math.min(a, b);
-  }
-
-  // ---------- placement (en pixels écran, indépendant du pan) ----------
-  const CELL = 80;
-  function layout(k) {
-    const grid = new Map();
-    for (const it of order) {
-      const px = o.sizes[it.tier];
-      const hw = it.wEm * px / 2 + o.pad;
-      const cx = it.x * k, cy = it.y * k - o.offset;
-      const x0 = cx - hw, x1 = cx + hw;
-      const y0 = cy - px * 0.95 - o.pad, y1 = cy + px * 0.25 + o.pad;
-      const gx0 = Math.floor(x0 / CELL), gx1 = Math.floor(x1 / CELL);
-      const gy0 = Math.floor(y0 / CELL), gy1 = Math.floor(y1 / CELL);
-
-      let ok = true;
-      outer:
-      for (let gx = gx0; gx <= gx1; gx++)
-        for (let gy = gy0; gy <= gy1; gy++) {
-          const cell = grid.get(gx * 8192 + gy);
-          if (!cell) continue;
-          for (const b of cell)
-            if (x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]) { ok = false; break outer; }
-        }
-
-      if (ok) {
-        const box = [x0, y0, x1, y1];
-        for (let gx = gx0; gx <= gx1; gx++)
-          for (let gy = gy0; gy <= gy1; gy++) {
-            const key = gx * 8192 + gy;
-            (grid.get(key) || grid.set(key, []).get(key)).push(box);
-          }
-      }
-      if (ok !== it.on) { it.on = ok; it.el.classList.toggle('on', ok); }
-    }
-  }
-
-  // ---------- planification ----------
-  let raf = 0, timer = 0, kCss = 0, kLay = 0, tLay = 0, hidden = false;
-  function schedule() { if (!raf) raf = requestAnimationFrame(tick); }
-  function tick() {
-    raf = 0;
-    if (hidden) return;
-    const k = getK();
-    if (!(k > 0)) return;
-    if (k !== kCss) { kCss = k; g.style.setProperty('--k', k); }       // taille constante à l'écran
-    if (Math.abs(k - kLay) <= kLay * 0.003) return;                    // simple pan : rien à faire
-    const wait = o.minInterval - (performance.now() - tLay);
-    if (wait > 0) { clearTimeout(timer); timer = setTimeout(schedule, wait); return; }
-    kLay = k; tLay = performance.now();
-    layout(k);
-  }
-
-  // détecte automatiquement les changements de viewBox (setAttribute)
-  const mo = new MutationObserver(schedule);
-  mo.observe(svg, { attributes: true, attributeFilter: ['viewBox'] });
-  if (document.fonts) document.fonts.ready.then(() => { measure(); kLay = 0; schedule(); });
-  schedule();
-
-  return {
-    g,
-    update: schedule,                                   // à appeler après un changement de viewBox "manuel"
-    refresh() { kLay = 0; schedule(); },
-    setVisible(v) { hidden = !v; g.style.display = v ? '' : 'none'; if (v) { kLay = 0; schedule(); } },
-    destroy() { mo.disconnect(); ro.disconnect(); cancelAnimationFrame(raf); clearTimeout(timer); g.remove(); }
-  };
-}
-
-/* // liste actuelle
-createCityLabels(svg, VILLES);
-
-// sommets : critère alt_m, aucune clé "capitale" (rien n'est mis en gros)
-createCityLabels(svg, SOMMETS, { criterionKey: 'alt_m', capitalKey: null });
-
-// autre liste où le champ s'appelle tantôt alt_m, tantôt alt
-createCityLabels(svg, VOLCANS, { criterionKey: ['alt_m', 'alt'], capitalKey: null });
-
-// mise en avant sur un champ vrai/faux nommé autrement (ou une condition calculée)
-createCityLabels(svg, PORTS, { criterionKey: 'trafic', capitalKey: p => p.type === 'majeur' });
-
-// aucun critère : taille palier 1 pour tous, ordre aléatoire stable
-createCityLabels(svg, LIEUX, { criterionKey: null, capitalKey: null });
-
-// plus petit = plus important (ex. rang, profondeur à minimiser)
-createCityLabels(svg, LISTE, { criterionKey: 'rang', criterionOrder: 'asc' }); */
 
  const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
   "ds-sahara": [
@@ -153196,305 +157229,3684 @@ const D_infosC = {
     }
 },
 "airports" : {
-    "atl": {
+    "akl": {
         "nom": {
-            "fr": "Aéroport international Hartsfield-Jackson d'Atlanta",
-            "en": "Hartsfield–Jackson Atlanta International Airport"
-        }
-    },
-    "dxb": {
-        "nom": {
-            "fr": "Aéroport international de Dubaï",
-            "en": "Dubai International Airport"
-        }
-    },
-    "hnd": {
-        "nom": {
-            "fr": "Aéroport international de Tokyo-Haneda",
-            "en": "Tokyo International Airport"
-        }
-    },
-    "dfw": {
-        "nom": {
-            "fr": "Aéroport international de Dallas-Fort Worth",
-            "en": "Dallas/Fort Worth International Airport"
-        }
-    },
-    "pvg": {
-        "nom": {
-            "fr": "Aéroport international de Shanghai-Pudong",
-            "en": "Shanghai Pudong International Airport"
-        }
-    },
-    "den": {
-        "nom": {
-            "fr": "Aéroport international de Denver",
-            "en": "Denver International Airport"
-        }
-    },
-    "ord": {
-        "nom": {
-            "fr": "Aéroport international O'Hare de Chicago",
-            "en": "O'Hare International Airport"
-        }
-    },
-    "lhr": {
-        "nom": {
-            "fr": "Aéroport de Londres Heathrow",
-            "en": "Heathrow Airport"
-        }
-    },
-    "ist": {
-        "nom": {
-            "fr": "Aéroport d'Istanbul",
-            "en": "Istanbul Airport"
-        }
-    },
-    "lax": {
-        "nom": {
-            "fr": "Aéroport international de Los Angeles",
-            "en": "Los Angeles International Airport"
-        }
-    },
-    "pek": {
-        "nom": {
-            "fr": "Aéroport international de Pékin-Capitale",
-            "en": "Beijing Capital International Airport"
-        }
-    },
-    "cdg": {
-        "nom": {
-            "fr": "Aéroport Paris-Charles-de-Gaulle",
-            "en": "Paris-Charles de Gaulle Airport"
-        }
-    },
-    "del": {
-        "nom": {
-            "fr": "Aéroport international Indira-Gandhi",
-            "en": "Indira Gandhi International Airport"
-        }
-    },
-    "can": {
-        "nom": {
-            "fr": "Aéroport international de Canton Baiyun",
-            "en": "Guangzhou Baiyun International Airport"
-        }
-    },
-    "icn": {
-        "nom": {
-            "fr": "Aéroport international d'Incheon",
-            "en": "Incheon International Airport"
-        }
+            "fr": "aéroport d'Auckland",
+            "en": "Auckland Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Auckland",
+            "en": "Auckland"
+        },
+        "type": "AKL",
+        "scalerank": 2
     },
     "ams": {
         "nom": {
-            "fr": "Aéroport d'Amsterdam-Schiphol",
+            "fr": "aéroport d'Amsterdam-Schiphol",
             "en": "Amsterdam Airport Schiphol"
-        }
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Amsterdam",
+            "en": "Amsterdam"
+        },
+        "type": "AMS",
+        "scalerank": 2
     },
-    "jfk": {
+    "anc": {
         "nom": {
-            "fr": "Aéroport international John-F.-Kennedy de New York",
-            "en": "John F. Kennedy International Airport"
-        }
+            "fr": "aéroport international d'Anchorage Ted-Stevens",
+            "en": "Ted Stevens Anchorage International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Anchorage",
+            "en": "Anchorage"
+        },
+        "type": "ANC",
+        "scalerank": 2
     },
-    "fra": {
+    "arn": {
         "nom": {
-            "fr": "Aéroport international de Francfort / Rhein-Main",
-            "en": "Frankfurt Airport"
-        }
+            "fr": "aéroport de Stockholm-Arlanda",
+            "en": "Stockholm Arlanda Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Uppsala",
+            "en": "Uppsala"
+        },
+        "type": "ARN",
+        "scalerank": 2
     },
-    "sin": {
+    "ath": {
         "nom": {
-            "fr": "Aéroport Changi de Singapour",
-            "en": "Singapore Changi Airport"
-        }
+            "fr": "aéroport international d'Athènes Elefthérios-Venizélos",
+            "en": "Athens International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Athènes",
+            "en": "Athens"
+        },
+        "type": "ATH",
+        "scalerank": 2
     },
-    "hkg": {
+    "atl": {
         "nom": {
-            "fr": "Aéroport international de Hong Kong",
-            "en": "Hong Kong International Airport"
-        }
+            "fr": "aéroport international Hartsfield-Jackson d'Atlanta",
+            "en": "Hartsfield–Jackson Atlanta International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Atlanta",
+            "en": "Atlanta"
+        },
+        "type": "ATL",
+        "scalerank": 2
     },
     "bkk": {
         "nom": {
-            "fr": "Aéroport de Bangkok-Suvarnabhumi",
+            "fr": "aéroport de Bangkok-Suvarnabhumi",
             "en": "Suvarnabhumi Airport"
-        }
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bangkok",
+            "en": "Bangkok"
+        },
+        "type": "BKK",
+        "scalerank": 2
     },
-    "kul": {
+    "bog": {
         "nom": {
-            "fr": "Aéroport international de Kuala Lumpur",
-            "en": "Kuala Lumpur International Airport"
-        }
+            "fr": "aéroport international El Dorado",
+            "en": "El Dorado International Airport Luis Carlos Galán Sarmiento"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bogota",
+            "en": "Bogotá"
+        },
+        "type": "BOG",
+        "scalerank": 2
+    },
+    "bom": {
+        "nom": {
+            "fr": "aéroport international Chhatrapati-Shivaji",
+            "en": "Chhatrapati Shivaji Maharaj International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bombay",
+            "en": "Mumbai"
+        },
+        "type": "BOM",
+        "scalerank": 2
+    },
+    "bos": {
+        "nom": {
+            "fr": "aéroport international Logan",
+            "en": "Logan International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Boston",
+            "en": "Boston"
+        },
+        "type": "BOS",
+        "scalerank": 2
+    },
+    "bsb": {
+        "nom": {
+            "fr": "aéroport international de Brasília",
+            "en": "Brasília International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Brasilia",
+            "en": "Brasília"
+        },
+        "type": "BSB",
+        "scalerank": 2
+    },
+    "bwi": {
+        "nom": {
+            "fr": "aéroport international Thurgood Marshall de Baltimore-Washington",
+            "en": "Baltimore/Washington International Thurgood Marshall Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Baltimore",
+            "en": "Baltimore"
+        },
+        "type": "BWI",
+        "scalerank": 2
+    },
+    "cai": {
+        "nom": {
+            "fr": "aéroport international du Caire",
+            "en": "Cairo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Le Caire",
+            "en": "Cairo"
+        },
+        "type": "CAI",
+        "scalerank": 2
+    },
+    "cas": {
+        "nom": {
+            "fr": "aéroport de Casablanca-Anfa",
+            "en": "Casablanca-Anfa Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Casablanca",
+            "en": "Casablanca"
+        },
+        "type": "CAS",
+        "scalerank": 2
+    },
+    "ccs": {
+        "nom": {
+            "fr": "aéroport international Maiquetía ~ Simón Bolívar",
+            "en": "Simón Bolívar International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Caracas",
+            "en": "Caracas"
+        },
+        "type": "CCS",
+        "scalerank": 2
+    },
+    "cdg": {
+        "nom": {
+            "fr": "aéroport Paris-Charles-de-Gaulle",
+            "en": "Paris-Charles de Gaulle Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Paris",
+            "en": "Paris"
+        },
+        "type": "CDG",
+        "scalerank": 2
+    },
+    "cgh": {
+        "nom": {
+            "fr": "aéroport de Congonhas-São Paulo",
+            "en": "Congonhas-São Paulo Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "São Paulo",
+            "en": "São Paulo"
+        },
+        "type": "CGH",
+        "scalerank": 2
+    },
+    "cgk": {
+        "nom": {
+            "fr": "aéroport international de Jakarta",
+            "en": "Soekarno–Hatta International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Jakarta",
+            "en": "Jakarta"
+        },
+        "type": "CGK",
+        "scalerank": 2
+    },
+    "cpt": {
+        "nom": {
+            "fr": "aéroport international du Cap",
+            "en": "Cape Town International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Le Cap",
+            "en": "Cape Town"
+        },
+        "type": "CPT",
+        "scalerank": 2
+    },
+    "ctu": {
+        "nom": {
+            "fr": "aéroport international de Chengdu-Shuangliu",
+            "en": "Chengdu Shuangliu International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chengdu",
+            "en": "Chengdu"
+        },
+        "type": "CTU",
+        "scalerank": 2
+    },
+    "del": {
+        "nom": {
+            "fr": "aéroport international Indira-Gandhi",
+            "en": "Indira Gandhi International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Delhi",
+            "en": "Delhi"
+        },
+        "type": "DEL",
+        "scalerank": 2
+    },
+    "den": {
+        "nom": {
+            "fr": "aéroport international de Denver",
+            "en": "Denver International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Denver",
+            "en": "Denver"
+        },
+        "type": "DEN",
+        "scalerank": 2
+    },
+    "dfw": {
+        "nom": {
+            "fr": "aéroport international de Dallas-Fort Worth",
+            "en": "Dallas/Fort Worth International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Dallas",
+            "en": "Dallas"
+        },
+        "type": "DFW",
+        "scalerank": 2
+    },
+    "dmk": {
+        "nom": {
+            "fr": "aéroport international Don Muang",
+            "en": "Don Mueang International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bangkok",
+            "en": "Bangkok"
+        },
+        "type": "DMK",
+        "scalerank": 2
+    },
+    "dxb": {
+        "nom": {
+            "fr": "aéroport international de Dubaï",
+            "en": "Dubai International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Dubaï",
+            "en": "Dubai"
+        },
+        "type": "DXB",
+        "scalerank": 2
+    },
+    "ewr": {
+        "nom": {
+            "fr": "aéroport international Newark Liberty",
+            "en": "Newark Liberty International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "New York",
+            "en": "New York City"
+        },
+        "type": "EWR",
+        "scalerank": 2
+    },
+    "eze": {
+        "nom": {
+            "fr": "aéroport international Ezeiza",
+            "en": "Ministro Pistarini International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Buenos Aires",
+            "en": "Buenos Aires"
+        },
+        "type": "EZE",
+        "scalerank": 2
+    },
+    "fco": {
+        "nom": {
+            "fr": "aéroport Léonard-da-Vinci de Rome Fiumicino",
+            "en": "Leonardo da Vinci–Fiumicino Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Rome",
+            "en": "Rome"
+        },
+        "type": "FCO",
+        "scalerank": 2
+    },
+    "fll": {
+        "nom": {
+            "fr": "aéroport international de Fort Lauderdale-Hollywood",
+            "en": "Fort Lauderdale–Hollywood International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Fort Lauderdale",
+            "en": "Fort Lauderdale"
+        },
+        "type": "FLL",
+        "scalerank": 2
+    },
+    "fra": {
+        "nom": {
+            "fr": "aéroport international de Francfort / Rhein-Main",
+            "en": "Frankfurt Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Francfort",
+            "en": "Frankfurt"
+        },
+        "type": "FRA",
+        "scalerank": 2
+    },
+    "gig": {
+        "nom": {
+            "fr": "aéroport international de Rio de Janeiro/Galeão",
+            "en": "Rio de Janeiro/Galeão – Antonio Carlos Jobim International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Rio de Janeiro",
+            "en": "Rio de Janeiro"
+        },
+        "type": "GIG",
+        "scalerank": 2
+    },
+    "gmp": {
+        "nom": {
+            "fr": "aéroport international de Gimpo",
+            "en": "Gimpo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Séoul",
+            "en": "Seoul"
+        },
+        "type": "GMP",
+        "scalerank": 2
+    },
+    "hel": {
+        "nom": {
+            "fr": "aéroport d'Helsinki-Vantaa",
+            "en": "Helsinki Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Helsinki",
+            "en": "Helsinki"
+        },
+        "type": "HEL",
+        "scalerank": 2
+    },
+    "hkg": {
+        "nom": {
+            "fr": "aéroport international de Hong Kong",
+            "en": "Hong Kong International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Hong Kong",
+            "en": "Hong Kong"
+        },
+        "type": "HKG",
+        "scalerank": 2
+    },
+    "hnd": {
+        "nom": {
+            "fr": "aéroport international de Tokyo-Haneda",
+            "en": "Tokyo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tokyo",
+            "en": "Tokyo"
+        },
+        "type": "HND",
+        "scalerank": 2
+    },
+    "hnl": {
+        "nom": {
+            "fr": "aéroport international d'Honolulu",
+            "en": "Daniel K. Inouye International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Honolulu",
+            "en": "Honolulu"
+        },
+        "type": "HNL",
+        "scalerank": 2
+    },
+    "iah": {
+        "nom": {
+            "fr": "aéroport intercontinental George-Bush de Houston",
+            "en": "George Bush Intercontinental Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Houston",
+            "en": "Houston"
+        },
+        "type": "IAH",
+        "scalerank": 2
+    },
+    "ist": {
+        "nom": {
+            "fr": "aéroport Atatürk d'Istanbul",
+            "en": "Atatürk International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Istanbul",
+            "en": "Istanbul"
+        },
+        "type": "IST",
+        "scalerank": 2
+    },
+    "itm": {
+        "nom": {
+            "fr": "aéroport international d'Osaka",
+            "en": "Osaka International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Osaka",
+            "en": "Osaka"
+        },
+        "type": "ITM",
+        "scalerank": 2
+    },
+    "jnb": {
+        "nom": {
+            "fr": "aéroport international OR Tambo",
+            "en": "OR Tambo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Johannesbourg",
+            "en": "Johannesburg"
+        },
+        "type": "JNB",
+        "scalerank": 2
+    },
+    "jnu": {
+        "nom": {
+            "fr": "Aéroport international de Juneau",
+            "en": "Juneau International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Juneau",
+            "en": "Juneau"
+        },
+        "type": "JNU",
+        "scalerank": 2
+    },
+    "lax": {
+        "nom": {
+            "fr": "aéroport international de Los Angeles",
+            "en": "Los Angeles International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Los Angeles",
+            "en": "Los Angeles"
+        },
+        "type": "LAX",
+        "scalerank": 2
+    },
+    "lhr": {
+        "nom": {
+            "fr": "aéroport de Londres Heathrow",
+            "en": "Heathrow Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Londres",
+            "en": "London"
+        },
+        "type": "LHR",
+        "scalerank": 2
+    },
+    "lin": {
+        "nom": {
+            "fr": "aéroport de Milan Linate",
+            "en": "Linate Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Milan",
+            "en": "Milan"
+        },
+        "type": "LIN",
+        "scalerank": 2
     },
     "mad": {
         "nom": {
             "fr": "Aéroport Adolfo-Suárez de Madrid-Barajas",
             "en": "Adolfo Suarez Madrid-Barajas Airport"
-        }
-    },
-    "sfo": {
-        "nom": {
-            "fr": "Aéroport international de San Francisco",
-            "en": "San Francisco International Airport"
-        }
-    },
-    "las": {
-        "nom": {
-            "fr": "Aéroport international Harry-Reid",
-            "en": "Harry Reid International Airport"
-        }
-    },
-    "mia": {
-        "nom": {
-            "fr": "Aéroport international de Miami",
-            "en": "Miami International Airport"
-        }
-    },
-    "sea": {
-        "nom": {
-            "fr": "Aéroport international de Seattle-Tacoma",
-            "en": "Seattle–Tacoma International Airport"
-        }
-    },
-    "muc": {
-        "nom": {
-            "fr": "Aéroport international Franz-Josef-Strauss de Munich",
-            "en": "Munich Airport"
-        }
-    },
-    "bcn": {
-        "nom": {
-            "fr": "Aéroport international de Barcelone-El Prat",
-            "en": "Josep Tarradellas Airport Barcelona-El Prat"
-        }
-    },
-    "fco": {
-        "nom": {
-            "fr": "Aéroport Léonard-da-Vinci de Rome Fiumicino",
-            "en": "Leonardo da Vinci–Fiumicino Airport"
-        }
-    },
-    "syd": {
-        "nom": {
-            "fr": "Aéroport de Sydney",
-            "en": "Sydney Airport"
-        }
-    },
-    "gru": {
-        "nom": {
-            "fr": "Aéroport de São Paulo-Guarulhos",
-            "en": "São Paulo-Guarulhos International Airport"
-        }
-    },
-    "mex": {
-        "nom": {
-            "fr": "Aéroport international de Mexico",
-            "en": "Mexico City International Airport"
-        }
-    },
-    "yyz": {
-        "nom": {
-            "fr": "Aéroport international Pearson de Toronto",
-            "en": "Toronto Pearson International Airport"
-        }
-    },
-    "jnb": {
-        "nom": {
-            "fr": "Aéroport international OR Tambo",
-            "en": "OR Tambo International Airport"
-        }
-    },
-    "cai": {
-        "nom": {
-            "fr": "Aéroport international du Caire",
-            "en": "Cairo International Airport"
-        }
-    },
-    "doh": {
-        "nom": {
-            "fr": "Aéroport international de Doha",
-            "en": "Doha International Airport"
-        }
-    },
-    "nrt": {
-        "nom": {
-            "fr": "Aéroport international de Narita",
-            "en": "Narita International Airport"
-        }
-    },
-    "tpe": {
-        "nom": {
-            "fr": "Aéroport international Taïwan-Taoyuan",
-            "en": "Taoyuan International Airport"
-        }
-    },
-    "bom": {
-        "nom": {
-            "fr": "Aéroport international Chhatrapati-Shivaji",
-            "en": "Chhatrapati Shivaji Maharaj International Airport"
-        }
-    },
-    "add": {
-        "nom": {
-            "fr": "Aéroport international de Bole",
-            "en": "Addis Ababa Bole International Airport"
-        }
-    },
-    "nbo": {
-        "nom": {
-            "fr": "Aéroport international Jomo-Kenyatta",
-            "en": "Jomo Kenyatta International Airport"
-        }
-    },
-    "bog": {
-        "nom": {
-            "fr": "Aéroport international El Dorado",
-            "en": "El Dorado International Airport Luis Carlos Galán Sarmiento"
-        }
-    },
-    "scl": {
-        "nom": {
-            "fr": "Aéroport international Arturo-Merino-Benítez",
-            "en": "Arturo Merino Benítez International Airport"
-        }
-    },
-    "eze": {
-        "nom": {
-            "fr": "Aéroport international Ezeiza",
-            "en": "Ministro Pistarini International Airport"
-        }
-    },
-    "lim": {
-        "nom": {
-            "fr": "Aéroport international Jorge Chávez",
-            "en": "Jorge Chávez International Airport"
-        }
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Madrid",
+            "en": "Madrid"
+        },
+        "type": "MAD",
+        "scalerank": 2
     },
     "mel": {
         "nom": {
-            "fr": "Aéroport de Melbourne-Tullamarine",
+            "fr": "aéroport de Melbourne-Tullamarine",
             "en": "Melbourne Airport"
-        }
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Melbourne",
+            "en": "Melbourne"
+        },
+        "type": "MEL",
+        "scalerank": 2
     },
-    "akl": {
+    "mex": {
         "nom": {
-            "fr": "Aéroport d'Auckland",
-            "en": "Auckland Airport"
-        }
+            "fr": "aéroport international de Mexico",
+            "en": "Mexico City International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Mexico",
+            "en": "Mexico City"
+        },
+        "type": "MEX",
+        "scalerank": 2
     },
-    "cgk": {
+    "mnl": {
         "nom": {
-            "fr": "Aéroport international de Jakarta",
-            "en": "Soekarno–Hatta International Airport"
-        }
+            "fr": "aéroport international Ninoy-Aquino",
+            "en": "Ninoy Aquino International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Manille",
+            "en": "Manila"
+        },
+        "type": "MNL",
+        "scalerank": 2
+    },
+    "nbo": {
+        "nom": {
+            "fr": "aéroport international Jomo-Kenyatta",
+            "en": "Jomo Kenyatta International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Nairobi",
+            "en": "Nairobi"
+        },
+        "type": "NBO",
+        "scalerank": 2
+    },
+    "ord": {
+        "nom": {
+            "fr": "aéroport international O'Hare de Chicago",
+            "en": "O'Hare International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chicago",
+            "en": "Chicago"
+        },
+        "type": "ORD",
+        "scalerank": 2
+    },
+    "osl": {
+        "nom": {
+            "fr": "aéroport international d'Oslo-Gardermoen",
+            "en": "Oslo Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bærum",
+            "en": "Bærum"
+        },
+        "type": "OSL",
+        "scalerank": 2
+    },
+    "pek": {
+        "nom": {
+            "fr": "aéroport international de Pékin-Capitale",
+            "en": "Beijing Capital International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Pékin",
+            "en": "Beijing"
+        },
+        "type": "PEK",
+        "scalerank": 2
+    },
+    "ruh": {
+        "nom": {
+            "fr": "aéroport international du roi Khaled",
+            "en": "King Khalid International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Riyad",
+            "en": "Riyadh"
+        },
+        "type": "RUH",
+        "scalerank": 2
+    },
+    "scl": {
+        "nom": {
+            "fr": "aéroport international Arturo-Merino-Benítez",
+            "en": "Arturo Merino Benítez International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Santiago",
+            "en": "Santiago"
+        },
+        "type": "SCL",
+        "scalerank": 2
+    },
+    "sea": {
+        "nom": {
+            "fr": "aéroport international de Seattle-Tacoma",
+            "en": "Seattle–Tacoma International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Seattle",
+            "en": "Seattle"
+        },
+        "type": "SEA",
+        "scalerank": 2
+    },
+    "sfo": {
+        "nom": {
+            "fr": "aéroport international de San Francisco",
+            "en": "San Francisco International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "San Francisco",
+            "en": "San Francisco"
+        },
+        "type": "SFO",
+        "scalerank": 2
+    },
+    "sha": {
+        "nom": {
+            "fr": "aéroport international de Shanghai Hongqiao",
+            "en": "Shanghai Hongqiao International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Shanghai",
+            "en": "Shanghai"
+        },
+        "type": "SHA",
+        "scalerank": 2
+    },
+    "sin": {
+        "nom": {
+            "fr": "aéroport Changi de Singapour",
+            "en": "Singapore Changi Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Singapour",
+            "en": "Singapore"
+        },
+        "type": "SIN",
+        "scalerank": 2
+    },
+    "sju": {
+        "nom": {
+            "fr": "aéroport international Luis-Muñoz-Marín",
+            "en": "Luis Muñoz Marín International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "San Juan",
+            "en": "San Juan"
+        },
+        "type": "SJU",
+        "scalerank": 2
+    },
+    "svo": {
+        "nom": {
+            "fr": "aéroport international Chérémétiévo",
+            "en": "Sheremetyevo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Moscou",
+            "en": "Moscow"
+        },
+        "type": "SVO",
+        "scalerank": 2
+    },
+    "syd": {
+        "nom": {
+            "fr": "aéroport de Sydney",
+            "en": "Sydney Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Sydney",
+            "en": "Sydney"
+        },
+        "type": "SYD",
+        "scalerank": 2
+    },
+    "tpe": {
+        "nom": {
+            "fr": "aéroport international Taïwan-Taoyuan",
+            "en": "Taoyuan International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Nouveau Taipei",
+            "en": "New Taipei"
+        },
+        "type": "TPE",
+        "scalerank": 2
+    },
+    "txl": {
+        "nom": {
+            "fr": "aéroport de Berlin-Tegel",
+            "en": "Berlin Tegel Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Berlin",
+            "en": "Berlin"
+        },
+        "type": "TXL",
+        "scalerank": 2
+    },
+    "vie": {
+        "nom": {
+            "fr": "aéroport de Vienne-Schwechat",
+            "en": "Wien-Schwechat Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Vienne",
+            "en": "Vienna"
+        },
+        "type": "VIE",
+        "scalerank": 2
+    },
+    "yyz": {
+        "nom": {
+            "fr": "aéroport international Pearson de Toronto",
+            "en": "Toronto Pearson International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Toronto",
+            "en": "Toronto"
+        },
+        "type": "YYZ",
+        "scalerank": 2
+    },
+    "bbu": {
+        "nom": {
+            "fr": "aéroport international Aurel-Vlaicu",
+            "en": "Aurel Vlaicu International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bucarest",
+            "en": "Bucharest"
+        },
+        "type": "BBU",
+        "scalerank": 3
+    },
+    "bcn": {
+        "nom": {
+            "fr": "aéroport international de Barcelone-El Prat",
+            "en": "Josep Tarradellas Airport Barcelona-El Prat"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Barcelone",
+            "en": "Barcelona"
+        },
+        "type": "BCN",
+        "scalerank": 3
+    },
+    "bud": {
+        "nom": {
+            "fr": "aéroport international de Budapest-Ferenc Liszt",
+            "en": "Budapest Ferenc Liszt International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Budapest",
+            "en": "Budapest"
+        },
+        "type": "BUD",
+        "scalerank": 3
+    },
+    "ckg": {
+        "nom": {
+            "fr": "aéroport international de Chongqing",
+            "en": "Chongqing Jiangbei International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chongqing",
+            "en": "Chongqing"
+        },
+        "type": "CKG",
+        "scalerank": 3
+    },
+    "clt": {
+        "nom": {
+            "fr": "aéroport international Charlotte-Douglas",
+            "en": "Charlotte/Douglas International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Charlotte",
+            "en": "Charlotte"
+        },
+        "type": "CLT",
+        "scalerank": 3
+    },
+    "cph": {
+        "nom": {
+            "fr": "aéroport de Copenhague",
+            "en": "Copenhagen Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Copenhague",
+            "en": "Copenhagen"
+        },
+        "type": "CPH",
+        "scalerank": 3
+    },
+    "crl": {
+        "nom": {
+            "fr": "aéroport de Charleroi Bruxelles-Sud",
+            "en": "Brussels South Charleroi Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Charleroi",
+            "en": "Charleroi"
+        },
+        "type": "CRL",
+        "scalerank": 3
+    },
+    "dtw": {
+        "nom": {
+            "fr": "aéroport métropolitain de Détroit",
+            "en": "Detroit Metropolitan Wayne County Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Détroit",
+            "en": "Detroit"
+        },
+        "type": "DTW",
+        "scalerank": 3
+    },
+    "dub": {
+        "nom": {
+            "fr": "aéroport international de Dublin",
+            "en": "Dublin Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Dublin",
+            "en": "Dublin"
+        },
+        "type": "DUB",
+        "scalerank": 3
+    },
+    "fai": {
+        "nom": {
+            "fr": "aéroport international de Fairbanks",
+            "en": "Fairbanks International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Fairbanks",
+            "en": "Fairbanks"
+        },
+        "type": "FAI",
+        "scalerank": 3
+    },
+    "ham": {
+        "nom": {
+            "fr": "aéroport de Hambourg",
+            "en": "Hamburg Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Hambourg",
+            "en": "Hamburg"
+        },
+        "type": "HAM",
+        "scalerank": 3
+    },
+    "kmg": {
+        "nom": {
+            "fr": "aéroport international de Kunming Changshui",
+            "en": "Kunming Changshui International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kunming",
+            "en": "Kunming"
+        },
+        "type": "KMG",
+        "scalerank": 3
+    },
+    "kul": {
+        "nom": {
+            "fr": "aéroport international de Kuala Lumpur",
+            "en": "Kuala Lumpur International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Seremban",
+            "en": "Seremban"
+        },
+        "type": "KUL",
+        "scalerank": 3
+    },
+    "las": {
+        "nom": {
+            "fr": "aéroport international McCarran",
+            "en": "McCarran International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Las Vegas",
+            "en": "Las Vegas"
+        },
+        "type": "LAS",
+        "scalerank": 3
+    },
+    "mco": {
+        "nom": {
+            "fr": "aéroport international d'Orlando",
+            "en": "Orlando International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Orlando",
+            "en": "Orlando"
+        },
+        "type": "MCO",
+        "scalerank": 3
+    },
+    "msp": {
+        "nom": {
+            "fr": "aéroport international de Minneapolis-Saint-Paul",
+            "en": "Minneapolis–Saint Paul International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Minneapolis",
+            "en": "Minneapolis"
+        },
+        "type": "MSP",
+        "scalerank": 3
+    },
+    "muc": {
+        "nom": {
+            "fr": "aéroport international Franz-Josef-Strauss de Munich",
+            "en": "Munich Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Munich",
+            "en": "Munich"
+        },
+        "type": "MUC",
+        "scalerank": 3
+    },
+    "phl": {
+        "nom": {
+            "fr": "aéroport international de Philadelphie",
+            "en": "Philadelphia International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Philadelphie",
+            "en": "Philadelphia"
+        },
+        "type": "PHL",
+        "scalerank": 3
+    },
+    "phx": {
+        "nom": {
+            "fr": "aéroport international Sky Harbor de Phoenix",
+            "en": "Phoenix Sky Harbor International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Phoenix",
+            "en": "Phoenix"
+        },
+        "type": "PHX",
+        "scalerank": 3
+    },
+    "prg": {
+        "nom": {
+            "fr": "aéroport de Prague-Václav-Havel",
+            "en": "Prague Václav Havel Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Prague",
+            "en": "Prague"
+        },
+        "type": "PRG",
+        "scalerank": 3
+    },
+    "slc": {
+        "nom": {
+            "fr": "aéroport international de Salt Lake City",
+            "en": "Salt Lake City International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Salt Lake City",
+            "en": "Salt Lake City"
+        },
+        "type": "SLC",
+        "scalerank": 3
+    },
+    "stl": {
+        "nom": {
+            "fr": "aéroport international de Lambert-Saint-Louis",
+            "en": "Lambert–St. Louis International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Saint-Louis",
+            "en": "St. Louis"
+        },
+        "type": "STL",
+        "scalerank": 3
+    },
+    "waw": {
+        "nom": {
+            "fr": "aéroport de Varsovie-Chopin",
+            "en": "Warsaw Chopin Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Varsovie",
+            "en": "Warsaw"
+        },
+        "type": "WAW",
+        "scalerank": 3
+    },
+    "zrh": {
+        "nom": {
+            "fr": "aéroport international de Zurich",
+            "en": "Zurich Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Zurich",
+            "en": "Zürich"
+        },
+        "type": "ZRH",
+        "scalerank": 3
+    },
+    "abj": {
+        "nom": {
+            "fr": "aéroport international Félix-Houphouët-Boigny",
+            "en": "Port Bouet Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Abidjan",
+            "en": "Abidjan"
+        },
+        "type": "ABJ",
+        "scalerank": 4
+    },
+    "aca": {
+        "nom": {
+            "fr": "aéroport international général Juan N. Álvarez",
+            "en": "General Juan N. Álvarez International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Acapulco",
+            "en": "Acapulco de Juárez"
+        },
+        "type": "ACA",
+        "scalerank": 4
+    },
+    "acc": {
+        "nom": {
+            "fr": "aéroport international de Kotoka",
+            "en": "Kotoka International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Accra",
+            "en": "Accra"
+        },
+        "type": "ACC",
+        "scalerank": 4
+    },
+    "add": {
+        "nom": {
+            "fr": "aéroport international de Bole",
+            "en": "Addis Ababa Bole International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Addis-Abeba",
+            "en": "Addis Ababa"
+        },
+        "type": "ADD",
+        "scalerank": 4
+    },
+    "ade": {
+        "nom": {
+            "fr": "aéroport d'Aden",
+            "en": "Aden International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Aden",
+            "en": "Aden"
+        },
+        "type": "ADE",
+        "scalerank": 4
+    },
+    "adj": {
+        "nom": {
+            "fr": "aéroport civil d'Amman",
+            "en": "Amman Civil Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Amman",
+            "en": "Amman"
+        },
+        "type": "ADJ",
+        "scalerank": 4
+    },
+    "adl": {
+        "nom": {
+            "fr": "aéroport international d'Adélaïde",
+            "en": "Adelaide Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Adélaïde",
+            "en": "Adelaide"
+        },
+        "type": "ADL",
+        "scalerank": 4
+    },
+    "ala": {
+        "nom": {
+            "fr": "aéroport international d'Almaty",
+            "en": "Almaty International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Almaty",
+            "en": "Almaty"
+        },
+        "type": "ALA",
+        "scalerank": 4
+    },
+    "alg": {
+        "nom": {
+            "fr": "aéroport Houari-Boumédiène",
+            "en": "Algiers Houari Boumediene Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Alger",
+            "en": "Algiers"
+        },
+        "type": "ALG",
+        "scalerank": 4
+    },
+    "alp": {
+        "nom": {
+            "fr": "aéroport international d'Alep",
+            "en": "Aleppo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Alep",
+            "en": "Aleppo"
+        },
+        "type": "ALP",
+        "scalerank": 4
+    },
+    "amd": {
+        "nom": {
+            "fr": "aéroport international Sardar Vallabhbhai Patel",
+            "en": "Sardar Vallabhbhai Patel International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Ahmedabad",
+            "en": "Ahmedabad"
+        },
+        "type": "AMD",
+        "scalerank": 4
+    },
+    "anf": {
+        "nom": {
+            "fr": "aéroport d'Antofagasta",
+            "en": "Andrés Sabella Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Antofagasta",
+            "en": "Antofagasta"
+        },
+        "type": "ANF",
+        "scalerank": 4
+    },
+    "arh": {
+        "nom": {
+            "fr": "aéroport Talagi",
+            "en": "Talagi Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Arkhangelsk",
+            "en": "Arkhangelsk"
+        },
+        "type": "ARH",
+        "scalerank": 4
+    },
+    "asb": {
+        "nom": {
+            "fr": "aéroport d'Achgabat",
+            "en": "Ashgabat International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Achgabat",
+            "en": "Ashgabat"
+        },
+        "type": "ASB",
+        "scalerank": 4
+    },
+    "asm": {
+        "nom": {
+            "fr": "aéroport international d'Asmara",
+            "en": "Asmara International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Asmara",
+            "en": "Asmara"
+        },
+        "type": "ASM",
+        "scalerank": 4
+    },
+    "asu": {
+        "nom": {
+            "fr": "aéroport international Silvio Pettirossi",
+            "en": "Silvio Pettirossi International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Asuncion",
+            "en": "Asunción"
+        },
+        "type": "ASU",
+        "scalerank": 4
+    },
+    "bda": {
+        "nom": {
+            "fr": "aéroport international L.F. Wade",
+            "en": "L.F. Wade International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Hamilton",
+            "en": "Hamilton"
+        },
+        "type": "BDA",
+        "scalerank": 4
+    },
+    "beg": {
+        "nom": {
+            "fr": "aéroport Nikola-Tesla de Belgrade",
+            "en": "Belgrade Nikola Tesla Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Belgrade",
+            "en": "Belgrade"
+        },
+        "type": "BEG",
+        "scalerank": 4
+    },
+    "bel": {
+        "nom": {
+            "fr": "aéroport de Belém",
+            "en": "Val de Cans International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Belém",
+            "en": "Belém"
+        },
+        "type": "BEL",
+        "scalerank": 4
+    },
+    "bey": {
+        "nom": {
+            "fr": "aéroport international de Beyrouth - Rafic Hariri",
+            "en": "Beirut–Rafic Hariri International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Beyrouth",
+            "en": "Beirut"
+        },
+        "type": "BEY",
+        "scalerank": 4
+    },
+    "bgo": {
+        "nom": {
+            "fr": "aéroport Flesland de Bergen",
+            "en": "Bergen Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bergen",
+            "en": "Bergen"
+        },
+        "type": "BGO",
+        "scalerank": 4
+    },
+    "bho": {
+        "nom": {
+            "fr": "aéroport Raja Bhoja de Bhopal",
+            "en": "Raja Bhoj Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bhopal",
+            "en": "Bhopal"
+        },
+        "type": "BHO",
+        "scalerank": 4
+    },
+    "bko": {
+        "nom": {
+            "fr": "aéroport international de Bamako-Sénou",
+            "en": "Bamako-Sénou International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bamako",
+            "en": "Bamako"
+        },
+        "type": "BKO",
+        "scalerank": 4
+    },
+    "bna": {
+        "nom": {
+            "fr": "aéroport international de Nashville",
+            "en": "Nashville International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Nashville",
+            "en": "Nashville"
+        },
+        "type": "BNA",
+        "scalerank": 4
+    },
+    "bne": {
+        "nom": {
+            "fr": "aéroport international de Brisbane",
+            "en": "Brisbane Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Brisbane",
+            "en": "Brisbane"
+        },
+        "type": "BNE",
+        "scalerank": 4
+    },
+    "boi": {
+        "nom": {
+            "fr": "aéroport de Boise",
+            "en": "Boise Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Boise",
+            "en": "Boise"
+        },
+        "type": "BOI",
+        "scalerank": 4
+    },
+    "brw": {
+        "nom": {
+            "fr": "aérodrome de Wiley Post-Will Rogers Memorial",
+            "en": "Wiley Post–Will Rogers Memorial Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Utqiagvik",
+            "en": "Utqiagvik"
+        },
+        "type": "BRW",
+        "scalerank": 4
+    },
+    "buf": {
+        "nom": {
+            "fr": "aéroport international de Buffalo-Niagara",
+            "en": "Buffalo Niagara International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Buffalo",
+            "en": "Buffalo"
+        },
+        "type": "BUF",
+        "scalerank": 4
+    },
+    "buq": {
+        "nom": {
+            "fr": "aéroport de Bulawayo",
+            "en": "Joshua Mqabuko Nkomo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bulawayo",
+            "en": "Bulawayo"
+        },
+        "type": "BUQ",
+        "scalerank": 4
+    },
+    "bwn": {
+        "nom": {
+            "fr": "aéroport international de Bandar Seri Begawan",
+            "en": "Brunei International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bandar Seri Begawan",
+            "en": "Bandar Seri Begawan"
+        },
+        "type": "BWN",
+        "scalerank": 4
+    },
+    "can": {
+        "nom": {
+            "fr": "aéroport international de Canton Baiyun",
+            "en": "Guangzhou Baiyun International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Canton",
+            "en": "Guangzhou"
+        },
+        "type": "CAN",
+        "scalerank": 4
+    },
+    "ccp": {
+        "nom": {
+            "fr": "aéroport international Carriel Sur",
+            "en": "Carriel Sur International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Concepción",
+            "en": "Concepción"
+        },
+        "type": "CCP",
+        "scalerank": 4
+    },
+    "ccu": {
+        "nom": {
+            "fr": "aéroport international Netaji-Subhash-Chandra-Bose",
+            "en": "Netaji Subhas Chandra Bose International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Calcutta",
+            "en": "Kolkata"
+        },
+        "type": "CCU",
+        "scalerank": 4
+    },
+    "ceb": {
+        "nom": {
+            "fr": "aéroport international de Mactan-Cebu",
+            "en": "Mactan–Cebu International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Cebu",
+            "en": "Cebu City"
+        },
+        "type": "CEB",
+        "scalerank": 4
+    },
+    "cgp": {
+        "nom": {
+            "fr": "aéroport international Shah Amanat",
+            "en": "Shah Amanat International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chittagong",
+            "en": "Chattogram"
+        },
+        "type": "CGP",
+        "scalerank": 4
+    },
+    "cgr": {
+        "nom": {
+            "fr": "aéroport international de Campo Grande",
+            "en": "Campo Grande International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Campo Grande",
+            "en": "Campo Grande"
+        },
+        "type": "CGR",
+        "scalerank": 4
+    },
+    "chc": {
+        "nom": {
+            "fr": "aéroport international de Christchurch",
+            "en": "Christchurch International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Christchurch",
+            "en": "Christchurch"
+        },
+        "type": "CHC",
+        "scalerank": 4
+    },
+    "cky": {
+        "nom": {
+            "fr": "aéroport international de Conakry",
+            "en": "Conakry International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Conakry",
+            "en": "Conakry"
+        },
+        "type": "CKY",
+        "scalerank": 4
+    },
+    "cle": {
+        "nom": {
+            "fr": "aéroport international de Cleveland-Hopkins",
+            "en": "Cleveland Hopkins International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Cleveland",
+            "en": "Cleveland"
+        },
+        "type": "CLE",
+        "scalerank": 4
+    },
+    "clo": {
+        "nom": {
+            "fr": "aéroport international Alfonso-Bonilla-Aragón",
+            "en": "Alfonso Bonilla Aragón International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Cali",
+            "en": "Cali"
+        },
+        "type": "CLO",
+        "scalerank": 4
+    },
+    "coo": {
+        "nom": {
+            "fr": "aéroport international de Cotonou",
+            "en": "Cadjehoun Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Cotonou",
+            "en": "Cotonou"
+        },
+        "type": "COO",
+        "scalerank": 4
+    },
+    "cor": {
+        "nom": {
+            "fr": "aéroport de Cordoba",
+            "en": "Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Córdoba",
+            "en": "Córdoba"
+        },
+        "type": "COR",
+        "scalerank": 4
+    },
+    "ctg": {
+        "nom": {
+            "fr": "aéroport international Rafael Núñez",
+            "en": "Rafael Núñez International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Carthagène des Indes",
+            "en": "Cartagena"
+        },
+        "type": "CTG",
+        "scalerank": 4
+    },
+    "cun": {
+        "nom": {
+            "fr": "aéroport international de Cancún",
+            "en": "Cancún International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Cancún",
+            "en": "Cancun"
+        },
+        "type": "CUN",
+        "scalerank": 4
+    },
+    "cuu": {
+        "nom": {
+            "fr": "aéroport international général Roberto Fierro Villalobos",
+            "en": "General Roberto Fierro Villalobos International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chihuahua",
+            "en": "Chihuahua City"
+        },
+        "type": "CUU",
+        "scalerank": 4
+    },
+    "cwb": {
+        "nom": {
+            "fr": "aéroport international de Curitiba",
+            "en": "Afonso Pena International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Curitiba",
+            "en": "Curitiba"
+        },
+        "type": "CWB",
+        "scalerank": 4
+    },
+    "dac": {
+        "nom": {
+            "fr": "aéroport international Shah Jalal",
+            "en": "Shahjalal International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Dacca",
+            "en": "Dhaka"
+        },
+        "type": "DAC",
+        "scalerank": 4
+    },
+    "dkr": {
+        "nom": {
+            "fr": "aéroport international de Dakar-Léopold Sédar Senghor",
+            "en": "Léopold Sédar Senghor International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Dakar",
+            "en": "Dakar"
+        },
+        "type": "DKR",
+        "scalerank": 4
+    },
+    "drw": {
+        "nom": {
+            "fr": "aéroport international de Darwin",
+            "en": "Darwin International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Darwin",
+            "en": "Darwin"
+        },
+        "type": "DRW",
+        "scalerank": 4
+    },
+    "dur": {
+        "nom": {
+            "fr": "ancien aéroport international de Durban",
+            "en": "Durban International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Durban",
+            "en": "Durban"
+        },
+        "type": "DUR",
+        "scalerank": 4
+    },
+    "dvo": {
+        "nom": {
+            "fr": "aéroport international Francisco Bangoy",
+            "en": "Francisco Bangoy International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Davao",
+            "en": "Davao City"
+        },
+        "type": "DVO",
+        "scalerank": 4
+    },
+    "fbm": {
+        "nom": {
+            "fr": "aéroport international de Lubumbashi",
+            "en": "Lubumbashi International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Lubumbashi",
+            "en": "Lubumbashi"
+        },
+        "type": "FBM",
+        "scalerank": 4
+    },
+    "fez": {
+        "nom": {
+            "fr": "aéroport Fès - Saïss",
+            "en": "Fes-Saïss Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Fès",
+            "en": "Fez"
+        },
+        "type": "FEZ",
+        "scalerank": 4
+    },
+    "fih": {
+        "nom": {
+            "fr": "Aéroport international de Ndjili",
+            "en": "International airport of Ndjili"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kinshasa",
+            "en": "Kinshasa"
+        },
+        "type": "FIH",
+        "scalerank": 4
+    },
+    "fna": {
+        "nom": {
+            "fr": "aéroport international de Lungi",
+            "en": "Lungi International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Freetown",
+            "en": "Freetown"
+        },
+        "type": "FNA",
+        "scalerank": 4
+    },
+    "fnj": {
+        "nom": {
+            "fr": "aéroport international de Sunan",
+            "en": "Pyongyang International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Pyongyang",
+            "en": "Pyongyang"
+        },
+        "type": "FNJ",
+        "scalerank": 4
+    },
+    "for": {
+        "nom": {
+            "fr": "aéroport international de Fortaleza",
+            "en": "Pinto Martins – Fortaleza International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Fortaleza",
+            "en": "Fortaleza"
+        },
+        "type": "FOR",
+        "scalerank": 4
+    },
+    "fru": {
+        "nom": {
+            "fr": "aéroport international de Manas",
+            "en": "Manas International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bichkek",
+            "en": "Bishkek"
+        },
+        "type": "FRU",
+        "scalerank": 4
+    },
+    "gbe": {
+        "nom": {
+            "fr": "aéroport international de Gaborone",
+            "en": "Sir Seretse Khama International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Gaborone",
+            "en": "Gaborone"
+        },
+        "type": "GBE",
+        "scalerank": 4
+    },
+    "gdl": {
+        "nom": {
+            "fr": "aéroport international de Guadalajara",
+            "en": "Miguel Hidalgo y Costilla Guadalajara International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Guadalajara",
+            "en": "Guadalajara"
+        },
+        "type": "GDL",
+        "scalerank": 4
+    },
+    "gla": {
+        "nom": {
+            "fr": "aéroport international de Glasgow",
+            "en": "Glasgow Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Glasgow",
+            "en": "Glasgow"
+        },
+        "type": "GLA",
+        "scalerank": 4
+    },
+    "gru": {
+        "nom": {
+            "fr": "aéroport de São Paulo-Guarulhos",
+            "en": "São Paulo-Guarulhos International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "São Paulo",
+            "en": "São Paulo"
+        },
+        "type": "GRU",
+        "scalerank": 4
+    },
+    "gua": {
+        "nom": {
+            "fr": "aéroport international La Aurora",
+            "en": "La Aurora International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Guatemala-Ville",
+            "en": "Guatemala City"
+        },
+        "type": "GUA",
+        "scalerank": 4
+    },
+    "gye": {
+        "nom": {
+            "fr": "aéroport international José Joaquín de Olmedo",
+            "en": "José Joaquín de Olmedo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Guayaquil",
+            "en": "Guayaquil"
+        },
+        "type": "GYE",
+        "scalerank": 4
+    },
+    "gyn": {
+        "nom": {
+            "fr": "aéroport de Goiânia-Santa Genoveva",
+            "en": "Santa Genoveva Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Goiânia",
+            "en": "Goiânia"
+        },
+        "type": "GYN",
+        "scalerank": 4
+    },
+    "han": {
+        "nom": {
+            "fr": "aéroport international de Nội Bài",
+            "en": "Noi Bai International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Hanoï",
+            "en": "Hanoi"
+        },
+        "type": "HAN",
+        "scalerank": 4
+    },
+    "hav": {
+        "nom": {
+            "fr": "aéroport international José-Martí",
+            "en": "José Martí International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "La Havane",
+            "en": "Havana"
+        },
+        "type": "HAV",
+        "scalerank": 4
+    },
+    "hbe": {
+        "nom": {
+            "fr": "aéroport de Borg El Arab",
+            "en": "Borg El Arab Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Alexandrie",
+            "en": "Alexandria"
+        },
+        "type": "HBE",
+        "scalerank": 4
+    },
+    "hre": {
+        "nom": {
+            "fr": "aéroport international d'Harare",
+            "en": "Harare International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Harare",
+            "en": "Harare"
+        },
+        "type": "HRE",
+        "scalerank": 4
+    },
+    "ifn": {
+        "nom": {
+            "fr": "aéroport international Shahid Beheshti",
+            "en": "Isfahan International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Ispahan",
+            "en": "Isfahan"
+        },
+        "type": "IFN",
+        "scalerank": 4
     },
     "jed": {
         "nom": {
-            "fr": "Aéroport international Roi-Abdelaziz",
+            "fr": "aéroport international Roi-Abdelaziz",
             "en": "King Abdulaziz International Airport"
-        }
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Djeddah",
+            "en": "Jeddah"
+        },
+        "type": "JED",
+        "scalerank": 4
+    },
+    "kan": {
+        "nom": {
+            "fr": "Aéroport international de Mallam Aminu Kano",
+            "en": "Mallam Aminu Kano International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kano",
+            "en": "Kano"
+        },
+        "type": "KAN",
+        "scalerank": 4
+    },
+    "kbl": {
+        "nom": {
+            "fr": "aéroport Khwaja Rawash",
+            "en": "Hamid Karzai International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kaboul",
+            "en": "Kabul"
+        },
+        "type": "KBL",
+        "scalerank": 4
+    },
+    "khg": {
+        "nom": {
+            "fr": "aéroport de Kachgar",
+            "en": "Kashgar Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kachgar",
+            "en": "Kashgar City"
+        },
+        "type": "KHG",
+        "scalerank": 4
+    },
+    "khh": {
+        "nom": {
+            "fr": "aéroport international de Kaohsiung",
+            "en": "Kaohsiung International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kaohsiung",
+            "en": "Kaohsiung"
+        },
+        "type": "KHH",
+        "scalerank": 4
+    },
+    "khi": {
+        "nom": {
+            "fr": "aéroport international Jinnah",
+            "en": "Jinnah International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Karachi",
+            "en": "Karachi"
+        },
+        "type": "KHI",
+        "scalerank": 4
+    },
+    "kin": {
+        "nom": {
+            "fr": "aéroport international Norman Manley de Kingston",
+            "en": "Norman Manley International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kingston",
+            "en": "Kingston"
+        },
+        "type": "KIN",
+        "scalerank": 4
+    },
+    "kiv": {
+        "nom": {
+            "fr": "aéroport international de Chișinău",
+            "en": "Chișinău International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chișinău",
+            "en": "Chișinău"
+        },
+        "type": "KIV",
+        "scalerank": 4
+    },
+    "ktm": {
+        "nom": {
+            "fr": "aéroport Tribhuvan de Katmandou",
+            "en": "Tribhuvan International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Katmandou",
+            "en": "Kathmandu"
+        },
+        "type": "KTM",
+        "scalerank": 4
+    },
+    "kwi": {
+        "nom": {
+            "fr": "aéroport international de Koweït",
+            "en": "Kuwait International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Koweït",
+            "en": "Kuwait City"
+        },
+        "type": "KWI",
+        "scalerank": 4
+    },
+    "kzn": {
+        "nom": {
+            "fr": "aéroport international de Kazan",
+            "en": "Kazan International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Kazan",
+            "en": "Kazan"
+        },
+        "type": "KZN",
+        "scalerank": 4
+    },
+    "lad": {
+        "nom": {
+            "fr": "aéroport Quatro de Fevereiro",
+            "en": "Quatro de Fevereiro Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Luanda",
+            "en": "Luanda"
+        },
+        "type": "LAD",
+        "scalerank": 4
+    },
+    "led": {
+        "nom": {
+            "fr": "aéroport international Pulkovo",
+            "en": "Pulkovo Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Saint-Pétersbourg",
+            "en": "Saint Petersburg"
+        },
+        "type": "LED",
+        "scalerank": 4
+    },
+    "lhe": {
+        "nom": {
+            "fr": "aéroport international Allama Iqbal",
+            "en": "Allama Iqbal International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Lahore",
+            "en": "Lahore"
+        },
+        "type": "LHE",
+        "scalerank": 4
+    },
+    "lim": {
+        "nom": {
+            "fr": "aéroport international Jorge Chávez",
+            "en": "Jorge Chávez International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Lima",
+            "en": "Lima"
+        },
+        "type": "LIM",
+        "scalerank": 4
+    },
+    "llw": {
+        "nom": {
+            "fr": "aéroport international de Lilongwe",
+            "en": "Lilongwe International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Lilongwe",
+            "en": "Lilongwe"
+        },
+        "type": "LLW",
+        "scalerank": 4
+    },
+    "los": {
+        "nom": {
+            "fr": "Aéroport international Murtala-Muhammed",
+            "en": "Murtala Muhammed International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Lagos",
+            "en": "Lagos"
+        },
+        "type": "LOS",
+        "scalerank": 4
+    },
+    "lpb": {
+        "nom": {
+            "fr": "aéroport international El Alto",
+            "en": "El Alto International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "La Paz",
+            "en": "La Paz"
+        },
+        "type": "LPB",
+        "scalerank": 4
+    },
+    "lun": {
+        "nom": {
+            "fr": "aéroport international de Lusaka",
+            "en": "Kenneth Kaunda International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Lusaka",
+            "en": "Lusaka"
+        },
+        "type": "LUN",
+        "scalerank": 4
+    },
+    "lxr": {
+        "nom": {
+            "fr": "aéroport international de Louxor",
+            "en": "Luxor International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Louxor",
+            "en": "Luxor"
+        },
+        "type": "LXR",
+        "scalerank": 4
+    },
+    "maa": {
+        "nom": {
+            "fr": "aéroport international de Chennai",
+            "en": "Chennai International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chennai",
+            "en": "Chennai"
+        },
+        "type": "MAA",
+        "scalerank": 4
+    },
+    "mao": {
+        "nom": {
+            "fr": "aéroport de Manaus-Eduardo Gomes",
+            "en": "Manaus International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Manaus",
+            "en": "Manaus"
+        },
+        "type": "MAO",
+        "scalerank": 4
+    },
+    "mar": {
+        "nom": {
+            "fr": "aéroport international La Chinita",
+            "en": "La Chinita International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Maracaibo",
+            "en": "Maracaibo"
+        },
+        "type": "MAR",
+        "scalerank": 4
+    },
+    "mba": {
+        "nom": {
+            "fr": "aéroport international Moi",
+            "en": "Moi International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Mombasa",
+            "en": "Mombasa"
+        },
+        "type": "MBA",
+        "scalerank": 4
+    },
+    "mde": {
+        "nom": {
+            "fr": "aéroport international José-María-Córdova",
+            "en": "José María Córdova International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Medellín",
+            "en": "Medellin"
+        },
+        "type": "MDE",
+        "scalerank": 4
+    },
+    "mdz": {
+        "nom": {
+            "fr": "aéroport international Governor Francisco Gabrielli",
+            "en": "Governor Francisco Gabrielli International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Mendoza",
+            "en": "Mendoza"
+        },
+        "type": "MDZ",
+        "scalerank": 4
+    },
+    "mem": {
+        "nom": {
+            "fr": "aéroport international de Memphis",
+            "en": "Memphis International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Memphis",
+            "en": "Memphis"
+        },
+        "type": "MEM",
+        "scalerank": 4
+    },
+    "mga": {
+        "nom": {
+            "fr": "aéroport international de Managua",
+            "en": "Augusto C. Sandino International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Managua",
+            "en": "Managua"
+        },
+        "type": "MGA",
+        "scalerank": 4
+    },
+    "mhd": {
+        "nom": {
+            "fr": "aéroport international Shahid Hashemi Nejad",
+            "en": "Mashhad International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Mechhed",
+            "en": "Mashhad"
+        },
+        "type": "MHD",
+        "scalerank": 4
+    },
+    "mia": {
+        "nom": {
+            "fr": "aéroport international de Miami",
+            "en": "Miami International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Miami",
+            "en": "Miami"
+        },
+        "type": "MIA",
+        "scalerank": 4
+    },
+    "mid": {
+        "nom": {
+            "fr": "aéroport international de Mérida Manuel Crecencio Rejón",
+            "en": "Manuel Crescencio Rejón International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Mérida",
+            "en": "Mérida"
+        },
+        "type": "MID",
+        "scalerank": 4
+    },
+    "mla": {
+        "nom": {
+            "fr": "aéroport international de Malte",
+            "en": "Malta International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "La Valette",
+            "en": "Valletta"
+        },
+        "type": "MLA",
+        "scalerank": 4
+    },
+    "mle": {
+        "nom": {
+            "fr": "aéroport international de Malé",
+            "en": "Velana International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Malé",
+            "en": "Malé"
+        },
+        "type": "MLE",
+        "scalerank": 4
+    },
+    "msu": {
+        "nom": {
+            "fr": "aéroport international de Maseru",
+            "en": "Moshoeshoe I International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Maseru",
+            "en": "Maseru"
+        },
+        "type": "MSU",
+        "scalerank": 4
+    },
+    "msy": {
+        "nom": {
+            "fr": "aéroport international Louis Armstrong de La Nouvelle-Orléans",
+            "en": "Louis Armstrong New Orleans International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "La Nouvelle-Orléans",
+            "en": "New Orleans"
+        },
+        "type": "MSY",
+        "scalerank": 4
+    },
+    "mux": {
+        "nom": {
+            "fr": "aéroport international de Multan",
+            "en": "Multan International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Multan",
+            "en": "Multan"
+        },
+        "type": "MUX",
+        "scalerank": 4
+    },
+    "mvd": {
+        "nom": {
+            "fr": "aéroport international de Carrasco",
+            "en": "Carrasco International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Montevideo",
+            "en": "Montevideo"
+        },
+        "type": "MVD",
+        "scalerank": 4
+    },
+    "mzt": {
+        "nom": {
+            "fr": "aéroport international général Rafael Buelna",
+            "en": "General Rafael Buelna International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Mazatlán",
+            "en": "Juarez"
+        },
+        "type": "MZT",
+        "scalerank": 4
+    },
+    "nas": {
+        "nom": {
+            "fr": "aéroport international Lynden Pindling",
+            "en": "Lynden Pindling International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Nassau",
+            "en": "Nassau"
+        },
+        "type": "NAS",
+        "scalerank": 4
+    },
+    "ndj": {
+        "nom": {
+            "fr": "aéroport international de N'Djaména",
+            "en": "N'Djamena International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "N'Djaména",
+            "en": "N'Djamena"
+        },
+        "type": "NDJ",
+        "scalerank": 4
+    },
+    "ngo": {
+        "nom": {
+            "fr": "aéroport international du Chūbu",
+            "en": "Chubu Centrair International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tsu",
+            "en": "Tsu"
+        },
+        "type": "NGO",
+        "scalerank": 4
+    },
+    "nim": {
+        "nom": {
+            "fr": "aéroport international Diori Hamani",
+            "en": "Diori Hamani International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Niamey",
+            "en": "Niamey"
+        },
+        "type": "NIM",
+        "scalerank": 4
+    },
+    "nov": {
+        "nom": {
+            "fr": "Aéroport d'Albano Machado",
+            "en": "Albano Machado Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Huambo",
+            "en": "Huambo"
+        },
+        "type": "NOV",
+        "scalerank": 4
+    },
+    "nrt": {
+        "nom": {
+            "fr": "aéroport international de Narita",
+            "en": "Narita International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tokyo",
+            "en": "Tokyo"
+        },
+        "type": "NRT",
+        "scalerank": 4
+    },
+    "nsi": {
+        "nom": {
+            "fr": "aéroport international de Yaoundé-Nsimalen",
+            "en": "Yaoundé Nsimalen International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Yaoundé",
+            "en": "Yaoundé"
+        },
+        "type": "NSI",
+        "scalerank": 4
+    },
+    "ntr": {
+        "nom": {
+            "fr": "Aéroport International del Norte",
+            "en": "Del Norte International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Monterrey",
+            "en": "Monterrey"
+        },
+        "type": "NTR",
+        "scalerank": 4
+    },
+    "okd": {
+        "nom": {
+            "fr": "aéroport d'Okadama",
+            "en": "Okadama Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Sapporo",
+            "en": "Sapporo"
+        },
+        "type": "OKD",
+        "scalerank": 4
+    },
+    "oma": {
+        "nom": {
+            "fr": "aéroport Eppley d'Omaha",
+            "en": "Eppley Airfield"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Omaha",
+            "en": "Omaha"
+        },
+        "type": "OMA",
+        "scalerank": 4
+    },
+    "ome": {
+        "nom": {
+            "fr": "aérodrome de Nome",
+            "en": "Nome Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Nome",
+            "en": "Nome"
+        },
+        "type": "OME",
+        "scalerank": 4
+    },
+    "ory": {
+        "nom": {
+            "fr": "aéroport de Paris-Orly",
+            "en": "Orly Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Paris",
+            "en": "Paris"
+        },
+        "type": "ORY",
+        "scalerank": 4
+    },
+    "oua": {
+        "nom": {
+            "fr": "aéroport international de Ouagadougou",
+            "en": "Ouagadougou Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Ouagadougou",
+            "en": "Ouagadougou"
+        },
+        "type": "OUA",
+        "scalerank": 4
+    },
+    "oxb": {
+        "nom": {
+            "fr": "aéroport international Osvaldo Vieira de Bissau",
+            "en": "Osvaldo Vieira International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bissau",
+            "en": "Bissau"
+        },
+        "type": "OXB",
+        "scalerank": 4
+    },
+    "pap": {
+        "nom": {
+            "fr": "aéroport International Toussaint Louverture",
+            "en": "Toussaint Louverture International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Port-au-Prince",
+            "en": "Port-au-Prince"
+        },
+        "type": "PAP",
+        "scalerank": 4
+    },
+    "pbc": {
+        "nom": {
+            "fr": "aéroport international de Puebla",
+            "en": "Hermanos Serdán International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Puebla",
+            "en": "Puebla City"
+        },
+        "type": "PBC",
+        "scalerank": 4
+    },
+    "pdx": {
+        "nom": {
+            "fr": "aéroport international de Portland",
+            "en": "Portland International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Portland",
+            "en": "Portland"
+        },
+        "type": "PDX",
+        "scalerank": 4
+    },
+    "per": {
+        "nom": {
+            "fr": "aéroport de Perth",
+            "en": "Perth Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Perth",
+            "en": "Perth"
+        },
+        "type": "PER",
+        "scalerank": 4
+    },
+    "plz": {
+        "nom": {
+            "fr": "aéroport de Port Elizabeth",
+            "en": "Chief Dawid Stuurman International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Port Elizabeth",
+            "en": "Port Elizabeth"
+        },
+        "type": "PLZ",
+        "scalerank": 4
+    },
+    "pmc": {
+        "nom": {
+            "fr": "aéroport El Tepual de Puerto Montt",
+            "en": "El Tepual Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Puerto Montt",
+            "en": "Puerto Montt"
+        },
+        "type": "PMC",
+        "scalerank": 4
+    },
+    "pnh": {
+        "nom": {
+            "fr": "aéroport international de Phnom Penh",
+            "en": "Phnom Penh International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Phnom Penh",
+            "en": "Phnom Penh"
+        },
+        "type": "PNH",
+        "scalerank": 4
+    },
+    "pnq": {
+        "nom": {
+            "fr": "aéroport de Pune",
+            "en": "Pune Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Pune",
+            "en": "Pune"
+        },
+        "type": "PNQ",
+        "scalerank": 4
+    },
+    "poa": {
+        "nom": {
+            "fr": "aéroport international Salgado Filho",
+            "en": "Salgado Filho International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Porto Alegre",
+            "en": "Porto Alegre"
+        },
+        "type": "POA",
+        "scalerank": 4
+    },
+    "pom": {
+        "nom": {
+            "fr": "aéroport Jacksons de Port Moresby",
+            "en": "Jacksons International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Port Moresby",
+            "en": "Port Moresby"
+        },
+        "type": "POM",
+        "scalerank": 4
+    },
+    "pty": {
+        "nom": {
+            "fr": "aéroport international de Tocumen",
+            "en": "Tocumen International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Panama",
+            "en": "Panama City"
+        },
+        "type": "PTY",
+        "scalerank": 4
+    },
+    "puq": {
+        "nom": {
+            "fr": "aéroport international Presidente Carlos Ibáñez del Campo",
+            "en": "Presidente Carlos Ibáñez del Campo International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Punta Arenas",
+            "en": "Punta Arenas"
+        },
+        "type": "PUQ",
+        "scalerank": 4
+    },
+    "pvg": {
+        "nom": {
+            "fr": "aéroport international de Shanghai-Pudong",
+            "en": "Shanghai Pudong International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Shanghai",
+            "en": "Shanghai"
+        },
+        "type": "PVG",
+        "scalerank": 4
+    },
+    "pzu": {
+        "nom": {
+            "fr": "aéroport de Port-Soudan",
+            "en": "Port Sudan New International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Port-Soudan",
+            "en": "Port Sudan"
+        },
+        "type": "PZU",
+        "scalerank": 4
+    },
+    "rdu": {
+        "nom": {
+            "fr": "aéroport international de Raleigh-Durham",
+            "en": "Raleigh–Durham International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Raleigh",
+            "en": "Raleigh"
+        },
+        "type": "RDU",
+        "scalerank": 4
+    },
+    "rec": {
+        "nom": {
+            "fr": "aéroport international de Recife",
+            "en": "Recife/Guararapes–Gilberto Freyre International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Recife",
+            "en": "Recife"
+        },
+        "type": "REC",
+        "scalerank": 4
+    },
+    "rek": {
+        "nom": {
+            "fr": "aéroport de Reykjavik",
+            "en": "Reykjavík Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Reykjavik",
+            "en": "Reykjavík"
+        },
+        "type": "REK",
+        "scalerank": 4
+    },
+    "rgn": {
+        "nom": {
+            "fr": "aéroport international de Yangon",
+            "en": "Yangon International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Rangoun",
+            "en": "Yangon"
+        },
+        "type": "RGN",
+        "scalerank": 4
+    },
+    "rix": {
+        "nom": {
+            "fr": "aéroport international de Riga",
+            "en": "Riga International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Riga",
+            "en": "Riga"
+        },
+        "type": "RIX",
+        "scalerank": 4
+    },
+    "sah": {
+        "nom": {
+            "fr": "aéroport international El Rahaba",
+            "en": "Sana'a International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Sanaa",
+            "en": "Sanaa"
+        },
+        "type": "SAH",
+        "scalerank": 4
+    },
+    "sda": {
+        "nom": {
+            "fr": "aéroport international de Bagdad",
+            "en": "Baghdad International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Bagdad",
+            "en": "Baghdad"
+        },
+        "type": "SDA",
+        "scalerank": 4
+    },
+    "sdq": {
+        "nom": {
+            "fr": "aéroport international Las Américas",
+            "en": "Las Américas International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Saint-Domingue",
+            "en": "Santo Domingo"
+        },
+        "type": "SDQ",
+        "scalerank": 4
+    },
+    "sez": {
+        "nom": {
+            "fr": "aéroport international des Seychelles",
+            "en": "Seychelles International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Victoria",
+            "en": "Victoria"
+        },
+        "type": "SEZ",
+        "scalerank": 4
+    },
+    "sgn": {
+        "nom": {
+            "fr": "aéroport international de Tân Sơn Nhất",
+            "en": "Tan Son Nhat International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Hô Chi Minh-Ville",
+            "en": "Ho Chi Minh City"
+        },
+        "type": "SGN",
+        "scalerank": 4
+    },
+    "skg": {
+        "nom": {
+            "fr": "aéroport international de Thessalonique «Makédonia»",
+            "en": "Thessaloniki Airport \"Makedonia\""
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Thessalonique",
+            "en": "Thessaloniki"
+        },
+        "type": "SKG",
+        "scalerank": 4
+    },
+    "sko": {
+        "nom": {
+            "fr": "Aéroport international Sultan Aboubakar III",
+            "en": "Sadiq Abubakar III International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Sokoto",
+            "en": "Sokoto"
+        },
+        "type": "SKO",
+        "scalerank": 4
+    },
+    "sof": {
+        "nom": {
+            "fr": "aéroport de Sofia",
+            "en": "Sofia Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Sofia",
+            "en": "Sofia"
+        },
+        "type": "SOF",
+        "scalerank": 4
+    },
+    "ssa": {
+        "nom": {
+            "fr": "aéroport international de Salvador",
+            "en": "Deputado Luís Eduardo Magalhães International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Salvador",
+            "en": "Salvador"
+        },
+        "type": "SSA",
+        "scalerank": 4
+    },
+    "stv": {
+        "nom": {
+            "fr": "aérodrome de Surat",
+            "en": "Surat Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Surate",
+            "en": "Surat"
+        },
+        "type": "STV",
+        "scalerank": 4
+    },
+    "suv": {
+        "nom": {
+            "fr": "aéroport de Suva-Nausori",
+            "en": "Nausori International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Suva",
+            "en": "Suva"
+        },
+        "type": "SUV",
+        "scalerank": 4
+    },
+    "syz": {
+        "nom": {
+            "fr": "aéroport international Shahid Dastghaib",
+            "en": "Shiraz International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Chiraz",
+            "en": "Shiraz"
+        },
+        "type": "SYZ",
+        "scalerank": 4
+    },
+    "tam": {
+        "nom": {
+            "fr": "aéroport international de Tampico",
+            "en": "General Francisco Javier Mina International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tampico",
+            "en": "Ciudad Madero Tamaulipas"
+        },
+        "type": "TAM",
+        "scalerank": 4
+    },
+    "tas": {
+        "nom": {
+            "fr": "aéroport international de Tachkent",
+            "en": "Tashkent International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tachkent",
+            "en": "Tashkent"
+        },
+        "type": "TAS",
+        "scalerank": 4
+    },
+    "tbu": {
+        "nom": {
+            "fr": "aéroport international Fuaʻamotu",
+            "en": "Fuaʻamotu International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Nukuʻalofa",
+            "en": "Nuku'alofa"
+        },
+        "type": "TBU",
+        "scalerank": 4
+    },
+    "tgu": {
+        "nom": {
+            "fr": "aéroport international de Toncontín",
+            "en": "Toncontín International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tegucigalpa",
+            "en": "Tegucigalpa"
+        },
+        "type": "TGU",
+        "scalerank": 4
+    },
+    "thr": {
+        "nom": {
+            "fr": "aéroport international Mehrabad",
+            "en": "Mehrabad International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Téhéran",
+            "en": "Tehran"
+        },
+        "type": "THR",
+        "scalerank": 4
+    },
+    "tia": {
+        "nom": {
+            "fr": "aéroport international de Tirana",
+            "en": "Tirana International Airport Nënë Tereza"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tirana",
+            "en": "Tirana"
+        },
+        "type": "TIA",
+        "scalerank": 4
+    },
+    "tij": {
+        "nom": {
+            "fr": "aéroport international de Tijuana",
+            "en": "Tijuana International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tijuana",
+            "en": "Tijuana"
+        },
+        "type": "TIJ",
+        "scalerank": 4
+    },
+    "tlc": {
+        "nom": {
+            "fr": "aéroport international Adolfo López Mateos",
+            "en": "Lic. Adolfo López Mateos International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Toluca",
+            "en": "Toluca"
+        },
+        "type": "TLC",
+        "scalerank": 4
+    },
+    "tll": {
+        "nom": {
+            "fr": "aéroport international de Tallinn",
+            "en": "Tallinn Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tallinn",
+            "en": "Tallinn"
+        },
+        "type": "TLL",
+        "scalerank": 4
+    },
+    "tlv": {
+        "nom": {
+            "fr": "aéroport international David-Ben-Gourion",
+            "en": "Ben Gurion Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tel Aviv",
+            "en": "Tel Aviv"
+        },
+        "type": "TLV",
+        "scalerank": 4
+    },
+    "tms": {
+        "nom": {
+            "fr": "aéroport international de Sao Tomé",
+            "en": "São Tomé International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "São Tomé",
+            "en": "São Tomé"
+        },
+        "type": "TMS",
+        "scalerank": 4
+    },
+    "tnr": {
+        "nom": {
+            "fr": "aéroport d'Ivato/Antananarivo",
+            "en": "Ivato Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Antananarivo",
+            "en": "Antananarivo"
+        },
+        "type": "TNR",
+        "scalerank": 4
+    },
+    "tos": {
+        "nom": {
+            "fr": "aéroport de Tromsø",
+            "en": "Tromsø Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tromsø",
+            "en": "Tromsø"
+        },
+        "type": "TOS",
+        "scalerank": 4
+    },
+    "tpa": {
+        "nom": {
+            "fr": "aéroport international de Tampa",
+            "en": "Tampa International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Tampa",
+            "en": "Tampa"
+        },
+        "type": "TPA",
+        "scalerank": 4
+    },
+    "uio": {
+        "nom": {
+            "fr": "aéroport international Mariscal Sucre",
+            "en": "Mariscal Sucre International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Quito",
+            "en": "Quito"
+        },
+        "type": "UIO",
+        "scalerank": 4
+    },
+    "ver": {
+        "nom": {
+            "fr": "aéroport international de Véracruz",
+            "en": "General Heriberto Jara International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Veracruz",
+            "en": "Veracruz"
+        },
+        "type": "VER",
+        "scalerank": 4
+    },
+    "vln": {
+        "nom": {
+            "fr": "aéroport international Arturo Michelena",
+            "en": "Arturo Michelena International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Valencia",
+            "en": "Valencia"
+        },
+        "type": "VLN",
+        "scalerank": 4
+    },
+    "vno": {
+        "nom": {
+            "fr": "aéroport international de Vilnius",
+            "en": "Vilnius Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Vilnius",
+            "en": "Vilnius"
+        },
+        "type": "VNO",
+        "scalerank": 4
+    },
+    "vog": {
+        "nom": {
+            "fr": "aéroport de Volgograd",
+            "en": "Volgograd International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Volgograd",
+            "en": "Volgograd"
+        },
+        "type": "VOG",
+        "scalerank": 4
+    },
+    "vte": {
+        "nom": {
+            "fr": "aéroport international de Wattay",
+            "en": "Wattay International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Vientiane",
+            "en": "Vientiane"
+        },
+        "type": "VTE",
+        "scalerank": 4
+    },
+    "vvi": {
+        "nom": {
+            "fr": "aéroport international Viru Viru",
+            "en": "Viru Viru International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Santa Cruz de la Sierra",
+            "en": "Santa Cruz de la Sierra"
+        },
+        "type": "VVI",
+        "scalerank": 4
+    },
+    "wlg": {
+        "nom": {
+            "fr": "aéroport international de Wellington",
+            "en": "Wellington International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Wellington",
+            "en": "Wellington"
+        },
+        "type": "WLG",
+        "scalerank": 4
+    },
+    "xiy": {
+        "nom": {
+            "fr": "aéroport international de Xi'an Xianyang",
+            "en": "Xi'an Xianyang International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Xi'an",
+            "en": "Xi'an"
+        },
+        "type": "XIY",
+        "scalerank": 4
+    },
+    "yow": {
+        "nom": {
+            "fr": "aéroport international Macdonald-Cartier d'Ottawa",
+            "en": "Ottawa Macdonald-Cartier International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Ottawa",
+            "en": "Ottawa"
+        },
+        "type": "YOW",
+        "scalerank": 4
+    },
+    "ypr": {
+        "nom": {
+            "fr": "aéroport de Prince Rupert",
+            "en": "Prince Rupert Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Prince Rupert",
+            "en": "Prince Rupert"
+        },
+        "type": "YPR",
+        "scalerank": 4
+    },
+    "yqb": {
+        "nom": {
+            "fr": "aéroport international Jean-Lesage de Québec",
+            "en": "Québec City Jean Lesage International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Québec",
+            "en": "Quebec City"
+        },
+        "type": "YQB",
+        "scalerank": 4
+    },
+    "yqg": {
+        "nom": {
+            "fr": "aéroport international de Windsor",
+            "en": "Windsor International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Détroit",
+            "en": "Detroit"
+        },
+        "type": "YQG",
+        "scalerank": 4
+    },
+    "yqr": {
+        "nom": {
+            "fr": "aéroport international de Regina",
+            "en": "Regina International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Regina",
+            "en": "Regina"
+        },
+        "type": "YQR",
+        "scalerank": 4
+    },
+    "yqt": {
+        "nom": {
+            "fr": "aéroport international de Thunder Bay",
+            "en": "Thunder Bay International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Thunder Bay",
+            "en": "Thunder Bay"
+        },
+        "type": "YQT",
+        "scalerank": 4
+    },
+    "yul": {
+        "nom": {
+            "fr": "aéroport international Pierre-Elliott-Trudeau de Montréal",
+            "en": "Montréal–Pierre Elliott Trudeau International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Montréal",
+            "en": "Montreal"
+        },
+        "type": "YUL",
+        "scalerank": 4
+    },
+    "yvr": {
+        "nom": {
+            "fr": "aéroport international de Vancouver",
+            "en": "Vancouver International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Vancouver",
+            "en": "Vancouver"
+        },
+        "type": "YVR",
+        "scalerank": 4
+    },
+    "ywg": {
+        "nom": {
+            "fr": "aéroport international James Armstrong Richardson de Winnipeg",
+            "en": "Winnipeg James Armstrong Richardson International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Winnipeg",
+            "en": "Winnipeg"
+        },
+        "type": "YWG",
+        "scalerank": 4
+    },
+    "yxe": {
+        "nom": {
+            "fr": "aéroport John G. Diefenbaker",
+            "en": "Saskatoon John G. Diefenbaker International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Saskatoon",
+            "en": "Saskatoon"
+        },
+        "type": "YXE",
+        "scalerank": 4
+    },
+    "yxy": {
+        "nom": {
+            "fr": "aéroport international de Whitehorse",
+            "en": "Erik Nielsen Whitehorse International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Whitehorse",
+            "en": "Whitehorse"
+        },
+        "type": "YXY",
+        "scalerank": 4
+    },
+    "yyc": {
+        "nom": {
+            "fr": "aéroport international de Calgary",
+            "en": "Calgary International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Calgary",
+            "en": "Calgary"
+        },
+        "type": "YYC",
+        "scalerank": 4
+    },
+    "yyg": {
+        "nom": {
+            "fr": "aéroport de Charlottetown",
+            "en": "Charlottetown Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Charlottetown",
+            "en": "Charlottetown"
+        },
+        "type": "YYG",
+        "scalerank": 4
+    },
+    "yyq": {
+        "nom": {
+            "fr": "aéroport de Churchill",
+            "en": "Churchill Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Churchill",
+            "en": "Churchill"
+        },
+        "type": "YYQ",
+        "scalerank": 4
+    },
+    "yyt": {
+        "nom": {
+            "fr": "aéroport international de St. John's",
+            "en": "St. John's International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Saint-Jean de Terre-Neuve",
+            "en": "St. John's"
+        },
+        "type": "YYT",
+        "scalerank": 4
+    },
+    "yzf": {
+        "nom": {
+            "fr": "aéroport de Yellowknife",
+            "en": "Yellowknife Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Yellowknife",
+            "en": "Yellowknife"
+        },
+        "type": "YZF",
+        "scalerank": 4
+    },
+    "zag": {
+        "nom": {
+            "fr": "aéroport de Zagreb",
+            "en": "Zagreb Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Zagreb",
+            "en": "Zagreb"
+        },
+        "type": "ZAG",
+        "scalerank": 4
+    },
+    "znz": {
+        "nom": {
+            "fr": "aéroport international de Zanzibar",
+            "en": "Abeid Amani Karume International Airport"
+        },
+        "info": "ville",
+        "val": {
+            "fr": "Zanzibar",
+            "en": "Zanzibar City"
+        },
+        "type": "ZNZ",
+        "scalerank": 4
     }
 },
 "volcans" : {
