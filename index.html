@@ -65364,9 +65364,15 @@
       });
         },
         "city" : ()=>{
-          const L_lblCity = Object.keys(D_infosC.city).map(id=>({nom : D_infosC.city[id].nom[currentIlg], x : L_city.find(el=>el.id === id).x, y : L_city.find(el=>el.id === id).y}))
+          const L_lblCity = Object.keys(D_infosC.city).map(id=>{
+             const el = L_city.find(el=>el.id === id);
+             return {nom : D_infosC.city[id].nom[currentIlg], x : el.x, y : el.y, population : el.population, cap : el.capitale}
+          }
+          )
           D_lbl.city = createCityLabels(svgMonde, L_lblCity, {
           group: groupe,
+          criterionKey: "population",
+          capitalKey: "cap",
           priority: 10,
       });
         },
@@ -65406,7 +65412,7 @@
               M_couches.get(view2).remove()
             })
             itm.classList.toggle('active',!actif)
-            actif ? setLabels.classList.remove('active') : ""
+            actif ? (setLabels.classList.remove('active'),D_lbl[view]?.destroy()) : ""
             const gItm = M_couches.get(view)
             actif  ? gItm.remove() : wrapperGReperes.append(gItm)
             majTaillePoints()
@@ -66236,8 +66242,10 @@ svgMonde.addEventListener('click', e => {
   transition:opacity .25s ease,visibility 0s linear .25s}
 .city-labels text.on{opacity:1;visibility:visible;transition:opacity .25s ease,visibility 0s}
 .city-labels .t0{font-size:calc(var(--fs0) / var(--k))}
-.city-labels .t1{font-size:calc(var(--fs1) / var(--k))}
-.city-labels .t2{font-size:calc(var(--fs2) / var(--k))}`;
+.city-labels .t1{font-size:calc(var(--fs1) / var(--k)); ;font-weight:400}
+.city-labels .t2{font-size:calc(var(--fs2) / var(--k)); ;font-weight:300}
+.city-labels text.on.t2{opacity:.82}
+`;
           document.head.appendChild(st);
         }
 
