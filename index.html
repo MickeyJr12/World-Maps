@@ -66073,9 +66073,17 @@ svgMonde.addEventListener('click', e => {
           // if (["fleuves", "lacs", "fuseaux","reliefs","deserts","volcans","airports"].includes(view)) {
           const couche = M_couches.get(view);
           couche.style.opacity = "0";
-          wrapperGCouches.append(couche);
+          couche !== gFuseaux ? wrapperGCouches.append(couche) : wrapperGReperes.after(gFuseaux);
           if (view === "fuseaux") {
-            cadreBCouches.classList.add('active',"oneInfo")  
+            cadreBCouches.classList.add('active',"oneInfo")
+            const repereActive = query('.repere.active')
+            if(repereActive){
+            repereActive.dataset.taillenormale = repereActive.dataset.tailleinit
+            repereActive.classList.remove('active')
+            majTaillePoints()
+            }
+
+
             gBandesH.querySelectorAll("path").forEach((p) => {
               p.style.fill = "";
               p.style.fillOpacity = "";
