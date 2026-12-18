@@ -65105,6 +65105,7 @@
         }
         if (viewSub && !L_config.m)
           return; /* Si on regarde un pays dans la Map, btnSub s'occupe du listener */
+        resetViewMaps()
         if (calquing) {
           svgMonde.removeEventListener("click", fillInfosCalque);
           calquing = false;
@@ -65419,6 +65420,7 @@
             itm.classList.toggle('active',!actif)
             actif ? (setLabels.classList.remove('active'),D_lbl[view]?.destroy()) : ""
             const gItm = M_couches.get(view)
+            gItm.style.opacity = ""
             actif  ? gItm.remove() : wrapperGReperes.append(gItm)
             majTaillePoints()
           })
@@ -66030,7 +66032,16 @@ svgMonde.addEventListener('click', e => {
         [wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
         );
-        crtCouche = [...M_couches.values()].find(g=>!g.classList.contains('gReperes') && svgMonde.contains(g)).dataset.view
+        Object.keys(D_lbl).forEach(v=>D_lbl[v].destroy())
+        const crtgCouche = [...M_couches.values()].find(g=>!g.classList.contains('gReperes') && svgMonde.contains(g))?.dataset.view
+        const crtRepere = [...M_couches.values()].find(g=>g.classList.contains('gReperes') && svgMonde.contains(g))?.dataset.view
+        crtCouche = crtgCouche ?? crtRepere
+        if(crtRepere && !crtgCouche){
+          query('.itmCouche.active').click()
+        }
+        if(!crtCouche){
+          return
+        }
         M_couches.get(crtCouche).style.opacity = "0";
         let crtView = crtCouche;
         if (query(`[data-view = ${crtCouche}]`).dataset.remove) {
@@ -66048,6 +66059,8 @@ svgMonde.addEventListener('click', e => {
           crtG.remove();
         }, 500);
       }
+
+      
       function setViewMaps(view, TF, remove = null) {
         if (!TF) {
           resetViewMaps();
@@ -67478,6 +67491,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
                 lastBoxCalque = box;
                 getId("backCadre").click();
                 crossStat.click();
+                resetViewMaps()
                 let crtOverlay = query(".pOverlay");
                 if (crtOverlay) crtOverlay.remove();
                 toggleC(false);
