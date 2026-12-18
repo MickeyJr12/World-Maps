@@ -65884,6 +65884,25 @@ svgMonde.addEventListener('click', e => {
         });
       }
 
+      function changeTaille  (p, TF) {
+          p.dataset.taillenormale = TF
+            ? Number(p.dataset.tailleinit) * 1.5
+            : p.dataset.tailleinit;
+          p.dataset.rayon = TF
+            ? Number(p.dataset.rayoninit) * 1.8
+            : p.dataset.rayoninit;
+        };
+
+      function removeCadreBCouche(){
+          [...M_couches.values()].filter(g=>svgMonde.contains(g)).forEach(g=>g.querySelectorAll(".active").forEach((el) => {
+            (changeTaille(el, false),
+              el.classList.remove("active", "asaChild"));
+          }))
+          cadreBCouches.classList.remove("active");
+          majTaillePoints();
+          forcerRendu();
+
+      }
       function clickInView(e) {
         if (svgMonde.contains(gFuseaux) && crtCouche ) {
           setFuseaux(e);
@@ -65898,14 +65917,6 @@ svgMonde.addEventListener('click', e => {
         const crtsG = [...M_couches.values()].filter(g=>svgMonde.contains(g))
         if (p?.classList.contains("capitaleRepere")) return;
 
-        const changeTaille = (p, TF) => {
-          p.dataset.taillenormale = TF
-            ? Number(p.dataset.tailleinit) * 1.5
-            : p.dataset.tailleinit;
-          p.dataset.rayon = TF
-            ? Number(p.dataset.rayoninit) * 1.8
-            : p.dataset.rayoninit;
-        };
         const desactiver = () =>
           crtsG.forEach(g=>g.querySelectorAll(".active").forEach((el) => {
             (changeTaille(el, false),
@@ -73292,6 +73303,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
         }
 
         currentCountry = country;
+        removeCadreBCouche()
         currentCountry.id in L_cSub && !L_config.m
           ? (btnSub.classList.add("viewSub"),
             setBadge(
