@@ -65245,7 +65245,7 @@
       let crtCouche = null; // true si on active les fleuves/lacs
       let colorBandeH = "#8e44ad"; // couleurs de la bande du fuseaux horaire sélectionné
 
-      M_couches.set("pays", gPays);
+      // M_couches.set("pays", gPays);
       M_couches.set("plaques", gPlaques);
       M_couches.set("capitales", gCapitales);
       M_couches.set("mers", gMers);
@@ -65300,6 +65300,7 @@
       const cadreCouches = getId("cadreCouches");
 
       itmsView.forEach((itm) => {
+
         if(M_couches.get(itm.dataset.view).classList.contains('gReperes')){
             const setLabels = itm.querySelector(".boxLetterCouche")
            setLabels.addEventListener("click", (e) => {
@@ -65315,6 +65316,7 @@
               M_couches.get(c.dataset.view).remove()
             })
             itm.classList.toggle('active',!actif)
+            actif ? setLabels.classList.remove('active') : ""
             const gItm = M_couches.get(itm.dataset.view)
             actif  ? gItm.remove() : svgMonde.append(gItm)
             majTaillePoints()
@@ -65784,14 +65786,14 @@ svgMonde.addEventListener('click', e => {
       }
 
       function clickInView(e) {
-        const repere = e.target.closest("g[data-id]");
-        const p = repere ?? e.target.closest("path");
-        if(p) crtCouche = [...M_couches.values()].filter(g=>g.contains(p))[0]?.dataset.view
-        if (crtCouche === "fuseaux") {
+        if (svgMonde.contains(gFuseaux) && crtCouche ) {
           setFuseaux(e);
           return;
         }
-        
+         const repere = e.target.closest("g[data-id]");
+        const p = repere ?? e.target.closest("path");
+        if(p) crtCouche =  [...M_couches.values()].filter(g=>g.contains(p))[0]?.dataset.view
+
         // const crtG = M_couches.get(crtCouche);
         const crtsG = [...M_couches.values()].filter(g=>svgMonde.contains(g))
         if (p?.classList.contains("capitaleRepere")) return;
@@ -65896,32 +65898,30 @@ svgMonde.addEventListener('click', e => {
         zone.style.transition = "";
         zone.style.fill = couleur || "";
         zone.style.fillOpacity = couleur ? "0.75" : "";
+        cadreBCouches.querySelector('.divName').textContent =  "UTC" + (utc >= 0 ? "+" : "") + utc
       }
 
       function setFuseaux(e) {
         const utc = fuseauSous(svgMonde, e);
         if (utc === null) return;
-        console.log(utc);
         colorerBandeFH(gBandesH, utc, colorBandeH);
       }
 
       function resetViewMaps() {
-        const couche = query(".couche-toggle.active");
-        if (couche) couche.classList.remove("active");
         gPays.classList.remove("viewCouche");
         cadreBCouches.classList.remove("active");
         repereAncre ? repereAncre.remove() : "";
         [wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
         );
+        crtCouche = [...M_couches.values()].find(g=>!g.classList.contains('gReperes') && svgMonde.contains(g)).dataset.view
         M_couches.get(crtCouche).style.opacity = "0";
         let crtView = crtCouche;
         if (query(`[data-view = ${crtCouche}]`).dataset.remove) {
-          const pays = M_couches.get("pays");
-          pays.style.opacity = "0";
-          svgMonde.append(pays);
+          gPays.style.opacity = "0";
+          svgMonde.append(gPays);
           requestAnimationFrame(() => {
-            pays.style.opacity = "";
+            gPays.style.opacity = "";
           });
         }
         crtCouche = null;
@@ -65957,6 +65957,7 @@ svgMonde.addEventListener('click', e => {
           couche.style.opacity = "0";
           svgMonde.append(couche);
           if (view === "fuseaux") {
+            cadreBCouches.classList.add('active',"oneInfo")  
             gBandesH.querySelectorAll("path").forEach((p) => {
               p.style.fill = "";
               p.style.fillOpacity = "";
@@ -72823,14 +72824,18 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
           e.stopPropagation();
           e.preventDefault();
         }
-        const toggleReperes = [...M_couches.values()].filter(g=>svgMonde.contains(g) && g.classList.contains('gReperes')).length
-        if (crtCouche || toggleReperes) {
-          clickInView(event);
-        }
-        if(!toggleReperes && crtCouche )return
-
         draggingMonde = false;
         const country = event.target.closest("path");
+
+        const coucheTF = [...M_couches.values()].find(g=>svgMonde.contains(g) && !g.classList.contains('gReperes')) // si on a un couche
+        const toggleReperes = [...M_couches.values()].find(g=>svgMonde.contains(g) && g.classList.contains('gReperes'))
+        
+        if (coucheTF || (toggleReperes && toggleReperes?.contains(country))) {
+          clickInView(event);
+        }
+        if (coucheTF)return
+
+        
         if (country != null) {
           const status = idVisible_m.get(country.id);
           if (!status || Object.values(status).some((v) => v === false)) {
