@@ -986,7 +986,7 @@
         }
         g.active {
           path {
-            stroke-width: 5px;
+            stroke-width: 1.4px;
           }
         }
       }
@@ -65082,7 +65082,8 @@
 
       const backMaps = document.getElementById("backMaps");
       backMaps.addEventListener("click", () => {
-        if (crtCouche) {
+        const coucheTF = [...M_couches.values()].find(g=>svgMonde.contains(g) && !g.classList.contains('gReperes')) // si on a un couche
+        if (coucheTF) {
           setViewMaps(crtCouche, false);
           return;
         }
@@ -65312,7 +65313,9 @@
             const check = itm.querySelector('.checkLand')
             const actif = itm.classList.contains('active')
             itmsView.forEach(c=>{
+              if(!c.classList.contains('itmCouche'))return
               c.classList.remove('active')
+              c === itm ? "" : c.querySelector(".boxLetterCouche").classList.remove('active')
               M_couches.get(c.dataset.view).remove()
             })
             itm.classList.toggle('active',!actif)
@@ -65342,12 +65345,14 @@
 <path d="M209.167 128.049L151.419 22.6427C147.513 15.5127 138.263 9.67969 130.862 9.67969H90.0539C82.6539 9.67969 73.4029 15.5127 69.4969 22.6427L11.7509 128.049C7.8449 135.18 10.7049 141.012 18.1049 141.012H202.813C210.214 141.012 213.073 135.18 209.167 128.049ZM172.955 126.643L131.552 66.1287C127.015 59.4987 120.08 59.8857 116.141 66.9897L113.543 71.6757C109.604 78.7797 104.1 78.2327 101.312 70.4577L94.1219 50.4047C91.3339 42.6297 85.9279 42.0497 82.1089 49.1147C78.2899 56.1797 74.8239 55.1037 74.4069 46.7247L73.9079 36.7057C73.4909 28.3257 79.2039 21.3377 86.6029 21.1767L123.509 20.3747C130.907 20.2137 139.322 26.4057 142.203 34.1367L175.962 124.644C178.845 132.375 177.492 133.274 172.955 126.643Z" fill="#6A563D"/>
 `,
         },
-        airports: {
-          g: gAirports,
-          class: "airport",
-          vb: "0 0 122.88 122.88",
-          icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <style type="text/css"> .st0{fill-rule:evenodd;clip-rule:evenodd;} </style> <g> <path class="st0" d="M16.63,105.75c0.01-4.03,2.3-7.97,6.03-12.38L1.09,79.73c-1.36-0.59-1.33-1.42-0.54-2.4l4.57-3.9 c0.83-0.51,1.71-0.73,2.66-0.47l26.62,4.5l22.18-24.02L4.8,18.41c-1.31-0.77-1.42-1.64-0.07-2.65l7.47-5.96l67.5,18.97L99.64,7.45 c6.69-5.79,13.19-8.38,18.18-7.15c2.75,0.68,3.72,1.5,4.57,4.08c1.65,5.06-0.91,11.86-6.96,18.86L94.11,43.18l18.97,67.5 l-5.96,7.47c-1.01,1.34-1.88,1.23-2.65-0.07L69.43,66.31L45.41,88.48l4.5,26.62c0.26,0.94,0.05,1.82-0.47,2.66l-3.9,4.57 c-0.97,0.79-1.81,0.82-2.4-0.54l-13.64-21.57c-4.43,3.74-8.37,6.03-12.42,6.03C16.71,106.24,16.63,106.11,16.63,105.75 L16.63,105.75z"></path> </g> </g>`,
-        },
+       
+       airports: {
+  g: gAirports,
+  class: "airport",
+  vb: "-12 -12 24 24",
+  icone: `<path d="M0-10C1.2-10 1.8-8 1.8-6V-3L10 2V4L1.8 2V6L4.5 8.5V10L0 8.8L-4.5 10V8.5L-1.8 6V2L-10 4V2L-1.8-3V-6C-1.8-8-1.2-10 0-10Z"
+    fill="#fff" stroke="#1a1a1a" stroke-width="1.3" stroke-linejoin="round"/>`,
+},
         boats: {
           g: gBoats,
           class: "boat",
@@ -65705,8 +65710,9 @@ svgMonde.addEventListener('click', e => {
         const name = cadreBCouches.querySelector(".divName");
         const info = cadreBCouches.querySelector(".infoCouche");
         const val = cadreBCouches.querySelector(".val");
+        const bottom = cadreBCouches.querySelector(".bottom");
 
-        [type, name, info, val].forEach((el) => (el.style = ""));
+        [type, name, bottom].forEach((el) => (el.style = ""));
         const t = (el, txt) => (el.textContent = txt);
         const ldata = (el) =>
           el.dataset[
@@ -65758,16 +65764,16 @@ svgMonde.addEventListener('click', e => {
         const L = D_infosC[crtCouche][repereTF ? p.dataset.id : p.id];
         // L.type ? t(type,L.type[currentIlg]) :  type.style.display = "none"
         L.type ? (type.style.display = "none") : (type.style.display = "none");
-        L.nom ? t(name, maj(L.nom[currentIlg])) : (name.style.display = "none");
+        L.nom ? t(name, maj(L.nom[currentIlg])) : ((name.style.display = "none"),cadreBCouches.classList.remove('active'));
         L.info
           ? t(info, D_ilg[L.info][currentIlg])
-          : (info.style.display = "none");
+          : (bottom.style.display = "none");
         L.val
           ? (t(val, L.val), (val.textContent = val.textContent + " m"))
-          : (val.style.display = "none");
+          : (bottom.style.display = "none");
         if (
           [...cadreBCouches.children].filter((el) => el.style.display === "")
-            .length === 3
+            .length < 3
         ) {
           /* bottom, line et name */
           cadreBCouches.classList.add("oneInfo");
@@ -65790,6 +65796,7 @@ svgMonde.addEventListener('click', e => {
           setFuseaux(e);
           return;
         }
+
          const repere = e.target.closest("g[data-id]");
         const p = repere ?? e.target.closest("path");
         if(p) crtCouche =  [...M_couches.values()].filter(g=>g.contains(p))[0]?.dataset.view
@@ -72826,11 +72833,12 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
         }
         draggingMonde = false;
         const country = event.target.closest("path");
-
+        
         const coucheTF = [...M_couches.values()].find(g=>svgMonde.contains(g) && !g.classList.contains('gReperes')) // si on a un couche
         const toggleReperes = [...M_couches.values()].find(g=>svgMonde.contains(g) && g.classList.contains('gReperes'))
-        
-        if (coucheTF || (toggleReperes && toggleReperes?.contains(country))) {
+        const repereTF = event.target.closest("g[data-id]");
+
+        if (coucheTF || (toggleReperes && repereTF)) {
           clickInView(event);
         }
         if (coucheTF)return
@@ -74281,6 +74289,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
           cacheStat.style.opacity = "1";
         }, 250);
         wrapperItmStat.scrollTop = 0
+        cadreBCouches.classList.remove('active')
         fillCadreStat(getId("FR"));
         getId("carteChoiceStat").click();
       });

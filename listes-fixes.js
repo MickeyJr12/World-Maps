@@ -151529,7 +151529,7 @@ const D_infosC = {
         }
     }
 },
-'sommets' : {
+"sommets" : {
     "mt-everest": {
         "nom": {
             "fr": "Everest",
@@ -153505,7 +153505,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 8930,
-        "type": ""
     },
     "ceraunius-tholus": {
         "nom": {
@@ -153514,7 +153513,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 8500,
-        "type": ""
     },
     "isanotski-peaks": {
         "nom": {
@@ -153532,7 +153530,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 8000,
-        "type": ""
     },
     "medicine-lake-volcano": {
         "nom": {
@@ -154261,7 +154258,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 4853,
-        "type": ""
     },
     "klyuchevskaya-sopka": {
         "nom": {
@@ -154288,7 +154284,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 4720,
-        "type": ""
     },
     "kyatwa": {
         "nom": {
@@ -154324,7 +154319,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 4500,
-        "type": ""
     },
     "mount-mikeno": {
         "nom": {
@@ -154360,7 +154354,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 4290,
-        "type": ""
     },
     "volcan-tajumulco": {
         "nom": {
@@ -154432,7 +154425,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3794,
-        "type": ""
     },
     "mount-hagen": {
         "nom": {
@@ -154684,7 +154676,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3395,
-        "type": ""
     },
     "mount-spurr": {
         "nom": {
@@ -154819,7 +154810,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3230,
-        "type": ""
     },
     "cerro-blanco": {
         "nom": {
@@ -154828,7 +154818,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3212,
-        "type": ""
     },
     "volcan-tetzacoatl": {
         "nom": {
@@ -155143,7 +155132,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 2990,
-        "type": ""
     },
     "unnamed-volcano": {
         "nom": {
@@ -155152,7 +155140,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 2987,
-        "type": ""
     },
     "tarso-yega": {
         "nom": {
@@ -155197,7 +155184,6 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 2930,
-        "type": ""
     },
     "washiba-kumonotaira": {
         "nom": {
@@ -157770,3 +157756,4 @@ const nr = {}
 for(const id in L){
     const nom = L[id]
     nr[id] = {nom : nom}*/
+
