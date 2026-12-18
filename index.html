@@ -6921,136 +6921,135 @@
       }
 
       @media (max-width: 768px) {
-        .cadreVue {
-          width: clamp(220px, 75vw, 320px);
-          top: 7.5rem;
-          transform: translateX(-50%);
-          max-height: 70vh; /* évite que ça dépasse l'écran en hauteur */
-          overflow-y: auto; /* scroll si contenu long */
-          overflow-x: hidden;
-        }
-        /* CSS couches */
-        /* ═══════════ BLOC « COUCHES » ═══════════ */
-        /* Le reste (main-block, view-region-row, eye-btn…) vient de ton CSS actuel */
+  .cadreVue {
+    width: clamp(220px, 75vw, 320px);
+    top: 7.5rem;
+    transform: translateX(-50%);
+    max-height: 70vh; /* évite que ça dépasse l'écran en hauteur */
+    overflow-y: auto; /* scroll si contenu long */
+    overflow-x: hidden;
+  }
+  /* CSS couches */
+  /* ═══════════ BLOC « COUCHES » ═══════════ */
+  /* Le reste (main-block, view-region-row, eye-btn…) vient de ton CSS actuel */
 
-        .couche-row {
-          cursor: pointer;
-          -webkit-tap-highlight-color: transparent;
-        }
-        .couche-row .region-label {
-          flex: 1;
-        }
+  .couche-row {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .couche-row .region-label {
+    flex: 1;
+  }
 
-        .couche-symbole {
-          flex: none;
-          width: 34px;
-          height: 34px;
-          margin-right: 0.6rem;
-          display: grid;
-          place-items: center;
-          border-radius: 10px;
-          background: rgba(255, 255, 255, 0.08);
-        }
-        .couche-symbole svg {
-          width: 20px;
-          height: 20px;
-          fill: none;
-          /* stroke: currentColor; */
-        }
+  .couche-symbole {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    margin-right: 0.6rem;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .couche-symbole svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    /* stroke: currentColor; */
+  }
 
-        .couche-nombre {
-          opacity: 0.65;
-          font-size: 0.8em;
-        }
+  .couche-nombre {
+    opacity: 0.65;
+    font-size: 0.8em;
+  }
 
-        .couche-info {
-          margin-right: 0.6rem;
-        }
-        .couche-info.ouvert {
-          background: rgba(127, 224, 212, 0.18);
-          border-radius: 50%;
-        }
+  .couche-info {
+    margin-right: 0.6rem;
+  }
+  .couche-info.ouvert {
+    background: rgba(127, 224, 212, 0.18);
+    border-radius: 50%;
+  }
 
-        .couche-toggle .couche-point {
-          opacity: 0;
-          fill: #7fe0d4;
-          stroke: none;
-        }
-        .couche-toggle.active .couche-point {
-          opacity: 1;
-        }
+  .couche-toggle .couche-point {
+    opacity: 0;
+    fill: #7fe0d4;
+    stroke: none;
+  }
+  .couche-toggle.active .couche-point {
+    opacity: 1;
+  }
 
-        /* ═══════════ BULLE ═══════════ */
-        .couche-bulle {
-          --bulle-fond: #1b2a80;
-          --bulle-bord: rgba(255, 255, 255, 0.28);
-          position: fixed;
-          top: 0;
-          left: 0;
-          z-index: 10000;
-          box-sizing: border-box;
-          width: min(240px, calc(100vw - 20px));
-          padding: 6px;
-          color: #fff;
-          background: var(--bulle-fond);
-          border: 1px solid var(--bulle-bord);
-          border-radius: 16px;
-          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-          /* lues par le JS : zones à éviter (encoche, barre d'accueil) */
-          scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 10px);
-          scroll-margin-bottom: calc(env(safe-area-inset-bottom, 0px) + 10px);
-        }
+  /* ═══════════ BULLE ═══════════ */
+  .couche-bulle {
+    --bulle-fond: #1b2a80;
+    --bulle-bord: rgba(255, 255, 255, 0.28);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10000;
+    box-sizing: border-box;
+    width: min(240px, calc(100vw - 20px));
+    padding: 6px;
+    color: #fff;
+    background: var(--bulle-fond);
+    border: 1px solid var(--bulle-bord);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    /* lues par le JS : zones à éviter (encoche, barre d'accueil) */
+    scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 10px);
+    scroll-margin-bottom: calc(env(safe-area-inset-bottom, 0px) + 10px);
+  }
 
-        /* petite flèche vers le bouton « i » */
-        .couche-bulle::after {
-          content: "";
-          position: absolute;
-          left: calc(var(--fleche) - 6px);
-          bottom: -6px;
-          width: 10px;
-          height: 10px;
-          background: var(--bulle-fond);
-          border: solid var(--bulle-bord);
-          border-width: 0 1px 1px 0;
-          transform: rotate(45deg);
-        }
-        .couche-bulle.dessous::after {
-          top: -6px;
-          bottom: auto;
-          border-width: 1px 0 0 1px;
-        }
+  /* petite flèche vers le bouton « i » */
+  .couche-bulle::after {
+    content: "";
+    position: absolute;
+    left: calc(var(--fleche) - 6px);
+    bottom: -6px;
+    width: 10px;
+    height: 10px;
+    background: var(--bulle-fond);
+    border: solid var(--bulle-bord);
+    border-width: 0 1px 1px 0;
+    transform: rotate(45deg);
+  }
+  .couche-bulle.dessous::after {
+    top: -6px;
+    bottom: auto;
+    border-width: 1px 0 0 1px;
+  }
 
-        .couche-bulle-scroll {
-          overflow-y: auto;
-          overscroll-behavior: contain;
-          border-radius: 11px;
-        }
+  .couche-bulle-scroll {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 11px;
+  }
 
-        /* ton espace */
-        .couche-bulle-contenu {
-          min-height: 110px;
-        }
+  /* ton espace */
+  .couche-bulle-contenu {
+    min-height: 110px;
+  }
 
-        /* Fin CSS couches */
+  /* Fin CSS couches */
 
-        .cadre {
-          width: 55%;
-          height: 60%;
-          left: 0%;
-          transform: translateX(-50%);
-          bottom: 9rem;
-          font-size: 1rem;
-        }
-        .cadreDrapeau {
-          margin-top: 0.7rem;
-        }
+  .cadre {
+    width: 55%;
+    height: 60%;
+    left: 0%;
+    transform: translateX(-50%);
+    bottom: 9rem;
+    font-size: 1rem;
+  }
+  .cadreDrapeau {
+    margin-top: 0.7rem;
+  }
 
-        svg.monde {
-          touch-action: none;
-          height: 100%;
-        }
-      }
-
+  svg.monde {
+    touch-action: none;
+    height: 100%;
+  }
+}
       /*Style Home*/
       #letterAppG {
         width: 3rem;
