@@ -894,12 +894,14 @@
       }
 
       g[data-id] .halo {
-        opacity: 0;
-        transition: opacity 0.2s;
+        /* opacity: 0; */
+        /* transition: opacity 0.2s; */
+        display : none;
         pointer-events: none;
       }
       g[data-id].active .halo {
-        opacity: 1;
+        /* opacity: 1; */
+        display : inline;
       }
 
       .halo .ping,
@@ -3428,6 +3430,9 @@
           #cadreCouches {
             display: flex;
           }
+          #gridCouches{
+            display : grid;
+          }
           #contentCadreStat {
             margin-top: -2rem;
           }
@@ -4491,7 +4496,7 @@
       }
 
       #gridCouches {
-        display: grid;
+        display: none;
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: auto;
         gap: 0.8rem;
@@ -65316,13 +65321,14 @@
           vb: "0 0 16 16",
           icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <circle cx="8" cy="8" r="8" fill="red"></circle> </g>`,
         },
+        
         capitale: {
           g: gCapitales,
           class: "capitaleView",
-          vb: "0 0 5054 5054",
-          icone: `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
-<path d="M2439 310.289C2466.54 225.528 2586.46 225.528 2614 310.289L3063.87 1694.87C3076.19 1732.77 3111.51 1758.44 3151.37 1758.44H4607.2C4696.33 1758.44 4733.38 1872.48 4661.28 1924.87L3483.49 2780.58C3451.24 2804.01 3437.75 2845.54 3450.07 2883.44L3899.94 4268.02C3927.48 4352.78 3830.47 4423.27 3758.37 4370.88L2580.58 3515.17C2548.33 3491.74 2504.67 3491.74 2472.42 3515.17L1294.63 4370.88C1222.53 4423.27 1125.52 4352.78 1153.06 4268.02L1602.93 2883.44C1615.25 2845.54 1601.76 2804.01 1569.51 2780.58L391.72 1924.87C319.618 1872.48 356.673 1758.44 445.796 1758.44H1901.63C1941.49 1758.44 1976.81 1732.77 1989.13 1694.87L2439 310.289Z" fill="#FFC107"/>
-`,
+          vb: "-12 -12 24 24",
+          icone: `<circle r="11" fill="#000" fill-opacity="0.35"/>
+          <polygon points="0,-10 2.25,-3.09 9.51,-3.09 3.63,1.18 5.88,8.09 0,3.82 -5.88,8.09 -3.63,1.18 -9.51,-3.09 -2.25,-3.09"
+          fill="#FFD23F" stroke="#5a3e00" stroke-width="1.2" stroke-linejoin="round"/>`,
         },
         sommets: {
           g: gSommets,
@@ -66241,10 +66247,15 @@ svgMonde.addEventListener('click', e => {
       let M_cap = new Map();
       const ICONE_TAILLE_PX = 12.5; // taille de l'icône à l'écran
 
-      const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
+     /*  const ICONE_CONTENU = `<circle cx="2527" cy="2527" r="2402" fill="#1A237E" stroke-width="250" stroke="white"/>
 <path d="M2439 310.289C2466.54 225.528 2586.46 225.528 2614 310.289L3063.87 1694.87C3076.19 1732.77 3111.51 1758.44 3151.37 1758.44H4607.2C4696.33 1758.44 4733.38 1872.48 4661.28 1924.87L3483.49 2780.58C3451.24 2804.01 3437.75 2845.54 3450.07 2883.44L3899.94 4268.02C3927.48 4352.78 3830.47 4423.27 3758.37 4370.88L2580.58 3515.17C2548.33 3491.74 2504.67 3491.74 2472.42 3515.17L1294.63 4370.88C1222.53 4423.27 1125.52 4352.78 1153.06 4268.02L1602.93 2883.44C1615.25 2845.54 1601.76 2804.01 1569.51 2780.58L391.72 1924.87C319.618 1872.48 356.673 1758.44 445.796 1758.44H1901.63C1941.49 1758.44 1976.81 1732.77 1989.13 1694.87L2439 310.289Z" fill="#FFC107"/>
-`;
-      const ICONE_VIEWBOX = "0 0 5054 5054";
+`; 
+const ICONE_VIEWBOX = "0 0 5054 5054";*/
+
+      const ICONE_CONTENU = `<circle r="11" fill="#000" fill-opacity="0.35"/>
+    <polygon points="0,-10 2.25,-3.09 9.51,-3.09 3.63,1.18 5.88,8.09 0,3.82 -5.88,8.09 -3.63,1.18 -9.51,-3.09 -2.25,-3.09"
+      fill="#FFD23F" stroke="#5a3e00" stroke-width="1.2" stroke-linejoin="round"/>`;
+      const ICONE_VIEWBOX = "-12 -12 24 24";
 
       // Crée l'étoile d'une capitale et la range dans M_cap (sans l'afficher)
       function creerCapitale(id, lat, lon, tailleMin = 1) {

@@ -71873,68 +71873,7 @@ const D_pic = {
                 }
             }
         },
-        {
-            "id": "Q320792",
-            "name": {
-                "fr": "Bata",
-                "en": "Bata"
-            },
-            "city": {
-                "id": "Q203873",
-                "fr": "Litoral",
-                "en": "Litoral"
-            },
-            "country": {
-                "id": "Q983",
-                "iso": "GQ",
-                "fr": "Guinée équatoriale",
-                "en": "Equatorial Guinea"
-            },
-            "coordinates": {
-                "latitude": 1.865,
-                "longitude": 9.77
-            },
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bata%2C_2015-02_-i--i-_%2816325440088%29.jpg/1280px-Bata%2C_2015-02_-i--i-_%2816325440088%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "file": "Bata, 2015-02 -i--i- (16325440088).jpg",
-            "author": "Ben Sutherland from Crystal Palace, London, UK",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bata,_2015-02_-i--i-_(16325440088).jpg",
-            "fame": 63,
-            "description": {
-                "fr": "Bata est une ville portuaire située à proximité du Golfe de Guinée dans la région du Rio Muni, en Guinée équatoriale. En 1900, les Français s'installent à Bata, qui est alors un petit comptoir commercial. L'année suivante, le traité de Paris cède la région aux Espagnols. Ceux-ci y installent une base militaire, développant également le commerce des bois précieux. La découverte du pétrole dans les années 1980 a favorisé le développement économique de la ville. Maria Del Carmen Colón Muañache est maire du 1er district de la ville depuis 2018.",
-                "en": "Bata is a port city in the Litoral province of Equatorial Guinea and the most populous city in the country, with a population of 309,345 at the 2015 census. After the anti-Spanish riots of 1969, the European population declined in Bata, and severe economic stagnation affected Bata in the 1970s and early 1980s. An oil boom of the country boosted the development of the city in the late 1980s and 1990s. On 7 March 2021, the city was struck by a series of explosions which resulted in the deaths of at least 105 people and the wounding of more than 615 others."
-            },
-            "initIlgDes": null,
-            "textSource": {
-                "fr": {
-                    "type": "wikipedia",
-                    "site": "Wikipédia (français)",
-                    "title": "Bata (Guinée équatoriale)",
-                    "url": "https://fr.wikipedia.org/wiki/Bata_(Guin%C3%A9e_%C3%A9quatoriale)",
-                    "revisionUrl": "https://fr.wikipedia.org/w/index.php?oldid=241099934",
-                    "historyUrl": "https://fr.wikipedia.org/wiki/Bata_(Guin%C3%A9e_%C3%A9quatoriale)?action=history",
-                    "revisionDate": "2026-11-07",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipédia (français), article « Bata (Guinée équatoriale) », version du 2026-11-07 (https://fr.wikipedia.org/w/index.php?oldid=241099934). Auteurs : voir https://fr.wikipedia.org/wiki/Bata_(Guin%C3%A9e_%C3%A9quatoriale)?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                },
-                "en": {
-                    "type": "wikipedia",
-                    "site": "Wikipedia (English)",
-                    "title": "Bata, Equatorial Guinea",
-                    "url": "https://en.wikipedia.org/wiki/Bata,_Equatorial_Guinea",
-                    "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1378243006",
-                    "historyUrl": "https://en.wikipedia.org/wiki/Bata,_Equatorial_Guinea?action=history",
-                    "revisionDate": "2026-10-03",
-                    "consultedAt": "2026-11-27",
-                    "license": "CC BY-SA 4.0",
-                    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-                    "attribution": "Wikipedia (English), article « Bata, Equatorial Guinea », version du 2026-10-03 (https://en.wikipedia.org/w/index.php?oldid=1378243006). Auteurs : voir https://en.wikipedia.org/wiki/Bata,_Equatorial_Guinea?action=history. Texte sous licence CC BY-SA 4.0, adapté. Consulté le 2026-11-27."
-                }
-            }
-        }
+        
     ],
     "GT": [
         {
