@@ -45572,11 +45572,11 @@
             ></path>
           </g>
 
-          <g id="gAirports" class="gCouche"></g>
-          <g id="gCity" class="gCouche"></g>
-          <g id="gVolcans" class="gCouche"></g>
-          <g id="gBoats" class="gCouche"></g>
-          <g id="gCapitales" class="gCouche"></g>
+          <g id="gAirports" class="gCouche gReperes"></g>
+          <g id="gCity" class="gCouche gReperes"></g>
+          <g id="gVolcans" class="gCouche gReperes"></g>
+          <g id="gBoats" class="gCouche gReperes"></g>
+          <g id="gCapitales" class="gCouche gReperes"></g>
 
           <!-- Plaques : PB2002 (Bird, 2003), via github.com/fraxen/tectonicplates, licence ODC-By 1.0. Reprojetees en Equal Earth, simplifiees, noms francais ajoutes. -->
           <g id="gPlaques" class="gCouche" stroke-linejoin="round">
@@ -65263,6 +65263,23 @@
       gFleuves.querySelectorAll("path").forEach((p) => L_pfl.push(p));
       gLacs.querySelectorAll("path").forEach((p) => L_pl.push(p));
 
+
+      gPlaques.dataset.view = "plaques"
+      gCapitales.dataset.view = "capitales"
+      gMers.dataset.view = "mers"
+      gCity.dataset.view = "city"
+      gBoats.dataset.view = "boats"
+      gFleuves.dataset.view = "fleuves"
+      gProfondeurs.dataset.view = "profondeurs"
+      gDeserts.dataset.view = "deserts"
+      gLacs.dataset.view = "lacs"
+      gGrid.dataset.view = "grid"
+      gFuseaux.dataset.view = "fuseaux"
+      gReliefs.dataset.view = "reliefs"
+      gAirports.dataset.view = "airports"
+      gVolcans.dataset.view = "volcans"
+
+
       gFleuves.remove();
       gCapitales.remove();
       gPlaques.remove();
@@ -65280,17 +65297,37 @@
 
       const itmsView = queryAll("[data-view]");
       const cadreBCouches = getId("cadreBCouches");
+      const cadreCouches = getId("cadreCouches");
 
-      itmsView.forEach((el) => {
-        el.addEventListener("click", () => {
+      itmsView.forEach((itm) => {
+        if(M_couches.get(itm.dataset.view).classList.contains('gReperes')){
+            const setLabels = itm.querySelector(".boxLetterCouche")
+           setLabels.addEventListener("click", (e) => {
+          e.stopPropagation();
+          setLabels.classList.toggle('active')
+          if(!itm.classList.contains('active'))itm.click()
+        });
+        itm.addEventListener('click',()=>{
+            const check = itm.querySelector('.checkLand')
+            const actif = itm.classList.contains('active')
+            itmsView.forEach(c=>{
+              c.classList.remove('active')
+              M_couches.get(c.dataset.view).remove()
+            })
+            itm.classList.toggle('active',!actif)
+            const gItm = M_couches.get(itm.dataset.view)
+            actif  ? gItm.remove() : svgMonde.append(gItm)
+            majTaillePoints()
+          })
+        return
+        }
+        itm.addEventListener("click", () => {
           crossStat.click();
           requestAnimationFrame(() =>
-            setViewMaps(el.dataset.view, true, el.dataset.remove),
+            setViewMaps(itm.dataset.view, true, itm.dataset.remove),
           );
         });
-        /*el.querySelector(".infoBulle").addEventListener("click", (e) => {
-          e.stopPropagation();
-        });*/
+       
       });
 
       const D_land = {
@@ -65747,13 +65784,16 @@ svgMonde.addEventListener('click', e => {
       }
 
       function clickInView(e) {
+        const repere = e.target.closest("g[data-id]");
+        const p = repere ?? e.target.closest("path");
+        if(p) crtCouche = [...M_couches.values()].filter(g=>g.contains(p))[0]?.dataset.view
         if (crtCouche === "fuseaux") {
           setFuseaux(e);
           return;
         }
-        const repere = e.target.closest("g[data-id]");
-        const p = repere ?? e.target.closest("path");
-        const crtG = M_couches.get(crtCouche);
+        
+        // const crtG = M_couches.get(crtCouche);
+        const crtsG = [...M_couches.values()].filter(g=>svgMonde.contains(g))
         if (p?.classList.contains("capitaleRepere")) return;
 
         const changeTaille = (p, TF) => {
@@ -65765,14 +65805,13 @@ svgMonde.addEventListener('click', e => {
             : p.dataset.rayoninit;
         };
         const desactiver = () =>
-          crtG.querySelectorAll(".active").forEach((el) => {
+          crtsG.forEach(g=>g.querySelectorAll(".active").forEach((el) => {
             (changeTaille(el, false),
               el.classList.remove("active", "asaChild"));
-          });
-
+          }))
         if (
-          (!p ||
-            !crtG.contains(p) ||
+          (!p
+            /* !crtG.contains(p) */ ||
             (p.classList.contains("active") &&
               !p.classList.contains("asaChild"))) &&
           crtCouche !== "profondeurs"
@@ -65783,8 +65822,9 @@ svgMonde.addEventListener('click', e => {
           forcerRendu();
           return;
         }
+          
 
-        if (crtG.querySelector(".active")) {
+        if (crtsG.filter(g=>g.contains(query('.active')))[0]) {
           cadreBCouches.style.transition = "none";
           cadreBCouches.classList.remove("active");
 
@@ -65828,7 +65868,7 @@ svgMonde.addEventListener('click', e => {
           forcerRendu();
         }
 
-        if (crtCouche === "mers") forcerRendu();
+        forcerRendu();
         changeTaille(p, true);
         majTaillePoints();
         fillInfoCouches(e, p, repere);
@@ -72783,10 +72823,11 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
           e.stopPropagation();
           e.preventDefault();
         }
-        if (crtCouche) {
+        const toggleReperes = [...M_couches.values()].filter(g=>svgMonde.contains(g) && g.classList.contains('gReperes')).length
+        if (crtCouche || toggleReperes) {
           clickInView(event);
-          return;
         }
+        if(!toggleReperes && crtCouche )return
 
         draggingMonde = false;
         const country = event.target.closest("path");
