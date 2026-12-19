@@ -65933,7 +65933,7 @@ svgMonde.addEventListener('click', e => {
           return;
         }
           
-
+        hapticFeedback("light")
         if (crtsG.filter(g=>g.contains(query('.active')))[0]) {
           cadreBCouches.style.transition = "none";
           cadreBCouches.classList.remove("active");
@@ -66012,6 +66012,7 @@ svgMonde.addEventListener('click', e => {
       function setFuseaux(e) {
         const utc = fuseauSous(svgMonde, e);
         if (utc === null) return;
+        hapticFeedback("light")
         colorerBandeFH(gBandesH, utc, colorBandeH);
       }
 
@@ -66641,7 +66642,7 @@ svgMonde.addEventListener('click', e => {
       // };
       const D_factorMargin = {
         // Les paths décalés pour cliquer plus facilement (createCircle)
-        BN: 0.8,
+        BN: 4,
         VI: 0.6,
         VG: 0.6,
         CV: 4,
@@ -66649,7 +66650,7 @@ svgMonde.addEventListener('click', e => {
         BV: 0.4,
         WF: 1.2,
         KI: 0.4,
-        MH: 0.4,
+        MH: 4,
         FM: 4.2,
         SH: 5,
         TF: 4,
@@ -66682,7 +66683,7 @@ svgMonde.addEventListener('click', e => {
         SC: 4,
         GO: 1.2,
         IO: 4,
-        NF: 1.2,
+        NF: 7.5,
         MC: 0.4,
         VA: 1.25,
         SM: 1.25,
@@ -66700,7 +66701,7 @@ svgMonde.addEventListener('click', e => {
         PW: 1,
         NU: 1.2,
         CC: 2,
-        NR: 3.5,
+        NR: 5,
         PN: 0.96,
         CX: 5,
         AS: 1,
