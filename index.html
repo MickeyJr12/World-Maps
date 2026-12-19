@@ -862,7 +862,7 @@
           color: var(--colorSpan);
         }
         .divName {
-          font-size: 1.1rem;
+          font-size: 0.95rem;
           font-weight: 600;
         }
         .lineInCouche {
@@ -876,11 +876,11 @@
           width: 100%;
           span {
             color: var(--colorSpan);
-            font-size: 0.88rem;
+            font-size: 0.85rem;
           }
           div {
             font-weight: 600;
-            font-size: 1.1rem;
+            font-size: 0.85rem;
           }
         }
       }
@@ -50833,7 +50833,7 @@
         presque: { fr: "Presque", en: "Close" },
         icicetait: { fr: "Ici c'était : ", en: "Should be: " },
 
-        // langue pm // lague Pause
+        // langue pm // langue Pause
         recapitulatif: { fr: "Récapitulatif", en: "Summary" },
         mode: { fr: "Mode ", en: "Mode " },
         menupause: { fr: "Menu pause", en: "Pause menu" },
@@ -65583,7 +65583,7 @@
           el.id,
           el.lat,
           el.lng,
-          1.4,
+          1,
           14,
           d.vb,
           d.icone,
@@ -65800,8 +65800,9 @@ svgMonde.addEventListener('click', e => {
         const info = cadreBCouches.querySelector(".infoCouche");
         const val = cadreBCouches.querySelector(".val");
         const bottom = cadreBCouches.querySelector(".bottom");
+        const lineInCouche = cadreBCouches.querySelector(".lineInCouche");
 
-        [type, name, bottom].forEach((el) => (el.style = ""));
+        [type, name,lineInCouche, bottom].forEach((el) => (el.style = ""));
         const t = (el, txt) => (el.textContent = txt);
         const ldata = (el) =>
           el.dataset[
@@ -65856,13 +65857,13 @@ svgMonde.addEventListener('click', e => {
         L.nom ? t(name, maj(L.nom[currentIlg])) : ((name.style.display = "none"),cadreBCouches.classList.remove('active'));
         L.info
           ? t(info, D_ilg[L.info][currentIlg])
-          : (bottom.style.display = "none");
+          : (bottom.style.display = "none",lineInCouche.style.display="none" );
         L.val
           ? (t(val, L.val[currentIlg] ?? L.val), (val.textContent = val.textContent + (L.info ==="ville" ? "" : " m")))
-          : (bottom.style.display = "none");
+          : (bottom.style.display = "none",lineInCouche.style.display="none" );
         if (
           [...cadreBCouches.children].filter((el) => el.style.display === "")
-            .length < 3
+            .length < 2  /* Il ne reste que divName */
         ) {
           /* bottom, line et name */
           cadreBCouches.classList.add("oneInfo");
@@ -66643,16 +66644,16 @@ svgMonde.addEventListener('click', e => {
         BN: 0.8,
         VI: 0.6,
         VG: 0.6,
-        CV: 0.6,
+        CV: 4,
         PF: 1,
         BV: 0.4,
         WF: 1.2,
         KI: 0.4,
         MH: 0.4,
-        FM: 1,
+        FM: 4.2,
         SH: 0.4,
-        TF: 0.4,
-        TO: 1.2,
+        TF: 4,
+        TO: 4,
         WS: 0.8,
         MO: 0.8,
         SG: 1.25,
@@ -66661,56 +66662,56 @@ svgMonde.addEventListener('click', e => {
         PM: 0.4,
         BH: 0.4,
         BV: 0.4,
-        BM: 0.4,
-        GP: 0.4,
-        IM: 0.75,
+        BM: 4,
+        GP: 1,
+        IM: 1.2,
         GG: 0.8,
         JE: 0.95,
         ST: 0.4,
         KM: 0.4,
-        LC: 0.4,
+        LC: 1.4,
         GD: 0.4,
-        VC: 0.4,
-        CW: 1,
-        AW: 1,
+        VC: 1,
+        CW: 2,
+        AW: 2,
         TC: 0.4,
-        MQ: 0.4,
-        GI: 1.8,
+        MQ: 1.5,
+        GI: 4,
         AD: 0.4,
-        LI: 1.18,
-        SC: 1.2,
+        LI: 3,
+        SC: 4,
         GO: 1.2,
-        IO: 1.2,
+        IO: 4,
         NF: 1.2,
         MC: 0.4,
         VA: 1.25,
         SM: 1.25,
-        RE: 0.4,
-        MU: 1,
+        RE: 2,
+        MU: 5,
         YT: 0.4,
         AX: 0.4,
-        BB: 1,
+        BB: 4,
         KN: 0.4,
         MS: 0.8,
-        DM: 0.4,
+        DM: 1,
         AG: 0.8,
         BL: 0.4,
         HM: 1.2,
         PW: 1,
         NU: 1.2,
-        CC: 1.4,
-        NR: 1.2,
+        CC: 2,
+        NR: 3.5,
         PN: 0.96,
-        CX: 1.2,
+        CX: 5,
         AS: 1,
         CK: 0.4,
         PW: 0.4,
         GU: 0.4,
-        MT: 0.4,
-        KI: 1,
+        MT: 2.5,
+        KI: 4,
         JU: 1.2,
         BQSA: 0.4,
-        BQBO: 1,
+        BQBO: 2,
         BQSE: 0.4,
         "UM-DQ": 0.4,
         "UM-FQ": 0.4,
@@ -73402,60 +73403,10 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
           M_halos.forEach((val, key) => {
             if (L_halos.includes(key))
               pathsId_m.get(key).classList.remove("strokeHide");
-            val.style.display = "none";
+            // val.style.display = "none"; // .halo
           });
         }
-      }
-      // function setVB({ x, y, w, h }) {
-      //   let xp = Math.min(
-      //     Math.max(x, -398 + (1100 - w) / 4),
-      //     323 + (1100 - w) / 4,
-      //   );
-      //   let yp = Math.min(
-      //     Math.max(y, -268 + (700 - h) / 4),
-      //     230 + (700 - h) / 4,
-      //   );
-      //   isMobile ? ((xp = x), (yp = y)) : "";
-      //   svg.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
-      //   checkBottomCut()
-      // }
-
-      // let bottomPath = getId('AQ')
-      // let leftPath = getId('UM-HQ')
-      // let rightPath = getId('TV')
-      // let topPath = getId("GL");
-
-      // let bottomPathProjM = getId('AQ')
-      // let leftPathProjM = getId('UM-HQ')
-      // let rightPathProjM = getId('TV')
-      // let topPathProjM = getId("GL");
-
-      // // Marges autorisées (px écran) entre le bord du SVG et le path limite
-      // // const MARGES = { haut: 80, bas: 80, gauche: 40, droite: 50 };
-      // const MARGES = { haut: 120, bas: 0, gauche: 50, droite: 50 };
-
-      // function setVB({ x, y, w, h }) {
-      //   svgMonde.setAttribute("viewBox", `${x} ${y} ${w} ${h}`);
-      //   if (!bottomPath || !topPath || !leftPath || !rightPath) return;
-
-      //   const s = svgMonde.getBoundingClientRect();
-      //   const k = svgMonde.getScreenCTM().a; // px écran par unité SVG
-
-      //   const videBas = s.bottom - bottomPath.getBoundingClientRect().bottom;
-      //   const videHaut = topPath.getBoundingClientRect().top - s.top;
-      //   const videGauche = leftPath.getBoundingClientRect().left; /* - s.left */
-      //   // const videDroite = s.right - rightPath.getBoundingClientRect().right;
-      //   const videDroite = window.innerWidth - getBCR(rightPath).right;
-      //   let nx = x,
-      //     ny = y;
-      //   if (videBas > MARGES.bas) ny -= (videBas - MARGES.bas) / k;
-      //   if (videHaut > MARGES.haut) ny += (videHaut - MARGES.haut) / k;
-      //   if (videGauche > MARGES.gauche) nx += (videGauche - MARGES.gauche) / k;
-      //   if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
-      //   if (nx !== x || ny !== y) {
-      //     svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
-      //   }
-      // }
+      }      
 
       const bas = getId("AQ").getBBox();
       const gauche = getId("UM-HQ").getBBox();
@@ -73823,6 +73774,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
           if (p < 1) requestAnimationFrame(frame);
           else {
             if (vb.slice(2)[0] < 80) {
+
               queryAll(".addHalo").forEach((el) =>
                 el.classList.add("strokeHide"),
               );
@@ -73831,7 +73783,8 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
               queryAll(".addHalo").forEach((el) =>
                 el.classList.remove("strokeHide"),
               );
-              queryAll(".halo").forEach((el) => (el.style.display = "none"));
+              queryAll(".halo").forEach((el) => (el.style.display = "")); // avant c'était none 
+
             }
           }
         }
