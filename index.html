@@ -798,6 +798,13 @@
         /* stroke-width: 0; */
       }
 
+      .halo.noClick{
+        pointer-events : none;
+        path {
+          pointer-events : none;
+        }
+      }
+
       #gPays.viewSub {
         transition: opacity 0.3s ease;
         pointer-events: none;
@@ -66019,6 +66026,7 @@ svgMonde.addEventListener('click', e => {
       function resetViewMaps() {
         gPays.classList.remove("viewCouche");
         cadreBCouches.classList.remove("active");
+        queryAll('.halo').forEach(h=>h.classList.remove('noClick'))
         repereAncre ? repereAncre.remove() : "";
         [wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
@@ -66078,13 +66086,13 @@ svgMonde.addEventListener('click', e => {
           couche !== gFuseaux ? wrapperGCouches.append(couche) : wrapperGReperes.after(gFuseaux);
           if (view === "fuseaux") {
             cadreBCouches.classList.add('active',"oneInfo")
+            queryAll('.halo').forEach(h=>h.classList.add('noClick'))
             const repereActive = query('.repere.active')
             if(repereActive){
             repereActive.dataset.taillenormale = repereActive.dataset.tailleinit
             repereActive.classList.remove('active')
             majTaillePoints()
             }
-
 
             gBandesH.querySelectorAll("path").forEach((p) => {
               p.style.fill = "";
@@ -66441,6 +66449,11 @@ svgMonde.addEventListener('click', e => {
 
       const L_pTarget = [
         // Les paths décalés pour cliquer plus facilement (createCircle)
+        "MP",
+        "TK",
+        "SB",
+        "VU",
+        "FJ",
         "BN",
         "VI",
         "VG",
@@ -66523,7 +66536,12 @@ svgMonde.addEventListener('click', e => {
       const L_halos = [
         // on crée des hallos, ils sont visibles (small-island)
         // liste des éléments qui ont des cercles
+        "TK",
         "VI",
+        "SB",
+        "VU",
+        "FJ",
+        "MP",
         "VG",
         "CV",
         "PF",
@@ -66643,12 +66661,17 @@ svgMonde.addEventListener('click', e => {
       const D_factorMargin = {
         // Les paths décalés pour cliquer plus facilement (createCircle)
         BN: 4,
+        SB : 2.5,
+        TK : 5,
+        VU : 4,
+        FJ: 4,
+        MP : 4,
         VI: 0.6,
         VG: 0.6,
         CV: 4,
         PF: 1,
         BV: 0.4,
-        WF: 1.2,
+        WF: 5,
         KI: 0.4,
         MH: 4,
         FM: 4.2,
@@ -66687,7 +66710,7 @@ svgMonde.addEventListener('click', e => {
         MC: 0.4,
         VA: 1.25,
         SM: 1.25,
-        RE: 2,
+        RE: 3.2,
         MU: 5,
         YT: 3.2,
         AX: 0.4,
