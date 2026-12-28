@@ -79606,6 +79606,7 @@ console.log(`${removed} paths supprimés`, rt); */
     g.appendChild(c);
   }
   svgMonde.prepend(g);
+  requestAnimationFrame(()=>forcerRendu())
   setTimeout(() => g.remove(), 800);
 }
 
