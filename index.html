@@ -13796,6 +13796,14 @@
         }
       }     
 
+
+      .plouf{position:fixed;z-index:50000000;width:0;height:0;pointer-events:none}
+.plouf i{position:absolute;left:calc(var(--t)/-2);top:calc(var(--t)/-2);
+  width:var(--t);height:var(--t);border:1.5px solid #fff;border-radius:50%;
+  opacity:0;animation:onde .6s ease-out forwards}
+.plouf i+i{animation-delay:.12s}
+@keyframes onde{from{transform:scale(.15);opacity:.9}to{transform:scale(1);opacity:0}}
+
       /* Fin CSS pm */
     </style>
     <!--HTML FLemme-->
@@ -73309,6 +73317,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
         if (country === null) {
           cadreVue.classList.remove("active");
           cadreVueTF = false;
+          plouf(event)
           // only.classList.remove("active");
         }
         if (
@@ -73738,7 +73747,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
         svgMonde.classList.add("dragging");
 
         const vb = getVB();
-        const rect = svg.getBoundingClientRect();
+        const rect = svgMonde.getBoundingClientRect();
         const scaleX = vb.w / rect.width;
         const scaleY = vb.h / rect.height;
 
@@ -79581,7 +79590,20 @@ console.log(`${removed} paths supprimés`, rt); */
       //** script ephemere
       /*Appeler TaillePoint quand on resize le svg, et placerPoint quand on clique sur le svg*/
 
-     
+     function plouf(e) {
+  const { clientX: x, clientY: y } = e.changedTouches?.[0] ?? e;
+  const zoom = 2000 / svgMonde.viewBox.baseVal.width; // 2000 = largeur sans zoom
+  const taille = Math.min(44, Math.max(16, 16 * Math.sqrt(zoom)));
+
+  const p = document.createElement('div');
+  p.className = 'plouf';
+  p.style.cssText = `left:${x}px;top:${y}px;--t:${taille}px`;
+  p.innerHTML = '<i></i><i></i>';
+  document.body.appendChild(p);
+  setTimeout(() => p.remove(), 800);
+}
+
+
     </script>
 
     <script src="ads.js"></script>
