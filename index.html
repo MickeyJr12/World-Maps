@@ -73977,6 +73977,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
                   ? (p.style.fill = "rgb(4, 103, 4)")
                   : (p.style.fill = "rgb(190,190,190,1)");
           }
+          original.parentNode.append(original);
           return;
         }
 
@@ -73996,7 +73997,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
           setTimeout(() => {
             overlay.style.opacity = "0.3";
           }, 20);
-        }
+        }       
       }
 
       function resetOverlay(p_id) {
@@ -74613,44 +74614,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
             " (" +
             D_symbolesD[P_info[id].devise.s] +
             ")";
-
-          // if (P_info[id].co2e === undefined || P_info[id].co2e === null) {
-          //   co2e.textContent = "Non disponible";
-          // } else {
-          //   co2e.style.whiteSpace = "pre-wrap";
-          //   co2e.textContent = Math.floor(P_info[id].co2e).toLocaleString(
-          //     D_ilg.tolocalestring[currentIlg],
-          //   );
-          // }
-          // if (P_info[id].pib === null || P_info[id].pib === undefined) {
-          //   pibPh.textContent = "Non disponible";
-          // } else {
-          //   pibPh.textContent =
-          //     Math.floor(P_info[id].pib).toLocaleString(
-          //       D_ilg.tolocalestring[currentIlg],
-          //     ) +
-          //     " " +
-          //     D_ilg.usdparan[currentIlg];
-          // }
         }
-
-        // fetch(url)
-        //   .then(function (reponse) {
-        //     return reponse.json(); // On convertit la réponse en objet JS
-        //   })
-        //   .then(function (data) {
-        //     loadingCadre.forEach((L) => {
-        //       if (!L.classList.contains("flagLoadingCadre")) {
-        //         L.style.display = "";
-        //       }
-        //     });
-
-        //     /*Faire descendre le nom (car pour le Niger, ça dépasse)*/
-
-        //     const info = data[0]; // L'API renvoie un tableau, on prend le 1er résultat
-
-        //   })
-        //   .catch((err) => {});
 
         if (viewSub || L_config.sub) {
           if (!D_us[id]) {
