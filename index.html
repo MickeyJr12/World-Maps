@@ -786,6 +786,7 @@
       /* Fin CSS Sub */
 
       svg.monde path {
+        z-index : 20;
         transition:
           stroke 0.2s ease,
           opacity 0.3s ease,
@@ -13795,7 +13796,7 @@
           display: none;
         }
       }     
-.plouf{position:fixed;left:0;top:0;z-index:4;width:0;height:0;pointer-events:none}
+.plouf{position:fixed;left:0;top:0;z-index:10;width:0;height:0;pointer-events:none}
 .plouf i{position:absolute;left:calc(var(--t)/-2);top:calc(var(--t)/-2);
   width:var(--t);height:var(--t);border:1.5px solid #fff;border-radius:50%;
   opacity:0;animation:onde .6s ease-out forwards}
@@ -49821,6 +49822,28 @@
         });
       }
 
+      function plouf(e) {
+  const { clientX, clientY } = e.changedTouches?.[0] ?? e;
+  const point = new DOMPoint(clientX, clientY)
+    .matrixTransform(svgMonde.getScreenCTM().inverse()); // position sur la carte
+  const zoom = 2000 / svgMonde.viewBox.baseVal.width;
+  const taille = Math.min(44, Math.max(16, 16 * Math.sqrt(zoom)));
+
+  const p = document.createElement('div');
+  p.className = 'plouf';
+  p.style.setProperty('--t', taille + 'px');
+  p.innerHTML = '<i></i><i></i>';
+  globe.appendChild(p);
+
+  const fin = performance.now() + 750;
+  (function suivre() {
+    const s = point.matrixTransform(svgMonde.getScreenCTM()); // retour à l'écran
+    p.style.transform = `translate(${s.x}px, ${s.y}px)`;
+    if (performance.now() < fin) requestAnimationFrame(suivre);
+    else p.remove();
+  })();
+}
+
       function isApple() {
         const ua = navigator.userAgent;
         const iOS = /iPhone|iPad|iPod/.test(ua);
@@ -79587,27 +79610,7 @@ console.log(`${removed} paths supprimés`, rt); */
 
       //** script ephemere
       /*Appeler TaillePoint quand on resize le svg, et placerPoint quand on clique sur le svg*/
-function plouf(e) {
-  const { clientX, clientY } = e.changedTouches?.[0] ?? e;
-  const point = new DOMPoint(clientX, clientY)
-    .matrixTransform(svgMonde.getScreenCTM().inverse()); // position sur la carte
-  const zoom = 2000 / svgMonde.viewBox.baseVal.width;
-  const taille = Math.min(44, Math.max(16, 16 * Math.sqrt(zoom)));
 
-  const p = document.createElement('div');
-  p.className = 'plouf';
-  p.style.setProperty('--t', taille + 'px');
-  p.innerHTML = '<i></i><i></i>';
-  Maps.appendChild(p);
-
-  const fin = performance.now() + 750;
-  (function suivre() {
-    const s = point.matrixTransform(svgMonde.getScreenCTM()); // retour à l'écran
-    p.style.transform = `translate(${s.x}px, ${s.y}px)`;
-    if (performance.now() < fin) requestAnimationFrame(suivre);
-    else p.remove();
-  })();
-}
 
     </script>
 
