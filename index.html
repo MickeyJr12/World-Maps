@@ -66058,6 +66058,7 @@ svgMonde.addEventListener('click', e => {
         gPays.classList.remove("viewCouche");
         cadreBCouches.classList.remove("active");
         queryAll('.halo').forEach(h=>h.classList.remove('noClick'))
+        retirerAncre()
         repereAncre ? repereAncre.remove() : "";
         [wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
