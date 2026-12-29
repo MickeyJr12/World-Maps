@@ -138506,7 +138506,7 @@ const L_volcans = [
         "lng": 29.45,
         "x": 1163.6,
         "y": 498.2,
-        "pays": "République démocratique du Congo",
+        "pays": "Rep. dém. du Congo",
         "region": "Afrique"
     },
     {
@@ -138530,7 +138530,7 @@ const L_volcans = [
         "lng": 29.41682,
         "x": 1163.4,
         "y": 497.9,
-        "pays": "République démocratique du Congo",
+        "pays": "Rep. dém. du Congo",
         "region": "Afrique"
     },
     {
@@ -138746,7 +138746,7 @@ const L_volcans = [
         "lng": 29.44833,
         "x": 1163.6,
         "y": 498.3,
-        "pays": "République démocratique du Congo",
+        "pays": "Rep. dém. du Congo",
         "region": "Afrique"
     },
     {
@@ -138794,7 +138794,7 @@ const L_volcans = [
         "lng": 29.6,
         "x": 1164.4,
         "y": 497.5,
-        "pays": "République démocratique du Congo",
+        "pays": "Rep. dém. du Congo",
         "region": "Afrique"
     },
     {
@@ -138902,7 +138902,7 @@ const L_volcans = [
         "lng": 29.25,
         "x": 1162.5,
         "y": 498.4,
-        "pays": "République démocratique du Congo",
+        "pays": "Rep. dém. du Congo",
         "region": "Afrique"
     },
     {
@@ -139094,7 +139094,7 @@ const L_volcans = [
         "lng": 44.30306,
         "x": 1214.6,
         "y": 184.6,
-        "pays": "Ossétie du Sud-Alanie",
+        "pays": "Géorgie",
         "region": "Europe"
     },
     {
@@ -139478,7 +139478,7 @@ const L_volcans = [
         "lng": 29.2,
         "x": 1162.2,
         "y": 497.5,
-        "pays": "République démocratique du Congo",
+        "pays": "Rep. dém. du Congo",
         "region": "Afrique"
     },
     {
@@ -157998,7 +157998,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 4507,
-        "type": "République démocratique du Congo"
+        "type": "Rep. dém. du Congo"
     },
     "albor-tholus": {
         "nom": {
@@ -158015,7 +158015,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 4437,
-        "type": "République démocratique du Congo"
+        "type": "Rep. dém. du Congo"
     },
     "yantarni-volcano": {
         "nom": {
@@ -158175,7 +158175,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3711,
-        "type": "République démocratique du Congo"
+        "type": "Rep. dém. du Congo"
     },
     "didi-mepiskalo": {
         "nom": {
@@ -158211,7 +158211,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3645,
-        "type": "République démocratique du Congo"
+        "type": "Rep. dém. du Congo"
     },
     "ichinsky": {
         "nom": {
@@ -158292,7 +158292,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3470,
-        "type": "République démocratique du Congo"
+        "type": "Rep. dém. du Congo"
     },
     "koryaksky": {
         "nom": {
@@ -158435,7 +158435,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3296,
-        "type": "Ossétie du Sud-Alanie"
+        "type": "Géorgie"
     },
     "shiveluch": {
         "nom": {
@@ -158721,7 +158721,7 @@ const D_infosC = {
         },
         "info": "altitude",
         "val": 3058,
-        "type": "République démocratique du Congo"
+        "type": "Rep. dém. du Congo"
     },
     "mount-iliamna": {
         "nom": {
@@ -161445,3 +161445,17 @@ for(const id in L){
     const nom = L[id]
     nr[id] = {nom : nom}*/
 
+const L = D_infosC.volcans
+const y2 = []
+for(const v in L ){
+    if(L[v].type){
+        const u = Object.keys(P_info).find(id=>P_info[id].n === L[v].type)
+        
+        if(u){
+            L[v].idType = u
+        }
+        else {
+            y2.push(v)
+        }
+    }
+}

@@ -50614,6 +50614,12 @@
 
             D[clef].n = D_nameIlg[clef].n[ilg];
             D[clef].c = D_nameIlg[clef].c[ilg];
+            const L_idV = Object.keys(D_infosC.volcans).filter(id=>D_infosC.volcans[id].idType === clef)
+            if(L_idV){
+              L_idV.forEach(id=>{
+                D_infosC.volcans[id].type = D_nameIlg[clef].n[ilg]
+              })
+            }
 
             if (D === P_info) {
               D[clef].nomH = D_nameIlg[clef].nomH[ilg];
@@ -60512,6 +60518,7 @@
           newTD.className = "newTD";
           newTD.textContent = streak;
           setTimeout(() => {
+            hapticFeedback("light")
             newTD.classList.add("view");
             nbrAddTD.style.width = newTD.scrollWidth + "px";
 
