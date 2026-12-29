@@ -806,6 +806,42 @@
         }
       }
 
+      .ancre-repere {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.ancre-repere svg {
+  position: absolute;
+  left: -14px;
+  top: -25px;                /* le bas de l'ancre tombe sur le point */
+  transform-origin: 14px 25px;
+  overflow: visible;
+}
+.ancre-repere .onde {
+  position: absolute;
+  left: -20px;
+  top: -7px;
+  width: 40px;
+  height: 14px;
+  box-sizing: border-box;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  opacity: 0;
+}
+.ancre-repere .goutte {
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  border-radius: 50%;
+  background: #dff4ff;
+  opacity: 0;
+}
+
+
       #gPays.viewSub {
         transition: opacity 0.3s ease;
         pointer-events: none;
@@ -50615,7 +50651,7 @@
             D[clef].n = D_nameIlg[clef].n[ilg];
             D[clef].c = D_nameIlg[clef].c[ilg];
             const L_idV = Object.keys(D_infosC.volcans).filter(id=>D_infosC.volcans[id].idType === clef)
-            if(L_idV){
+            if(L_idV.length){
               L_idV.forEach(id=>{
                 D_infosC.volcans[id].type = D_nameIlg[clef].n[ilg]
               })
@@ -65697,136 +65733,95 @@
         );
       });
 
-      const NS = "http://www.w3.org/2000/svg";
       let repereAncre = null;
 
-      function el(tag, attrs, parent) {
-        const e = document.createElementNS(NS, tag);
-        for (const k in attrs) e.setAttribute(k, attrs[k]);
-        parent.appendChild(e);
-        return e;
-      }
+// Replace l'ancre à l'écran d'après sa position sur la carte
+function majRepereAncre() {
+  if (!repereAncre) return;
+  const m = svgMonde.getScreenCTM();
+  if (!m) return;
+  const s = new DOMPoint(+repereAncre.dataset.x, +repereAncre.dataset.y)
+    .matrixTransform(m);
+  const r = repereAncre.offsetParent?.getBoundingClientRect() ?? { left: 0, top: 0 };
+  repereAncre.style.transform = `translate(${s.x - r.left}px, ${s.y - r.top}px)`;
+}
 
-      // taille constante à l'écran, quel que soit le zoom
-      function majRepereAncre() {
-        if (!repereAncre) return;
-        majRepere(repereAncre, getVB(), svgMonde.getBoundingClientRect());
-      }
+function retirerAncre() {
+  repereAncre?.remove();
+  repereAncre = null;
+}
 
-      function jeterAncre(x, y) {
-        const liste = M_reperes.get("reperes");
+function jeterAncre(x, y) { // x, y en coordonnées SVG
+  retirerAncre();
 
-        // retire l'ancienne ancre de la liste (sinon elle s'accumule)
-        if (repereAncre) {
-          const i = liste.indexOf(repereAncre);
-          if (i !== -1) liste.splice(i, 1);
-          repereAncre.remove();
-        }
+  repereAncre = document.createElement("div");
+  repereAncre.className = "ancre-repere";
+  repereAncre.dataset.x = x;
+  repereAncre.dataset.y = y;
 
-        repereAncre = el("g", { "pointer-events": "none" }, svgMonde);
-        repereAncre.classList.add("repere", "ancre");
-        repereAncre.dataset.rayon = 18; // voir note plus bas
-        repereAncre.dataset.taillenormale = 25; // largeur "naturelle" de l'ancre en px écran
-        repereAncre.dataset.x = x;
-        repereAncre.dataset.y = y;
+  const d = "M0 -15V0 M-5 -11H5 M-9 -7Q-8 0 0 0Q8 0 9 -7";
+  const trait = (couleur, largeur) => `
+    <g stroke="${couleur}" stroke-width="${largeur}">
+      <path d="${d}"/><circle cy="-18" r="3"/>
+    </g>`;
 
-        liste.push(repereAncre); // <-- ajoutée aux repères à redimensionner
-        majRepereAncre();
+  repereAncre.innerHTML = `
+    <svg viewBox="-14 -25 28 29" width="28" height="29" fill="none"
+         stroke-linecap="round" stroke-linejoin="round">
+      ${trait("#3b0a0a", 4.5)}${trait("#fff", 2)}
+    </svg>`;
 
-        const ondes = el("g", {}, repereAncre);
-        const ancre = el("g", {}, repereAncre);
-        const d = "M0 -15V0 M-5 -11H5 M-9 -7Q-8 0 0 0Q8 0 9 -7";
-        for (const [c, w] of [
-          ["#3b0a0a", 7],
-          ["#fff", 3.5],
-        ]) {
-          el(
-            "path",
-            {
-              d,
-              fill: "none",
-              stroke: c,
-              "stroke-width": w,
-              "stroke-linecap": "round",
-              "stroke-linejoin": "round",
-              "vector-effect": "non-scaling-stroke",
-            },
-            ancre,
-          );
-          el(
-            "circle",
-            {
-              cx: 0,
-              cy: -18,
-              r: 3,
-              fill: "none",
-              stroke: c,
-              "stroke-width": w,
-              "vector-effect": "non-scaling-stroke",
-            },
-            ancre,
-          );
-        }
-        ancre.querySelector("path").style.strokeWidth = "1.4px";
-        ancre.querySelector("path").style.stroke = "white";
-        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  globe.appendChild(repereAncre);
+  majRepereAncre();
 
-        // chute
-        ancre.animate(
-          [
-            { transform: "translateY(-45px) rotate(-35deg)", opacity: 0 },
-            { opacity: 1, offset: 0.3 },
-            { transform: "translateY(0) rotate(0)", opacity: 1 },
-          ],
-          { duration: 350, easing: "cubic-bezier(.5,0,1,1)" },
-        );
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-        // ondes
-        [0, 160].forEach((delai) => {
-          const o = el(
-            "ellipse",
-            {
-              rx: 20,
-              ry: 7,
-              fill: "none",
-              stroke: "#fff",
-              "stroke-width": 1.5,
-              opacity: 0,
-            },
-            ondes,
-          );
-          o.animate(
-            [
-              { transform: "scale(.2)", opacity: 0.9 },
-              { transform: "scale(1.3)", opacity: 0 },
-            ],
-            { duration: 700, delay: 350 + delai, easing: "ease-out" },
-          ).onfinish = () => o.remove();
-        });
+  const ajouter = (classe) => {
+    const e = document.createElement("span");
+    e.className = classe;
+    repereAncre.appendChild(e);
+    return e;
+  };
 
-        // gouttes
-        for (let i = 0; i < 7; i++) {
-          const g = el(
-            "circle",
-            { r: 1.2 + Math.random(), fill: "#dff4ff", opacity: 0 },
-            repereAncre,
-          );
-          const dx = (i - 3) * 5 + Math.random() * 4 - 2;
-          const h = 12 + Math.random() * 12;
-          g.animate(
-            [
-              { transform: "translate(0,0)", opacity: 1, easing: "ease-out" },
-              {
-                transform: `translate(${dx * 0.6}px,${-h}px)`,
-                opacity: 1,
-                easing: "ease-in",
-              },
-              { transform: `translate(${dx}px,3px)`, opacity: 0 },
-            ],
-            { duration: 450 + Math.random() * 150, delay: 340 },
-          ).onfinish = () => g.remove();
-        }
-      }
+  // chute
+  repereAncre.querySelector("svg").animate(
+    [
+      { transform: "translateY(-45px) rotate(-35deg)", opacity: 0 },
+      { opacity: 1, offset: 0.3 },
+      { transform: "translateY(0) rotate(0)", opacity: 1 },
+    ],
+    { duration: 350, easing: "cubic-bezier(.5,0,1,1)" },
+  );
+
+  // ondes
+  [0, 160].forEach((delai) => {
+    const o = ajouter("onde");
+    o.animate(
+      [
+        { transform: "scale(.2)", opacity: 0.9 },
+        { transform: "scale(1.3)", opacity: 0 },
+      ],
+      { duration: 700, delay: 350 + delai, easing: "ease-out" },
+    ).onfinish = () => o.remove();
+  });
+
+  // gouttes
+  for (let i = 0; i < 7; i++) {
+    const g = ajouter("goutte");
+    const taille = 2.4 + Math.random() * 2;
+    g.style.width = g.style.height = taille + "px";
+    const dx = (i - 3) * 5 + Math.random() * 4 - 2;
+    const h = 12 + Math.random() * 12;
+    g.animate(
+      [
+        { transform: "translate(0,0)", opacity: 1, easing: "ease-out" },
+        { transform: `translate(${dx * 0.6}px,${-h}px)`, opacity: 1, easing: "ease-in" },
+        { transform: `translate(${dx}px,3px)`, opacity: 0 },
+      ],
+      { duration: 450 + Math.random() * 150, delay: 340 },
+    ).onfinish = () => g.remove();
+  }
+}
 
       // ignore la fin d'un glissement
       /* let depart = null;
@@ -73567,6 +73562,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
         if (videDroite > MARGES.droite) nx -= (videDroite - MARGES.droite) / k;
 
         svgMonde.setAttribute("viewBox", `${nx} ${ny} ${w} ${h}`);
+        if(repereAncre?.parentElement)majRepereAncre()
       }
 
       function getPos(e) {
