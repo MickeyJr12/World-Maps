@@ -33441,7 +33441,7 @@
                   </div>
                 </div>
 
-                
+
                 <div class="carteCouche" data-view = "reliefs">
                   <div class="imgTop">
                     <svg
@@ -79590,6 +79590,43 @@ console.log(`${removed} paths supprimés`, rt); */
       //** script ephemere
       /*Appeler TaillePoint quand on resize le svg, et placerPoint quand on clique sur le svg*/
 
+
+      // ⚠️ À adapter : les classes (ou sélecteurs) de tout ce qui est cliquable
+const CLIQUABLE = "path, .halo, .haloRepere, .sommet";
+
+function plusProche(x, y, rayonMax = 18, pas = 3) { // en pixels écran
+  for (let r = pas; r <= rayonMax; r += pas) {
+    const n = Math.ceil((2 * Math.PI * r) / 4);      // un point tous les ~4 px
+    for (let i = 0; i < n; i++) {
+      const a = (2 * Math.PI * i) / n;
+      const px = x + r * Math.cos(a);
+      const py = y + r * Math.sin(a);
+      const cible = document.elementFromPoint(px, py)?.closest(CLIQUABLE);
+      if (cible && svgMonde.contains(cible)) return { cible, px, py };
+    }
+  }
+  return null;
+}
+
+let depart = null;
+window.addEventListener("pointerdown", (e) => (depart = [e.clientX, e.clientY]), true);
+
+window.addEventListener("click", (e) => {
+  if (!svgMonde.contains(e.target)) return;
+  if (e.target.closest(CLIQUABLE)) return;          // clic direct : rien à faire
+  // ignore la fin d'un drag
+  if (depart && Math.hypot(e.clientX - depart[0], e.clientY - depart[1]) > 6) return;
+
+  const trouve = plusProche(e.clientX, e.clientY);
+  if (!trouve) return;                              // vraiment dans le vide
+
+  e.stopImmediatePropagation();                     // remplace le clic d'origine
+  trouve.cible.dispatchEvent(new MouseEvent("click", {
+    bubbles: true,
+    clientX: trouve.px,
+    clientY: trouve.py,
+  }));
+}, true);
 
     </script>
 
