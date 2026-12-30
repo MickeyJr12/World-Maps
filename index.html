@@ -73373,8 +73373,7 @@ const ICONE_VIEWBOX = "0 0 5054 5054";*/
         if (country === null) {
           cadreVue.classList.remove("active");
           cadreVueTF = false;
-          plouf(event)
-          // only.classList.remove("active");
+          if(!event.target.closest('.repere'))plouf(event)
         }
         if (
           !country ||
