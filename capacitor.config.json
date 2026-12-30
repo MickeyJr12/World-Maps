@@ -6,6 +6,9 @@
     "ScreenOrientation": {
       "orientation": "portrait"
     },
+    "Keyboard": {
+      "resize": "none"
+    },
     "SplashScreen": {
       "launchAutoHide": false,
       "backgroundColor": "#0F23FA"
