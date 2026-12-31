@@ -65593,6 +65593,7 @@ svgMonde.addEventListener('click', e => {
       } */
 
       function forcerRendu(...couches) {
+        return
   couches.forEach(g => g && (g.style.opacity = "0.999"));
   requestAnimationFrame(() => requestAnimationFrame(() => {
     couches.forEach(g => g && (g.style.opacity = ""));
