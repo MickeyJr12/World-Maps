@@ -18897,7 +18897,7 @@
         />
       </svg>
       <div class="btnHomeBox">
-        <div class="btnPlay" id="play">
+        <div class="btnPlay" id="play" style="display : none">
           <!-- <svg
             class="iconPlay"
             xmlns="http://www.w3.org/2000/svg"
@@ -65581,8 +65581,8 @@ svgMonde.addEventListener('click', e => {
         }
       }
 
-      function forcerRendu() {
-        /* La couche de la mer ne se colore pas */
+      /* La couche de la mer ne se colore pas */
+      /* function forcerRendu() {
         const vb = svgMonde.getAttribute("viewBox");
         const [x, y, w, h] = vb.split(/[\s,]+/).map(Number);
 
@@ -65590,7 +65590,14 @@ svgMonde.addEventListener('click', e => {
           svgMonde.setAttribute("viewBox", `${x + 0.01} ${y} ${w} ${h}`);
           requestAnimationFrame(() => svgMonde.setAttribute("viewBox", vb));
         });
-      }
+      } */
+
+      function forcerRendu(...couches) {
+  couches.forEach(g => g && (g.style.opacity = "0.999"));
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    couches.forEach(g => g && (g.style.opacity = ""));
+  }));
+}
 
       function changeTaille  (p, TF) {
           p.dataset.taillenormale = TF
@@ -65608,7 +65615,7 @@ svgMonde.addEventListener('click', e => {
           }))
           cadreBCouches.classList.remove("active");
           majTaillePoints();
-          forcerRendu();
+          forcerRendu(...crtsG);
 
       }
       function clickInView(e) {
@@ -65640,7 +65647,7 @@ svgMonde.addEventListener('click', e => {
           desactiver();
           cadreBCouches.classList.remove("active");
           majTaillePoints();
-          forcerRendu();
+          forcerRendu(...crtsG);
           return;
         }
           
@@ -65665,7 +65672,7 @@ svgMonde.addEventListener('click', e => {
           requestAnimationFrame(() => p.classList.add("active"));
         } else {
           p.classList.toggle("active");
-          forcerRendu();
+          // forcerRendu();
         }
 
         /* Colorer plusieurs paths */
@@ -65686,13 +65693,14 @@ svgMonde.addEventListener('click', e => {
             el.parentNode.append(el);
             el.classList.add("active");
           });
-          forcerRendu();
         }
 
-        forcerRendu();
+        forcerRendu(M_couches.get(crtCouche));
         changeTaille(p, true);
-        majTaillePoints();
-        fillInfoCouches(e, p, repere);
+        requestAnimationFrame(() => setTimeout(() => {
+  majTaillePoints();
+  fillInfoCouches(e, p, repere);
+}));
       }
 
       function fuseauSous(svg, ev) {
