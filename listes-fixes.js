@@ -147486,7 +147486,8 @@ const D_groupesFleuves = {
   "fl-271": ["fl-391"],                                 // Mamberamo (Taritatu)
 };
 
-const D_groupesMers = { // Les mers et océans qui en contiennent d’autres
+const D_groupesMers = {}
+/*const D_groupesMers = { // Les mers et océans qui en contiennent d’autres
   "mr-ocean-arctique": [
     "mr-mer-de-beaufort", "mr-golfe-d-amundsen", "mr-baie-mackenzie", "mr-baie-lady-franklin",
     "mr-darnley-bay", "mr-mer-des-tchouktches", "mr-golfe-de-kotzebue", "mr-mer-de-siberie-orientale",
@@ -147680,7 +147681,7 @@ const D_groupesMers = { // Les mers et océans qui en contiennent d’autres
   "mr-mer-de-corail": [
     "mr-golfe-de-papouasie",
   ],
-};
+};*/
 
 // tous les descendants d'un élément (enfants, petits-enfants…)
 function descendants(id) {
