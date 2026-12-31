@@ -64974,7 +64974,10 @@ window.addEventListener("click", (e) => {
       });
 
       Object.values(D_groupesMers).forEach((L) => {
-        L.forEach((id) => (getId(id).style.strokeDasharray = "5 5"));
+        L.forEach((id) => {
+          getId(id).style.stroke= "#679bda";
+          getId(id).style.strokeWidth= "1.4px";
+        });
       });
 
       Object.values(D_groupesDeserts).forEach((L) => {
