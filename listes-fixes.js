@@ -147486,63 +147486,200 @@ const D_groupesFleuves = {
   "fl-271": ["fl-391"],                                 // Mamberamo (Taritatu)
 };
 
-const D_groupesMers = {
-  "mr-ocean-pacifique": [
-    "mr-mer-de-bering", "mr-golfe-d-alaska", "mr-golfe-de-californie", "mr-golfe-de-panama", "mr-mer-d-okhotsk", "mr-mer-du-japon", "mr-mer-jaune",
-    "mr-mer-de-chine-orientale", "mr-mer-de-chine-meridionale", "mr-mer-des-philippines",
-    "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse", "mr-mer-de-sulu",
-    "mr-mer-de-celebes", "mr-detroit-de-macassar", "mr-mer-de-java", "mr-mer-des-moluques",
-    "mr-mer-de-seram", "mr-mer-de-banda", "mr-mer-d-arafura", "mr-mer-de-bismarck",
-    "mr-mer-des-salomon", "mr-mer-de-corail", "mr-mer-de-tasman", "mr-baie-de-l-abondance"
-  ],
-  "mr-ocean-atlantique": [
-    "mr-mer-des-sargasses", "mr-mer-des-caraibes", "mr-golfe-du-mexique",
-    "mr-golfe-du-saint-laurent", "mr-golfe-du-maine", "mr-baie-de-chesapeake",
-    "mr-mer-du-labrador", "mr-detroit-de-davis", "mr-mer-du-nord", "mr-mer-baltique",
-    "mr-manche", "mr-mer-d-irlande", "mr-canal-de-bristol", "mr-mer-des-hebrides",
-    "mr-golfe-de-gascogne", "mr-mer-mediterranee", "mr-mer-noire", "mr-golfe-de-guinee",
-    "mr-amazone", "mr-rio-de-la-plata", "mr-golfe-san-jorge"
-  ],
-  "mr-ocean-indien": [
-    "mr-mer-d-arabie", "mr-mer-rouge", "mr-canal-du-mozambique", "mr-mer-des-laquedives",
-    "mr-golfe-du-bengale", "mr-mer-d-andaman", "mr-mer-de-timor", "mr-grande-baie-australienne"
-  ],
+const D_groupesMers = { // Les mers et océans qui en contiennent d’autres
   "mr-ocean-arctique": [
-    "mr-mer-du-groenland", "mr-mer-de-norvege", "mr-mer-de-barents", "mr-mer-de-kara",
-    "mr-mer-de-laptev", "mr-mer-des-tchouktches", "mr-mer-de-beaufort",
-    "mr-passage-du-nord-ouest", "mr-mer-de-baffin", "mr-baie-d-hudson", "mr-detroit-d-hudson"
+    "mr-mer-de-beaufort", "mr-golfe-d-amundsen", "mr-baie-mackenzie", "mr-baie-lady-franklin",
+    "mr-darnley-bay", "mr-mer-des-tchouktches", "mr-golfe-de-kotzebue", "mr-mer-de-siberie-orientale",
+    "mr-baie-de-tchaoun", "mr-belouchyia-gouba", "mr-ozero-mogotoyevo", "mr-mer-de-laptev",
+    "mr-golfe-de-iana", "mr-olenekskiy-zaliv", "mr-golfe-de-khatanga", "mr-mer-de-kara",
+    "mr-golfe-de-l-ob", "mr-golfe-de-l-ienissei", "mr-mer-de-barents", "mr-mer-blanche",
+    "mr-storfjorden", "mr-mer-de-norvege", "mr-vestfjord", "mr-trondheimsfjord",
+    "mr-mer-du-groenland", "mr-scoresby-sund", "mr-mer-de-lincoln", "mr-mer-de-baffin",
+    "mr-baie-de-melville", "mr-baie-de-disko", "mr-fjord-uummannaq", "mr-detroit-de-murchison",
+    "mr-baie-d-hudson", "mr-baie-james", "mr-baie-wager", "mr-passage-du-nord-ouest",
+    "mr-bassin-de-foxe", "mr-golfe-de-boothia", "mr-detroit-du-vicomte-melville", "mr-bassin-kane",
+    "mr-detroit-de-smith", "mr-passage-robeson", "mr-passage-kennedy", "mr-bassin-hall",
+    "mr-detroit-de-jones", "mr-eclipse-sound", "mr-crique-minto", "mr-richard-collinson-inlet",
+    "mr-detroit-du-prince-albert", "mr-liddon-gulf", "mr-baie-de-wynniatt", "mr-hadley-bay",
+    "mr-bathurst-inlet", "mr-goldsmith-channel", "mr-bassin-sherman", "mr-eskimo-lakes",
   ],
   "mr-ocean-austral": [
-    "mr-mer-de-weddell", "mr-mer-de-ross", "mr-mer-d-amundsen",
-    "mr-mer-de-bellingshausen"
+    "mr-mer-de-weddell", "mr-mer-de-la-scotia", "mr-mer-de-bellingshausen", "mr-mer-d-amundsen",
+    "mr-mer-de-ross", "mr-mer-de-davis", "mr-baie-de-sulzberger", "mr-ronne-entrance",
+    "mr-detroit-de-mcmurdo", "mr-detroit-de-george-vi", "mr-golfe-de-wrigley", "mr-baie-de-marguerite",
+    "mr-baie-de-prydz", "mr-baie-de-vincennes", "mr-porpoise-bay", "mr-baie-de-lutzow-holm",
+    "mr-peacock-sound",
   ],
-
+  "mr-ocean-atlantique": [
+    "mr-mer-des-sargasses", "mr-mer-des-caraibes", "mr-golfe-du-honduras", "mr-golfe-d-uraba",
+    "mr-lac-maracaibo", "mr-golfe-du-mexique", "mr-baie-de-campeche", "mr-canal-du-yucatan",
+    "mr-lac-pontchartrain", "mr-golfe-du-saint-laurent", "mr-fleuve-saint-laurent", "mr-lac-bras-d-or",
+    "mr-golfe-du-maine", "mr-baie-de-fundy", "mr-baie-du-massachusetts", "mr-baie-de-chesapeake",
+    "mr-baie-du-delaware", "mr-long-island-sound", "mr-baie-d-albemarle", "mr-baie-de-pamlico",
+    "mr-mer-du-labrador", "mr-baie-d-ungava", "mr-baie-cumberland", "mr-baie-de-frobisher",
+    "mr-hamilton-inlet", "mr-mer-du-nord", "mr-skagerrak", "mr-sognefjord",
+    "mr-boknafjord", "mr-mer-des-wadden", "mr-mer-baltique", "mr-golfe-de-finlande",
+    "mr-golfe-de-botnie", "mr-golfe-de-riga", "mr-cattegat", "mr-resund",
+    "mr-baie-du-mecklembourg", "mr-lagune-de-szczecin", "mr-kaliningrad", "mr-manche",
+    "mr-mer-d-irlande", "mr-canal-de-bristol", "mr-mer-des-hebrides", "mr-golfe-de-gascogne",
+    "mr-mer-mediterranee", "mr-mer-d-alboran", "mr-mer-des-baleares", "mr-golfe-du-lion",
+    "mr-mer-ligure", "mr-mer-tyrrhenienne", "mr-mer-adriatique", "mr-mer-ionienne",
+    "mr-mer-egee", "mr-mer-de-crete", "mr-golfe-de-syrte", "mr-golfe-de-gabes",
+    "mr-mer-de-marmara", "mr-mer-noire", "mr-mer-d-azov", "mr-golfe-de-guinee",
+    "mr-golfe-du-benin", "mr-golfe-du-biafra", "mr-baie-de-sainte-helene", "mr-boca-grande",
+    "mr-baia-de-marajo", "mr-baia-de-sao-marcos", "mr-canal-perigoso", "mr-canal-do-sul",
+    "mr-canal-do-norte", "mr-rio-de-la-plata", "mr-bahia-blanca", "mr-golfe-san-matias",
+    "mr-golfe-san-jorge", "mr-bahia-grande", "mr-lagoa-dos-patos",
+  ],
+  "mr-ocean-indien": [
+    "mr-mer-d-arabie", "mr-mer-rouge", "mr-golfe-de-suez", "mr-golfe-d-aqaba",
+    "mr-golfe-d-aden", "mr-golfe-d-oman", "mr-golfe-persique", "mr-golfe-de-kutch",
+    "mr-golfe-de-cambay", "mr-golfe-de-masira", "mr-golfe-du-bengale", "mr-mer-d-andaman",
+    "mr-golfe-de-martaban", "mr-mer-des-laquedives", "mr-golfe-de-mannar", "mr-canal-du-mozambique",
+    "mr-baie-d-antongil", "mr-baie-de-maputo", "mr-grande-baie-australienne", "mr-golfe-saint-vincent",
+    "mr-baie-du-geographe", "mr-baie-shark", "mr-mer-de-timor", "mr-golfe-joseph-bonaparte",
+    "mr-mer-de-savu",
+  ],
+  "mr-ocean-pacifique": [
+    "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse", "mr-mer-de-bering", "mr-golfe-d-anadyr", "mr-baie-de-bristol",
+    "mr-norton-sound", "mr-baird-inlet", "mr-golfe-d-alaska", "mr-golfe-de-cook",
+    "mr-baie-du-prince-william", "mr-cordova-bay", "mr-bassin-de-la-reine-charlotte", "mr-entree-dixon",
+    "mr-mer-des-salish", "mr-baie-de-san-francisco", "mr-baie-de-monterey", "mr-golfe-de-californie",
+    "mr-golfe-de-tehuantepec", "mr-golfe-de-panama", "mr-golfe-de-guayaquil", "mr-golfe-de-corcovado",
+    "mr-golfe-de-penas", "mr-seno-skyring", "mr-seno-otway", "mr-baie-inutil",
+    "mr-mer-d-okhotsk", "mr-golfe-de-chelikhov", "mr-golfe-de-sakhaline", "mr-baie-d-uda",
+    "mr-mer-du-japon", "mr-baie-de-coree-orientale", "mr-mer-jaune", "mr-mer-de-bohai",
+    "mr-mer-de-chine-orientale", "mr-baie-de-hangzhou", "mr-mer-de-chine-meridionale", "mr-golfe-du-tonkin",
+    "mr-golfe-de-thailande", "mr-mer-des-philippines", "mr-golfe-de-davao", "mr-mer-de-sulu",
+    "mr-mer-de-celebes", "mr-mer-de-java", "mr-mer-de-bali", "mr-mer-de-flores",
+    "mr-mer-des-moluques", "mr-golfe-de-tomini", "mr-mer-d-halmahera", "mr-golfe-de-buli",
+    "mr-mer-de-seram", "mr-mer-de-banda", "mr-mer-d-arafura", "mr-golfe-de-carpentarie",
+    "mr-mer-de-bismarck", "mr-mer-des-salomon", "mr-mer-de-corail", "mr-golfe-de-papouasie",
+    "mr-mer-de-tasman", "mr-baie-de-l-abondance", "mr-baie-kronotski", "mr-golfe-karaguinski",
+    "mr-baie-du-kamtchatka", "mr-baie-d-uchiura", "mr-mer-de-sibuyan", "mr-mer-de-bohol",
+    "mr-mer-de-samar", "mr-mer-de-visayan", "mr-golfe-de-ragay", "mr-baie-de-tayabas",
+    "mr-golfe-de-leyte", "mr-golfe-de-kau",
+  ],
+  "mr-mer-caspienne": [
+    "mr-kara-bogaz-gol",
+  ],
+  "mr-mer-de-beaufort": [
+    "mr-golfe-d-amundsen", "mr-baie-mackenzie", "mr-baie-lady-franklin", "mr-darnley-bay",
+  ],
+  "mr-mer-des-tchouktches": [
+    "mr-golfe-de-kotzebue",
+  ],
+  "mr-mer-de-siberie-orientale": [
+    "mr-baie-de-tchaoun", "mr-belouchyia-gouba", "mr-ozero-mogotoyevo",
+  ],
+  "mr-mer-de-laptev": [
+    "mr-golfe-de-iana", "mr-olenekskiy-zaliv", "mr-golfe-de-khatanga",
+  ],
+  "mr-mer-de-kara": [
+    "mr-golfe-de-l-ob", "mr-golfe-de-l-ienissei",
+  ],
+  "mr-mer-de-barents": [
+    "mr-mer-blanche", "mr-storfjorden",
+  ],
+  "mr-mer-de-norvege": [
+    "mr-vestfjord", "mr-trondheimsfjord",
+  ],
+  "mr-mer-du-groenland": [
+    "mr-scoresby-sund",
+  ],
+  "mr-mer-de-baffin": [
+    "mr-baie-de-melville", "mr-baie-de-disko", "mr-fjord-uummannaq", "mr-detroit-de-murchison",
+  ],
+  "mr-baie-d-hudson": [
+    "mr-baie-james", "mr-baie-wager",
+  ],
+  "mr-mer-des-caraibes": [
+    "mr-golfe-du-honduras", "mr-golfe-d-uraba", "mr-lac-maracaibo",
+  ],
+  "mr-golfe-du-mexique": [
+    "mr-baie-de-campeche", "mr-canal-du-yucatan", "mr-lac-pontchartrain",
+  ],
+  "mr-golfe-du-saint-laurent": [
+    "mr-fleuve-saint-laurent", "mr-lac-bras-d-or",
+  ],
+  "mr-golfe-du-maine": [
+    "mr-baie-de-fundy", "mr-baie-du-massachusetts",
+  ],
+  "mr-mer-du-labrador": [
+    "mr-baie-d-ungava", "mr-baie-cumberland", "mr-baie-de-frobisher", "mr-hamilton-inlet",
+  ],
+  "mr-mer-du-nord": [
+    "mr-skagerrak", "mr-sognefjord", "mr-boknafjord", "mr-mer-des-wadden",
+  ],
+  "mr-mer-baltique": [
+    "mr-golfe-de-finlande", "mr-golfe-de-botnie", "mr-golfe-de-riga", "mr-cattegat",
+    "mr-resund", "mr-baie-du-mecklembourg", "mr-lagune-de-szczecin", "mr-kaliningrad",
+  ],
+  "mr-golfe-de-guinee": [
+    "mr-golfe-du-benin", "mr-golfe-du-biafra",
+  ],
   "mr-mer-mediterranee": [
-    "mr-mer-adriatique", "mr-mer-egee", "mr-mer-ionienne", "mr-mer-tyrrhenienne",
-    "mr-mer-des-baleares", "mr-golfe-du-lion"
+    "mr-mer-d-alboran", "mr-mer-des-baleares", "mr-golfe-du-lion", "mr-mer-ligure",
+    "mr-mer-tyrrhenienne", "mr-mer-adriatique", "mr-mer-ionienne", "mr-mer-egee",
+    "mr-mer-de-crete", "mr-golfe-de-syrte", "mr-golfe-de-gabes", "mr-mer-de-marmara",
+    "mr-mer-noire", "mr-mer-d-azov",
   ],
-  "mr-mer-baltique": ["mr-golfe-de-botnie", "mr-golfe-de-finlande"],
-  "mr-golfe-du-mexique": ["mr-baie-de-campeche", "mr-detroit-de-floride"],
-  "mr-mer-des-caraibes": ["mr-golfe-du-honduras"],
-  "mr-golfe-du-maine": ["mr-baie-de-fundy"],
-  "mr-mer-de-bering": ["mr-baie-de-bristol"],
-  "mr-golfe-d-alaska": ["mr-golfe-de-cook"],
-  "mr-mer-d-okhotsk": ["mr-golfe-de-chelikhov"],
-  "mr-mer-jaune": ["mr-mer-de-bohai"],
-  "mr-mer-de-chine-orientale": ["mr-detroit-de-taiwan", "mr-detroit-de-coree", "mr-yangzi-jiang"],
-  "mr-mer-de-chine-meridionale": ["mr-golfe-du-tonkin", "mr-golfe-de-thailande"],
-  "mr-mer-de-corail": ["mr-grande-barriere-de-corail"],
-  "mr-mer-d-arafura": ["mr-golfe-de-carpentarie"],
-  "mr-mer-d-arabie": ["mr-golfe-d-aden", "mr-golfe-d-oman", "mr-golfe-persique", "mr-golfe-de-kutch"],
-  "mr-mer-des-laquedives": ["mr-golfe-de-mannar"],
-  "mr-mer-d-andaman": ["mr-detroit-de-malacca"],
-  "mr-detroit-de-malacca": ["mr-detroit-de-singapour"],
-  "mr-mer-de-barents": ["mr-mer-blanche"],
-  "mr-mer-de-beaufort": ["mr-golfe-d-amundsen"],
-  "mr-passage-du-nord-ouest": ["mr-detroit-du-vicomte-melville"],
-  "mr-mer-de-baffin": ["mr-baie-de-melville"],
-  "mr-baie-d-hudson": ["mr-baie-james"],
-  "mr-detroit-d-hudson": ["mr-baie-d-ungava"]
+  "mr-mer-noire": [
+    "mr-mer-d-azov",
+  ],
+  "mr-mer-d-arabie": [
+    "mr-mer-rouge", "mr-golfe-de-suez", "mr-golfe-d-aqaba", "mr-golfe-d-aden",
+    "mr-golfe-d-oman", "mr-golfe-persique", "mr-golfe-de-kutch", "mr-golfe-de-cambay",
+    "mr-golfe-de-masira",
+  ],
+  "mr-mer-rouge": [
+    "mr-golfe-de-suez", "mr-golfe-d-aqaba",
+  ],
+  "mr-mer-d-andaman": [
+    "mr-golfe-de-martaban",
+  ],
+  "mr-mer-des-laquedives": [
+    "mr-golfe-de-mannar",
+  ],
+  "mr-mer-de-timor": [
+    "mr-golfe-joseph-bonaparte",
+  ],
+  "mr-mer-de-bering": [
+    "mr-golfe-d-anadyr", "mr-baie-de-bristol", "mr-norton-sound", "mr-baird-inlet",
+  ],
+  "mr-golfe-d-alaska": [
+    "mr-golfe-de-cook", "mr-baie-du-prince-william", "mr-cordova-bay",
+  ],
+  "mr-mer-d-okhotsk": [
+    "mr-golfe-de-chelikhov", "mr-golfe-de-sakhaline", "mr-baie-d-uda",
+  ],
+  "mr-mer-du-japon": [
+    "mr-baie-de-coree-orientale",
+  ],
+  "mr-mer-jaune": [
+    "mr-mer-de-bohai",
+  ],
+  "mr-mer-de-chine-orientale": [
+    "mr-baie-de-hangzhou",
+  ],
+  "mr-mer-de-chine-meridionale": [
+    "mr-golfe-du-tonkin", "mr-golfe-de-thailande",
+  ],
+  "mr-mer-des-philippines": [
+    "mr-golfe-de-davao",
+  ],
+  "mr-mer-des-moluques": [
+    "mr-golfe-de-tomini",
+  ],
+  "mr-mer-d-halmahera": [
+    "mr-golfe-de-buli",
+  ],
+  "mr-mer-d-arafura": [
+    "mr-golfe-de-carpentarie",
+  ],
+  "mr-mer-de-corail": [
+    "mr-golfe-de-papouasie",
+  ],
 };
 
 // tous les descendants d'un élément (enfants, petits-enfants…)
@@ -153981,667 +154118,257 @@ const D_infosC = {
     }
 },
 "mers" : {
-    "mr-ocean-arctique": {
-        "nom": {
-            "fr": "Océan Arctique",
-            "en": "Arctic Ocean"
-        }
-    },
-    "mr-ocean-austral": {
-        "nom": {
-            "fr": "Océan Austral",
-            "en": "Southern Ocean"
-        }
-    },
-    "mr-ocean-atlantique": {
-        "nom": {
-            "fr": "Océan Atlantique",
-            "en": "Atlantic Ocean"
-        }
-    },
-    "mr-ocean-pacifique": {
-        "nom": {
-            "fr": "Océan Pacifique",
-            "en": "Pacific Ocean"
-        }
-    },
-    "mr-ocean-indien": {
-        "nom": {
-            "fr": "Océan Indien",
-            "en": "Indian Ocean"
-        }
-    },
-    "mr-mer-noire": {
-        "nom": {
-            "fr": "Mer Noire",
-            "en": "Black Sea"
-        }
-    },
-    "mr-mer-des-philippines": {
-        "nom": {
-            "fr": "Mer des Philippines",
-            "en": "Philippine Sea"
-        }
-    },
-    "mr-mer-de-tasman": {
-        "nom": {
-            "fr": "Mer de Tasman",
-            "en": "Tasman Sea"
-        }
-    },
-    "mr-golfe-du-bengale": {
-        "nom": {
-            "fr": "Golfe du Bengale",
-            "en": "Bay of Bengal"
-        }
-    },
-    "mr-mer-de-chine-meridionale": {
-        "nom": {
-            "fr": "Mer de Chine méridionale",
-            "en": "South China Sea"
-        }
-    },
-    "mr-mer-d-arabie": {
-        "nom": {
-            "fr": "Mer d'Arabie",
-            "en": "Arabian Sea"
-        }
-    },
-    "mr-mer-de-beaufort": {
-        "nom": {
-            "fr": "Mer de Beaufort",
-            "en": "Beaufort Sea"
-        }
-    },
-    "mr-mer-des-caraibes": {
-        "nom": {
-            "fr": "Mer des Caraïbes",
-            "en": "Caribbean Sea"
-        }
-    },
-    "mr-golfe-du-mexique": {
-        "nom": {
-            "fr": "Golfe du Mexique",
-            "en": "Gulf of Mexico"
-        }
-    },
-    "mr-mer-du-labrador": {
-        "nom": {
-            "fr": "Mer du Labrador",
-            "en": "Labrador Sea"
-        }
-    },
-    "mr-baie-d-hudson": {
-        "nom": {
-            "fr": "Baie d'Hudson",
-            "en": "Hudson Bay"
-        }
-    },
-    "mr-mer-caspienne": {
-        "nom": {
-            "fr": "Mer Caspienne",
-            "en": "Caspian Sea"
-        }
-    },
-    "mr-mer-de-baffin": {
-        "nom": {
-            "fr": "Mer de Baffin",
-            "en": "Baffin Bay"
-        }
-    },
-    "mr-golfe-d-alaska": {
-        "nom": {
-            "fr": "Golfe d'Alaska",
-            "en": "Gulf of Alaska"
-        }
-    },
-    "mr-mer-rouge": {
-        "nom": {
-            "fr": "Mer Rouge",
-            "en": "Red Sea"
-        }
-    },
-    "mr-mer-d-okhotsk": {
-        "nom": {
-            "fr": "Mer d'Okhotsk",
-            "en": "Sea of Okhotsk"
-        }
-    },
-    "mr-mer-de-weddell": {
-        "nom": {
-            "fr": "Mer de Weddell",
-            "en": "Weddell Sea"
-        }
-    },
-    "mr-golfe-persique": {
-        "nom": {
-            "fr": "Golfe Persique",
-            "en": "Persian Gulf"
-        }
-    },
-    "mr-mer-mediterranee": {
-        "nom": {
-            "fr": "Mer Méditerranée",
-            "en": "Mediterranean Sea"
-        }
-    },
-    "mr-mer-de-ross": {
-        "nom": {
-            "fr": "Mer de Ross",
-            "en": "Ross Sea"
-        }
-    },
-    "mr-mer-de-corail": {
-        "nom": {
-            "fr": "Mer de Corail",
-            "en": "Coral Sea"
-        }
-    },
-    "mr-mer-du-japon": {
-        "nom": {
-            "fr": "Mer du Japon",
-            "en": "Sea of Japan"
-        }
-    },
-    "mr-mer-de-celebes": {
-        "nom": {
-            "fr": "Mer de Célèbes",
-            "en": "Celebes Sea"
-        }
-    },
-    "mr-mer-de-sulu": {
-        "nom": {
-            "fr": "Mer de Sulu",
-            "en": "Sulu Sea"
-        }
-    },
-    "mr-mer-de-norvege": {
-        "nom": {
-            "fr": "Mer de Norvège",
-            "en": "Norwegian Sea"
-        }
-    },
-    "mr-mer-du-groenland": {
-        "nom": {
-            "fr": "Mer du Groenland",
-            "en": "Greenland Sea"
-        }
-    },
-    "mr-mer-de-banda": {
-        "nom": {
-            "fr": "Mer de Banda",
-            "en": "Banda Sea"
-        }
-    },
-    "mr-golfe-de-gascogne": {
-        "nom": {
-            "fr": "Golfe de Gascogne",
-            "en": "Bay of Biscay"
-        }
-    },
-    "mr-canal-du-mozambique": {
-        "nom": {
-            "fr": "Canal du Mozambique",
-            "en": "Mozambique Channel"
-        }
-    },
-    "mr-golfe-de-guinee": {
-        "nom": {
-            "fr": "Golfe de Guinée",
-            "en": "Gulf of Guinea"
-        }
-    },
-    "mr-mer-baltique": {
-        "nom": {
-            "fr": "Mer Baltique",
-            "en": "Baltic Sea"
-        }
-    },
-    "mr-mer-de-barents": {
-        "nom": {
-            "fr": "Mer de Barents",
-            "en": "Barents Sea"
-        }
-    },
-    "mr-mer-du-nord": {
-        "nom": {
-            "fr": "Mer du Nord",
-            "en": "North Sea"
-        }
-    },
-    "mr-mer-d-irlande": {
-        "nom": {
-            "fr": "Mer d'Irlande",
-            "en": "Irish Sea"
-        }
-    },
-    "mr-mer-de-java": {
-        "nom": {
-            "fr": "Mer de Java",
-            "en": "Java Sea"
-        }
-    },
-    "mr-mer-d-andaman": {
-        "nom": {
-            "fr": "Mer d'Andaman",
-            "en": "Andaman Sea"
-        }
-    },
-    "mr-mer-jaune": {
-        "nom": {
-            "fr": "Mer Jaune",
-            "en": "Yellow Sea"
-        }
-    },
-    "mr-mer-de-chine-orientale": {
-        "nom": {
-            "fr": "Mer de Chine orientale",
-            "en": "East China Sea"
-        }
-    },
-    "mr-mer-des-tchouktches": {
-        "nom": {
-            "fr": "Mer des Tchouktches",
-            "en": "Chukchi Sea"
-        }
-    },
-    "mr-baie-de-campeche": {
-        "nom": {
-            "fr": "Baie de Campêche",
-            "en": "Bay of Campeche"
-        }
-    },
-    "mr-mer-d-arafura": {
-        "nom": {
-            "fr": "Mer d'Arafura",
-            "en": "Arafura Sea"
-        }
-    },
-    "mr-mer-de-timor": {
-        "nom": {
-            "fr": "Mer de Timor",
-            "en": "Timor Sea"
-        }
-    },
-    "mr-golfe-de-thailande": {
-        "nom": {
-            "fr": "Golfe de Thaïlande",
-            "en": "Gulf of Thailand"
-        }
-    },
-    "mr-mer-des-laquedives": {
-        "nom": {
-            "fr": "Mer des Laquedives",
-            "en": "Laccadive Sea"
-        }
-    },
-    "mr-mer-de-bellingshausen": {
-        "nom": {
-            "fr": "Mer de Bellingshausen",
-            "en": "Bellingshausen Sea"
-        }
-    },
-    "mr-mer-d-amundsen": {
-        "nom": {
-            "fr": "Mer d'Amundsen",
-            "en": "Amundsen Sea"
-        }
-    },
-    "mr-detroit-de-davis": {
-        "nom": {
-            "fr": "Détroit de Davis",
-            "en": "Davis Strait"
-        }
-    },
-    "mr-mer-de-kara": {
-        "nom": {
-            "fr": "Mer de Kara",
-            "en": "Kara Sea"
-        }
-    },
-    "mr-mer-de-laptev": {
-        "nom": {
-            "fr": "Mer de Laptev",
-            "en": "Laptev Sea"
-        }
-    },
-    "mr-mer-de-bering": {
-        "nom": {
-            "fr": "Mer de Béring",
-            "en": "Bering Sea"
-        }
-    },
-    "mr-mer-des-sargasses": {
-        "nom": {
-            "fr": "Mer des Sargasses",
-            "en": "Sargasso Sea"
-        }
-    },
-    "mr-grande-baie-australienne": {
-        "nom": {
-            "fr": "Grande baie australienne",
-            "en": "Great Australian Bight"
-        }
-    },
-    "mr-golfe-d-aden": {
-        "nom": {
-            "fr": "Golfe d'Aden",
-            "en": "Gulf of Aden"
-        }
-    },
-    "mr-golfe-d-oman": {
-        "nom": {
-            "fr": "Golfe d'Oman",
-            "en": "Gulf of Oman"
-        }
-    },
-    "mr-mer-tyrrhenienne": {
-        "nom": {
-            "fr": "Mer Tyrrhénienne",
-            "en": "Tyrrhenian Sea"
-        }
-    },
-    "mr-mer-blanche": {
-        "nom": {
-            "fr": "Mer Blanche",
-            "en": "White Sea"
-        }
-    },
-    "mr-baie-james": {
-        "nom": {
-            "fr": "Baie James",
-            "en": "James Bay"
-        }
-    },
-    "mr-golfe-de-carpentarie": {
-        "nom": {
-            "fr": "Golfe de Carpentarie",
-            "en": "Gulf of Carpentaria"
-        }
-    },
-    "mr-golfe-de-californie": {
-        "nom": {
-            "fr": "Golfe de Californie",
-            "en": "Gulf of California"
-        }
-    },
-    "mr-detroit-d-hudson": {
-        "nom": {
-            "fr": "Détroit d'Hudson",
-            "en": "Hudson Strait"
-        }
-    },
-    "mr-manche": {
-        "nom": {
-            "fr": "Manche",
-            "en": "English Channel"
-        }
-    },
-    "mr-golfe-du-honduras": {
-        "nom": {
-            "fr": "Golfe du Honduras",
-            "en": "Gulf of Honduras"
-        }
-    },
-    "mr-golfe-de-botnie": {
-        "nom": {
-            "fr": "Golfe de Botnie",
-            "en": "Gulf of Bothnia"
-        }
-    },
-    "mr-mer-adriatique": {
-        "nom": {
-            "fr": "Mer Adriatique",
-            "en": "Adriatic Sea"
-        }
-    },
-    "mr-grande-barriere-de-corail": {
-        "nom": {
-            "fr": "Grande barrière de corail",
-            "en": "Great Barrier Reef"
-        }
-    },
-    "mr-canal-de-bristol": {
-        "nom": {
-            "fr": "Canal de Bristol",
-            "en": "Bristol Channel"
-        }
-    },
-    "mr-mer-des-hebrides": {
-        "nom": {
-            "fr": "Mer des Hébrides",
-            "en": "Sea of the Hebrides"
-        }
-    },
-    "mr-golfe-de-finlande": {
-        "nom": {
-            "fr": "Golfe de Finlande",
-            "en": "Gulf of Finland"
-        }
-    },
-    "mr-golfe-du-lion": {
-        "nom": {
-            "fr": "Golfe du Lion",
-            "en": "Gulf of Lion"
-        }
-    },
-    "mr-detroit-de-floride": {
-        "nom": {
-            "fr": "Détroit de Floride",
-            "en": "Florida Strait"
-        }
-    },
-    "mr-baie-de-l-abondance": {
-        "nom": {
-            "fr": "Baie de l'Abondance",
-            "en": "Bay of Plenty"
-        }
-    },
-    "mr-passage-du-nord-ouest": {
-        "nom": {
-            "fr": "Passage du Nord-Ouest",
-            "en": "Northwest Passage"
-        }
-    },
-    "mr-mer-ionienne": {
-        "nom": {
-            "fr": "Mer Ionienne",
-            "en": "Ionian Sea"
-        }
-    },
-    "mr-golfe-du-saint-laurent": {
-        "nom": {
-            "fr": "Golfe du Saint-Laurent",
-            "en": "Gulf of Saint Lawrence"
-        }
-    },
-    "mr-mer-des-moluques": {
-        "nom": {
-            "fr": "Mer des Moluques",
-            "en": "Molucca Sea"
-        }
-    },
-    "mr-mer-de-bismarck": {
-        "nom": {
-            "fr": "Mer de Bismarck",
-            "en": "Bismarck Sea"
-        }
-    },
-    "mr-mer-des-salomon": {
-        "nom": {
-            "fr": "Mer des Salomon",
-            "en": "Solomon Sea"
-        }
-    },
-    "mr-golfe-du-tonkin": {
-        "nom": {
-            "fr": "Golfe du Tonkin",
-            "en": "Gulf of Tonkin"
-        }
-    },
-    "mr-baie-de-fundy": {
-        "nom": {
-            "fr": "Baie de Fundy",
-            "en": "Bay of Fundy"
-        }
-    },
-    "mr-rio-de-la-plata": {
-        "nom": {
-            "fr": "Río de la Plata",
-            "en": "Río de la Plata"
-        }
-    },
-    "mr-detroit-de-malacca": {
-        "nom": {
-            "fr": "Détroit de Malacca",
-            "en": "Strait of Malacca"
-        }
-    },
-    "mr-detroit-de-singapour": {
-        "nom": {
-            "fr": "Détroit de Singapour",
-            "en": "Singapore Strait"
-        }
-    },
-    "mr-detroit-de-macassar": {
-        "nom": {
-            "fr": "Détroit de Macassar",
-            "en": "Makassar Strait"
-        }
-    },
-    "mr-mer-de-seram": {
-        "nom": {
-            "fr": "Mer de Seram",
-            "en": "Ceram Sea"
-        }
-    },
-    "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse": {
-        "nom": {
-            "fr": "Mer intérieure de Seto",
-            "en": "Seto Inland Sea"
-        }
-    },
-    "mr-detroit-de-taiwan": {
-        "nom": {
-            "fr": "Détroit de Taïwan",
-            "en": "Taiwan Strait"
-        }
-    },
-    "mr-golfe-de-cook": {
-        "nom": {
-            "fr": "Golfe de Cook",
-            "en": "Tikahtnu Inlet"
-        }
-    },
-    "mr-baie-de-bristol": {
-        "nom": {
-            "fr": "Baie de Bristol",
-            "en": "Bristol Bay"
-        }
-    },
-    "mr-baie-de-melville": {
-        "nom": {
-            "fr": "Baie de Melville",
-            "en": "Melville Bay"
-        }
-    },
-    "mr-golfe-du-maine": {
-        "nom": {
-            "fr": "Golfe du Maine",
-            "en": "Gulf of Maine"
-        }
-    },
-    "mr-baie-de-chesapeake": {
-        "nom": {
-            "fr": "Baie de Chesapeake",
-            "en": "Chesapeake Bay"
-        }
-    },
-    "mr-golfe-san-jorge": {
-        "nom": {
-            "fr": "Golfe San Jorge",
-            "en": "San Jorge Gulf"
-        }
-    },
-    "mr-mer-des-baleares": {
-        "nom": {
-            "fr": "Mer des Baléares",
-            "en": "Balearic Sea"
-        }
-    },
-    "mr-mer-egee": {
-        "nom": {
-            "fr": "Mer Égée",
-            "en": "Aegean Sea"
-        }
-    },
-    "mr-golfe-de-mannar": {
-        "nom": {
-            "fr": "Golfe de Mannar",
-            "en": "Gulf of Mannar"
-        }
-    },
-    "mr-golfe-de-chelikhov": {
-        "nom": {
-            "fr": "Golfe de Chelikhov",
-            "en": "Shelikhov Gulf"
-        }
-    },
-    "mr-mer-de-bohai": {
-        "nom": {
-            "fr": "Mer de Bohai",
-            "en": "Bohai Sea"
-        }
-    },
-    "mr-golfe-de-kutch": {
-        "nom": {
-            "fr": "Golfe de Kutch",
-            "en": "Gulf of Kutch"
-        }
-    },
-    "mr-golfe-de-panama": {
-        "nom": {
-            "fr": "Golfe de Panama",
-            "en": "Gulf of Panama"
-        }
-    },
-    "mr-golfe-d-amundsen": {
-        "nom": {
-            "fr": "Golfe d'Amundsen",
-            "en": "Amundsen Gulf"
-        }
-    },
-    "mr-detroit-du-vicomte-melville": {
-        "nom": {
-            "fr": "Détroit du Vicomte Melville",
-            "en": "Viscount Melville Sound"
-        }
-    },
-    "mr-baie-d-ungava": {
-        "nom": {
-            "fr": "Baie d'Ungava",
-            "en": "Ungava Bay"
-        }
-    },
-    "mr-amazone": {
-        "nom": {
-            "fr": "Amazone",
-            "en": "Amazon"
-        }
-    },
-    "mr-yangzi-jiang": {
-        "nom": {
-            "fr": "Yangzi Jiang",
-            "en": "Yangtze"
-        }
-    },
-    "mr-detroit-de-coree": {
-        "nom": {
-            "fr": "Détroit de Corée",
-            "en": "Korea Strait"
-        }
-    }
-},
+    "mr-ocean-arctique": { "nom": { "fr": "Océan Arctique", "en": "Arctic Ocean" } },
+    "mr-ocean-austral": { "nom": { "fr": "Océan Austral", "en": "Southern Ocean" } },
+    "mr-ocean-atlantique": { "nom": { "fr": "Océan Atlantique", "en": "Atlantic Ocean" } },
+    "mr-ocean-pacifique": { "nom": { "fr": "Océan Pacifique", "en": "Pacific Ocean" } },
+    "mr-ocean-indien": { "nom": { "fr": "Océan Indien", "en": "Indian Ocean" } },
+    "mr-mer-noire": { "nom": { "fr": "Mer Noire", "en": "Black Sea" } },
+    "mr-mer-des-philippines": { "nom": { "fr": "Mer des Philippines", "en": "Philippine Sea" } },
+    "mr-mer-de-tasman": { "nom": { "fr": "Mer de Tasman", "en": "Tasman Sea" } },
+    "mr-golfe-du-bengale": { "nom": { "fr": "Golfe du Bengale", "en": "Bay of Bengal" } },
+    "mr-mer-de-chine-meridionale": { "nom": { "fr": "Mer de Chine méridionale", "en": "South China Sea" } },
+    "mr-mer-d-arabie": { "nom": { "fr": "Mer d'Arabie", "en": "Arabian Sea" } },
+    "mr-mer-de-beaufort": { "nom": { "fr": "Mer de Beaufort", "en": "Beaufort Sea" } },
+    "mr-mer-des-caraibes": { "nom": { "fr": "Mer des Caraïbes", "en": "Caribbean Sea" } },
+    "mr-golfe-du-mexique": { "nom": { "fr": "Golfe du Mexique", "en": "Gulf of Mexico" } },
+    "mr-mer-du-labrador": { "nom": { "fr": "Mer du Labrador", "en": "Labrador Sea" } },
+    "mr-baie-d-hudson": { "nom": { "fr": "Baie d'Hudson", "en": "Hudson Bay" } },
+    "mr-mer-caspienne": { "nom": { "fr": "Mer Caspienne", "en": "Caspian Sea" } },
+    "mr-mer-de-baffin": { "nom": { "fr": "Mer de Baffin", "en": "Baffin Bay" } },
+    "mr-golfe-d-alaska": { "nom": { "fr": "Golfe d'Alaska", "en": "Gulf of Alaska" } },
+    "mr-mer-rouge": { "nom": { "fr": "Mer Rouge", "en": "Red Sea" } },
+    "mr-mer-d-okhotsk": { "nom": { "fr": "Mer d'Okhotsk", "en": "Sea of Okhotsk" } },
+    "mr-mer-de-weddell": { "nom": { "fr": "Mer de Weddell", "en": "Weddell Sea" } },
+    "mr-golfe-persique": { "nom": { "fr": "Golfe Persique", "en": "Persian Gulf" } },
+    "mr-mer-de-celebes": { "nom": { "fr": "Mer de Célèbes", "en": "Celebes Sea" } },
+    "mr-mer-de-sulu": { "nom": { "fr": "Mer de Sulu", "en": "Sulu Sea" } },
+    "mr-mer-de-norvege": { "nom": { "fr": "Mer de Norvège", "en": "Norwegian Sea" } },
+    "mr-mer-du-groenland": { "nom": { "fr": "Mer du Groenland", "en": "Greenland Sea" } },
+    "mr-mer-de-banda": { "nom": { "fr": "Mer de Banda", "en": "Banda Sea" } },
+    "mr-golfe-de-gascogne": { "nom": { "fr": "Golfe de Gascogne", "en": "Bay of Biscay" } },
+    "mr-canal-du-mozambique": { "nom": { "fr": "Canal du Mozambique", "en": "Mozambique Channel" } },
+    "mr-golfe-de-guinee": { "nom": { "fr": "Golfe de Guinée", "en": "Gulf of Guinea" } },
+    "mr-mer-de-la-scotia": { "nom": { "fr": "Mer de la Scotia", "en": "Scotia Sea" } },
+    "mr-mer-baltique": { "nom": { "fr": "Mer Baltique", "en": "Baltic Sea" } },
+    "mr-mer-de-barents": { "nom": { "fr": "Mer de Barents", "en": "Barents Sea" } },
+    "mr-mer-du-nord": { "nom": { "fr": "Mer du Nord", "en": "North Sea" } },
+    "mr-canal-de-bristol": { "nom": { "fr": "Canal de Bristol", "en": "Bristol Channel" } },
+    "mr-mer-des-hebrides": { "nom": { "fr": "Mer des Hébrides", "en": "Sea of the Hebrides" } },
+    "mr-mer-d-irlande": { "nom": { "fr": "Mer d'Irlande", "en": "Irish Sea" } },
+    "mr-mer-de-java": { "nom": { "fr": "Mer de Java", "en": "Java Sea" } },
+    "mr-mer-d-andaman": { "nom": { "fr": "Mer d'Andaman", "en": "Andaman Sea" } },
+    "mr-mer-jaune": { "nom": { "fr": "Mer Jaune", "en": "Yellow Sea" } },
+    "mr-mer-de-chine-orientale": { "nom": { "fr": "Mer de Chine orientale", "en": "East China Sea" } },
+    "mr-mer-des-tchouktches": { "nom": { "fr": "Mer des Tchouktches", "en": "Chukchi Sea" } },
+    "mr-baie-de-campeche": { "nom": { "fr": "Baie de Campêche", "en": "Bay of Campeche" } },
+    "mr-mer-d-arafura": { "nom": { "fr": "Mer d'Arafura", "en": "Arafura Sea" } },
+    "mr-mer-de-timor": { "nom": { "fr": "Mer de Timor", "en": "Timor Sea" } },
+    "mr-golfe-de-thailande": { "nom": { "fr": "Golfe de Thaïlande", "en": "Gulf of Thailand" } },
+    "mr-mer-des-laquedives": { "nom": { "fr": "Mer des Laquedives", "en": "Laccadive Sea" } },
+    "mr-mer-de-bellingshausen": { "nom": { "fr": "Mer de Bellingshausen", "en": "Bellingshausen Sea" } },
+    "mr-mer-d-amundsen": { "nom": { "fr": "Mer d'Amundsen", "en": "Amundsen Sea" } },
+    "mr-mer-de-kara": { "nom": { "fr": "Mer de Kara", "en": "Kara Sea" } },
+    "mr-mer-de-laptev": { "nom": { "fr": "Mer de Laptev", "en": "Laptev Sea" } },
+    "mr-grande-baie-australienne": { "nom": { "fr": "Grande baie australienne", "en": "Great Australian Bight" } },
+    "mr-golfe-d-aden": { "nom": { "fr": "Golfe d'Aden", "en": "Gulf of Aden" } },
+    "mr-golfe-d-oman": { "nom": { "fr": "Golfe d'Oman", "en": "Gulf of Oman" } },
+    "mr-mer-tyrrhenienne": { "nom": { "fr": "Mer Tyrrhénienne", "en": "Tyrrhenian Sea" } },
+    "mr-mer-blanche": { "nom": { "fr": "Mer Blanche", "en": "White Sea" } },
+    "mr-mer-d-azov": { "nom": { "fr": "Mer d'Azov", "en": "Sea of Azov" } },
+    "mr-baie-james": { "nom": { "fr": "Baie James", "en": "James Bay" } },
+    "mr-golfe-de-carpentarie": { "nom": { "fr": "Golfe de Carpentarie", "en": "Gulf of Carpentaria" } },
+    "mr-golfe-de-californie": { "nom": { "fr": "Golfe de Californie", "en": "Gulf of California" } },
+    "mr-golfe-de-finlande": { "nom": { "fr": "Golfe de Finlande", "en": "Gulf of Finland" } },
+    "mr-manche": { "nom": { "fr": "Manche", "en": "English Channel" } },
+    "mr-golfe-du-honduras": { "nom": { "fr": "Golfe du Honduras", "en": "Gulf of Honduras" } },
+    "mr-golfe-du-lion": { "nom": { "fr": "Golfe du Lion", "en": "Gulf of Lion" } },
+    "mr-golfe-de-botnie": { "nom": { "fr": "Golfe de Botnie", "en": "Gulf of Bothnia" } },
+    "mr-mer-adriatique": { "nom": { "fr": "Mer Adriatique", "en": "Adriatic Sea" } },
+    "mr-baie-de-l-abondance": { "nom": { "fr": "Baie de l'Abondance", "en": "Bay of Plenty" } },
+    "mr-passage-du-nord-ouest": { "nom": { "fr": "Passage du Nord-Ouest", "en": "Northwest Passage" } },
+    "mr-bassin-de-la-reine-charlotte": { "nom": { "fr": "Bassin de la Reine-Charlotte", "en": "Queen Charlotte Sound" } },
+    "mr-mer-ionienne": { "nom": { "fr": "Mer Ionienne", "en": "Ionian Sea" } },
+    "mr-golfe-du-saint-laurent": { "nom": { "fr": "Golfe du Saint-Laurent", "en": "Gulf of Saint Lawrence" } },
+    "mr-mer-des-moluques": { "nom": { "fr": "Mer des Moluques", "en": "Molucca Sea" } },
+    "mr-mer-de-bismarck": { "nom": { "fr": "Mer de Bismarck", "en": "Bismarck Sea" } },
+    "mr-mer-des-salomon": { "nom": { "fr": "Mer des Salomon", "en": "Solomon Sea" } },
+    "mr-golfe-du-tonkin": { "nom": { "fr": "Golfe du Tonkin", "en": "Gulf of Tonkin" } },
+    "mr-baie-de-fundy": { "nom": { "fr": "Baie de Fundy", "en": "Bay of Fundy" } },
+    "mr-rio-de-la-plata": { "nom": { "fr": "Río de la Plata", "en": "Río de la Plata" } },
+    "mr-mer-de-seram": { "nom": { "fr": "Mer de Seram", "en": "Ceram Sea" } },
+    "mr-mers-interieures-de-la-cote-occidentale-de-l-ecosse": { "nom": { "fr": "Mer intérieure de Seto", "en": "Seto Inland Sea" } },
+    "mr-golfe-de-cook": { "nom": { "fr": "Golfe de Cook", "en": "Cook Inlet" } },
+    "mr-baie-de-bristol": { "nom": { "fr": "Baie de Bristol", "en": "Bristol Bay" } },
+    "mr-baie-de-melville": { "nom": { "fr": "Baie de Melville", "en": "Melville Bay" } },
+    "mr-golfe-du-maine": { "nom": { "fr": "Golfe du Maine", "en": "Gulf of Maine" } },
+    "mr-baie-de-chesapeake": { "nom": { "fr": "Baie de Chesapeake", "en": "Chesapeake Bay" } },
+    "mr-golfe-san-jorge": { "nom": { "fr": "Golfe San Jorge", "en": "San Jorge Gulf" } },
+    "mr-mer-des-baleares": { "nom": { "fr": "Mer des Baléares", "en": "Balearic Sea" } },
+    "mr-mer-egee": { "nom": { "fr": "Mer Égée", "en": "Aegean Sea" } },
+    "mr-golfe-de-mannar": { "nom": { "fr": "Golfe de Mannar", "en": "Gulf of Mannar" } },
+    "mr-golfe-de-chelikhov": { "nom": { "fr": "Golfe de Chelikhov", "en": "Shelikhov Gulf" } },
+    "mr-mer-de-bohai": { "nom": { "fr": "Mer de Bohai", "en": "Bohai Sea" } },
+    "mr-golfe-de-kutch": { "nom": { "fr": "Golfe de Kutch", "en": "Gulf of Kutch" } },
+    "mr-golfe-de-panama": { "nom": { "fr": "Golfe de Panama", "en": "Gulf of Panama" } },
+    "mr-golfe-d-amundsen": { "nom": { "fr": "Golfe d'Amundsen", "en": "Amundsen Gulf" } },
+    "mr-detroit-du-vicomte-melville": { "nom": { "fr": "Détroit du Vicomte Melville", "en": "Viscount Melville Sound" } },
+    "mr-baie-d-ungava": { "nom": { "fr": "Baie d'Ungava", "en": "Ungava Bay" } },
+    "mr-canal-du-yucatan": { "nom": { "fr": "Canal du Yucatán", "en": "Yucatán Channel" } },
+    "mr-mer-de-bering": { "nom": { "fr": "Mer de Béring", "en": "Bering Sea" } },
+    "mr-mer-de-siberie-orientale": { "nom": { "fr": "Mer de Sibérie orientale", "en": "East Siberian Sea" } },
+    "mr-mer-de-lincoln": { "nom": { "fr": "Mer de Lincoln", "en": "Lincoln Sea" } },
+    "mr-baie-lady-franklin": { "nom": { "fr": "Baie Franklin", "en": "Franklin Bay" } },
+    "mr-entree-dixon": { "nom": { "fr": "Entrée Dixon", "en": "Dixon Entrance" } },
+    "mr-boca-grande": { "nom": { "fr": "Boca Grande", "en": "Boca Grande" } },
+    "mr-baia-de-marajo": { "nom": { "fr": "Baía de Marajó", "en": "Marajó Bay" } },
+    "mr-golfe-san-matias": { "nom": { "fr": "Golfe San Matías", "en": "San Matías Gulf" } },
+    "mr-golfe-de-corcovado": { "nom": { "fr": "Golfe de Corcovado", "en": "Gulf of Corcovado" } },
+    "mr-golfe-de-wrigley": { "nom": { "fr": "Golfe de Wrigley", "en": "Wrigley Gulf" } },
+    "mr-baie-de-sulzberger": { "nom": { "fr": "Baie de Sulzberger", "en": "Sulzberger Bay" } },
+    "mr-ronne-entrance": { "nom": { "fr": "Ronne Entrance", "en": "Ronne Entrance" } },
+    "mr-detroit-de-mcmurdo": { "nom": { "fr": "Détroit de McMurdo", "en": "McMurdo Sound" } },
+    "mr-baia-de-sao-marcos": { "nom": { "fr": "Baía de São Marcos", "en": "Baía de São Marcos" } },
+    "mr-baie-cumberland": { "nom": { "fr": "Baie Cumberland", "en": "Cumberland Sound" } },
+    "mr-baie-de-frobisher": { "nom": { "fr": "Baie de Frobisher", "en": "Frobisher Bay" } },
+    "mr-baie-de-disko": { "nom": { "fr": "Baie de Disko", "en": "Disko Bay" } },
+    "mr-hamilton-inlet": { "nom": { "fr": "Hamilton Inlet", "en": "Hamilton Inlet" } },
+    "mr-storfjorden": { "nom": { "fr": "Storfjorden", "en": "Storfjorden" } },
+    "mr-vestfjord": { "nom": { "fr": "Vestfjord", "en": "Vestfjorden" } },
+    "mr-skagerrak": { "nom": { "fr": "Skagerrak", "en": "Skagerrak" } },
+    "mr-sognefjord": { "nom": { "fr": "Sognefjord", "en": "Sognefjord" } },
+    "mr-trondheimsfjord": { "nom": { "fr": "Trondheimsfjord", "en": "Trondheimsfjord" } },
+    "mr-cattegat": { "nom": { "fr": "Cattégat", "en": "Kattegat" } },
+    "mr-golfe-de-cambay": { "nom": { "fr": "Golfe de Cambay", "en": "Gulf of Khambhat" } },
+    "mr-baie-kronotski": { "nom": { "fr": "Baie Kronotski", "en": "Kronotsky Gulf" } },
+    "mr-baie-d-uda": { "nom": { "fr": "Baie d'Uda", "en": "Uda Gulf" } },
+    "mr-baie-d-uchiura": { "nom": { "fr": "Baie d'Uchiura", "en": "Uchiura Bay" } },
+    "mr-baie-shark": { "nom": { "fr": "Baie Shark", "en": "Shark Bay" } },
+    "mr-golfe-de-gabes": { "nom": { "fr": "Golfe de Gabès", "en": "Gulf of Gabès" } },
+    "mr-baie-mackenzie": { "nom": { "fr": "Baie Mackenzie", "en": "Mackenzie Bay" } },
+    "mr-norton-sound": { "nom": { "fr": "Norton Sound", "en": "Norton Sound" } },
+    "mr-golfe-de-kotzebue": { "nom": { "fr": "Golfe de Kotzebue", "en": "Kotzebue Sound" } },
+    "mr-golfe-de-boothia": { "nom": { "fr": "Golfe de Boothia", "en": "Gulf of Boothia" } },
+    "mr-bassin-kane": { "nom": { "fr": "Bassin Kane", "en": "Kane Basin" } },
+    "mr-bassin-de-foxe": { "nom": { "fr": "Bassin de Foxe", "en": "Foxe Basin" } },
+    "mr-golfe-de-tehuantepec": { "nom": { "fr": "Golfe de Tehuantepec", "en": "Gulf of Tehuantepec" } },
+    "mr-golfe-de-guayaquil": { "nom": { "fr": "Golfe de Guayaquil", "en": "Gulf of Guayaquil" } },
+    "mr-golfe-de-masira": { "nom": { "fr": "Golfe de Masira", "en": "Gulf of Masirah" } },
+    "mr-golfe-de-iana": { "nom": { "fr": "Golfe de Iana", "en": "Yana Bay" } },
+    "mr-baie-de-coree-orientale": { "nom": { "fr": "Baie de Corée orientale", "en": "East Korea Bay" } },
+    "mr-baie-du-geographe": { "nom": { "fr": "Baie du Géographe", "en": "Geographe Bay" } },
+    "mr-golfe-de-papouasie": { "nom": { "fr": "Golfe de Papouasie", "en": "Gulf of Papua" } },
+    "mr-olenekskiy-zaliv": { "nom": { "fr": "Olenekskiy Zaliv", "en": "Olenyok Gulf" } },
+    "mr-golfe-de-riga": { "nom": { "fr": "Golfe de Riga", "en": "Gulf of Riga" } },
+    "mr-mer-des-wadden": { "nom": { "fr": "Mer des Wadden", "en": "Wadden Sea" } },
+    "mr-golfe-de-syrte": { "nom": { "fr": "Golfe de Syrte", "en": "Gulf of Sidra" } },
+    "mr-mer-de-crete": { "nom": { "fr": "Mer de Crète", "en": "Sea of Crete" } },
+    "mr-mer-ligure": { "nom": { "fr": "Mer Ligure", "en": "Ligurian Sea" } },
+    "mr-mer-d-alboran": { "nom": { "fr": "Mer d'Alboran", "en": "Alboran Sea" } },
+    "mr-golfe-du-benin": { "nom": { "fr": "Golfe du Bénin", "en": "Bight of Benin" } },
+    "mr-golfe-du-biafra": { "nom": { "fr": "Golfe du Biafra", "en": "Bight of Biafra" } },
+    "mr-baie-du-prince-william": { "nom": { "fr": "Baie du Prince-William", "en": "Prince William Sound" } },
+    "mr-bahia-blanca": { "nom": { "fr": "Bahía Blanca", "en": "Bahía Blanca" } },
+    "mr-golfe-de-penas": { "nom": { "fr": "Golfe de Penas", "en": "Gulf of Penas" } },
+    "mr-bahia-grande": { "nom": { "fr": "Bahía Grande", "en": "Bahía Grande" } },
+    "mr-baie-de-marguerite": { "nom": { "fr": "Baie de Marguerite", "en": "Marguerite Bay" } },
+    "mr-baie-de-prydz": { "nom": { "fr": "Baie de Prydz", "en": "Prydz Bay" } },
+    "mr-baie-de-vincennes": { "nom": { "fr": "Baie de Vincennes", "en": "Vincennes Bay" } },
+    "mr-porpoise-bay": { "nom": { "fr": "Porpoise Bay", "en": "Porpoise Bay" } },
+    "mr-mer-de-davis": { "nom": { "fr": "Mer de Davis", "en": "Davis Sea" } },
+    "mr-baie-de-lutzow-holm": { "nom": { "fr": "Baie de Lützow-Holm", "en": "Lützow-Holm Bay" } },
+    "mr-baie-d-antongil": { "nom": { "fr": "Baie d'Antongil", "en": "Antongil Bay" } },
+    "mr-baie-de-hangzhou": { "nom": { "fr": "Baie de Hangzhou", "en": "Hangzhouwan" } },
+    "mr-golfe-karaguinski": { "nom": { "fr": "Golfe Karaguinski", "en": "Karaginsky Gulf" } },
+    "mr-baie-du-kamtchatka": { "nom": { "fr": "Baie du Kamtchatka", "en": "Kamchatka Gulf" } },
+    "mr-golfe-saint-vincent": { "nom": { "fr": "Golfe Saint-Vincent", "en": "Gulf St Vincent" } },
+    "mr-golfe-d-uraba": { "nom": { "fr": "Golfe d'Urabá", "en": "Gulf of Urabá" } },
+    "mr-baie-de-maputo": { "nom": { "fr": "Baie de Maputo", "en": "Maputo Bay" } },
+    "mr-baie-de-sainte-helene": { "nom": { "fr": "Baie de Sainte-Hélène", "en": "St. Helena Bay" } },
+    "mr-boknafjord": { "nom": { "fr": "Boknafjord", "en": "Boknafjord" } },
+    "mr-golfe-joseph-bonaparte": { "nom": { "fr": "Golfe Joseph Bonaparte", "en": "Joseph Bonaparte Gulf" } },
+    "mr-golfe-de-martaban": { "nom": { "fr": "Golfe de Martaban", "en": "Gulf of Martaban" } },
+    "mr-golfe-de-sakhaline": { "nom": { "fr": "Golfe de Sakhaline", "en": "Sakhalin Gulf" } },
+    "mr-scoresby-sund": { "nom": { "fr": "Scoresby Sund", "en": "Scoresby Sound" } },
+    "mr-fleuve-saint-laurent": { "nom": { "fr": "Fleuve Saint-Laurent", "en": "Saint Lawrence River" } },
+    "mr-baie-de-tchaoun": { "nom": { "fr": "Baie de Tchaoun", "en": "Chaunskaya Bay" } },
+    "mr-golfe-de-khatanga": { "nom": { "fr": "Golfe de Khatanga", "en": "Khatanga Gulf" } },
+    "mr-kara-bogaz-gol": { "nom": { "fr": "Kara-Bogaz-Gol", "en": "Garabogazköl" } },
+    "mr-golfe-de-suez": { "nom": { "fr": "Golfe de Suez", "en": "Gulf of Suez" } },
+    "mr-golfe-de-l-ob": { "nom": { "fr": "Golfe de l'Ob", "en": "Gulf of Ob" } },
+    "mr-golfe-de-l-ienissei": { "nom": { "fr": "Golfe de l'Ienisseï", "en": "Yenisei Gulf" } },
+    "mr-mer-de-marmara": { "nom": { "fr": "Mer de Marmara", "en": "Sea of Marmara" } },
+    "mr-golfe-d-aqaba": { "nom": { "fr": "Golfe d'Aqaba", "en": "Gulf of Aqaba" } },
+    "mr-lac-maracaibo": { "nom": { "fr": "Lac Maracaibo", "en": "Lake Maracaibo" } },
+    "mr-baie-du-massachusetts": { "nom": { "fr": "Baie du Massachusetts", "en": "Massachusetts Bay" } },
+    "mr-baie-du-delaware": { "nom": { "fr": "Baie du Delaware", "en": "Delaware Bay" } },
+    "mr-long-island-sound": { "nom": { "fr": "Long Island Sound", "en": "Long Island Sound" } },
+    "mr-baie-d-albemarle": { "nom": { "fr": "Baie d'Albemarle", "en": "Albemarle Sound" } },
+    "mr-baie-de-pamlico": { "nom": { "fr": "Baie de Pamlico", "en": "Pamlico Sound" } },
+    "mr-detroit-de-smith": { "nom": { "fr": "Détroit de Smith", "en": "Smith Sound" } },
+    "mr-baird-inlet": { "nom": { "fr": "Baird Inlet", "en": "Baird Inlet" } },
+    "mr-eskimo-lakes": { "nom": { "fr": "Eskimo Lakes", "en": "Husky Lakes" } },
+    "mr-lac-pontchartrain": { "nom": { "fr": "Lac Pontchartrain", "en": "Lake Pontchartrain" } },
+    "mr-lagune-de-szczecin": { "nom": { "fr": "Lagune de Szczecin", "en": "Szczecin Lagoon" } },
+    "mr-darnley-bay": { "nom": { "fr": "Darnley Bay", "en": "Darnley Bay" } },
+    "mr-crique-minto": { "nom": { "fr": "Crique Minto", "en": "Minto Inlet" } },
+    "mr-richard-collinson-inlet": { "nom": { "fr": "Richard Collinson Inlet", "en": "Richard Collinson Inlet" } },
+    "mr-detroit-du-prince-albert": { "nom": { "fr": "Détroit du Prince Albert", "en": "Prince Albert Sound" } },
+    "mr-liddon-gulf": { "nom": { "fr": "Liddon Gulf", "en": "Liddon Gulf" } },
+    "mr-baie-de-wynniatt": { "nom": { "fr": "Baie de Wynniatt", "en": "Wynniatt Bay" } },
+    "mr-hadley-bay": { "nom": { "fr": "Hadley Bay", "en": "Hadley Bay" } },
+    "mr-bathurst-inlet": { "nom": { "fr": "Bathurst Inlet", "en": "Bathurst Inlet" } },
+    "mr-goldsmith-channel": { "nom": { "fr": "Goldsmith Channel", "en": "Goldsmith Channel" } },
+    "mr-bassin-sherman": { "nom": { "fr": "Bassin Sherman", "en": "Sherman Basin" } },
+    "mr-baie-wager": { "nom": { "fr": "Baie Wager", "en": "Wager Bay" } },
+    "mr-detroit-de-jones": { "nom": { "fr": "Détroit de Jones", "en": "Jones Sound" } },
+    "mr-eclipse-sound": { "nom": { "fr": "Eclipse Sound", "en": "Eclipse Sound" } },
+    "mr-bassin-hall": { "nom": { "fr": "Bassin Hall", "en": "Hall Basin" } },
+    "mr-fjord-uummannaq": { "nom": { "fr": "Fjord Uummannaq", "en": "Uummannaq fjord" } },
+    "mr-peacock-sound": { "nom": { "fr": "Peacock Sound", "en": "Peacock Sound" } },
+    "mr-detroit-de-george-vi": { "nom": { "fr": "Détroit de George VI", "en": "George VI Sound" } },
+    "mr-seno-skyring": { "nom": { "fr": "Seno Skyring", "en": "Seno Skyring" } },
+    "mr-seno-otway": { "nom": { "fr": "Seno Otway", "en": "Seno Otway" } },
+    "mr-baie-inutil": { "nom": { "fr": "Baie Inútil", "en": "Inútil Bay" } },
+    "mr-lagoa-dos-patos": { "nom": { "fr": "Lagoa dos Patos", "en": "Patos Lagoon" } },
+    "mr-lac-bras-d-or": { "nom": { "fr": "Lac Bras d'Or", "en": "Bras d'Or Lake" } },
+    "mr-kaliningrad": { "nom": { "fr": "Kaliningrad", "en": "Kaliningrad" } },
+    "mr-ozero-mogotoyevo": { "nom": { "fr": "Ozero Mogotoyevo", "en": "Lake Mogotoyevo" } },
+    "mr-belouchyia-gouba": { "nom": { "fr": "Belouchyïa Gouba", "en": "Guba Gusinaya" } },
+    "mr-mer-de-bali": { "nom": { "fr": "Mer de Bali", "en": "Bali Sea" } },
+    "mr-golfe-de-davao": { "nom": { "fr": "Golfe de Davao", "en": "Davao Gulf" } },
+    "mr-mer-d-halmahera": { "nom": { "fr": "Mer d'Halmahera", "en": "Halmahera Sea" } },
+    "mr-golfe-de-tomini": { "nom": { "fr": "Golfe de Tomini", "en": "Gulf of Tomini" } },
+    "mr-mer-de-flores": { "nom": { "fr": "Mer de Florès", "en": "Flores Sea" } },
+    "mr-mer-de-sibuyan": { "nom": { "fr": "Mer de Sibuyan", "en": "Sibuyan Sea" } },
+    "mr-golfe-de-buli": { "nom": { "fr": "Golfe de Buli", "en": "Buli Bay" } },
+    "mr-golfe-de-kau": { "nom": { "fr": "Golfe de Kau", "en": "Kao Bay" } },
+    "mr-mer-de-bohol": { "nom": { "fr": "Mer de Bohol", "en": "Bohol Sea" } },
+    "mr-golfe-de-ragay": { "nom": { "fr": "Golfe de Ragay", "en": "Ragay Gulf" } },
+    "mr-mer-de-samar": { "nom": { "fr": "Mer de Samar", "en": "Samar Sea" } },
+    "mr-baie-de-tayabas": { "nom": { "fr": "Baie de Tayabas", "en": "Tayabas Bay" } },
+    "mr-golfe-de-leyte": { "nom": { "fr": "Golfe de Leyte", "en": "Leyte Gulf" } },
+    "mr-mer-de-visayan": { "nom": { "fr": "Mer de Visayan", "en": "Visayan Sea" } },
+    "mr-mer-de-savu": { "nom": { "fr": "Mer de Savu", "en": "Savu Sea" } },
+    "mr-cordova-bay": { "nom": { "fr": "Cordova Bay", "en": "Cordova Bay" } },
+    "mr-detroit-de-murchison": { "nom": { "fr": "Détroit de Murchison", "en": "Murchison Sound" } },
+    "mr-passage-robeson": { "nom": { "fr": "Passage Robeson", "en": "Robeson Channel" } },
+    "mr-passage-kennedy": { "nom": { "fr": "Passage Kennedy", "en": "Kennedy Channel" } },
+    "mr-canal-perigoso": { "nom": { "fr": "Canal Perigoso", "en": "Canal Perigoso" } },
+    "mr-canal-do-sul": { "nom": { "fr": "Canal do Sul", "en": "Canal do Sul" } },
+    "mr-canal-do-norte": { "nom": { "fr": "Canal do Norte", "en": "Canal do Norte" } },
+    "mr-resund": { "nom": { "fr": "Øresund", "en": "Øresund" } },
+    "mr-baie-du-mecklembourg": { "nom": { "fr": "Baie du Mecklembourg", "en": "Bay of Mecklenburg" } },
+    "mr-mer-des-sargasses": { "nom": { "fr": "Mer des Sargasses", "en": "Sargasso Sea" } },
+    "mr-baie-de-san-francisco": { "nom": { "fr": "Baie de San Francisco", "en": "San Francisco Bay" } },
+    "mr-baie-de-monterey": { "nom": { "fr": "Baie de Monterey", "en": "Monterey Bay" } },
+    "mr-mer-des-salish": { "nom": { "fr": "Mer des Salish", "en": "Salish Sea" } },
+    "mr-golfe-d-anadyr": { "nom": { "fr": "Golfe d'Anadyr", "en": "Gulf of Anadyr" } },
+    "mr-mer-mediterranee": { "nom": { "fr": "Mer Méditerranée", "en": "Mediterranean Sea" } },
+    "mr-mer-de-ross": { "nom": { "fr": "Mer de Ross", "en": "Ross Sea" } },
+    "mr-mer-de-corail": { "nom": { "fr": "Mer de Corail", "en": "Coral Sea" } },
+    "mr-mer-du-japon": { "nom": { "fr": "Mer du Japon", "en": "Sea of Japan" } }
+  },
 "boats" : {
     "b-Shanghai": {
         "nom": {
@@ -244818,3 +244545,367 @@ const L_allCity = [
     }
 ].filter(el=>el.population>500000|| el.capitale)
 
+
+
+const L_detroits = [
+    {
+        "id": "Q79883",
+        "nom": "détroit d'Ormuz",
+        "lat": 26.6,
+        "lng": 56.5,
+        "geonameId": "287878",
+        "notoriete": 137
+    },
+    {
+        "id": "Q35958",
+        "nom": "Bosphore",
+        "lat": 41.12,
+        "lng": 29.08,
+        "geonameId": "745043",
+        "notoriete": 133
+    },
+    {
+        "id": "Q34640",
+        "nom": "Manche",
+        "lat": 50,
+        "lng": -2,
+        "geonameId": "2649991",
+        "notoriete": 130
+    },
+    {
+        "id": "Q36124",
+        "nom": "détroit de Gibraltar",
+        "lat": 35.973888888,
+        "lng": -5.516111111,
+        "geonameId": "2363256",
+        "notoriete": 126
+    },
+    {
+        "id": "Q11769",
+        "nom": "détroit de Béring",
+        "lat": 65.75,
+        "lng": -168.976944444,
+        "geonameId": "4031767",
+        "notoriete": 113
+    },
+    {
+        "id": "Q6514",
+        "nom": "détroit des Dardanelles",
+        "lat": 40.2,
+        "lng": 26.4,
+        "geonameId": "749779",
+        "notoriete": 108
+    },
+    {
+        "id": "Q48359",
+        "nom": "détroit de Malacca",
+        "lat": 2.833,
+        "lng": 101.037,
+        "geonameId": "1214593",
+        "notoriete": 106
+    },
+    {
+        "id": "Q48365",
+        "nom": "détroit de Magellan",
+        "lat": -54,
+        "lng": -71,
+        "geonameId": "3845265",
+        "notoriete": 97
+    },
+    {
+        "id": "Q83318",
+        "nom": "Bab-el-Mandeb",
+        "lat": 12.583333333,
+        "lng": 43.333333333,
+        "geonameId": "54365",
+        "notoriete": 95
+    },
+    {
+        "id": "Q165100",
+        "nom": "canal du Mozambique",
+        "lat": -18,
+        "lng": 41,
+        "geonameId": "8426502",
+        "notoriete": 85
+    },
+    {
+        "id": "Q131716",
+        "nom": "Cattégat",
+        "lat": 56.928333333,
+        "lng": 11.428055555,
+        "geonameId": "2960850",
+        "notoriete": 85
+    },
+    {
+        "id": "Q1695",
+        "nom": "Skagerrak",
+        "lat": 57.847222222,
+        "lng": 9.073055555,
+        "geonameId": "2960845",
+        "notoriete": 84
+    },
+    {
+        "id": "Q127031",
+        "nom": "détroit de Taïwan",
+        "lat": 24.811111111,
+        "lng": 119.928333333,
+        "geonameId": "1668281",
+        "notoriete": 83
+    },
+    {
+        "id": "Q52052",
+        "nom": "détroit de Corée",
+        "lat": 34.599444444,
+        "lng": 129.796666666,
+        "geonameId": null,
+        "notoriete": 81
+    },
+    {
+        "id": "Q187890",
+        "nom": "détroit de Kertch",
+        "lat": 45.35,
+        "lng": 36.65,
+        "geonameId": "706523",
+        "notoriete": 81
+    },
+    {
+        "id": "Q143650",
+        "nom": "passage de Drake",
+        "lat": -58.580277777,
+        "lng": -62.909444444,
+        "geonameId": null,
+        "notoriete": 80
+    },
+    {
+        "id": "Q192790",
+        "nom": "détroit de la Sonde",
+        "lat": -5.970277777,
+        "lng": 105.769722222,
+        "geonameId": "1626053",
+        "notoriete": 78
+    },
+    {
+        "id": "Q159898",
+        "nom": "pas de Calais",
+        "lat": 51,
+        "lng": 1.45,
+        "geonameId": "3020870",
+        "notoriete": 78
+    },
+    {
+        "id": "Q171846",
+        "nom": "détroit de Bass",
+        "lat": -40,
+        "lng": 146,
+        "geonameId": "2194168",
+        "notoriete": 77
+    },
+    {
+        "id": "Q164070",
+        "nom": "canal d'Otrante",
+        "lat": 40.219438888,
+        "lng": 18.925561111,
+        "geonameId": "2523948",
+        "notoriete": 77
+    },
+    {
+        "id": "Q179188",
+        "nom": "détroit de Torrès",
+        "lat": -9.833333333,
+        "lng": 142.5,
+        "geonameId": "2132427",
+        "notoriete": 76
+    },
+    {
+        "id": "Q152058",
+        "nom": "détroit de Danemark",
+        "lat": 67,
+        "lng": -24,
+        "geonameId": null,
+        "notoriete": 75
+    },
+    {
+        "id": "Q104662",
+        "nom": "Øresund",
+        "lat": 55.75,
+        "lng": 12.75,
+        "geonameId": "2612845",
+        "notoriete": 75
+    },
+    {
+        "id": "Q189262",
+        "nom": "détroit de Davis",
+        "lat": 65,
+        "lng": -58,
+        "geonameId": "3424931",
+        "notoriete": 73
+    },
+    {
+        "id": "Q5023",
+        "nom": "détroit de Cook",
+        "lat": -41.229444444,
+        "lng": 174.483055555,
+        "geonameId": "2194167",
+        "notoriete": 72
+    },
+    {
+        "id": "Q134705",
+        "nom": "détroit de Messine",
+        "lat": 38.245833333,
+        "lng": 15.6325,
+        "geonameId": "2524168",
+        "notoriete": 71
+    },
+    {
+        "id": "Q186299",
+        "nom": "détroit de Palk",
+        "lat": 9.833333333,
+        "lng": 79.5,
+        "geonameId": "1231851",
+        "notoriete": 70
+    },
+    {
+        "id": "Q194477",
+        "nom": "détroit de Macassar",
+        "lat": -0.833333333,
+        "lng": 118.166666666,
+        "geonameId": "1636782",
+        "notoriete": 69
+    },
+    {
+        "id": "Q271521",
+        "nom": "détroit de Tsugaru",
+        "lat": 41.33333,
+        "lng": 140.33333,
+        "geonameId": "2127627",
+        "notoriete": 66
+    },
+    {
+        "id": "Q232912",
+        "nom": "détroit de Floride",
+        "lat": 23.934166666,
+        "lng": -80.925833333,
+        "geonameId": "4155752",
+        "notoriete": 66
+    },
+    {
+        "id": "Q207702",
+        "nom": "détroit d'Hudson",
+        "lat": 62.493333333,
+        "lng": -71.961944444,
+        "geonameId": "6640370",
+        "notoriete": 62
+    },
+    {
+        "id": "Q110802",
+        "nom": "détroit de Tartarie",
+        "lat": 52.183333333,
+        "lng": 141.616666666,
+        "geonameId": "2120711",
+        "notoriete": 62
+    },
+    {
+        "id": "Q208054",
+        "nom": "détroit de La Pérouse",
+        "lat": 45.722222222,
+        "lng": 142.026666666,
+        "geonameId": "2123847",
+        "notoriete": 60
+    },
+    {
+        "id": "Q194398",
+        "nom": "détroit de Kara",
+        "lat": 70.505108,
+        "lng": 57.982177,
+        "geonameId": "552139",
+        "notoriete": 59
+    },
+    {
+        "id": "Q193260",
+        "nom": "canal du Yucatán",
+        "lat": 21.75,
+        "lng": -85.75,
+        "geonameId": "3514209",
+        "notoriete": 59
+    },
+    {
+        "id": "Q209688",
+        "nom": "canal Saint-Georges",
+        "lat": 52,
+        "lng": -6,
+        "geonameId": "2960846",
+        "notoriete": 56
+    },
+    {
+        "id": "Q208157",
+        "nom": "détroit de Tiran",
+        "lat": 28.003888888,
+        "lng": 34.465277777,
+        "geonameId": "101359",
+        "notoriete": 55
+    },
+    {
+        "id": "Q212862",
+        "nom": "East River",
+        "lat": 40.786944444,
+        "lng": -73.9175,
+        "geonameId": "5116041",
+        "notoriete": 54
+    },
+    {
+        "id": "Q220032",
+        "nom": "Golden Gate",
+        "lat": 37.816666666,
+        "lng": -122.483333333,
+        "geonameId": "5352838",
+        "notoriete": 53
+    },
+    {
+        "id": "Q848645",
+        "nom": "détroit de Karimata",
+        "lat": -2.324166666,
+        "lng": 108.861388888,
+        "geonameId": "1641097",
+        "notoriete": 53
+    },
+    {
+        "id": "Q209113",
+        "nom": "canal du Nord",
+        "lat": 55.0575,
+        "lng": -5.62194,
+        "geonameId": "2641398",
+        "notoriete": 52
+    },
+    {
+        "id": "Q206975",
+        "nom": "canal de Sicile",
+        "lat": 37.2,
+        "lng": 11.2,
+        "geonameId": "2523117",
+        "notoriete": 52
+    },
+    {
+        "id": "Q205655",
+        "nom": "détroit de Singapour",
+        "lat": 1.22,
+        "lng": 103.92,
+        "geonameId": "1880132",
+        "notoriete": 52
+    },
+    {
+        "id": "Q202671",
+        "nom": "canal Beagle",
+        "lat": -54.875555555,
+        "lng": -68.136388888,
+        "geonameId": "3864445",
+        "notoriete": 50
+    },
+    {
+        "id": "Q204715",
+        "nom": "Grand Belt",
+        "lat": 55.333,
+        "lng": 11,
+        "geonameId": "2612449",
+        "notoriete": 49
+    }
+]
