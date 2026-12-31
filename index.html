@@ -18896,7 +18896,7 @@
         />
       </svg>
       <div class="btnHomeBox">
-        <div class="btnPlay" id="play">
+        <div class="btnPlay" id="play" style="display:none">
           <!-- <svg
             class="iconPlay"
             xmlns="http://www.w3.org/2000/svg"
@@ -65628,9 +65628,9 @@ svgMonde.addEventListener('click', e => {
         if (p?.classList.contains("capitaleRepere")) return;
 
         const desactiver = () =>
-          crtsG.forEach(g=>g.querySelectorAll(".active").forEach((el) => {
+          crtsG.forEach(g=>g.querySelectorAll("path").forEach((el) => {
             (changeTaille(el, false),
-              el.classList.remove("active", "asaChild"));
+              el.classList.remove("active", "asaChild"), el.style="");
           }))
         if (
           (!p
@@ -65678,8 +65678,13 @@ svgMonde.addEventListener('click', e => {
           fleuves: D_groupesFleuves,
         };
         if (crtCouche in appartenances && appartenances[crtCouche][p.id]) {
-          appartenances[crtCouche][p.id].forEach((id) =>
-            getId(id).classList.add("active", "asaChild"),
+          appartenances[crtCouche][p.id].forEach((id) =>{
+            if(crtCouche=="mers"){
+            getId(id).style.fill="#009dff"  
+            return
+            }
+            getId(id).classList.add("active", "asaChild")
+          }
           );
         }
         if (crtCouche === "fleuves") {
