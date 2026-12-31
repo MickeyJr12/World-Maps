@@ -1114,11 +1114,11 @@
           fill-rule: evenodd;
           transition: none !important;
         }
-       /*  path.active:not(#gMers > path) {
+        path.active {
           fill: #009dff !important;
           stroke: white !important;
           stroke-width: 1px !important;
-        } */
+        }
       }
 
       #gPlaques {
@@ -18897,7 +18897,7 @@
         />
       </svg>
       <div class="btnHomeBox">
-        <div class="btnPlay" id="play" style="display:none">
+        <div class="btnPlay" id="play">
           <!-- <svg
             class="iconPlay"
             xmlns="http://www.w3.org/2000/svg"
@@ -65608,7 +65608,6 @@ svgMonde.addEventListener('click', e => {
           }))
           cadreBCouches.classList.remove("active");
           majTaillePoints();
-          retirerSurbrillancesMers()
           forcerRendu();
 
       }
@@ -65639,7 +65638,6 @@ svgMonde.addEventListener('click', e => {
           crtCouche !== "profondeurs"
         ) {
           desactiver();
-          retirerSurbrillancesMers()
           cadreBCouches.classList.remove("active");
           majTaillePoints();
           forcerRendu();
@@ -65693,7 +65691,6 @@ svgMonde.addEventListener('click', e => {
 
         forcerRendu();
         changeTaille(p, true);
-        majSurbrillancesMers()
         majTaillePoints();
         fillInfoCouches(e, p, repere);
       }
@@ -65733,7 +65730,6 @@ svgMonde.addEventListener('click', e => {
       function resetViewMaps() {
         gPays.classList.remove("viewCouche");
         cadreBCouches.classList.remove("active");
-        retirerSurbrillancesMers();
         queryAll('.halo').forEach(h=>h.classList.remove('noClick'))
         retirerAncre()
         repereAncre ? repereAncre.remove() : "";
@@ -79257,72 +79253,6 @@ console.log(`${removed} paths supprimés`, rt); */
 
 
     
-
-      // À placer une seule fois, à côté de tes fonctions de gestion des couches.
-const M_overlaysMers = new Map(); // path original → path superposé
-let gSurbrillancesMers = null;
-
-function retirerSurbrillancesMers() {
-  for (const copie of M_overlaysMers.values()) {
-    copie.remove();
-  }
-  M_overlaysMers.clear();
-  gSurbrillancesMers?.remove();
-  gSurbrillancesMers = null;
-}
-
-function majSurbrillancesMers() {
-  if(crtCouche!=="mers")return
-  const actifs = new Set(gMers?.querySelectorAll(":scope > path.active"));
-
-  if (actifs.size === 0) {
-    retirerSurbrillancesMers();
-    return;
-  }
-
-  if (gSurbrillancesMers?.parentNode !== gMers) {
-    retirerSurbrillancesMers();
-    gSurbrillancesMers = document.createElementNS(SVG_NS, "g");
-    gSurbrillancesMers.setAttribute("aria-hidden", "true");
-    gSurbrillancesMers.style.pointerEvents = "none";
-    gMers.append(gSurbrillancesMers); // par-dessus les paths d'origine
-  }
-
-  // Supprime les copies désélectionnées. Garde celles qui sont encore actives.
-  for (const [original, copie] of M_overlaysMers) {
-    if (!actifs.has(original)) {
-      copie.remove();
-      M_overlaysMers.delete(original);
-    }
-  }
-
-  for (const original of actifs) {
-    if (M_overlaysMers.has(original)) continue;
-    const d = original.getAttribute("d");
-    if (!d) continue;
-
-    const copie = document.createElementNS(SVG_NS, "path");
-    copie.setAttribute("d", d); // garde tous les sous-tracés et les trous
-    copie.style.fillRule = "evenodd";
-    copie.style.fill = "#009dff"; // remplace par ta couleur de sélection
-    copie.style.stroke = "white";
-    copie.style.strokeWidth = "1px";
-    copie.style.pointerEvents = "none";
-    copie.style.transition = "none";
-
-     
-
-
-    const transform = original.getAttribute("transform");
-    if (transform !== null) copie.setAttribute("transform", transform);
-
-    // Pas d'ID ni de classe .active sur la copie : seul l'original gère le clic.
-    gSurbrillancesMers.append(copie);
-    M_overlaysMers.set(original, copie);
-  }
-}
-
-
 
     </script>
 
