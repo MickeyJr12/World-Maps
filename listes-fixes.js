@@ -147237,13 +147237,30 @@ const L_sommets = [
   { "nom": "mont Hood", "lat": 45.3736, "lon": -121.6959, "id": "mt-mont-hood", "alt_m": 3426 }
 ];
 
- const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
+/*  const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
   "ds-sahara": [
     "ds-desert-libyque", "ds-desert-occidental", "ds-desert-de-nubie",
     "ds-el-djouf", "ds-tenere", "ds-erg-chech", "ds-tassili-n-ajjer",
     "ds-grand-erg-oriental", "ds-grand-erg-occidental", "ds-mourzouq",
   ],
   "ds-desert-libyque": ["ds-desert-occidental"],
+}; */
+
+const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
+  "ds-sahara": [
+    "ds-desert-libyque", "ds-desert-occidental", "ds-desert-de-nubie",
+    "ds-sarir-kalanshiyu-ar-ramli-al-kabi", "ds-mourzouq", "ds-tenere",
+    "ds-el-djouf", "ds-erg-chech", "ds-erg-iguidi", "ds-akchour",
+    "ds-grand-erg-oriental", "ds-grand-erg-occidental",
+    "ds-hamada-du-draa", "ds-hamada-de-tinrhert",
+  ],
+  "ds-desert-libyque": [
+    "ds-desert-occidental", "ds-sarir-kalanshiyu-ar-ramli-al-kabi",
+  ],
+  "ds-desert-arabique": [
+    "ds-rub-al-khali", "ds-nefoud", "ds-wahiba-sands",
+  ],
+  "ds-desert-de-chihuahua": ["ds-white-sands"],
 };
 const D_groupesZonesMontagnes  = {
   "mt-atlas": ["mt-haut-atlas", "mt-anti-atlas", "mt-atlas-saharien"],
@@ -150406,175 +150423,55 @@ const D_infosC = {
 },
 
 "deserts" : {
-    "ds-sahara": {
-        "nom": {
-            "fr": "Sahara",
-            "en": "Sahara"
-        }
-    },
-    "ds-desert-libyque": {
-        "nom": {
-            "fr": "Désert libyque",
-            "en": "Libyan Desert"
-        }
-    },
-    "ds-desert-de-gobi": {
-        "nom": {
-            "fr": "Désert de Gobi",
-            "en": "Gobi Desert"
-        }
-    },
-    "ds-desert-du-kalahari": {
-        "nom": {
-            "fr": "Désert du Kalahari",
-            "en": "Kalahari Desert"
-        }
-    },
-    "ds-rub-al-khali": {
-        "nom": {
-            "fr": "Rub al-Khali",
-            "en": "Rub' al Khali"
-        }
-    },
-    "ds-tenere": {
-        "nom": {
-            "fr": "Ténéré",
-            "en": "Ténéré"
-        }
-    },
-    "ds-desert-de-chihuahua": {
-        "nom": {
-            "fr": "Désert de Chihuahua",
-            "en": "Chihuahuan Desert"
-        }
-    },
-    "ds-kyzylkoum": {
-        "nom": {
-            "fr": "Kyzylkoum",
-            "en": "Kyzylkum Desert"
-        }
-    },
-    "ds-karakoum": {
-        "nom": {
-            "fr": "Karakoum",
-            "en": "Karakum Desert"
-        }
-    },
-    "ds-desert-occidental": {
-        "nom": {
-            "fr": "Désert occidental",
-            "en": "Western Desert"
-        }
-    },
-    "ds-el-djouf": {
-        "nom": {
-            "fr": "El Djouf",
-            "en": "El Djouf"
-        }
-    },
-    "ds-grand-desert-de-sable": {
-        "nom": {
-            "fr": "Grand désert de sable",
-            "en": "Great Sandy Desert"
-        }
-    },
-    "ds-desert-du-thar": {
-        "nom": {
-            "fr": "Désert du Thar",
-            "en": "Thar Desert"
-        }
-    },
-    "ds-grand-desert-de-victoria": {
-        "nom": {
-            "fr": "Grand désert de Victoria",
-            "en": "Great Victoria Desert"
-        }
-    },
-    "ds-desert-de-nubie": {
-        "nom": {
-            "fr": "Désert de Nubie",
-            "en": "Nubian Desert"
-        }
-    },
-    "ds-desert-de-sonora": {
-        "nom": {
-            "fr": "Désert de Sonora",
-            "en": "Sonoran Desert"
-        }
-    },
-    "ds-desert-du-taklamakan": {
-        "nom": {
-            "fr": "Désert du Taklamakan",
-            "en": "Taklamakan Desert"
-        }
-    },
-    "ds-desert-de-syrie": {
-        "nom": {
-            "fr": "Désert de Syrie",
-            "en": "Syrian Desert"
-        }
-    },
-    "ds-desert-d-atacama": {
-        "nom": {
-            "fr": "Désert d'Atacama",
-            "en": "Atacama Desert"
-        }
-    },
-    "ds-erg-chech": {
-        "nom": {
-            "fr": "Erg Chech",
-            "en": "Erg Chech"
-        }
-    },
-    "ds-desert-du-namib": {
-        "nom": {
-            "fr": "Désert du Namib",
-            "en": "Namib Desert"
-        }
-    },
-    "ds-grand-erg-oriental": {
-        "nom": {
-            "fr": "Grand Erg oriental",
-            "en": "Grand Erg Oriental"
-        }
-    },
-    "ds-tassili-n-ajjer": {
-        "nom": {
-            "fr": "Tassili n'Ajjer",
-            "en": "Tassili n'Ajjer"
-        }
-    },
-    "ds-desert-de-gibson": {
-        "nom": {
-            "fr": "Désert de Gibson",
-            "en": "Gibson Desert"
-        }
-    },
-    "ds-grand-erg-occidental": {
-        "nom": {
-            "fr": "Grand Erg occidental",
-            "en": "Grand Erg Occidental"
-        }
-    },
-    "ds-dasht-e-lut": {
-        "nom": {
-            "fr": "Dasht-e Lut",
-            "en": "Lut Desert"
-        }
-    },
-    "ds-mourzouq": {
-        "nom": {
-            "fr": "Mourzouq",
-            "en": "Murzuq Desert"
-        }
-    },
-    "ds-great-salt-lake-desert": {
-        "nom": {
-            "fr": "Désert du Grand Lac Salé",
-            "en": "Great Salt Lake Desert"
-        }
-    }
-},
+    "ds-sahara": { "nom": { "fr": "Sahara", "en": "Sahara" } },
+    "ds-desert-libyque": { "nom": { "fr": "Désert libyque", "en": "Libyan Desert" } },
+    "ds-desert-de-gobi": { "nom": { "fr": "Désert de Gobi", "en": "Gobi Desert" } },
+    "ds-desert-du-kalahari": { "nom": { "fr": "Désert du Kalahari", "en": "Kalahari Desert" } },
+    "ds-rub-al-khali": { "nom": { "fr": "Rub al-Khali", "en": "Rub' al Khali" } },
+    "ds-tenere": { "nom": { "fr": "Ténéré", "en": "Ténéré" } },
+    "ds-desert-de-chihuahua": { "nom": { "fr": "Désert de Chihuahua", "en": "Chihuahuan Desert" } },
+    "ds-desert-du-kyzylkoum": { "nom": { "fr": "Désert du Kyzylkoum", "en": "Kyzylkum Desert" } },
+    "ds-desert-du-karakoum": { "nom": { "fr": "Désert du Karakoum", "en": "Karakum Desert" } },
+    "ds-desert-occidental": { "nom": { "fr": "Désert occidental", "en": "Western Desert" } },
+    "ds-el-djouf": { "nom": { "fr": "El Djouf", "en": "El Djouf" } },
+    "ds-sarir-kalanshiyu-ar-ramli-al-kabi": { "nom": { "fr": "Sarir Kalanshiyu ar Ramli al Kabir", "en": "Sarir Kalanshiyu ar Ramli al Kabir" } },
+    "ds-grand-desert-de-sable": { "nom": { "fr": "Grand Désert de Sable", "en": "Great Sandy Desert" } },
+    "ds-desert-du-thar": { "nom": { "fr": "Désert du Thar", "en": "Thar Desert" } },
+    "ds-grand-desert-de-victoria": { "nom": { "fr": "Grand Désert de Victoria", "en": "Great Victoria Desert" } },
+    "ds-desert-de-nubie": { "nom": { "fr": "Désert de Nubie", "en": "Nubian Desert" } },
+    "ds-desert-de-sonora": { "nom": { "fr": "Désert de Sonora", "en": "Sonoran Desert" } },
+    "ds-desert-arabique": { "nom": { "fr": "Désert d’Arabie", "en": "Arabian Desert" } },
+    "ds-desert-du-taklamakan": { "nom": { "fr": "Désert du Taklamakan", "en": "Taklamakan Desert" } },
+    "ds-desert-de-syrie": { "nom": { "fr": "Désert de Syrie", "en": "Syrian Desert" } },
+    "ds-hamada-du-draa": { "nom": { "fr": "Hamada du Drâa", "en": "Draa Hamada" } },
+    "ds-desert-d-atacama": { "nom": { "fr": "Désert d’Atacama", "en": "Atacama Desert" } },
+    "ds-desert-d-ordos": { "nom": { "fr": "Désert d’Ordos", "en": "Ordos Desert" } },
+    "ds-erg-chech": { "nom": { "fr": "Erg Chech", "en": "Erg Chech" } },
+    "ds-chalbi-desert": { "nom": { "fr": "Désert de Chalbi", "en": "Chalbi Desert" } },
+    "ds-steppe-de-la-faim": { "nom": { "fr": "Steppe de la Faim", "en": "Hunger Steppe" } },
+    "ds-desert-du-namib": { "nom": { "fr": "Désert du Namib", "en": "Namib Desert" } },
+    "ds-grand-erg-oriental": { "nom": { "fr": "Grand Erg oriental", "en": "Grand Erg Oriental" } },
+    "ds-hamada-de-tinrhert": { "nom": { "fr": "Hamada de Tinrhert", "en": "Tinrhert Hamada" } },
+    "ds-desert-danakil": { "nom": { "fr": "Désert Danakil", "en": "Danakil Desert" } },
+    "ds-desert-de-gibson": { "nom": { "fr": "Désert de Gibson", "en": "Gibson Desert" } },
+    "ds-grand-erg-occidental": { "nom": { "fr": "Grand Erg occidental", "en": "Grand Erg Occidental" } },
+    "ds-desert-de-simpson": { "nom": { "fr": "Désert de Simpson", "en": "Simpson Desert" } },
+    "ds-dasht-e-lut": { "nom": { "fr": "Dasht-e Lut", "en": "Lut Desert" } },
+    "ds-mourzouq": { "nom": { "fr": "Désert de Mourzouq", "en": "Murzuq Desert" } },
+    "ds-desert-strzelecki": { "nom": { "fr": "Désert Strzelecki", "en": "Strzelecki Desert" } },
+    "ds-nefoud": { "nom": { "fr": "Néfoud", "en": "Nefud Desert" } },
+    "ds-desert-de-tanami": { "nom": { "fr": "Désert de Tanami", "en": "Tanami Desert" } },
+    "ds-margo-desert": { "nom": { "fr": "Désert de Margo", "en": "Margo Desert" } },
+    "ds-dasht-e-kavir": { "nom": { "fr": "Dasht-e Kavir", "en": "Dasht-e Kavir" } },
+    "ds-desert-du-registan": { "nom": { "fr": "Désert du Registan", "en": "Registan Desert" } },
+    "ds-erg-iguidi": { "nom": { "fr": "Erg Iguidi", "en": "Erg Iguidi" } },
+    "ds-akchour": { "nom": { "fr": "Akchâr", "en": "Akchar Desert" } },
+    "ds-neguev": { "nom": { "fr": "Néguev", "en": "Negev" } },
+    "ds-wahiba-sands": { "nom": { "fr": "Sables de Wahiba", "en": "Wahiba Sands" } },
+    "ds-great-salt-lake-desert": { "nom": { "fr": "Désert du Grand Lac Salé", "en": "Great Salt Lake Desert" } },
+    "ds-desert-de-black-rock": { "nom": { "fr": "Désert de Black Rock", "en": "Black Rock Desert" } },
+    "ds-white-sands": { "nom": { "fr": "White Sands", "en": "White Sands" } }
+  },
 "lacs" : {
     "lac-0": {
         "nom": {
