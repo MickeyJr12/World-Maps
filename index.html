@@ -18896,7 +18896,7 @@
         />
       </svg>
       <div class="btnHomeBox">
-        <div class="btnPlay" id="play" style="display:none">
+        <div class="btnPlay" id="play">
           <!-- <svg
             class="iconPlay"
             xmlns="http://www.w3.org/2000/svg"
@@ -64975,8 +64975,7 @@ window.addEventListener("click", (e) => {
 
       Object.values(D_groupesMers).forEach((L) => {
         L.forEach((id) => {
-          getId(id).style.stroke= "#679bda";
-          getId(id).style.strokeWidth= "1.4px";
+          getId(id).style.strokeDasharray = "5 4";
         });
       });
 
@@ -65630,7 +65629,7 @@ svgMonde.addEventListener('click', e => {
         const desactiver = () =>
           crtsG.forEach(g=>g.querySelectorAll("path").forEach((el) => {
             (changeTaille(el, false),
-              el.classList.remove("active", "asaChild"), el.style="");
+              el.classList.remove("active", "asaChild"), el.style.fill="");
           }))
         if (
           (!p
