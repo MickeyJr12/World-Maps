@@ -161240,6 +161240,414 @@ const D_infosC = {
         }
     }
 },
+
+"detroits" : {
+    "d-d-ormuz": {
+        "nom": {
+            "fr": "détroit d'Ormuz",
+            "en": "Strait of Hormuz"
+        },
+        "lat": 26.6,
+        "lng": 56.5,
+        "notoriete": 137
+    },
+    "bosphore": {
+        "nom": {
+            "fr": "Bosphore",
+            "en": "Bosporus"
+        },
+        "lat": 41.12,
+        "lng": 29.08,
+        "notoriete": 133
+    },
+    "manche": {
+        "nom": {
+            "fr": "Manche",
+            "en": "English Channel"
+        },
+        "lat": 50,
+        "lng": -2,
+        "notoriete": 130
+    },
+    "d-de-gibraltar": {
+        "nom": {
+            "fr": "détroit de Gibraltar",
+            "en": "Strait of Gibraltar"
+        },
+        "lat": 35.973888888,
+        "lng": -5.516111111,
+        "notoriete": 126
+    },
+    "d-de-bering": {
+        "nom": {
+            "fr": "détroit de Béring",
+            "en": "Bering Strait"
+        },
+        "lat": 65.75,
+        "lng": -168.976944444,
+        "notoriete": 113
+    },
+    "d-des-dardanelles": {
+        "nom": {
+            "fr": "détroit des Dardanelles",
+            "en": "Dardanelles"
+        },
+        "lat": 40.2,
+        "lng": 26.4,
+        "notoriete": 108
+    },
+    "d-de-malacca": {
+        "nom": {
+            "fr": "détroit de Malacca",
+            "en": "Strait of Malacca"
+        },
+        "lat": 2.833,
+        "lng": 101.037,
+        "notoriete": 106
+    },
+    "d-de-magellan": {
+        "nom": {
+            "fr": "détroit de Magellan",
+            "en": "Strait of Magellan"
+        },
+        "lat": -54,
+        "lng": -71,
+        "notoriete": 97
+    },
+    "bab-el-mandeb": {
+        "nom": {
+            "fr": "Bab-el-Mandeb",
+            "en": "Bab-el-Mandeb"
+        },
+        "lat": 12.583333333,
+        "lng": 43.333333333,
+        "notoriete": 95
+    },
+    "c-du-mozambique": {
+        "nom": {
+            "fr": "canal du Mozambique",
+            "en": "Mozambique Channel"
+        },
+        "lat": -18,
+        "lng": 41,
+        "notoriete": 85
+    },
+    "cattegat": {
+        "nom": {
+            "fr": "Cattégat",
+            "en": "Kattegat"
+        },
+        "lat": 56.928333333,
+        "lng": 11.428055555,
+        "notoriete": 85
+    },
+    "skagerrak": {
+        "nom": {
+            "fr": "Skagerrak",
+            "en": "Skagerrak"
+        },
+        "lat": 57.847222222,
+        "lng": 9.073055555,
+        "notoriete": 84
+    },
+    "d-de-taiwan": {
+        "nom": {
+            "fr": "détroit de Taïwan",
+            "en": "Taiwan Strait"
+        },
+        "lat": 24.811111111,
+        "lng": 119.928333333,
+        "notoriete": 83
+    },
+    "d-de-coree": {
+        "nom": {
+            "fr": "détroit de Corée",
+            "en": "Korea Strait"
+        },
+        "lat": 34.599444444,
+        "lng": 129.796666666,
+        "notoriete": 81
+    },
+    "d-de-kertch": {
+        "nom": {
+            "fr": "détroit de Kertch",
+            "en": "Kerch Strait"
+        },
+        "lat": 45.35,
+        "lng": 36.65,
+        "notoriete": 81
+    },
+    "passage-de-drake": {
+        "nom": {
+            "fr": "passage de Drake",
+            "en": "Drake Passage"
+        },
+        "lat": -58.580277777,
+        "lng": -62.909444444,
+        "notoriete": 80
+    },
+    "d-de-la-sonde": {
+        "nom": {
+            "fr": "détroit de la Sonde",
+            "en": "Sunda Strait"
+        },
+        "lat": -5.970277777,
+        "lng": 105.769722222,
+        "notoriete": 78
+    },
+    "pas-de-calais": {
+        "nom": {
+            "fr": "pas de Calais",
+            "en": "Strait of Dover"
+        },
+        "lat": 51,
+        "lng": 1.45,
+        "notoriete": 78
+    },
+    "d-de-bass": {
+        "nom": {
+            "fr": "détroit de Bass",
+            "en": "Bass Strait"
+        },
+        "lat": -40,
+        "lng": 146,
+        "notoriete": 77
+    },
+    "c-d-otrante": {
+        "nom": {
+            "fr": "canal d'Otrante",
+            "en": "Strait of Otranto"
+        },
+        "lat": 40.219438888,
+        "lng": 18.925561111,
+        "notoriete": 77
+    },
+    "d-de-torres": {
+        "nom": {
+            "fr": "détroit de Torrès",
+            "en": "Torres Strait"
+        },
+        "lat": -9.833333333,
+        "lng": 142.5,
+        "notoriete": 76
+    },
+    "d-de-danemark": {
+        "nom": {
+            "fr": "détroit de Danemark",
+            "en": "Denmark Strait"
+        },
+        "lat": 67,
+        "lng": -24,
+        "notoriete": 75
+    },
+    "oresund": {
+        "nom": {
+            "fr": "Øresund",
+            "en": "Øresund"
+        },
+        "lat": 55.75,
+        "lng": 12.75,
+        "notoriete": 75
+    },
+    "d-de-davis": {
+        "nom": {
+            "fr": "détroit de Davis",
+            "en": "Davis Strait"
+        },
+        "lat": 65,
+        "lng": -58,
+        "notoriete": 73
+    },
+    "d-de-cook": {
+        "nom": {
+            "fr": "détroit de Cook",
+            "en": "Cook Strait"
+        },
+        "lat": -41.229444444,
+        "lng": 174.483055555,
+        "notoriete": 72
+    },
+    "d-de-messine": {
+        "nom": {
+            "fr": "détroit de Messine",
+            "en": "Strait of Messina"
+        },
+        "lat": 38.245833333,
+        "lng": 15.6325,
+        "notoriete": 71
+    },
+    "d-de-palk": {
+        "nom": {
+            "fr": "détroit de Palk",
+            "en": "Palk Strait"
+        },
+        "lat": 9.833333333,
+        "lng": 79.5,
+        "notoriete": 70
+    },
+    "d-de-macassar": {
+        "nom": {
+            "fr": "détroit de Macassar",
+            "en": "Makassar Strait"
+        },
+        "lat": -0.833333333,
+        "lng": 118.166666666,
+        "notoriete": 69
+    },
+    "d-de-tsugaru": {
+        "nom": {
+            "fr": "détroit de Tsugaru",
+            "en": "Tsugaru Strait"
+        },
+        "lat": 41.33333,
+        "lng": 140.33333,
+        "notoriete": 66
+    },
+    "d-de-floride": {
+        "nom": {
+            "fr": "détroit de Floride",
+            "en": "Straits of Florida"
+        },
+        "lat": 23.934166666,
+        "lng": -80.925833333,
+        "notoriete": 66
+    },
+    "d-d-hudson": {
+        "nom": {
+            "fr": "détroit d'Hudson",
+            "en": "Hudson Strait"
+        },
+        "lat": 62.493333333,
+        "lng": -71.961944444,
+        "notoriete": 62
+    },
+    "d-de-tartarie": {
+        "nom": {
+            "fr": "détroit de Tartarie",
+            "en": "Strait of Tartary"
+        },
+        "lat": 52.183333333,
+        "lng": 141.616666666,
+        "notoriete": 62
+    },
+    "d-de-la-perouse": {
+        "nom": {
+            "fr": "détroit de La Pérouse",
+            "en": "La Pérouse Strait"
+        },
+        "lat": 45.722222222,
+        "lng": 142.026666666,
+        "notoriete": 60
+    },
+    "d-de-kara": {
+        "nom": {
+            "fr": "détroit de Kara",
+            "en": "Kara Strait"
+        },
+        "lat": 70.505108,
+        "lng": 57.982177,
+        "notoriete": 59
+    },
+    "c-du-yucatan": {
+        "nom": {
+            "fr": "canal du Yucatán",
+            "en": "Yucatán Channel"
+        },
+        "lat": 21.75,
+        "lng": -85.75,
+        "notoriete": 59
+    },
+    "c-saint-georges": {
+        "nom": {
+            "fr": "canal Saint-Georges",
+            "en": "St George's Channel"
+        },
+        "lat": 52,
+        "lng": -6,
+        "notoriete": 56
+    },
+    "d-de-tiran": {
+        "nom": {
+            "fr": "détroit de Tiran",
+            "en": "Straits of Tiran"
+        },
+        "lat": 28.003888888,
+        "lng": 34.465277777,
+        "notoriete": 55
+    },
+    "east-river": {
+        "nom": {
+            "fr": "East River",
+            "en": "East River"
+        },
+        "lat": 40.786944444,
+        "lng": -73.9175,
+        "notoriete": 54
+    },
+    "golden-gate": {
+        "nom": {
+            "fr": "Golden Gate",
+            "en": "Golden Gate"
+        },
+        "lat": 37.816666666,
+        "lng": -122.483333333,
+        "notoriete": 53
+    },
+    "d-de-karimata": {
+        "nom": {
+            "fr": "détroit de Karimata",
+            "en": "Karimata Strait"
+        },
+        "lat": -2.324166666,
+        "lng": 108.861388888,
+        "notoriete": 53
+    },
+    "c-du-nord": {
+        "nom": {
+            "fr": "canal du Nord",
+            "en": "North Channel"
+        },
+        "lat": 55.0575,
+        "lng": -5.62194,
+        "notoriete": 52
+    },
+    "c-de-sicile": {
+        "nom": {
+            "fr": "canal de Sicile",
+            "en": "Strait of Sicily"
+        },
+        "lat": 37.2,
+        "lng": 11.2,
+        "notoriete": 52
+    },
+    "d-de-singapour": {
+        "nom": {
+            "fr": "détroit de Singapour",
+            "en": "Singapore Strait"
+        },
+        "lat": 1.22,
+        "lng": 103.92,
+        "notoriete": 52
+    },
+    "c-beagle": {
+        "nom": {
+            "fr": "canal Beagle",
+            "en": "Beagle Channel"
+        },
+        "lat": -54.875555555,
+        "lng": -68.136388888,
+        "notoriete": 50
+    },
+    "grand-belt": {
+        "nom": {
+            "fr": "Grand Belt",
+            "en": "Great Belt"
+        },
+        "lat": 55.333,
+        "lng": 11,
+        "notoriete": 49
+    }
+}
 }
 
 

@@ -18016,7 +18016,7 @@
             stroke-linejoin="round"
           ></g>
           <g id="SVGRepo_iconCarrier">
-            <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+            
             <path
               d="M7 9H17M7 13H12M21 20L17.6757 18.3378C17.4237 18.2118 17.2977 18.1488 17.1656 18.1044C17.0484 18.065 16.9277 18.0365 16.8052 18.0193C16.6672 18 16.5263 18 16.2446 18H6.2C5.07989 18 4.51984 18 4.09202 17.782C3.71569 17.5903 3.40973 17.2843 3.21799 16.908C3 16.4802 3 15.9201 3 14.8V7.2C3 6.07989 3 5.51984 3.21799 5.09202C3.40973 4.71569 3.71569 4.40973 4.09202 4.21799C4.51984 4 5.0799 4 6.2 4H17.8C18.9201 4 19.4802 4 19.908 4.21799C20.2843 4.40973 20.5903 4.71569 20.782 5.09202C21 5.51984 21 6.0799 21 7.2V20Z"
               stroke="currentColor"
@@ -18494,7 +18494,7 @@
                         stroke-linejoin="round"
                       ></g>
                       <g id="SVGRepo_iconCarrier">
-                        <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                        
                         <title>grid</title>
                         <desc>Created with Sketch Beta.</desc>
                         <defs></defs>
@@ -18730,7 +18730,7 @@
               stroke-linejoin="round"
             ></g>
             <g id="SVGRepo_iconCarrier">
-              <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+              
               <g id="Interface / Chart_Bar_Vertical_01">
                 <path
                   id="Vector"
@@ -28234,7 +28234,7 @@
                             stroke-linejoin="round"
                           ></g>
                           <g id="SVGRepo_iconCarrier">
-                            <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                            
                             <g id="XMLID_476_">
                               <path
                                 id="XMLID_477_"
@@ -29954,7 +29954,7 @@
                           stroke-linejoin="round"
                         ></g>
                         <g id="SVGRepo_iconCarrier">
-                          <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                          
                           <path
                             style="fill: #ac92eb"
                             d="M378.645,127.996c-5.875,0-10.656,4.781-10.656,10.671v362.661c0,5.891,4.781,10.656,10.656,10.656 h106.686c5.873,0,10.654-4.766,10.654-10.656V202.666C495.984,176.838,471.456,127.996,378.645,127.996z"
@@ -30208,7 +30208,7 @@
                           stroke-linejoin="round"
                         ></g>
                         <g id="SVGRepo_iconCarrier">
-                          <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                          
                           <polygon
                             style="fill: #875b51"
                             points="8.172,171.302 8.172,291.131 255.999,323.812 255.999,171.302 "
@@ -30307,7 +30307,7 @@
                           stroke-linejoin="round"
                         ></g>
                         <g id="SVGRepo_iconCarrier">
-                          <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                          
                           <path
                             style="fill: #9b5c5c"
                             d="M445.201,492.047c4.172,10.969-2.03,19.938-13.764,19.938H80.542 c-11.734,0-17.921-8.969-13.765-19.938l110.778-292.053c4.156-10.968,17.031-18.374,28.608-16.437l28.78,4.796 c11.578,1.922,30.515,1.922,42.093,0l28.78-4.796c11.578-1.938,24.452,5.468,28.608,16.437L445.201,492.047z"
@@ -49507,7 +49507,7 @@
 // Détecter plus facilement les cliques sur la map 
 // Regarde quel pays est le plus proche de là où on a cliqué dans un cerce de 18px
 // ⚠️ À adapter : les classes (ou sélecteurs) de tout ce qui est cliquable
-const CLIQUABLE = "path, .halo, .haloRepere, .sommet";
+const CLIQUABLE = "path, .halo, .repere";
 
 function plusProche(x, y, rayonMax = 18, pas = 3) { // en pixels écran
   for (let r = pas; r <= rayonMax; r += pas) {
@@ -65205,7 +65205,13 @@ window.addEventListener("click", (e) => {
           g: gCity,
           class: "city",
           vb: "0 0 16 16",
-          icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <circle cx="8" cy="8" r="8" fill="red"></circle> </g>`,
+          icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle cx="8" cy="8" r="8" fill="red"></circle> </g>`,
+        },
+        detroit: {
+          g: gMers,
+          class: "detroit",
+          vb: "0 0 16 16",
+          icone: `<g id="SVGRepo_iconCarrier"> <circle cx="8" cy="8" r="8" fill="orange"></circle> </g>`,
         },
         
         capitale: {
@@ -65220,7 +65226,7 @@ window.addEventListener("click", (e) => {
           g: gSommets,
           class: "sommet",
           vb: "0 0 24 24",
-          icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <path d="M4.2433 17.6513L10.5859 5.67095C11.0445 4.80456 11.2739 4.37136 11.5798 4.22973C11.8463 4.10637 12.1535 4.10637 12.42 4.22973C12.726 4.37136 12.9553 4.80456 13.414 5.67094L19.7565 17.6513C20.1668 18.4263 20.372 18.8138 20.3305 19.13C20.2943 19.4059 20.1448 19.6543 19.9179 19.8154C19.6579 19.9999 19.2194 19.9999 18.3425 19.9999H5.65737C4.78044 19.9999 4.34198 19.9999 4.08198 19.8154C3.85505 19.6543 3.70551 19.4059 3.66932 19.13C3.62785 18.8138 3.833 18.4263 4.2433 17.6513Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g>`,
+          icone: `<g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4.2433 17.6513L10.5859 5.67095C11.0445 4.80456 11.2739 4.37136 11.5798 4.22973C11.8463 4.10637 12.1535 4.10637 12.42 4.22973C12.726 4.37136 12.9553 4.80456 13.414 5.67094L19.7565 17.6513C20.1668 18.4263 20.372 18.8138 20.3305 19.13C20.2943 19.4059 20.1448 19.6543 19.9179 19.8154C19.6579 19.9999 19.2194 19.9999 18.3425 19.9999H5.65737C4.78044 19.9999 4.34198 19.9999 4.08198 19.8154C3.85505 19.6543 3.70551 19.4059 3.66932 19.13C3.62785 18.8138 3.833 18.4263 4.2433 17.6513Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g>`,
         },
       };
 
@@ -65292,11 +65298,12 @@ window.addEventListener("click", (e) => {
           cyv = vy + vh / 2;
         const R = Math.max(vw, vh) * 2;
 
-        s.innerHTML =
-          `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
-     width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}" fill="transparent"/>` +
-          `<g class="haloRepere">${HALOS[HALO_ACTIF](cxv, cyv, R)}</g>` +
-          icone;
+       s.innerHTML =
+  `<rect x="${vx - vw * marge}" y="${vy - vh * marge}"
+     width="${vw * (1 + 2 * marge)}" height="${vh * (1 + 2 * marge)}"
+     style="fill:transparent;stroke:none"/>` +
+  `<g class="haloRepere">${HALOS[HALO_ACTIF](cxv, cyv, R)}</g>` +
+  icone;
 
         setTailleRepere(s, tailleMin);
 
@@ -65390,6 +65397,24 @@ window.addEventListener("click", (e) => {
           d.g,
         );
       });
+
+      for(const id in D_infosC.detroits) {
+        const d = D_land.detroit;
+        const el = D_infosC.detroits[id]
+        creerReperes(
+          id,
+          el.lat,
+          el.lng,
+          4,
+          10,
+          d.vb,
+          d.icone,
+          d.class + " repere",
+          d.g,
+        );
+      };
+
+
       Object.keys(P_info).forEach((id) => {
         const d = P_info[id].cordCap;
         if (!d) return;
@@ -65528,7 +65553,6 @@ svgMonde.addEventListener('click', e => {
 
         cadreBCouches.classList.add("oneInfo");
         t(name, ldata(p));
-
         if (crtCouche === "reliefs") {
           const el =
             D_infosC.zonesmontagnes[p.id] ?? D_infosC.sommets[p.dataset.id];
@@ -65563,7 +65587,7 @@ svgMonde.addEventListener('click', e => {
           return;
         }
         cadreBCouches.classList.remove("oneInfo");
-        const L = D_infosC[crtCouche][repereTF ? p.dataset.id : p.id];
+        const L = D_infosC[crtCouche ===  "mers" && repereTF ? "detroits" : crtCouche][repereTF ? p.dataset.id : p.id];
         L.type ? t(type,L.type[currentIlg] ?? L.type) :  type.style.display = "none"
         // L.type ? (type.style.display = "none") : (type.style.display = "none");
         L.nom ? t(name, maj(L.nom[currentIlg])) : ((name.style.display = "none"),cadreBCouches.classList.remove('active'));
@@ -65624,9 +65648,9 @@ svgMonde.addEventListener('click', e => {
         if(p) crtCouche =  [...M_couches.values()].filter(g=>g.contains(p))[0]?.dataset.view
 
         // const crtG = M_couches.get(crtCouche);
-        const crtsG = [...M_couches.values()].filter(g=>svgMonde.contains(g))
         if (p?.classList.contains("capitaleRepere")) return;
 
+        const crtsG = [...M_couches.values()].filter(g=>svgMonde.contains(g))
         const desactiver = () =>
           crtsG.forEach(g=>g.querySelectorAll("path, .repere").forEach((el) => {
             (changeTaille(el, false),
@@ -65739,6 +65763,12 @@ svgMonde.addEventListener('click', e => {
         cadreBCouches.classList.remove("active");
         queryAll('.halo').forEach(h=>h.classList.remove('noClick'))
         retirerAncre()
+        const crtsG = [...M_couches.values()].filter(g=>svgMonde.contains(g))
+        const desactiver = () =>
+          crtsG.forEach(g=>g.querySelectorAll("path, .repere").forEach((el) => {
+            (changeTaille(el, false),
+              el.classList.remove("active", "asaChild"), el.style.fill="");
+          }))
         repereAncre ? repereAncre.remove() : "";
         [wrapperTool, openSearch].forEach((el) =>
           el.classList.toggle("viewMaps", false),
