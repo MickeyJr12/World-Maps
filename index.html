@@ -58959,6 +58959,8 @@ window.addEventListener("click", (e) => {
         if (forcedSelection) {
           defisQSelected = forcedSelection;
         } else {
+          // Supprimer les anciennes progressions des quêtes quotidiennes
+          Object.keys(L_progressQ).filter(id=>!L_LRD.find(el=>el.id===id)).forEach(id=>L_progressQ[id] = 0)
           let pool = [...L_RDQ];
           defisQSelected = [];
           for (let i = 0; i < 4; i++) {
