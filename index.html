@@ -18896,7 +18896,7 @@
         />
       </svg>
       <div class="btnHomeBox">
-        <div class="btnPlay" id="play">
+        <div class="btnPlay" id="play" style="display : none">
           <!-- <svg
             class="iconPlay"
             xmlns="http://www.w3.org/2000/svg"
@@ -65348,7 +65348,7 @@ window.addEventListener("click", (e) => {
           el.id,
           el.lat,
           el.lon,
-          0.75,
+          0.5,
           3.5,
           d.vb,
           d.icone,
@@ -65823,314 +65823,401 @@ svgMonde.addEventListener('click', e => {
       }
 
 
-       function createLabelGroup(svg, { minInterval = 90 } = {}) {
-        const layers = [];
-        let W = svg.clientWidth,
-          H = svg.clientHeight;
-        let raf = 0,
-          timer = 0,
-          kCss = 0,
-          kLay = 0,
-          tLay = 0;
+    ///// Craer les labels des villes, chevauchements des noms
+      // Noms de villes dessinés dans un canvas superposé au SVG.
+// Même utilisation qu'avant : createLabelGroup(svg) ou createCityLabels(svg, villes, options)
 
-        const ro = new ResizeObserver((e) => {
-          W = e[0].contentRect.width;
-          H = e[0].contentRect.height;
-          refresh();
-        });
-        ro.observe(svg);
-        const mo = new MutationObserver(schedule);
-        mo.observe(svg, { attributes: true, attributeFilter: ["viewBox"] });
-        if (document.fonts)
-          document.fonts.ready.then(() => {
-            layers.forEach((L) => L.measure());
-            refresh();
-          });
+function createLabelGroup(svg, { minInterval = 120, fadeMs = 200 } = {}) {
+  const CELL = 80;
+  const layers = [];
+  const host = svg.parentElement;
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d");
 
-        function getK() {
-          const vb = svg.viewBox.baseVal;
-          if (!vb || !vb.width) return 0;
-          const slice = svg.preserveAspectRatio.baseVal.meetOrSlice === 2;
-          const a = W / vb.width,
-            b = H / vb.height;
-          return slice ? Math.max(a, b) : Math.min(a, b);
-        }
+  let W = 0, H = 0, dpr = 1;
+  let raf = 0, timer = 0;
+  let kLay = 0, tLay = 0, tDraw = 0;
+  let dead = false;
 
-        function schedule() {
-          if (!raf) raf = requestAnimationFrame(tick);
-        }
-        function refresh() {
-          kLay = 0;
-          schedule();
-        }
+  canvas.style.cssText = "position:absolute;pointer-events:none;";
+  canvas.setAttribute("aria-hidden", "true");
+  if (getComputedStyle(host).position === "static") {
+    host.style.position = "relative";
+  }
+  svg.after(canvas);
 
-        function tick() {
-          raf = 0;
-          const k = getK();
-          if (!(k > 0)) return;
-          if (k !== kCss) {
-            kCss = k;
-            for (const L of layers) L.g.style.setProperty("--k", k);
-          }
-          if (Math.abs(k - kLay) <= kLay * 0.003) return; // simple pan : rien à faire
-          const wait = minInterval - (performance.now() - tLay);
-          if (wait > 0) {
-            clearTimeout(timer);
-            timer = setTimeout(schedule, wait);
-            return;
-          }
-          kLay = k;
-          tLay = performance.now();
-          const grid = new Map(); // grille PARTAGÉE
-          for (const L of layers) if (!L.hidden) L.place(grid, k);
-        }
+  // Aligne le canvas sur le SVG
+  function resize() {
+    const r = svg.getBoundingClientRect();
+    const p = host.getBoundingClientRect();
+    W = r.width;
+    H = r.height;
+    dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    canvas.style.width = W + "px";
+    canvas.style.height = H + "px";
+    canvas.style.left = r.left - p.left - host.clientLeft + host.scrollLeft + "px";
+    canvas.style.top = r.top - p.top - host.clientTop + host.scrollTop + "px";
+  }
 
-        // teste et réserve une boîte (px écran) dans la grille ; true si placée
-        const CELL = 80;
-        function tryPlace(grid, x0, y0, x1, y1) {
-          const gx0 = Math.floor(x0 / CELL),
-            gx1 = Math.floor(x1 / CELL);
-          const gy0 = Math.floor(y0 / CELL),
-            gy1 = Math.floor(y1 / CELL);
-          for (let gx = gx0; gx <= gx1; gx++)
-            for (let gy = gy0; gy <= gy1; gy++) {
-              const cell = grid.get(gx * 8192 + gy);
-              if (cell)
-                for (const b of cell)
-                  if (x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1])
-                    return false;
-            }
-          const box = [x0, y0, x1, y1];
-          for (let gx = gx0; gx <= gx1; gx++)
-            for (let gy = gy0; gy <= gy1; gy++) {
-              const key = gx * 8192 + gy;
-              (grid.get(key) || grid.set(key, []).get(key)).push(box);
-            }
-          return true;
-        }
+  // Conversion coordonnées SVG -> pixels écran : X = x * k + tx
+  function getView() {
+    const vb = svg.viewBox.baseVal;
+    if (!vb || !vb.width || !vb.height || !W || !H) return null;
+    const par = svg.preserveAspectRatio.baseVal;
+    const a = W / vb.width;
+    const b = H / vb.height;
+    const k = par.meetOrSlice === 2 ? Math.max(a, b) : Math.min(a, b);
+    let fx = 0.5, fy = 0.5;
+    if (par.align >= 2) {
+      fx = ((par.align - 2) % 3) / 2;
+      fy = Math.floor((par.align - 2) / 3) / 2;
+    }
+    return {
+      k,
+      tx: (W - vb.width * k) * fx - vb.x * k,
+      ty: (H - vb.height * k) * fy - vb.y * k,
+    };
+  }
 
-        function addLayer(cities, o) {
-          const layer = buildLayer(svg, cities, o, tryPlace, refresh);
-          layer.priority = o.priority || 0;
-          layer.g.style.setProperty("--k", kCss || 1);
-          layers.push(layer);
-          layers.sort((a, b) => b.priority - a.priority); // stable : égalité -> ordre d'ajout
-          refresh();
-          return layer;
+  function schedule() {
+    if (!raf && !dead) raf = requestAnimationFrame(render);
+  }
+
+  function refresh() {
+    if (dead) return;
+    for (const L of layers) L.readStyle();
+    kLay = 0;
+    tLay = -Infinity; // recalcul immédiat
+    schedule();
+  }
+
+  // Teste et réserve une boîte ; true si la place est libre
+  function tryPlace(grid, x0, y0, x1, y1) {
+    const gx0 = Math.floor(x0 / CELL), gx1 = Math.floor(x1 / CELL);
+    const gy0 = Math.floor(y0 / CELL), gy1 = Math.floor(y1 / CELL);
+    for (let gx = gx0; gx <= gx1; gx++) {
+      for (let gy = gy0; gy <= gy1; gy++) {
+        const cell = grid.get(gx * 1e6 + gy);
+        if (!cell) continue;
+        for (const b of cell) {
+          if (x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]) return false;
         }
-        function removeLayer(layer) {
-          const i = layers.indexOf(layer);
-          if (i >= 0) layers.splice(i, 1);
-          refresh();
-        }
-        function destroy() {
-          mo.disconnect();
-          ro.disconnect();
-          cancelAnimationFrame(raf);
-          clearTimeout(timer);
-          layers.slice().forEach((L) => L.destroy());
-        }
-        return {
-          addLayer,
-          removeLayer,
-          update: schedule,
-          refresh,
-          destroy,
-          layers,
-        };
       }
-
-      function createCityLabels(svg, cities, opts = {}) {
-        const own = !opts.group;
-        const group = opts.group || createLabelGroup(svg, opts);
-        const layer = group.addLayer(cities, opts);
-        layer.update = group.update;
-        const destroyLayer = layer.destroy;
-        layer.destroy = () => {
-          destroyLayer();
-          group.removeLayer(layer);
-          if (own) group.destroy();
-        };
-        return layer;
+    }
+    const box = [x0, y0, x1, y1];
+    for (let gx = gx0; gx <= gx1; gx++) {
+      for (let gy = gy0; gy <= gy1; gy++) {
+        const key = gx * 1e6 + gy;
+        const cell = grid.get(key);
+        if (cell) cell.push(box);
+        else grid.set(key, [box]);
       }
+    }
+    return true;
+  }
 
-      function buildLayer(svg, cities, userOpts, tryPlace, refresh) {
-        const o = Object.assign(
-          {
-            nameKey: "nom",
-            xKey: "x",
-            yKey: "y",
-            criterionKey: "population",
-            capitalKey: "capitale",
-            criterionOrder: "desc",
-            sizes: [13, 11.5, 9.5], // px écran : [mis en avant, palier 1, palier 2]
-            offset: 5,
-            pad: 3,
-            scale: "log",
-            fontFamily: null,
-            fontWeight: 600,
-            parent: null,
-            className: "",
-          },
-          userOpts,
+  // Recalcule les chevauchements, seulement si le zoom a changé
+  function layoutIfNeeded(k, now) {
+    if (Math.abs(k - kLay) <= kLay * 0.003) return;
+    const wait = minInterval - (now - tLay);
+    if (wait > 0) {
+      clearTimeout(timer);
+      timer = setTimeout(schedule, wait);
+      return;
+    }
+    kLay = k;
+    tLay = now;
+    const grid = new Map(); // partagée entre les couches
+    for (const L of layers) if (!L.hidden) L.place(grid, k, tryPlace);
+  }
+
+  function render() {
+    cancelAnimationFrame(raf);
+    raf = 0;
+    if (dead) return;
+    if ((window.devicePixelRatio || 1) !== dpr) resize();
+
+    const view = getView();
+    if (!view) return;
+
+    const now = Date.now();
+    layoutIfNeeded(view.k, now);
+
+    const step = Math.min(now - tDraw, 32) / fadeMs;
+    tDraw = now;
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "alphabetic";
+    ctx.lineJoin = "round";
+    ctx.lineWidth = 3;
+
+    let fading = false;
+    for (const L of layers) {
+      if (!L.hidden && L.draw(ctx, view, W, H, step)) fading = true;
+    }
+    ctx.globalAlpha = 1;
+    if (fading) schedule();
+  }
+
+  const ro = new ResizeObserver(() => {
+    resize();
+    kLay = 0;
+    render();
+  });
+  ro.observe(svg);
+
+  // Dessin direct, sans attendre l'image suivante :
+  // les noms restent ainsi synchronisés avec la carte
+  const mo = new MutationObserver(render);
+  mo.observe(svg, { attributes: true, attributeFilter: ["viewBox"] });
+
+  if (document.fonts) {
+    document.fonts.ready.then(refresh);
+  }
+  resize();
+
+  function addLayer(cities, o = {}) {
+    const layer = buildLayer(svg, cities, o, refresh);
+    layer.priority = o.priority || 0;
+    layers.push(layer);
+    layers.sort((a, b) => b.priority - a.priority);
+    refresh();
+    return layer;
+  }
+
+  function removeLayer(layer) {
+    const i = layers.indexOf(layer);
+    if (i >= 0) layers.splice(i, 1);
+    refresh();
+  }
+
+  function destroy() {
+    if (dead) return;
+    dead = true;
+    mo.disconnect();
+    ro.disconnect();
+    cancelAnimationFrame(raf);
+    clearTimeout(timer);
+    layers.length = 0;
+    canvas.remove();
+  }
+
+  return { addLayer, removeLayer, update: schedule, refresh, destroy, layers, canvas };
+}
+
+function createCityLabels(svg, cities, opts = {}) {
+  const own = !opts.group;
+  const group = opts.group || createLabelGroup(svg, opts);
+  const layer = group.addLayer(cities, opts);
+  layer.update = group.update;
+  layer.destroy = () => {
+    group.removeLayer(layer);
+    if (own) group.destroy();
+  };
+  return layer;
+}
+
+function buildLayer(svg, cities, userOpts, refresh) {
+  const o = Object.assign(
+    {
+      nameKey: "nom",
+      xKey: "x",
+      yKey: "y",
+      criterionKey: "population",
+      capitalKey: "capitale",
+      criterionOrder: "desc",
+      sizes: [13, 11.5, 9.5], // px écran : [capitales, palier 1, palier 2]
+      weights: [600, 400, 300],
+      alphas: [1, 1, 0.82],
+      offset: 5,
+      pad: 3,
+      scale: "log",
+      fontFamily: null,
+      fill: null, // sinon --city-fill
+      halo: null, // sinon --city-halo
+    },
+    userOpts,
+  );
+
+  // Champs : clé, liste de clés (première définie) ou fonction
+  const getter = (s) => {
+    if (s == null) return () => undefined;
+    if (typeof s === "function") return s;
+    if (Array.isArray(s)) {
+      return (c) => {
+        for (const k of s) if (c[k] != null && c[k] !== "") return c[k];
+      };
+    }
+    return (c) => c[s];
+  };
+  const gName = getter(o.nameKey);
+  const gX = getter(o.xKey);
+  const gY = getter(o.yKey);
+  const gCrit = getter(o.criterionKey);
+  const gCap = getter(o.capitalKey);
+  const num = (v) => (v == null || v === "" || !Number.isFinite(+v) ? null : +v);
+  const truthy = (v) => v === true || v === 1 || v === "true" || v === "1";
+  const asc = o.criterionOrder === "asc";
+
+  const items = cities
+    .map((c) => {
+      const crit = num(gCrit(c));
+      return {
+        x: +gX(c),
+        y: +gY(c),
+        name: String(gName(c) ?? "").replace(/\s+/g, " ").trim(),
+        crit,
+        score: crit === null ? -Infinity : asc ? -crit : crit,
+        cap: truthy(gCap(c)),
+        rnd: Math.random(),
+        tier: 1,
+        half: 0, // demi-largeur en px écran
+        on: false,
+        alpha: 0,
+      };
+    })
+    .filter((it) => it.name && Number.isFinite(it.x) && Number.isFinite(it.y));
+
+  // Répartition en paliers de taille
+  let cMin = Infinity, cMax = -Infinity;
+  for (const it of items) {
+    if (it.cap || it.crit === null) continue;
+    cMin = Math.min(cMin, it.crit);
+    cMax = Math.max(cMax, it.crit);
+  }
+  const f = o.scale === "log" && cMin > 0 ? Math.log : (v) => v;
+  for (const it of items) {
+    if (it.cap) {
+      it.tier = 0;
+    } else if (it.crit !== null && cMax > cMin) {
+      let t = (f(it.crit) - f(cMin)) / (f(cMax) - f(cMin));
+      if (asc) t = 1 - t;
+      it.tier = t >= 0.5 ? 1 : 2;
+    }
+  }
+
+  // Ordre de priorité : le premier placé garde sa place
+  // Pour faire passer les capitales d'abord, ajoute au début du tri :
+  // if (a.cap !== b.cap) return a.cap ? -1 : 1;
+  const order = items.slice().sort((a, b) => {
+    if (a.score === b.score) return a.rnd - b.rnd;
+    return b.score > a.score ? 1 : -1;
+  });
+  const tiers = [0, 1, 2].map((t) => items.filter((it) => it.tier === t));
+
+  const mctx = document.createElement("canvas").getContext("2d");
+  let fonts = [], fill = "", halo = "", fontKey = "";
+
+  function readStyle() {
+    const cs = getComputedStyle(svg);
+    const family = o.fontFamily || cs.fontFamily || "sans-serif";
+    fill = o.fill || cs.getPropertyValue("--city-fill").trim() || "#1b1b1b";
+    halo =
+      o.halo ||
+      cs.getPropertyValue("--city-halo").trim() ||
+      "rgba(255,255,255,.9)";
+    fonts = o.sizes.map((s, i) => `${o.weights[i]} ${s}px ${family}`);
+
+    // Remesure si la police change ou vient de finir de charger
+    const key = fonts.join("|") + (document.fonts ? document.fonts.status : "");
+    if (key !== fontKey) {
+      fontKey = key;
+      measure();
+    }
+  }
+
+  function measure() {
+    tiers.forEach((list, t) => {
+      mctx.font = fonts[t];
+      for (const it of list) it.half = mctx.measureText(it.name).width / 2;
+    });
+  }
+  readStyle();
+
+  const layer = {
+    hidden: false,
+    readStyle,
+    measure,
+    refresh,
+
+    place(grid, k, tryPlace) {
+      for (const it of order) {
+        const px = o.sizes[it.tier];
+        const hw = it.half + o.pad;
+        const cx = it.x * k;
+        const cy = it.y * k - o.offset;
+        it.on = tryPlace(
+          grid,
+          cx - hw,
+          cy - px * 0.95 - o.pad,
+          cx + hw,
+          cy + px * 0.25 + o.pad,
         );
-
-        if (!document.getElementById("city-labels-css")) {
-          const st = document.createElement("style");
-          st.id = "city-labels-css";
-          st.textContent = `
-.city-labels{pointer-events:none;user-select:none;-webkit-user-select:none}
-.city-labels text{
-  text-anchor:middle;
-  fill:var(--city-fill,#1b1b1b);
-  stroke:var(--city-halo,rgba(255,255,255,.9));
-  stroke-width:calc(3px / var(--k));
-  stroke-linejoin:round;paint-order:stroke fill;
-  transform:translateY(calc(-1 * var(--off) / var(--k)));
-  opacity:0;visibility:hidden;
-  transition:opacity .25s ease,visibility 0s linear .25s}
-.city-labels text.on{opacity:1;visibility:visible;transition:opacity .25s ease,visibility 0s}
-.city-labels .t0{font-size:calc(var(--fs0) / var(--k))}
-.city-labels .t1{font-size:calc(var(--fs1) / var(--k)); ;font-weight:400}
-.city-labels .t2{font-size:calc(var(--fs2) / var(--k)); ;font-weight:300}
-.city-labels text.on.t2{opacity:.82}
-`;
-          document.head.appendChild(st);
-        }
-
-        // champs : clé, liste de clés (1re définie) ou fonction
-        const getter = (s) =>
-          s == null
-            ? () => undefined
-            : typeof s === "function"
-              ? s
-              : Array.isArray(s)
-                ? (c) => {
-                    for (const k of s)
-                      if (c[k] != null && c[k] !== "") return c[k];
-                  }
-                : (c) => c[s];
-        const gName = getter(o.nameKey),
-          gX = getter(o.xKey),
-          gY = getter(o.yKey);
-        const gCrit = getter(o.criterionKey),
-          gCap = getter(o.capitalKey);
-        const num = (v) =>
-          v == null || v === "" || !Number.isFinite(+v) ? null : +v;
-        const truthy = (v) =>
-          v === true || v === 1 || v === "true" || v === "1";
-        const asc = o.criterionOrder === "asc";
-
-        const items = cities
-          .map((c) => {
-            const crit = num(gCrit(c));
-            return {
-              x: +gX(c),
-              y: +gY(c),
-              name: String(gName(c)).replace(/\s+/g, " ").trim(),
-              crit,
-              score: crit === null ? -Infinity : asc ? -crit : crit,
-              cap: truthy(gCap(c)),
-              rnd: Math.random(),
-              tier: 1,
-              wEm: 0,
-              on: false,
-              el: null,
-            };
-          })
-          .filter((it) => Number.isFinite(it.x) && Number.isFinite(it.y));
-
-        let cMin = Infinity,
-          cMax = -Infinity;
-        for (const it of items)
-          if (!it.cap && it.crit !== null) {
-            if (it.crit < cMin) cMin = it.crit;
-            if (it.crit > cMax) cMax = it.crit;
-          }
-        const f = o.scale === "log" && cMin > 0 ? Math.log : (v) => v;
-        for (const it of items) {
-          if (it.cap) {
-            it.tier = 0;
-            continue;
-          }
-          if (it.crit === null || !(cMax > cMin)) {
-            it.tier = 1;
-            continue;
-          }
-          let t = (f(it.crit) - f(cMin)) / (f(cMax) - f(cMin));
-          if (asc) t = 1 - t;
-          it.tier = t >= 0.5 ? 1 : 2;
-        }
-        const order = items
-          .slice()
-          .sort((a, b) =>
-            a.score === b.score ? a.rnd - b.rnd : b.score > a.score ? 1 : -1,
-          );
-
-        const NS = "http://www.w3.org/2000/svg";
-        const g = document.createElementNS(NS, "g");
-        g.setAttribute("class", ("city-labels " + o.className).trim());
-        g.style.setProperty("--k", 1);
-        g.style.setProperty("--off", o.offset + "px");
-        o.sizes.forEach((s, i) => g.style.setProperty("--fs" + i, s + "px"));
-        g.style.fontWeight = o.fontWeight;
-        if (o.fontFamily) g.style.fontFamily = o.fontFamily;
-        const frag = document.createDocumentFragment();
-        for (const it of items) {
-          const t = document.createElementNS(NS, "text");
-          t.setAttribute("x", it.x);
-          t.setAttribute("y", it.y);
-          t.setAttribute("class", "t" + it.tier);
-          t.textContent = it.name;
-          it.el = t;
-          frag.appendChild(t);
-        }
-        g.appendChild(frag);
-        (o.parent || svg).appendChild(g);
-
-        const ctx = document.createElement("canvas").getContext("2d");
-        function measure() {
-          ctx.font = `${o.fontWeight} 100px ${getComputedStyle(g).fontFamily}`;
-          for (const it of items) it.wEm = ctx.measureText(it.name).width / 100;
-        }
-        measure();
-
-        const layer = {
-          g,
-          hidden: false,
-          measure,
-          place(grid, k) {
-            for (const it of order) {
-              const px = o.sizes[it.tier];
-              const hw = (it.wEm * px) / 2 + o.pad;
-              const cx = it.x * k,
-                cy = it.y * k - o.offset;
-              const ok = tryPlace(
-                grid,
-                cx - hw,
-                cy - px * 0.95 - o.pad,
-                cx + hw,
-                cy + px * 0.25 + o.pad,
-              );
-              if (ok !== it.on) {
-                it.on = ok;
-                it.el.classList.toggle("on", ok);
-              }
-            }
-          },
-          refresh,
-          setVisible(v) {
-            layer.hidden = !v;
-            v ? svg.append(g) : g.remove();
-            refresh();
-          },
-          destroy() {
-            g.remove();
-          },
-        };
-        return layer;
       }
+    },
 
+    // Renvoie true tant qu'un fondu est en cours
+    draw(ctx, view, W, H, step) {
+      let fading = false;
+      ctx.fillStyle = fill;
+      ctx.strokeStyle = halo;
+
+      for (let t = 0; t < tiers.length; t++) {
+        const px = o.sizes[t];
+        ctx.font = fonts[t];
+
+        for (const it of tiers[t]) {
+          if (!it.on && it.alpha === 0) continue;
+
+          const X = it.x * view.k + view.tx;
+          const Y = it.y * view.k + view.ty - o.offset;
+          const m = it.half + 4;
+
+          // Hors écran : pas de dessin ni de fondu
+          if (X + m < 0 || X - m > W || Y + px < 0 || Y - px - 4 > H) {
+            it.alpha = it.on ? 1 : 0;
+            continue;
+          }
+
+          const target = it.on ? 1 : 0;
+          if (it.alpha !== target) {
+            it.alpha = it.on
+              ? Math.min(1, it.alpha + step)
+              : Math.max(0, it.alpha - step);
+            if (it.alpha !== target) fading = true;
+          }
+          if (it.alpha === 0) continue;
+
+          ctx.globalAlpha = it.alpha * o.alphas[t];
+          ctx.strokeText(it.name, X, Y);
+          ctx.fillText(it.name, X, Y);
+        }
+      }
+      return fading;
+    },
+
+    setVisible(v) {
+      layer.hidden = !v;
+      if (!v) {
+        for (const it of items) {
+          it.on = false;
+          it.alpha = 0;
+        }
+      }
+      refresh();
+    },
+
+    destroy() {
+      layer.setVisible(false);
+    },
+  };
+  return layer;
+}
+    //*******************************
 
 
       // Mettre les fleuves à stroke width 1px, couleur plus foncée, placer les lacs après les fleuves, diminuer l'opacity des paths

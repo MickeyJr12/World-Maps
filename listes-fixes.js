@@ -245203,7 +245203,7 @@ const L_allCity = [
         "x": 661.3627767368655,
         "y": 362.6134761775552
     }
-].filter(el=>el.population>500000|| el.capitale)
+].filter(el=>el.population>500000)
 
 
 
