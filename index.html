@@ -65686,6 +65686,13 @@ svgMonde.addEventListener('click', e => {
             getId(id).style.fill="#009dff"  
             return
             }
+            else if(crtCouche==="reliefs"){
+              const p = getId(id)
+              p.style.fill = "rgba(106, 86, 61, 0.85)"
+              p.style.stroke="rgba(255, 255, 255, 0.6)"
+              p.style.strokeWidth="0.4px"
+              return
+            }
             getId(id).classList.add("active", "asaChild")
           }
           );
