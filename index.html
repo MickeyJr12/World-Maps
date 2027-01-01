@@ -65370,7 +65370,7 @@ window.addEventListener("click", (e) => {
           id,
           el.lat,
           el.lng,
-          2.25,
+          1.8,
           10,
           d.vb,
           d.icone,
@@ -66139,9 +66139,9 @@ svgMonde.addEventListener('click', e => {
           ]
         : svgMonde.getAttribute("viewBox").split(" ").map(Number);
 
-      const initialViewBox = isMobile
-        ? [454.9060363769531, -21.830163955688477, 848.1953125, 848.1953125]
-        : svgMonde.getAttribute("viewBox").split(" ").map(Number);
+      const initialViewBox = /* isMobile
+        ? */ [454.9060363769531, -21.830163955688477, 848.1953125, 848.1953125]
+        /* : svgMonde.getAttribute("viewBox").split(" ").map(Number); */
       const paths = [...gPays.querySelectorAll("path")].filter(
         (p) => p.id !== "AQ",
       ); // spread → vrai tableau

@@ -161223,15 +161223,6 @@ const D_infosC = {
         "lng": 29.08,
         "notoriete": 133
     },
-    "manche": {
-        "nom": {
-            "fr": "Manche",
-            "en": "English Channel"
-        },
-        "lat": 50,
-        "lng": -2,
-        "notoriete": 130
-    },
     "d-de-gibraltar": {
         "nom": {
             "fr": "détroit de Gibraltar",
@@ -161259,24 +161250,6 @@ const D_infosC = {
         "lng": 26.4,
         "notoriete": 108
     },
-    "d-de-malacca": {
-        "nom": {
-            "fr": "détroit de Malacca",
-            "en": "Strait of Malacca"
-        },
-        "lat": 2.833,
-        "lng": 101.037,
-        "notoriete": 106
-    },
-    "d-de-magellan": {
-        "nom": {
-            "fr": "détroit de Magellan",
-            "en": "Strait of Magellan"
-        },
-        "lat": -54,
-        "lng": -71,
-        "notoriete": 97
-    },
     "bab-el-mandeb": {
         "nom": {
             "fr": "Bab-el-Mandeb",
@@ -161285,51 +161258,6 @@ const D_infosC = {
         "lat": 12.583333333,
         "lng": 43.333333333,
         "notoriete": 95
-    },
-    "c-du-mozambique": {
-        "nom": {
-            "fr": "canal du Mozambique",
-            "en": "Mozambique Channel"
-        },
-        "lat": -18,
-        "lng": 41,
-        "notoriete": 85
-    },
-    "cattegat": {
-        "nom": {
-            "fr": "Cattégat",
-            "en": "Kattegat"
-        },
-        "lat": 56.928333333,
-        "lng": 11.428055555,
-        "notoriete": 85
-    },
-    "skagerrak": {
-        "nom": {
-            "fr": "Skagerrak",
-            "en": "Skagerrak"
-        },
-        "lat": 57.847222222,
-        "lng": 9.073055555,
-        "notoriete": 84
-    },
-    "d-de-taiwan": {
-        "nom": {
-            "fr": "détroit de Taïwan",
-            "en": "Taiwan Strait"
-        },
-        "lat": 24.811111111,
-        "lng": 119.928333333,
-        "notoriete": 83
-    },
-    "d-de-coree": {
-        "nom": {
-            "fr": "détroit de Corée",
-            "en": "Korea Strait"
-        },
-        "lat": 34.599444444,
-        "lng": 129.796666666,
-        "notoriete": 81
     },
     "d-de-kertch": {
         "nom": {
@@ -161367,15 +161295,6 @@ const D_infosC = {
         "lng": 1.45,
         "notoriete": 78
     },
-    "d-de-bass": {
-        "nom": {
-            "fr": "détroit de Bass",
-            "en": "Bass Strait"
-        },
-        "lat": -40,
-        "lng": 146,
-        "notoriete": 77
-    },
     "c-d-otrante": {
         "nom": {
             "fr": "canal d'Otrante",
@@ -161385,24 +161304,6 @@ const D_infosC = {
         "lng": 18.925561111,
         "notoriete": 77
     },
-    "d-de-torres": {
-        "nom": {
-            "fr": "détroit de Torrès",
-            "en": "Torres Strait"
-        },
-        "lat": -9.833333333,
-        "lng": 142.5,
-        "notoriete": 76
-    },
-    "d-de-danemark": {
-        "nom": {
-            "fr": "détroit de Danemark",
-            "en": "Denmark Strait"
-        },
-        "lat": 67,
-        "lng": -24,
-        "notoriete": 75
-    },
     "oresund": {
         "nom": {
             "fr": "Øresund",
@@ -161411,15 +161312,6 @@ const D_infosC = {
         "lat": 55.75,
         "lng": 12.75,
         "notoriete": 75
-    },
-    "d-de-davis": {
-        "nom": {
-            "fr": "détroit de Davis",
-            "en": "Davis Strait"
-        },
-        "lat": 65,
-        "lng": -58,
-        "notoriete": 73
     },
     "d-de-cook": {
         "nom": {
@@ -161439,24 +161331,6 @@ const D_infosC = {
         "lng": 15.6325,
         "notoriete": 71
     },
-    "d-de-palk": {
-        "nom": {
-            "fr": "détroit de Palk",
-            "en": "Palk Strait"
-        },
-        "lat": 9.833333333,
-        "lng": 79.5,
-        "notoriete": 70
-    },
-    "d-de-macassar": {
-        "nom": {
-            "fr": "détroit de Macassar",
-            "en": "Makassar Strait"
-        },
-        "lat": -0.833333333,
-        "lng": 118.166666666,
-        "notoriete": 69
-    },
     "d-de-tsugaru": {
         "nom": {
             "fr": "détroit de Tsugaru",
@@ -161465,24 +161339,6 @@ const D_infosC = {
         "lat": 41.33333,
         "lng": 140.33333,
         "notoriete": 66
-    },
-    "d-de-floride": {
-        "nom": {
-            "fr": "détroit de Floride",
-            "en": "Straits of Florida"
-        },
-        "lat": 23.934166666,
-        "lng": -80.925833333,
-        "notoriete": 66
-    },
-    "d-d-hudson": {
-        "nom": {
-            "fr": "détroit d'Hudson",
-            "en": "Hudson Strait"
-        },
-        "lat": 62.493333333,
-        "lng": -71.961944444,
-        "notoriete": 62
     },
     "d-de-tartarie": {
         "nom": {
@@ -161601,6 +161457,15 @@ const D_infosC = {
         "lng": -68.136388888,
         "notoriete": 50
     },
+    "bouches-de-bonifacio": {
+        "nom": {
+            "fr": "Bouches de Bonifacio",
+            "en": "Strait of Bonifacio"
+        },
+        "lat": 41.311944444,
+        "lng": 9.212777777,
+        "notoriete": 49
+    },
     "grand-belt": {
         "nom": {
             "fr": "Grand Belt",
@@ -161609,6 +161474,429 @@ const D_infosC = {
         "lat": 55.333,
         "lng": 11,
         "notoriete": 49
+    },
+    "d-de-johor": {
+        "nom": {
+            "fr": "détroit de Johor",
+            "en": "Johor Strait"
+        },
+        "lat": 1.446666666,
+        "lng": 103.753611111,
+        "notoriete": 44
+    },
+    "petit-belt": {
+        "nom": {
+            "fr": "Petit Belt",
+            "en": "Little Belt"
+        },
+        "lat": 55.183333333,
+        "lng": 9.833333333,
+        "notoriete": 44
+    },
+    "d-de-lucon": {
+        "nom": {
+            "fr": "détroit de Luçon",
+            "en": "Luzon Strait"
+        },
+        "lat": 20,
+        "lng": 121,
+        "notoriete": 44
+    },
+    "d-de-lombok": {
+        "nom": {
+            "fr": "détroit de Lombok",
+            "en": "Lombok Strait"
+        },
+        "lat": -8.5,
+        "lng": 115.833333333,
+        "notoriete": 44
+    },
+    "d-de-nares": {
+        "nom": {
+            "fr": "détroit de Nares",
+            "en": "Nares Strait"
+        },
+        "lat": 80,
+        "lng": -70,
+        "notoriete": 41
+    },
+    "d-de-georgie": {
+        "nom": {
+            "fr": "détroit de Géorgie",
+            "en": "Strait of Georgia"
+        },
+        "lat": 48.831388888,
+        "lng": -122.944722222,
+        "notoriete": 37
+    },
+    "d-d-irbe": {
+        "nom": {
+            "fr": "détroit d'Irbe",
+            "en": "Irbe Strait"
+        },
+        "lat": 57.8,
+        "lng": 22.208333333,
+        "notoriete": 36
+    },
+    "d-de-matotchkine": {
+        "nom": {
+            "fr": "détroit de Matotchkine",
+            "en": "Matochkin Strait"
+        },
+        "lat": 73.388611111,
+        "lng": 55.215555555,
+        "notoriete": 36
+    },
+    "d-de-kammon": {
+        "nom": {
+            "fr": "détroit de Kammon",
+            "en": "Kanmon Straits"
+        },
+        "lat": 33.946944444,
+        "lng": 130.946666666,
+        "notoriete": 35
+    },
+    "d-de-juan-de-fuca": {
+        "nom": {
+            "fr": "détroit de Juan de Fuca",
+            "en": "Strait of Juan de Fuca"
+        },
+        "lat": 48.33291,
+        "lng": -124.00265,
+        "notoriete": 35
+    },
+    "d-de-fram": {
+        "nom": {
+            "fr": "détroit de Fram",
+            "en": "Fram Strait"
+        },
+        "lat": 80,
+        "lng": 0,
+        "notoriete": 34
+    },
+    "passage-du-vent": {
+        "nom": {
+            "fr": "passage du Vent",
+            "en": "Windward Passage"
+        },
+        "lat": 20,
+        "lng": -74,
+        "notoriete": 34
+    },
+    "q1143789": {
+        "nom": {
+            "fr": "Q1143789",
+            "en": "Q1143789"
+        },
+        "lat": 58.0488,
+        "lng": -5.96558,
+        "notoriete": 34
+    },
+    "d-de-kalmar": {
+        "nom": {
+            "fr": "détroit de Kalmar",
+            "en": "Kalmar Strait"
+        },
+        "lat": 56.732388888,
+        "lng": 16.449280555,
+        "notoriete": 34
+    },
+    "d-de-bali": {
+        "nom": {
+            "fr": "détroit de Bali",
+            "en": "Bali Strait"
+        },
+        "lat": -8.1,
+        "lng": 114.425,
+        "notoriete": 33
+    },
+    "euripe": {
+        "nom": {
+            "fr": "Euripe",
+            "en": "Euripus Strait"
+        },
+        "lat": 38.46269577,
+        "lng": 23.5893631,
+        "notoriete": 33
+    },
+    "harlem-river": {
+        "nom": {
+            "fr": "Harlem River",
+            "en": "Harlem River"
+        },
+        "lat": 40.834722,
+        "lng": -73.934125,
+        "notoriete": 32
+    },
+    "d-de-madura": {
+        "nom": {
+            "fr": "détroit de Madura",
+            "en": "Madura Strait"
+        },
+        "lat": -7.001111111,
+        "lng": 112.674166666,
+        "notoriete": 32
+    },
+    "fehmarn-belt": {
+        "nom": {
+            "fr": "Fehmarn Belt",
+            "en": "Fehmarn Belt"
+        },
+        "lat": 54.5816,
+        "lng": 11.31899,
+        "notoriete": 32
+    },
+    "d-de-qiongzhou": {
+        "nom": {
+            "fr": "détroit de Qiongzhou",
+            "en": "Qiongzhou Strait"
+        },
+        "lat": 20.1475,
+        "lng": 110.26972222,
+        "notoriete": 32
+    },
+    "menai": {
+        "nom": {
+            "fr": "Menai",
+            "en": "Menai Strait"
+        },
+        "lat": 53.180555555,
+        "lng": -4.233333333,
+        "notoriete": 32
+    },
+    "d-de-tsushima": {
+        "nom": {
+            "fr": "détroit de Tsushima",
+            "en": "Tsushima Strait"
+        },
+        "lat": 34.0075,
+        "lng": 129.49,
+        "notoriete": 30
+    },
+    "solent": {
+        "nom": {
+            "fr": "Solent",
+            "en": "The Solent"
+        },
+        "lat": 50.786666666,
+        "lng": -1.295,
+        "notoriete": 30
+    },
+    "d-de-foveaux": {
+        "nom": {
+            "fr": "détroit de Foveaux",
+            "en": "Foveaux Strait"
+        },
+        "lat": -46.67,
+        "lng": 168.19,
+        "notoriete": 30
+    },
+    "passage-kennedy": {
+        "nom": {
+            "fr": "passage Kennedy",
+            "en": "Kennedy Channel"
+        },
+        "lat": 80.9167,
+        "lng": -66.5,
+        "notoriete": 30
+    },
+    "d-de-long": {
+        "nom": {
+            "fr": "détroit de Long",
+            "en": "Long Strait"
+        },
+        "lat": 70.166666666,
+        "lng": 178.166666666,
+        "notoriete": 29
+    },
+    "d-de-lancaster": {
+        "nom": {
+            "fr": "détroit de Lancaster",
+            "en": "Lancaster Sound"
+        },
+        "lat": 74.216666666,
+        "lng": -84,
+        "notoriete": 29
+    },
+    "d-des-malouines": {
+        "nom": {
+            "fr": "détroit des Malouines",
+            "en": "Falkland Sound"
+        },
+        "lat": -51.8,
+        "lng": -59.5,
+        "notoriete": 28
+    },
+    "d-de-sannikov": {
+        "nom": {
+            "fr": "détroit de Sannikov",
+            "en": "Sannikov Strait"
+        },
+        "lat": 74.5,
+        "lng": 140,
+        "notoriete": 28
+    },
+    "d-de-mackinac": {
+        "nom": {
+            "fr": "détroit de Mackinac",
+            "en": "Straits of Mackinac"
+        },
+        "lat": 45.81668,
+        "lng": -84.75005,
+        "notoriete": 28
+    },
+    "d-de-cabot": {
+        "nom": {
+            "fr": "détroit de Cabot",
+            "en": "Cabot Strait"
+        },
+        "lat": 47.233333333,
+        "lng": -59.716666666,
+        "notoriete": 28
+    },
+    "d-de-belle-isle": {
+        "nom": {
+            "fr": "détroit de Belle Isle",
+            "en": "Strait of Belle Isle"
+        },
+        "lat": 51.5,
+        "lng": -56.5,
+        "notoriete": 28
+    },
+    "d-de-badung": {
+        "nom": {
+            "fr": "détroit de Badung",
+            "en": "Badung Strait"
+        },
+        "lat": -8.630555555,
+        "lng": 115.388055555,
+        "notoriete": 26
+    },
+    "c-de-malte": {
+        "nom": {
+            "fr": "canal de Malte",
+            "en": "Malta Channel"
+        },
+        "lat": 36.35,
+        "lng": 14.65,
+        "notoriete": 26
+    },
+    "d-de-nevelskoi": {
+        "nom": {
+            "fr": "détroit de Nevelskoï",
+            "en": "Nevelskoy Strait"
+        },
+        "lat": 52.170280555,
+        "lng": 141.605280555,
+        "notoriete": 26
+    },
+    "d-de-naruto": {
+        "nom": {
+            "fr": "détroit de Naruto",
+            "en": "Naruto Strait"
+        },
+        "lat": 34.23761,
+        "lng": 134.65267,
+        "notoriete": 26
+    },
+    "victoria-harbour": {
+        "nom": {
+            "fr": "Victoria Harbour",
+            "en": "Victoria Harbour"
+        },
+        "lat": 22.29,
+        "lng": 114.17,
+        "notoriete": 26
+    },
+    "d-de-iougor": {
+        "nom": {
+            "fr": "détroit de Iougor",
+            "en": "Yugorsky Strait"
+        },
+        "lat": 69.75,
+        "lng": 60.5,
+        "notoriete": 26
+    },
+    "bosphore-oriental": {
+        "nom": {
+            "fr": "Bosphore oriental",
+            "en": "Eastern Bosphorus"
+        },
+        "lat": 43.066666666,
+        "lng": 131.9,
+        "notoriete": 25
+    },
+    "d-de-balabac": {
+        "nom": {
+            "fr": "détroit de Balabac",
+            "en": "Balabac Strait"
+        },
+        "lat": 7.583333333,
+        "lng": 117,
+        "notoriete": 25
+    },
+    "d-de-bungo": {
+        "nom": {
+            "fr": "détroit de Bungo",
+            "en": "Bungo Channel"
+        },
+        "lat": 32.909,
+        "lng": 132.25,
+        "notoriete": 25
+    },
+    "d-de-smith": {
+        "nom": {
+            "fr": "détroit de Smith",
+            "en": "Smith Sound"
+        },
+        "lat": 78.4167,
+        "lng": -74,
+        "notoriete": 25
+    },
+    "chenal-parry": {
+        "nom": {
+            "fr": "Chenal Parry",
+            "en": "Parry Channel"
+        },
+        "lat": 74.33333333,
+        "lng": -93,
+        "notoriete": 24
+    },
+    "saltstraumen": {
+        "nom": {
+            "fr": "Saltstraumen",
+            "en": "Saltstraumen"
+        },
+        "lat": 67.23055556,
+        "lng": 14.61388889,
+        "notoriete": 24
+    },
+    "d-d-hinlopen": {
+        "nom": {
+            "fr": "détroit d'Hinlopen",
+            "en": "Hinlopen Strait"
+        },
+        "lat": 79.616667,
+        "lng": 18.78333,
+        "notoriete": 24
+    },
+    "c-de-la-mona": {
+        "nom": {
+            "fr": "canal de la Mona",
+            "en": "Mona Passage"
+        },
+        "lat": 18.498,
+        "lng": -67.74963,
+        "notoriete": 23
+    },
+    "passage-robeson": {
+        "nom": {
+            "fr": "passage Robeson",
+            "en": "Robeson Channel"
+        },
+        "lat": 82,
+        "lng": -61.5,
+        "notoriete": 23
     }
 }
 }
@@ -245273,11 +245561,451 @@ const L_detroits = [
         "notoriete": 50
     },
     {
+        "id": "Q207911",
+        "nom": "Bouches de Bonifacio",
+        "lat": 41.311944444,
+        "lng": 9.212777777,
+        "geonameId": "3181885",
+        "notoriete": 49
+    },
+    {
         "id": "Q204715",
         "nom": "Grand Belt",
         "lat": 55.333,
         "lng": 11,
         "geonameId": "2612449",
         "notoriete": 49
+    },
+    {
+        "id": "Q732132",
+        "nom": "détroit de Johor",
+        "lat": 1.446666666,
+        "lng": 103.753611111,
+        "geonameId": "1733050",
+        "notoriete": 44
+    },
+    {
+        "id": "Q211008",
+        "nom": "Petit Belt",
+        "lat": 55.183333333,
+        "lng": 9.833333333,
+        "geonameId": "2617724",
+        "notoriete": 44
+    },
+    {
+        "id": "Q908741",
+        "nom": "détroit de Luçon",
+        "lat": 20,
+        "lng": 121,
+        "geonameId": "1672288",
+        "notoriete": 44
+    },
+    {
+        "id": "Q745025",
+        "nom": "détroit de Lombok",
+        "lat": -8.5,
+        "lng": 115.833333333,
+        "geonameId": "1637370",
+        "notoriete": 44
+    },
+    {
+        "id": "Q737190",
+        "nom": "détroit de Nares",
+        "lat": 80,
+        "lng": -70,
+        "geonameId": "6086012",
+        "notoriete": 41
+    },
+    {
+        "id": "Q919520",
+        "nom": "golfe de Boothia",
+        "lat": 70.666666666,
+        "lng": -91,
+        "geonameId": "5967759",
+        "notoriete": 39
+    },
+    {
+        "id": "Q845217",
+        "nom": "bassin de Foxe",
+        "lat": 65.93305556,
+        "lng": -77.91666667,
+        "geonameId": "5956887",
+        "notoriete": 38
+    },
+    {
+        "id": "Q2258",
+        "nom": "détroit de Géorgie",
+        "lat": 48.831388888,
+        "lng": -122.944722222,
+        "geonameId": "5795379",
+        "notoriete": 37
+    },
+    {
+        "id": "Q621487",
+        "nom": "détroit d'Irbe",
+        "lat": 57.8,
+        "lng": 22.208333333,
+        "geonameId": "453748",
+        "notoriete": 36
+    },
+    {
+        "id": "Q908356",
+        "nom": "détroit de Matotchkine",
+        "lat": 73.388611111,
+        "lng": 55.215555555,
+        "geonameId": "528591",
+        "notoriete": 36
+    },
+    {
+        "id": "Q494894",
+        "nom": "détroit de Kammon",
+        "lat": 33.946944444,
+        "lng": 130.946666666,
+        "geonameId": null,
+        "notoriete": 35
+    },
+    {
+        "id": "Q867627",
+        "nom": "détroit de Juan de Fuca",
+        "lat": 48.33291,
+        "lng": -124.00265,
+        "geonameId": "5798976",
+        "notoriete": 35
+    },
+    {
+        "id": "Q82344",
+        "nom": "détroit de Fram",
+        "lat": 80,
+        "lng": 0,
+        "geonameId": null,
+        "notoriete": 34
+    },
+    {
+        "id": "Q140265",
+        "nom": "passage du Vent",
+        "lat": 20,
+        "lng": -74,
+        "geonameId": "3533874",
+        "notoriete": 34
+    },
+    {
+        "id": "Q1143789",
+        "nom": "Q1143789",
+        "lat": 58.0488,
+        "lng": -5.96558,
+        "geonameId": "2642453",
+        "notoriete": 34
+    },
+    {
+        "id": "Q784269",
+        "nom": "détroit de Kalmar",
+        "lat": 56.732388888,
+        "lng": 16.449280555,
+        "geonameId": "2702257",
+        "notoriete": 34
+    },
+    {
+        "id": "Q604492",
+        "nom": "détroit de Bali",
+        "lat": -8.1,
+        "lng": 114.425,
+        "geonameId": "1621139",
+        "notoriete": 33
+    },
+    {
+        "id": "Q1149827",
+        "nom": "détroit de Dmitri-Laptev",
+        "lat": 73.083333333,
+        "lng": 140.616666666,
+        "geonameId": "2125971",
+        "notoriete": 33
+    },
+    {
+        "id": "Q1137741",
+        "nom": "Euripe",
+        "lat": 38.46269577,
+        "lng": 23.5893631,
+        "geonameId": "262573",
+        "notoriete": 33
+    },
+    {
+        "id": "Q727885",
+        "nom": "détroit de Vilkitski",
+        "lat": 77.961944,
+        "lng": 103.447222,
+        "geonameId": "2013396",
+        "notoriete": 32
+    },
+    {
+        "id": "Q597451",
+        "nom": "Harlem River",
+        "lat": 40.834722,
+        "lng": -73.934125,
+        "geonameId": "5120037",
+        "notoriete": 32
+    },
+    {
+        "id": "Q521503",
+        "nom": "détroit de Madura",
+        "lat": -7.001111111,
+        "lng": 112.674166666,
+        "geonameId": "1636913",
+        "notoriete": 32
+    },
+    {
+        "id": "Q506241",
+        "nom": "Fehmarn Belt",
+        "lat": 54.5816,
+        "lng": 11.31899,
+        "geonameId": "2927578",
+        "notoriete": 32
+    },
+    {
+        "id": "Q1075679",
+        "nom": "détroit de Qiongzhou",
+        "lat": 20.1475,
+        "lng": 110.26972222,
+        "geonameId": "1797534",
+        "notoriete": 32
+    },
+    {
+        "id": "Q922298",
+        "nom": "Menai",
+        "lat": 53.180555555,
+        "lng": -4.233333333,
+        "geonameId": "2642753",
+        "notoriete": 32
+    },
+    {
+        "id": "Q1135336",
+        "nom": "détroit de McClure",
+        "lat": 74.7,
+        "lng": -117,
+        "geonameId": "6070741",
+        "notoriete": 31
+    },
+    {
+        "id": "Q52055",
+        "nom": "détroit de Tsushima",
+        "lat": 34.0075,
+        "lng": 129.49,
+        "geonameId": "1864322",
+        "notoriete": 30
+    },
+    {
+        "id": "Q1143832",
+        "nom": "Solent",
+        "lat": 50.786666666,
+        "lng": -1.295,
+        "geonameId": "2637549",
+        "notoriete": 30
+    },
+    {
+        "id": "Q1043467",
+        "nom": "détroit de Foveaux",
+        "lat": -46.67,
+        "lng": 168.19,
+        "geonameId": "2190964",
+        "notoriete": 30
+    },
+    {
+        "id": "Q908591",
+        "nom": "passage Kennedy",
+        "lat": 80.9167,
+        "lng": -66.5,
+        "geonameId": "5990863",
+        "notoriete": 30
+    },
+    {
+        "id": "Q2360602",
+        "nom": "détroit de Long",
+        "lat": 70.166666666,
+        "lng": 178.166666666,
+        "geonameId": "2123708",
+        "notoriete": 29
+    },
+    {
+        "id": "Q1285117",
+        "nom": "détroit de Lancaster",
+        "lat": 74.216666666,
+        "lng": -84,
+        "geonameId": "6049154",
+        "notoriete": 29
+    },
+    {
+        "id": "Q629804",
+        "nom": "détroit des Malouines",
+        "lat": -51.8,
+        "lng": -59.5,
+        "geonameId": "3427039",
+        "notoriete": 28
+    },
+    {
+        "id": "Q1269880",
+        "nom": "détroit de Sannikov",
+        "lat": 74.5,
+        "lng": 140,
+        "geonameId": "2121502",
+        "notoriete": 28
+    },
+    {
+        "id": "Q1073685",
+        "nom": "détroit de Mackinac",
+        "lat": 45.81668,
+        "lng": -84.75005,
+        "geonameId": "5000459",
+        "notoriete": 28
+    },
+    {
+        "id": "Q1024939",
+        "nom": "détroit de Cabot",
+        "lat": 47.233333333,
+        "lng": -59.716666666,
+        "geonameId": "5913029",
+        "notoriete": 28
+    },
+    {
+        "id": "Q815831",
+        "nom": "détroit de Belle Isle",
+        "lat": 51.5,
+        "lng": -56.5,
+        "geonameId": "5938336",
+        "notoriete": 28
+    },
+    {
+        "id": "Q2455801",
+        "nom": "détroit de Badung",
+        "lat": -8.630555555,
+        "lng": 115.388055555,
+        "geonameId": "1650817",
+        "notoriete": 26
+    },
+    {
+        "id": "Q2455699",
+        "nom": "canal de Malte",
+        "lat": 36.35,
+        "lng": 14.65,
+        "geonameId": "2562769",
+        "notoriete": 26
+    },
+    {
+        "id": "Q715487",
+        "nom": "détroit de Nevelskoï",
+        "lat": 52.170280555,
+        "lng": 141.605280555,
+        "geonameId": "2122886",
+        "notoriete": 26
+    },
+    {
+        "id": "Q545446",
+        "nom": "détroit de Naruto",
+        "lat": 34.23761,
+        "lng": 134.65267,
+        "geonameId": "1855579",
+        "notoriete": 26
+    },
+    {
+        "id": "Q155643",
+        "nom": "Victoria Harbour",
+        "lat": 22.29,
+        "lng": 114.17,
+        "geonameId": "1818393",
+        "notoriete": 26
+    },
+    {
+        "id": "Q1422973",
+        "nom": "détroit de Iougor",
+        "lat": 69.75,
+        "lng": 60.5,
+        "geonameId": "1485784",
+        "notoriete": 26
+    },
+    {
+        "id": "Q715174",
+        "nom": "Bosphore oriental",
+        "lat": 43.066666666,
+        "lng": 131.9,
+        "geonameId": "2026123",
+        "notoriete": 25
+    },
+    {
+        "id": "Q510201",
+        "nom": "détroit de Balabac",
+        "lat": 7.583333333,
+        "lng": 117,
+        "geonameId": "1728670",
+        "notoriete": 25
+    },
+    {
+        "id": "Q156271",
+        "nom": "détroit du Prince-de-Galles",
+        "lat": 72.246388888,
+        "lng": -119.305555555,
+        "geonameId": "6113394",
+        "notoriete": 25
+    },
+    {
+        "id": "Q1197171",
+        "nom": "détroit de Bungo",
+        "lat": 32.909,
+        "lng": 132.25,
+        "geonameId": "1864668",
+        "notoriete": 25
+    },
+    {
+        "id": "Q1164842",
+        "nom": "détroit de Smith",
+        "lat": 78.4167,
+        "lng": -74,
+        "geonameId": "6150201",
+        "notoriete": 25
+    },
+    {
+        "id": "Q898839",
+        "nom": "détroit de Bransfield",
+        "lat": -63,
+        "lng": -59,
+        "geonameId": "6629641",
+        "notoriete": 25
+    },
+    {
+        "id": "Q2054124",
+        "nom": "Chenal Parry",
+        "lat": 74.33333333,
+        "lng": -93,
+        "geonameId": "6098726",
+        "notoriete": 24
+    },
+    {
+        "id": "Q1479760",
+        "nom": "Saltstraumen",
+        "lat": 67.23055556,
+        "lng": 14.61388889,
+        "geonameId": "3140483",
+        "notoriete": 24
+    },
+    {
+        "id": "Q1345863",
+        "nom": "détroit d'Hinlopen",
+        "lat": 79.616667,
+        "lng": 18.78333,
+        "geonameId": "607319",
+        "notoriete": 24
+    },
+    {
+        "id": "Q1418401",
+        "nom": "canal de la Mona",
+        "lat": 18.498,
+        "lng": -67.74963,
+        "geonameId": "4566278",
+        "notoriete": 23
+    },
+    {
+        "id": "Q1152327",
+        "nom": "passage Robeson",
+        "lat": 82,
+        "lng": -61.5,
+        "geonameId": "6125655",
+        "notoriete": 23
     }
 ]
