@@ -65593,7 +65593,8 @@ svgMonde.addEventListener('click', e => {
         });
       }
 
-      function changeTaille  (p, TF) {
+      function changeTaille  (p, TF, isPath = true) {
+        if(!isPath)return
           p.dataset.taillenormale = TF
             ? Number(p.dataset.tailleinit) * 1.5
             : p.dataset.tailleinit;
@@ -65627,7 +65628,7 @@ svgMonde.addEventListener('click', e => {
         if (p?.classList.contains("capitaleRepere")) return;
 
         const desactiver = () =>
-          crtsG.forEach(g=>g.querySelectorAll("path").forEach((el) => {
+          crtsG.forEach(g=>g.querySelectorAll("path, .repere").forEach((el) => {
             (changeTaille(el, false),
               el.classList.remove("active", "asaChild"), el.style.fill="");
           }))
