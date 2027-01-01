@@ -65058,7 +65058,7 @@ window.addEventListener("click", (e) => {
       
         },
         "boats" : ()=>{
-           const L_lblBoats = Object.keys(D_infosC.boats).map(id=>({nom : maj(D_infosC.boats[id].nom[currentIlg]), x : L_boats.find(el=>el.id === id).x, y : L_boats.find(el=>el.id === id).y}))
+           const L_lblBoats = Object.keys(D_infosC.boats).map(id=>({nom : maj(D_infosC.boats[id].nom[currentIlg]), x : projeter(D_infosC.boats[id].lat,D_infosC.boats[id].lon)[0], y : projeter(D_infosC.boats[id].lat,D_infosC.boats[id].lon)[1]}))
       D_lbl.boats = createCityLabels(svgMonde, L_lblBoats, {
         group: groupe,
         priority: 12,
@@ -65329,10 +65329,11 @@ window.addEventListener("click", (e) => {
           d.g,
         );
       });
-      L_boats.forEach((el) => {
+      Object.keys(D_infosC.boats).forEach((id) => {
+        const el = D_infosC.boats[id]
         const d = D_land.boats;
         creerReperes(
-          el.id,
+          id,
           el.lat,
           el.lon,
           1.4,

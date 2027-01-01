@@ -142128,5085 +142128,6 @@ const L_airports =
 ]*/
 
 
-const L_boats =  [
-    {
-        "fr": "Shanghai",
-        "en": "Shanghai",
-        "lon": 121.4872,
-        "lat": 31.2219,
-        "x": 1627.7,
-        "y": 259.5,
-        "id": "b-Shanghai"
-    },
-    {
-        "fr": "Singapour",
-        "en": "Singapore",
-        "lon": 103.7221,
-        "lat": 1.2928,
-        "x": 1576.2,
-        "y": 477.3,
-        "id": "b-Singapour"
-    },
-    {
-        "fr": "Ningbo",
-        "en": "Ningbo",
-        "lon": 121.5534,
-        "lat": 29.8667,
-        "x": 1632,
-        "y": 268.9,
-        "id": "b-Ningbo"
-    },
-    {
-        "fr": "Hong Kong",
-        "en": "Hong Kong",
-        "lon": 114.1562,
-        "lat": 22.3211,
-        "x": 1611.4,
-        "y": 322.2,
-        "id": "b-Hong-Kong"
-    },
-    {
-        "fr": "Qingdao",
-        "en": "Qingdao",
-        "lon": 120.317,
-        "lat": 36.0958,
-        "x": 1606.3,
-        "y": 226.5,
-        "id": "b-Qingdao"
-    },
-    {
-        "fr": "Canton",
-        "en": "Guangzhou",
-        "lon": 113.4094,
-        "lat": 23.0942,
-        "x": 1605.8,
-        "y": 316.6,
-        "id": "b-Canton"
-    },
-    {
-        "fr": "Dalian",
-        "en": "Dalian",
-        "lon": 121.6504,
-        "lat": 38.9336,
-        "x": 1602.9,
-        "y": 207.7,
-        "id": "b-Dalian"
-    },
-    {
-        "fr": "Tianjin",
-        "en": "Tianjin",
-        "lon": 117.4565,
-        "lat": 39.0094,
-        "x": 1581.9,
-        "y": 207.2,
-        "id": "b-Tianjin"
-    },
-    {
-        "fr": "Xiamen",
-        "en": "Xiamen",
-        "lon": 118.02,
-        "lat": 24.45,
-        "x": 1627.4,
-        "y": 306.9,
-        "id": "b-Xiamen"
-    },
-    {
-        "fr": "Kaohsiung",
-        "en": "Kaohsiung",
-        "lon": 120.3071,
-        "lat": 22.5653,
-        "x": 1643.8,
-        "y": 320.4,
-        "id": "b-Kaohsiung"
-    },
-    {
-        "fr": "Tokyo",
-        "en": "Tokyo",
-        "lon": 139.7885,
-        "lat": 35.6247,
-        "x": 1706.2,
-        "y": 229.6,
-        "id": "b-Tokyo"
-    },
-    {
-        "fr": "Yokohama",
-        "en": "Yokohama",
-        "lon": 139.6674,
-        "lat": 35.4364,
-        "x": 1706.3,
-        "y": 230.9,
-        "id": "b-Yokohama"
-    },
-    {
-        "fr": "Kobe",
-        "en": "Kobe",
-        "lon": 135.2381,
-        "lat": 34.6842,
-        "x": 1686.7,
-        "y": 235.9,
-        "id": "b-Kobe"
-    },
-    {
-        "fr": "Osaka",
-        "en": "Osaka",
-        "lon": 135.4339,
-        "lat": 34.6358,
-        "x": 1687.9,
-        "y": 236.2,
-        "id": "b-Osaka"
-    },
-    {
-        "fr": "Manille",
-        "en": "Manila",
-        "lon": 120.9434,
-        "lat": 14.5242,
-        "x": 1661.6,
-        "y": 378.9,
-        "id": "b-Manille"
-    },
-    {
-        "fr": "Hô Chi Minh-Ville",
-        "en": "Ho Chi Minh City",
-        "lon": 106.7218,
-        "lat": 10.7939,
-        "x": 1587.9,
-        "y": 406.5,
-        "id": "b-Hô-Chi-Minh-Ville"
-    },
-    {
-        "fr": "Bangkok",
-        "en": "Bangkok",
-        "lon": 100.5691,
-        "lat": 13.6069,
-        "x": 1551.2,
-        "y": 385.7,
-        "id": "b-Bangkok"
-    },
-    {
-        "fr": "Surabaya",
-        "en": "Surabaya",
-        "lon": 112.7239,
-        "lat": -7.2064,
-        "x": 1623.9,
-        "y": 540.9,
-        "id": "b-Surabaya"
-    },
-    {
-        "fr": "Colombo",
-        "en": "Colombo",
-        "lon": 79.8502,
-        "lat": 6.9514,
-        "x": 1442.1,
-        "y": 435,
-        "id": "b-Colombo"
-    },
-    {
-        "fr": "Karachi",
-        "en": "Karachi",
-        "lon": 66.9737,
-        "lat": 24.835,
-        "x": 1355.5,
-        "y": 304.2,
-        "id": "b-Karachi"
-    },
-    {
-        "fr": "Chittagong",
-        "en": "Chittagong",
-        "lon": 91.8259,
-        "lat": 22.2689,
-        "x": 1491.9,
-        "y": 322.5,
-        "id": "b-Chittagong"
-    },
-    {
-        "fr": "Dubaï",
-        "en": "Dubai",
-        "lon": 55.2693,
-        "lat": 25.2672,
-        "x": 1292.9,
-        "y": 301.1,
-        "id": "b-Dubaï"
-    },
-    {
-        "fr": "Djeddah",
-        "en": "Jeddah",
-        "lon": 39.159,
-        "lat": 21.4586,
-        "x": 1210.3,
-        "y": 328.4,
-        "id": "b-Djeddah"
-    },
-    {
-        "fr": "Bandar Abbas",
-        "en": "Bandar Abbas",
-        "lon": 56.2042,
-        "lat": 27.1408,
-        "x": 1295.7,
-        "y": 287.9,
-        "id": "b-Bandar-Abbas"
-    },
-    {
-        "fr": "Port-Saïd",
-        "en": "Port Said",
-        "lon": 32.306,
-        "lat": 31.2533,
-        "x": 1166.9,
-        "y": 259.3,
-        "id": "b-Port-Saïd"
-    },
-    {
-        "fr": "Haïfa",
-        "en": "Haifa",
-        "lon": 35.0183,
-        "lat": 32.8225,
-        "x": 1179.5,
-        "y": 248.5,
-        "id": "b-Haïfa"
-    },
-    {
-        "fr": "Istanbul",
-        "en": "Istanbul",
-        "lon": 28.9934,
-        "lat": 41.0128,
-        "x": 1141.8,
-        "y": 194.3,
-        "id": "b-Istanbul"
-    },
-    {
-        "fr": "Rotterdam",
-        "en": "Rotterdam",
-        "lon": 4.2929,
-        "lat": 51.9272,
-        "x": 1019.4,
-        "y": 128,
-        "id": "b-Rotterdam"
-    },
-    {
-        "fr": "Anvers",
-        "en": "Antwerp",
-        "lon": 4.2938,
-        "lat": 51.2978,
-        "x": 1019.5,
-        "y": 131.6,
-        "id": "b-Anvers"
-    },
-    {
-        "fr": "Hambourg",
-        "en": "Hamburg",
-        "lon": 9.9585,
-        "lat": 53.5247,
-        "x": 1044.3,
-        "y": 119.1,
-        "id": "b-Hambourg"
-    },
-    {
-        "fr": "Le Havre",
-        "en": "Le Havre",
-        "lon": 0.1737,
-        "lat": 49.4669,
-        "x": 1000.8,
-        "y": 142.3,
-        "id": "b-Le-Havre"
-    },
-    {
-        "fr": "Marseille",
-        "en": "Marseille",
-        "lon": 5.3413,
-        "lat": 43.3294,
-        "x": 1025.7,
-        "y": 179.6,
-        "id": "b-Marseille"
-    },
-    {
-        "fr": "Barcelone",
-        "en": "Barcelona",
-        "lon": 2.1688,
-        "lat": 41.3547,
-        "x": 1010.6,
-        "y": 192.1,
-        "id": "b-Barcelone"
-    },
-    {
-        "fr": "Valence",
-        "en": "Valencia",
-        "lon": -0.3184,
-        "lat": 39.4442,
-        "x": 998.4,
-        "y": 204.4,
-        "id": "b-Valence"
-    },
-    {
-        "fr": "Gibraltar",
-        "en": "Gibraltar",
-        "lon": -5.3572,
-        "lat": 36.1369,
-        "x": 973,
-        "y": 226.2,
-        "id": "b-Gibraltar"
-    },
-    {
-        "fr": "Southampton",
-        "en": "Southampton",
-        "lon": -1.4244,
-        "lat": 50.9025,
-        "x": 993.5,
-        "y": 133.9,
-        "id": "b-Southampton"
-    },
-    {
-        "fr": "Londres",
-        "en": "London",
-        "lon": -0.0672,
-        "lat": 51.5028,
-        "x": 999.7,
-        "y": 130.5,
-        "id": "b-Londres"
-    },
-    {
-        "fr": "Oslo",
-        "en": "Oslo",
-        "lon": 10.7346,
-        "lat": 59.8972,
-        "x": 1045,
-        "y": 85.4,
-        "id": "b-Oslo"
-    },
-    {
-        "fr": "Stockholm",
-        "en": "Stockholm",
-        "lon": 18.1094,
-        "lat": 59.335,
-        "x": 1076.3,
-        "y": 88.2,
-        "id": "b-Stockholm"
-    },
-    {
-        "fr": "Saint-Pétersbourg",
-        "en": "Saint Petersburg",
-        "lon": 30.3,
-        "lat": 59.93,
-        "x": 1126.9,
-        "y": 85.3,
-        "id": "b-Saint-Pétersbourg"
-    },
-    {
-        "fr": "Mourmansk",
-        "en": "Murmansk",
-        "lon": 33.0415,
-        "lat": 68.9725,
-        "x": 1125.9,
-        "y": 44.8,
-        "id": "b-Mourmansk"
-    },
-    {
-        "fr": "Vladivostok",
-        "en": "Vladivostok",
-        "lon": 131.8878,
-        "lat": 43.0944,
-        "x": 1636.4,
-        "y": 181.1,
-        "id": "b-Vladivostok"
-    },
-    {
-        "fr": "Odessa",
-        "en": "Odessa",
-        "lon": 30.737,
-        "lat": 46.5011,
-        "x": 1144.8,
-        "y": 160,
-        "id": "b-Odessa"
-    },
-    {
-        "fr": "Reykjavik",
-        "en": "Reykjavik",
-        "lon": -21.8379,
-        "lat": 64.1483,
-        "x": 912.4,
-        "y": 65.2,
-        "id": "b-Reykjavik"
-    },
-    {
-        "fr": "Casablanca",
-        "en": "Casablanca",
-        "lon": -7.6002,
-        "lat": 33.6089,
-        "x": 961.2,
-        "y": 243.2,
-        "id": "b-Casablanca"
-    },
-    {
-        "fr": "Dakar",
-        "en": "Dakar",
-        "lon": -17.4251,
-        "lat": 14.6822,
-        "x": 904.7,
-        "y": 377.7,
-        "id": "b-Dakar"
-    },
-    {
-        "fr": "Abidjan",
-        "en": "Abidjan",
-        "lon": -4.0213,
-        "lat": 5.2833,
-        "x": 977.7,
-        "y": 447.5,
-        "id": "b-Abidjan"
-    },
-    {
-        "fr": "Lomé",
-        "en": "Lome",
-        "lon": 1.2849,
-        "lat": 6.1392,
-        "x": 1007.1,
-        "y": 441.1,
-        "id": "b-Lomé"
-    },
-    {
-        "fr": "Douala",
-        "en": "Douala",
-        "lon": 9.6856,
-        "lat": 4.055,
-        "x": 1053.7,
-        "y": 456.7,
-        "id": "b-Douala"
-    },
-    {
-        "fr": "Luanda",
-        "en": "Luanda",
-        "lon": 13.2509,
-        "lat": -8.7839,
-        "x": 1073.2,
-        "y": 552.6,
-        "id": "b-Luanda"
-    },
-    {
-        "fr": "Le Cap",
-        "en": "Cape Town",
-        "lon": 18.4353,
-        "lat": -33.9092,
-        "x": 1094,
-        "y": 732.8,
-        "id": "b-Le-Cap"
-    },
-    {
-        "fr": "Durban",
-        "en": "Durban",
-        "lon": 31.0234,
-        "lat": -29.8811,
-        "x": 1161.3,
-        "y": 705.2,
-        "id": "b-Durban"
-    },
-    {
-        "fr": "Maputo",
-        "en": "Maputo",
-        "lon": 32.5571,
-        "lat": -25.9728,
-        "x": 1172.1,
-        "y": 677.9,
-        "id": "b-Maputo"
-    },
-    {
-        "fr": "Dar es Salam",
-        "en": "Dar es Salaam",
-        "lon": 39.2934,
-        "lat": -6.8344,
-        "x": 1217.6,
-        "y": 538.1,
-        "id": "b-Dar-es-Salam"
-    },
-    {
-        "fr": "Mombasa",
-        "en": "Mombasa",
-        "lon": 39.6221,
-        "lat": -4.0531,
-        "x": 1219.9,
-        "y": 517.3,
-        "id": "b-Mombasa"
-    },
-    {
-        "fr": "Djibouti",
-        "en": "Djibouti",
-        "lon": 43.1356,
-        "lat": 11.6019,
-        "x": 1237.3,
-        "y": 400.5,
-        "id": "b-Djibouti"
-    },
-    {
-        "fr": "New York",
-        "en": "New York",
-        "lon": -74.0243,
-        "lat": 40.6883,
-        "x": 637.1,
-        "y": 196.4,
-        "id": "b-New-York"
-    },
-    {
-        "fr": "Los Angeles",
-        "en": "Los Angeles",
-        "lon": -118.2597,
-        "lat": 33.7319,
-        "x": 396.5,
-        "y": 242.4,
-        "id": "b-Los-Angeles"
-    },
-    {
-        "fr": "Long Beach",
-        "en": "Long Beach",
-        "lon": -118.2007,
-        "lat": 33.7489,
-        "x": 396.8,
-        "y": 242.2,
-        "id": "b-Long-Beach"
-    },
-    {
-        "fr": "San Francisco",
-        "en": "San Francisco",
-        "lon": -122.4009,
-        "lat": 37.7886,
-        "x": 389.2,
-        "y": 215.2,
-        "id": "b-San-Francisco"
-    },
-    {
-        "fr": "Seattle",
-        "en": "Seattle",
-        "lon": -122.3597,
-        "lat": 47.6022,
-        "x": 428.5,
-        "y": 153.3,
-        "id": "b-Seattle"
-    },
-    {
-        "fr": "Houston",
-        "en": "Houston",
-        "lon": -95.2021,
-        "lat": 29.7392,
-        "x": 504.7,
-        "y": 269.7,
-        "id": "b-Houston"
-    },
-    {
-        "fr": "Miami",
-        "en": "Miami",
-        "lon": -80.167,
-        "lat": 25.775,
-        "x": 575.9,
-        "y": 297.5,
-        "id": "b-Miami"
-    },
-    {
-        "fr": "Savannah",
-        "en": "Savannah",
-        "lon": -81.1225,
-        "lat": 32.1108,
-        "x": 582.6,
-        "y": 253.4,
-        "id": "b-Savannah"
-    },
-    {
-        "fr": "Montréal",
-        "en": "Montreal",
-        "lon": -73.5246,
-        "lat": 45.5436,
-        "x": 651.3,
-        "y": 165.8,
-        "id": "b-Montréal"
-    },
-    {
-        "fr": "Vancouver",
-        "en": "Vancouver",
-        "lon": -123.0714,
-        "lat": 49.2978,
-        "x": 432.8,
-        "y": 143.2,
-        "id": "b-Vancouver"
-    },
-    {
-        "fr": "Veracruz",
-        "en": "Veracruz",
-        "lon": -96.1337,
-        "lat": 19.2083,
-        "x": 480.2,
-        "y": 344.7,
-        "id": "b-Veracruz"
-    },
-    {
-        "fr": "Colón",
-        "en": "Colon",
-        "lon": -79.8851,
-        "lat": 9.3733,
-        "x": 559,
-        "y": 417,
-        "id": "b-Colón"
-    },
-    {
-        "fr": "Carthagène des Indes",
-        "en": "Cartagena",
-        "lon": -75.5257,
-        "lat": 10.4033,
-        "x": 583.7,
-        "y": 409.4,
-        "id": "b-Carthagène-des-Indes"
-    },
-    {
-        "fr": "Santos",
-        "en": "Santos",
-        "lon": -46.3005,
-        "lat": -23.9689,
-        "x": 753.4,
-        "y": 663.6,
-        "id": "b-Santos"
-    },
-    {
-        "fr": "Rio de Janeiro",
-        "en": "Rio de Janeiro",
-        "lon": -43.1918,
-        "lat": -22.8831,
-        "x": 769.1,
-        "y": 655.9,
-        "id": "b-Rio-de-Janeiro"
-    },
-    {
-        "fr": "Buenos Aires",
-        "en": "Buenos Aires",
-        "lon": -58.3697,
-        "lat": -34.5992,
-        "x": 703.5,
-        "y": 737.5,
-        "id": "b-Buenos-Aires"
-    },
-    {
-        "fr": "Valparaíso",
-        "en": "Valparaiso",
-        "lon": -71.6191,
-        "lat": -33.0353,
-        "x": 633.2,
-        "y": 726.9,
-        "id": "b-Valparaíso"
-    },
-    {
-        "fr": "Guayaquil",
-        "en": "Guayaquil",
-        "lon": -79.9025,
-        "lat": -2.2842,
-        "x": 556.3,
-        "y": 504.1,
-        "id": "b-Guayaquil"
-    },
-    {
-        "fr": "Sydney",
-        "en": "Sydney",
-        "lon": 151.1892,
-        "lat": -33.8622,
-        "x": 1771,
-        "y": 732.5,
-        "id": "b-Sydney"
-    },
-    {
-        "fr": "Melbourne",
-        "en": "Melbourne",
-        "lon": 144.9172,
-        "lat": -37.8328,
-        "x": 1723,
-        "y": 759,
-        "id": "b-Melbourne"
-    },
-    {
-        "fr": "Port Hedland",
-        "en": "Port Hedland",
-        "lon": 118.5732,
-        "lat": -20.3175,
-        "x": 1639.1,
-        "y": 637.4,
-        "id": "b-Port-Hedland"
-    },
-    {
-        "fr": "Auckland",
-        "en": "Auckland",
-        "lon": 174.7695,
-        "lat": -36.8364,
-        "x": 1877,
-        "y": 752.5,
-        "id": "b-Auckland"
-    },
-    {
-        "fr": "Honolulu",
-        "en": "Honolulu",
-        "lon": -157.8737,
-        "lat": 21.3094,
-        "x": 151.7,
-        "y": 329.4,
-        "id": "b-Honolulu"
-    },
-    {
-        "fr": "Fort-de-France",
-        "en": "Fort-de-France",
-        "lon": -61.0569,
-        "lat": 14.5992,
-        "x": 666,
-        "y": 378.4,
-        "id": "b-Fort-de-France"
-    },
-    {
-        "fr": "Pointe-à-Pitre",
-        "en": "Pointe-a-Pitre",
-        "lon": -61.5385,
-        "lat": 16.2339,
-        "x": 664.7,
-        "y": 366.3,
-        "id": "b-Pointe-à-Pitre"
-    }
-]
-
-const L_city = [
-    {
-        "nom": "Tokyo",
-        "pays": "JP",
-        "population": 35676000,
-        "capitale": true,
-        "lon": 139.7495,
-        "lat": 35.687,
-        "x": 1705.8,
-        "y": 229.2,
-        "id": "c-tokyo"
-    },
-    {
-        "nom": "New York",
-        "pays": "US",
-        "population": 19040000,
-        "capitale": false,
-        "lon": -73.9957,
-        "lat": 40.7216,
-        "x": 637.3,
-        "y": 196.2,
-        "id": "c-new-york"
-    },
-    {
-        "nom": "Mexico City",
-        "pays": "MX",
-        "population": 19028000,
-        "capitale": true,
-        "lon": -99.1329,
-        "lat": 19.4444,
-        "x": 464.3,
-        "y": 342.9,
-        "id": "c-mexico-city"
-    },
-    {
-        "nom": "Mumbai",
-        "pays": "IN",
-        "population": 18978000,
-        "capitale": false,
-        "lon": 72.8758,
-        "lat": 19.0684,
-        "x": 1394.2,
-        "y": 345.7,
-        "id": "c-mumbai"
-    },
-    {
-        "nom": "São Paulo",
-        "pays": "BR",
-        "population": 18845000,
-        "capitale": false,
-        "lon": -46.627,
-        "lat": -23.5567,
-        "x": 751.3,
-        "y": 660.7,
-        "id": "c-são-paulo"
-    },
-    {
-        "nom": "Delhi",
-        "pays": "IN",
-        "population": 15926000,
-        "capitale": false,
-        "lon": 77.2281,
-        "lat": 28.6719,
-        "x": 1403.7,
-        "y": 277.2,
-        "id": "c-delhi"
-    },
-    {
-        "nom": "Shanghai",
-        "pays": "CN",
-        "population": 14987000,
-        "capitale": false,
-        "lon": 121.4346,
-        "lat": 31.2184,
-        "x": 1627.5,
-        "y": 259.5,
-        "id": "c-shanghai"
-    },
-    {
-        "nom": "Kolkata",
-        "pays": "IN",
-        "population": 14787000,
-        "capitale": false,
-        "lon": 88.3691,
-        "lat": 22.5696,
-        "x": 1472.9,
-        "y": 320.4,
-        "id": "c-kolkata"
-    },
-    {
-        "nom": "Dhaka",
-        "pays": "BD",
-        "population": 12797394,
-        "capitale": true,
-        "lon": 90.4066,
-        "lat": 23.725,
-        "x": 1481.9,
-        "y": 312.1,
-        "id": "c-dhaka"
-    },
-    {
-        "nom": "Buenos Aires",
-        "pays": "AR",
-        "population": 12795000,
-        "capitale": true,
-        "lon": -58.4325,
-        "lat": -34.6107,
-        "x": 703.2,
-        "y": 737.6,
-        "id": "c-buenos-aires"
-    },
-    {
-        "nom": "Los Angeles",
-        "pays": "US",
-        "population": 12500000,
-        "capitale": false,
-        "lon": -118.232,
-        "lat": 34.0492,
-        "x": 397.6,
-        "y": 240.2,
-        "id": "c-los-angeles"
-    },
-    {
-        "nom": "Karachi",
-        "pays": "PK",
-        "population": 12130000,
-        "capitale": false,
-        "lon": 66.9881,
-        "lat": 24.8719,
-        "x": 1355.6,
-        "y": 303.9,
-        "id": "c-karachi"
-    },
-    {
-        "nom": "Cairo",
-        "pays": "EG",
-        "population": 11893000,
-        "capitale": true,
-        "lon": 31.248,
-        "lat": 30.0519,
-        "x": 1162.3,
-        "y": 267.6,
-        "id": "c-cairo"
-    },
-    {
-        "nom": "Rio de Janeiro",
-        "pays": "BR",
-        "population": 11748000,
-        "capitale": false,
-        "lon": -43.2121,
-        "lat": -22.9073,
-        "x": 769,
-        "y": 656,
-        "id": "c-rio-de-janeiro"
-    },
-    {
-        "nom": "Ōsaka",
-        "pays": "JP",
-        "population": 11294000,
-        "capitale": false,
-        "lon": 135.5038,
-        "lat": 34.6911,
-        "x": 1688,
-        "y": 235.9,
-        "id": "c-ōsaka"
-    },
-    {
-        "nom": "Beijing",
-        "pays": "CN",
-        "population": 11106000,
-        "capitale": true,
-        "lon": 116.3942,
-        "lat": 39.9017,
-        "x": 1573.5,
-        "y": 201.4,
-        "id": "c-beijing"
-    },
-    {
-        "nom": "Manila",
-        "pays": "PH",
-        "population": 11100000,
-        "capitale": true,
-        "lon": 120.9803,
-        "lat": 14.6061,
-        "x": 1661.7,
-        "y": 378.3,
-        "id": "c-manila"
-    },
-    {
-        "nom": "Moscow",
-        "pays": "RU",
-        "population": 10452000,
-        "capitale": true,
-        "lon": 37.6136,
-        "lat": 55.7541,
-        "x": 1164,
-        "y": 106.9,
-        "id": "c-moscow"
-    },
-    {
-        "nom": "Istanbul",
-        "pays": "TR",
-        "population": 10061000,
-        "capitale": false,
-        "lon": 28.9743,
-        "lat": 41.0176,
-        "x": 1141.7,
-        "y": 194.3,
-        "id": "c-istanbul"
-    },
-    {
-        "nom": "Paris",
-        "pays": "FR",
-        "population": 9904000,
-        "capitale": true,
-        "lon": 2.353,
-        "lat": 48.8581,
-        "x": 1010.9,
-        "y": 145.8,
-        "id": "c-paris"
-    },
-    {
-        "nom": "Seoul",
-        "pays": "KR",
-        "population": 9796000,
-        "capitale": true,
-        "lon": 126.9978,
-        "lat": 37.5683,
-        "x": 1634.6,
-        "y": 216.7,
-        "id": "c-seoul"
-    },
-    {
-        "nom": "Lagos",
-        "pays": "NG",
-        "population": 9466000,
-        "capitale": false,
-        "lon": 3.3896,
-        "lat": 6.4452,
-        "x": 1018.8,
-        "y": 438.8,
-        "id": "c-lagos"
-    },
-    {
-        "nom": "Jakarta",
-        "pays": "ID",
-        "population": 9125000,
-        "capitale": true,
-        "lon": 106.8275,
-        "lat": -6.1725,
-        "x": 1591.8,
-        "y": 533.2,
-        "id": "c-jakarta"
-    },
-    {
-        "nom": "Chicago",
-        "pays": "US",
-        "population": 8990000,
-        "capitale": false,
-        "lon": -87.6352,
-        "lat": 41.848,
-        "x": 573.6,
-        "y": 188.9,
-        "id": "c-chicago"
-    },
-    {
-        "nom": "Guangzhou",
-        "pays": "CN",
-        "population": 8829000,
-        "capitale": false,
-        "lon": 113.2618,
-        "lat": 23.1247,
-        "x": 1604.9,
-        "y": 316.4,
-        "id": "c-guangzhou"
-    },
-    {
-        "nom": "London",
-        "pays": "GB",
-        "population": 8567000,
-        "capitale": true,
-        "lon": -0.1187,
-        "lat": 51.5019,
-        "x": 999.5,
-        "y": 130.5,
-        "id": "c-london"
-    },
-    {
-        "nom": "Lima",
-        "pays": "PE",
-        "population": 8012000,
-        "capitale": true,
-        "lon": -77.052,
-        "lat": -12.0461,
-        "x": 576.4,
-        "y": 576.8,
-        "id": "c-lima"
-    },
-    {
-        "nom": "Tehran",
-        "pays": "IR",
-        "population": 7873000,
-        "capitale": true,
-        "lon": 51.4224,
-        "lat": 35.6739,
-        "x": 1259.7,
-        "y": 229.3,
-        "id": "c-tehran"
-    },
-    {
-        "nom": "Kinshasa",
-        "pays": "CD",
-        "population": 7843000,
-        "capitale": true,
-        "lon": 15.313,
-        "lat": -4.3278,
-        "x": 1085,
-        "y": 519.4,
-        "id": "c-kinshasa"
-    },
-    {
-        "nom": "Bogota",
-        "pays": "CO",
-        "population": 7772000,
-        "capitale": true,
-        "lon": -74.0853,
-        "lat": 4.5984,
-        "x": 589,
-        "y": 452.6,
-        "id": "c-bogota"
-    },
-    {
-        "nom": "Shenzhen",
-        "pays": "CN",
-        "population": 7581000,
-        "capitale": false,
-        "lon": 114.0612,
-        "lat": 22.5481,
-        "x": 1610.4,
-        "y": 320.5,
-        "id": "c-shenzhen"
-    },
-    {
-        "nom": "Wuhan",
-        "pays": "CN",
-        "population": 7243000,
-        "capitale": false,
-        "lon": 114.2681,
-        "lat": 30.582,
-        "x": 1592.2,
-        "y": 263.9,
-        "id": "c-wuhan"
-    },
-    {
-        "nom": "Hong Kong",
-        "pays": "HK",
-        "population": 7206000,
-        "capitale": false,
-        "lon": 114.1831,
-        "lat": 22.3069,
-        "x": 1611.5,
-        "y": 322.3,
-        "id": "c-hong-kong"
-    },
-    {
-        "nom": "Tianjin",
-        "pays": "CN",
-        "population": 7180000,
-        "capitale": false,
-        "lon": 117.1966,
-        "lat": 39.0828,
-        "x": 1580.3,
-        "y": 206.8,
-        "id": "c-tianjin"
-    },
-    {
-        "nom": "Chennai",
-        "pays": "IN",
-        "population": 7163000,
-        "capitale": false,
-        "lon": 80.2781,
-        "lat": 13.0919,
-        "x": 1440.4,
-        "y": 389.5,
-        "id": "c-chennai"
-    },
-    {
-        "nom": "Taipei",
-        "pays": "TW",
-        "population": 6900273,
-        "capitale": true,
-        "lon": 121.5683,
-        "lat": 25.0358,
-        "x": 1644.9,
-        "y": 302.8,
-        "id": "c-taipei"
-    },
-    {
-        "nom": "Bengaluru",
-        "pays": "IN",
-        "population": 6787000,
-        "capitale": false,
-        "lon": 77.5581,
-        "lat": 12.9719,
-        "x": 1425.6,
-        "y": 390.3,
-        "id": "c-bengaluru"
-    },
-    {
-        "nom": "Bangkok",
-        "pays": "TH",
-        "population": 6704000,
-        "capitale": true,
-        "lon": 100.5147,
-        "lat": 13.7519,
-        "x": 1550.8,
-        "y": 384.6,
-        "id": "c-bangkok"
-    },
-    {
-        "nom": "Lahore",
-        "pays": "PK",
-        "population": 6577000,
-        "capitale": false,
-        "lon": 74.3481,
-        "lat": 31.5619,
-        "x": 1383.5,
-        "y": 257.2,
-        "id": "c-lahore"
-    },
-    {
-        "nom": "Chongqing",
-        "pays": "CN",
-        "population": 6461000,
-        "capitale": false,
-        "lon": 106.593,
-        "lat": 29.5669,
-        "x": 1555,
-        "y": 270.9,
-        "id": "c-chongqing"
-    },
-    {
-        "nom": "Hyderabad",
-        "pays": "IN",
-        "population": 6376000,
-        "capitale": false,
-        "lon": 78.478,
-        "lat": 17.4019,
-        "x": 1426.4,
-        "y": 357.8,
-        "id": "c-hyderabad"
-    },
-    {
-        "nom": "Amaravati",
-        "pays": "IN",
-        "population": 5800000,
-        "capitale": false,
-        "lon": 80.5243,
-        "lat": 16.5337,
-        "x": 1438.5,
-        "y": 364.2,
-        "id": "c-amaravati"
-    },
-    {
-        "nom": "Santiago",
-        "pays": "CL",
-        "population": 5720000,
-        "capitale": true,
-        "lon": -70.6505,
-        "lat": -33.4402,
-        "x": 638.9,
-        "y": 729.7,
-        "id": "c-santiago"
-    },
-    {
-        "nom": "Miami",
-        "pays": "US",
-        "population": 5585000,
-        "capitale": false,
-        "lon": -80.2261,
-        "lat": 25.7896,
-        "x": 575.7,
-        "y": 297.4,
-        "id": "c-miami"
-    },
-    {
-        "nom": "Belo Horizonte",
-        "pays": "BR",
-        "population": 5575000,
-        "capitale": false,
-        "lon": -43.9169,
-        "lat": -19.9131,
-        "x": 763,
-        "y": 634.5,
-        "id": "c-belo-horizonte"
-    },
-    {
-        "nom": "Madrid",
-        "pays": "ES",
-        "population": 5567000,
-        "capitale": true,
-        "lon": -3.6853,
-        "lat": 40.402,
-        "x": 981.9,
-        "y": 198.2,
-        "id": "c-madrid"
-    },
-    {
-        "nom": "Philadelphia",
-        "pays": "US",
-        "population": 5492000,
-        "capitale": false,
-        "lon": -75.1798,
-        "lat": 39.9459,
-        "x": 629.7,
-        "y": 201.2,
-        "id": "c-philadelphia"
-    },
-    {
-        "nom": "Ahmedabad",
-        "pays": "IN",
-        "population": 5375000,
-        "capitale": false,
-        "lon": 72.5781,
-        "lat": 23.032,
-        "x": 1387.8,
-        "y": 317.1,
-        "id": "c-ahmedabad"
-    },
-    {
-        "nom": "Ho Chi Minh City",
-        "pays": "VN",
-        "population": 5314000,
-        "capitale": false,
-        "lon": 106.703,
-        "lat": 10.7621,
-        "x": 1587.8,
-        "y": 406.7,
-        "id": "c-ho-chi-minh-city"
-    },
-    {
-        "nom": "Toronto",
-        "pays": "CA",
-        "population": 5213000,
-        "capitale": false,
-        "lon": -79.3895,
-        "lat": 43.6646,
-        "x": 618.4,
-        "y": 177.5,
-        "id": "c-toronto"
-    },
-    {
-        "nom": "Singapore",
-        "pays": "SG",
-        "population": 5183700,
-        "capitale": true,
-        "lon": 103.8539,
-        "lat": 1.295,
-        "x": 1576.9,
-        "y": 477.3,
-        "id": "c-singapore"
-    },
-    {
-        "nom": "Luanda",
-        "pays": "AO",
-        "population": 5172900,
-        "capitale": true,
-        "lon": 13.2325,
-        "lat": -8.8363,
-        "x": 1073.1,
-        "y": 553,
-        "id": "c-luanda"
-    },
-    {
-        "nom": "Baghdad",
-        "pays": "IQ",
-        "population": 5054000,
-        "capitale": true,
-        "lon": 44.3919,
-        "lat": 33.3406,
-        "x": 1227,
-        "y": 245,
-        "id": "c-baghdad"
-    },
-    {
-        "nom": "Barcelona",
-        "pays": "ES",
-        "population": 4920000,
-        "capitale": false,
-        "lon": 2.1814,
-        "lat": 41.3852,
-        "x": 1010.6,
-        "y": 191.9,
-        "id": "c-barcelona"
-    },
-    {
-        "nom": "Dallas",
-        "pays": "US",
-        "population": 4798000,
-        "capitale": false,
-        "lon": -96.7947,
-        "lat": 32.772,
-        "x": 503.6,
-        "y": 248.9,
-        "id": "c-dallas"
-    },
-    {
-        "nom": "Shenyeng",
-        "pays": "CN",
-        "population": 4787000,
-        "capitale": false,
-        "lon": 123.448,
-        "lat": 41.8069,
-        "x": 1600.8,
-        "y": 189.2,
-        "id": "c-shenyeng"
-    },
-    {
-        "nom": "Khartoum",
-        "pays": "SD",
-        "population": 4754000,
-        "capitale": true,
-        "lon": 32.5322,
-        "lat": 15.59,
-        "x": 1177.5,
-        "y": 371.1,
-        "id": "c-khartoum"
-    },
-    {
-        "nom": "Pune",
-        "pays": "IN",
-        "population": 4672000,
-        "capitale": false,
-        "lon": 73.8519,
-        "lat": 18.5164,
-        "x": 1400.1,
-        "y": 349.7,
-        "id": "c-pune"
-    },
-    {
-        "nom": "Sydney",
-        "pays": "AU",
-        "population": 4630000,
-        "capitale": false,
-        "lon": 151.2125,
-        "lat": -33.8714,
-        "x": 1771.1,
-        "y": 732.6,
-        "id": "c-sydney"
-    },
-    {
-        "nom": "St.  Petersburg",
-        "pays": "RU",
-        "population": 4553000,
-        "capitale": false,
-        "lon": 30.3141,
-        "lat": 59.941,
-        "x": 1126.9,
-        "y": 85.2,
-        "id": "c-st.--petersburg"
-    },
-    {
-        "nom": "Chattogram",
-        "pays": "BD",
-        "population": 4529000,
-        "capitale": false,
-        "lon": 91.798,
-        "lat": 22.3319,
-        "x": 1491.6,
-        "y": 322.1,
-        "id": "c-chattogram"
-    },
-    {
-        "nom": "Dongguan",
-        "pays": "CN",
-        "population": 4528000,
-        "capitale": false,
-        "lon": 113.7505,
-        "lat": 23.0215,
-        "x": 1607.8,
-        "y": 317.1,
-        "id": "c-dongguan"
-    },
-    {
-        "nom": "Atlanta",
-        "pays": "US",
-        "population": 4506000,
-        "capitale": false,
-        "lon": -84.3676,
-        "lat": 33.7395,
-        "x": 569.5,
-        "y": 242.3,
-        "id": "c-atlanta"
-    },
-    {
-        "nom": "Boston",
-        "pays": "US",
-        "population": 4467000,
-        "capitale": false,
-        "lon": -71.072,
-        "lat": 42.3319,
-        "x": 655.3,
-        "y": 185.9,
-        "id": "c-boston"
-    },
-    {
-        "nom": "Riyadh",
-        "pays": "SA",
-        "population": 4465000,
-        "capitale": true,
-        "lon": 46.7205,
-        "lat": 24.6345,
-        "x": 1248.2,
-        "y": 305.6,
-        "id": "c-riyadh"
-    },
-    {
-        "nom": "Houston",
-        "pays": "US",
-        "population": 4459000,
-        "capitale": false,
-        "lon": -95.3484,
-        "lat": 29.7413,
-        "x": 503.9,
-        "y": 269.7,
-        "id": "c-houston"
-    },
-    {
-        "nom": "Hanoi",
-        "pays": "VN",
-        "population": 4378000,
-        "capitale": true,
-        "lon": 105.8481,
-        "lat": 21.0353,
-        "x": 1569.2,
-        "y": 331.4,
-        "id": "c-hanoi"
-    },
-    {
-        "nom": "Washington, D.C.",
-        "pays": "US",
-        "population": 4338000,
-        "capitale": true,
-        "lon": -77.0114,
-        "lat": 38.9015,
-        "x": 618.2,
-        "y": 207.9,
-        "id": "c-washington,-d.c."
-    },
-    {
-        "nom": "Guadalajara",
-        "pays": "MX",
-        "population": 4198000,
-        "capitale": false,
-        "lon": -103.332,
-        "lat": 20.672,
-        "x": 443.7,
-        "y": 334,
-        "id": "c-guadalajara"
-    },
-    {
-        "nom": "Melbourne",
-        "pays": "AU",
-        "population": 4170000,
-        "capitale": false,
-        "lon": 144.9731,
-        "lat": -37.8181,
-        "x": 1723.3,
-        "y": 759,
-        "id": "c-melbourne"
-    },
-    {
-        "nom": "Alexandria",
-        "pays": "EG",
-        "population": 4165000,
-        "capitale": false,
-        "lon": 29.948,
-        "lat": 31.202,
-        "x": 1154.8,
-        "y": 259.6,
-        "id": "c-alexandria"
-    },
-    {
-        "nom": "Chengdu",
-        "pays": "CN",
-        "population": 4123000,
-        "capitale": false,
-        "lon": 104.0681,
-        "lat": 30.6719,
-        "x": 1539.1,
-        "y": 263.3,
-        "id": "c-chengdu"
-    },
-    {
-        "nom": "Detroit",
-        "pays": "US",
-        "population": 4101000,
-        "capitale": false,
-        "lon": -83.0513,
-        "lat": 42.3336,
-        "x": 597.2,
-        "y": 185.9,
-        "id": "c-detroit"
-    },
-    {
-        "nom": "Yangon",
-        "pays": "MM",
-        "population": 4088000,
-        "capitale": false,
-        "lon": 96.1647,
-        "lat": 16.7853,
-        "x": 1523.3,
-        "y": 362.3,
-        "id": "c-yangon"
-    },
-    {
-        "nom": "Xian",
-        "pays": "CN",
-        "population": 4009000,
-        "capitale": false,
-        "lon": 108.8931,
-        "lat": 34.277,
-        "x": 1554.1,
-        "y": 238.7,
-        "id": "c-xian"
-    },
-    {
-        "nom": "Porto Alegre",
-        "pays": "BR",
-        "population": 3917000,
-        "capitale": false,
-        "lon": -51.202,
-        "lat": -30.0481,
-        "x": 734,
-        "y": 706.4,
-        "id": "c-porto-alegre"
-    },
-    {
-        "nom": "Surat",
-        "pays": "IN",
-        "population": 3842000,
-        "capitale": false,
-        "lon": 72.8381,
-        "lat": 21.2019,
-        "x": 1391.5,
-        "y": 330.2,
-        "id": "c-surat"
-    },
-    {
-        "nom": "Abidjan",
-        "pays": "CI",
-        "population": 3802000,
-        "capitale": true,
-        "lon": -4.0202,
-        "lat": 5.3231,
-        "x": 977.7,
-        "y": 447.2,
-        "id": "c-abidjan"
-    },
-    {
-        "nom": "Brasília",
-        "pays": "BR",
-        "population": 3716996,
-        "capitale": true,
-        "lon": -47.918,
-        "lat": -15.7814,
-        "x": 738.6,
-        "y": 604.3,
-        "id": "c-brasília"
-    },
-    {
-        "nom": "Ankara",
-        "pays": "TR",
-        "population": 3716000,
-        "capitale": true,
-        "lon": 32.8624,
-        "lat": 39.9292,
-        "x": 1161.9,
-        "y": 201.3,
-        "id": "c-ankara"
-    },
-    {
-        "nom": "Monterrey",
-        "pays": "MX",
-        "population": 3712000,
-        "capitale": false,
-        "lon": -100.3319,
-        "lat": 25.6719,
-        "x": 469.1,
-        "y": 298.3,
-        "id": "c-monterrey"
-    },
-    {
-        "nom": "Nanjing",
-        "pays": "CN",
-        "population": 3679000,
-        "capitale": false,
-        "lon": 118.778,
-        "lat": 32.052,
-        "x": 1611.3,
-        "y": 253.8,
-        "id": "c-nanjing"
-    },
-    {
-        "nom": "Montréal",
-        "pays": "CA",
-        "population": 3678000,
-        "capitale": false,
-        "lon": -73.5852,
-        "lat": 45.5019,
-        "x": 650.9,
-        "y": 166.1,
-        "id": "c-montréal"
-    },
-    {
-        "nom": "Guiyang",
-        "pays": "CN",
-        "population": 3662000,
-        "capitale": false,
-        "lon": 106.7181,
-        "lat": 26.582,
-        "x": 1562.7,
-        "y": 291.8,
-        "id": "c-guiyang"
-    },
-    {
-        "nom": "Recife",
-        "pays": "BR",
-        "population": 3651000,
-        "capitale": false,
-        "lon": -34.9088,
-        "lat": -8.0605,
-        "x": 807,
-        "y": 547.2,
-        "id": "c-recife"
-    },
-    {
-        "nom": "Harbin",
-        "pays": "CN",
-        "population": 3621000,
-        "capitale": false,
-        "lon": 126.648,
-        "lat": 45.7519,
-        "x": 1599.7,
-        "y": 164.6,
-        "id": "c-harbin"
-    },
-    {
-        "nom": "Fortaleza",
-        "pays": "BR",
-        "population": 3602319,
-        "capitale": false,
-        "lon": -38.5819,
-        "lat": -3.7481,
-        "x": 785.9,
-        "y": 515,
-        "id": "c-fortaleza"
-    },
-    {
-        "nom": "Ürümqi",
-        "pays": "CN",
-        "population": 3575000,
-        "capitale": false,
-        "lon": 87.5731,
-        "lat": 43.807,
-        "x": 1420.5,
-        "y": 176.6,
-        "id": "c-ürümqi"
-    },
-    {
-        "nom": "Phoenix",
-        "pays": "US",
-        "population": 3551000,
-        "capitale": false,
-        "lon": -112.0674,
-        "lat": 33.4483,
-        "x": 427.3,
-        "y": 244.3,
-        "id": "c-phoenix"
-    },
-    {
-        "nom": "Salvador",
-        "pays": "BR",
-        "population": 3484000,
-        "capitale": false,
-        "lon": -38.4819,
-        "lat": -12.968,
-        "x": 788.8,
-        "y": 583.6,
-        "id": "c-salvador"
-    },
-    {
-        "nom": "Busan",
-        "pays": "KR",
-        "population": 3480000,
-        "capitale": false,
-        "lon": 129.0081,
-        "lat": 35.097,
-        "x": 1653.6,
-        "y": 233.1,
-        "id": "c-busan"
-    },
-    {
-        "nom": "San Francisco",
-        "pays": "US",
-        "population": 3450000,
-        "capitale": false,
-        "lon": -122.3996,
-        "lat": 37.7843,
-        "x": 389.2,
-        "y": 215.3,
-        "id": "c-san-francisco"
-    },
-    {
-        "nom": "Johannesburg",
-        "pays": "ZA",
-        "population": 3435000,
-        "capitale": false,
-        "lon": 28.0281,
-        "lat": -26.1681,
-        "x": 1148,
-        "y": 679.2,
-        "id": "c-johannesburg"
-    },
-    {
-        "nom": "Berlin",
-        "pays": "DE",
-        "population": 3406000,
-        "capitale": true,
-        "lon": 13.3996,
-        "lat": 52.5238,
-        "x": 1060.1,
-        "y": 124.7,
-        "id": "c-berlin"
-    },
-    {
-        "nom": "Algiers",
-        "pays": "DZ",
-        "population": 3354000,
-        "capitale": true,
-        "lon": 3.0486,
-        "lat": 36.765,
-        "x": 1015.3,
-        "y": 222,
-        "id": "c-algiers"
-    },
-    {
-        "nom": "Rome",
-        "pays": "IT",
-        "population": 3339000,
-        "capitale": true,
-        "lon": 12.4813,
-        "lat": 41.8979,
-        "x": 1060.7,
-        "y": 188.6,
-        "id": "c-rome"
-    },
-    {
-        "nom": "Pyongyang",
-        "pays": "KP",
-        "population": 3300000,
-        "capitale": true,
-        "lon": 125.7527,
-        "lat": 39.0214,
-        "x": 1622.9,
-        "y": 207.2,
-        "id": "c-pyongyang"
-    },
-    {
-        "nom": "Medellín",
-        "pays": "CO",
-        "population": 3297000,
-        "capitale": false,
-        "lon": -75.577,
-        "lat": 6.2769,
-        "x": 581.3,
-        "y": 440.1,
-        "id": "c-medellín"
-    },
-    {
-        "nom": "Kabul",
-        "pays": "AF",
-        "population": 3277000,
-        "capitale": true,
-        "lon": 69.1813,
-        "lat": 34.5186,
-        "x": 1351.6,
-        "y": 237,
-        "id": "c-kabul"
-    },
-    {
-        "nom": "Athens",
-        "pays": "GR",
-        "population": 3242000,
-        "capitale": true,
-        "lon": 23.7314,
-        "lat": 37.9853,
-        "x": 1118.3,
-        "y": 213.9,
-        "id": "c-athens"
-    },
-    {
-        "nom": "Nagoya",
-        "pays": "JP",
-        "population": 3230000,
-        "capitale": false,
-        "lon": 136.913,
-        "lat": 35.1569,
-        "x": 1693.5,
-        "y": 232.7,
-        "id": "c-nagoya"
-    },
-    {
-        "nom": "Cape Town",
-        "pays": "ZA",
-        "population": 3215000,
-        "capitale": true,
-        "lon": 18.433,
-        "lat": -33.9181,
-        "x": 1094,
-        "y": 732.9,
-        "id": "c-cape-town"
-    },
-    {
-        "nom": "Changchun",
-        "pays": "CN",
-        "population": 3183000,
-        "capitale": false,
-        "lon": 125.338,
-        "lat": 43.867,
-        "x": 1601.6,
-        "y": 176.2,
-        "id": "c-changchun"
-    },
-    {
-        "nom": "Casablanca",
-        "pays": "MA",
-        "population": 3181000,
-        "capitale": false,
-        "lon": -7.6183,
-        "lat": 33.6019,
-        "x": 961.1,
-        "y": 243.2,
-        "id": "c-casablanca"
-    },
-    {
-        "nom": "Dalian",
-        "pays": "CN",
-        "population": 3167000,
-        "capitale": false,
-        "lon": 121.6279,
-        "lat": 38.9248,
-        "x": 1602.9,
-        "y": 207.8,
-        "id": "c-dalian"
-    },
-    {
-        "nom": "Kanpur",
-        "pays": "IN",
-        "population": 3162000,
-        "capitale": false,
-        "lon": 80.318,
-        "lat": 26.4619,
-        "x": 1423.7,
-        "y": 292.7,
-        "id": "c-kanpur"
-    },
-    {
-        "nom": "Kano",
-        "pays": "NG",
-        "population": 3140000,
-        "capitale": false,
-        "lon": 8.5181,
-        "lat": 12.0019,
-        "x": 1046.8,
-        "y": 397.5,
-        "id": "c-kano"
-    },
-    {
-        "nom": "Tel Aviv",
-        "pays": "IL",
-        "population": 3112000,
-        "capitale": false,
-        "lon": 34.7681,
-        "lat": 32.0819,
-        "x": 1178.9,
-        "y": 253.6,
-        "id": "c-tel-aviv"
-    },
-    {
-        "nom": "Addis Ababa",
-        "pays": "ET",
-        "population": 3100000,
-        "capitale": true,
-        "lon": 38.6981,
-        "lat": 9.0353,
-        "x": 1213.7,
-        "y": 419.5,
-        "id": "c-addis-ababa"
-    },
-    {
-        "nom": "Curitiba",
-        "pays": "BR",
-        "population": 3084000,
-        "capitale": false,
-        "lon": -49.3219,
-        "lat": -25.4181,
-        "x": 738.8,
-        "y": 673.9,
-        "id": "c-curitiba"
-    },
-    {
-        "nom": "Seattle",
-        "pays": "US",
-        "population": 3074000,
-        "capitale": false,
-        "lon": -122.3153,
-        "lat": 47.6004,
-        "x": 428.7,
-        "y": 153.3,
-        "id": "c-seattle"
-    },
-    {
-        "nom": "Zibo",
-        "pays": "CN",
-        "population": 3061000,
-        "capitale": false,
-        "lon": 117.9965,
-        "lat": 36.8214,
-        "x": 1592.1,
-        "y": 221.6,
-        "id": "c-zibo"
-    },
-    {
-        "nom": "Jeddah",
-        "pays": "SA",
-        "population": 3012000,
-        "capitale": false,
-        "lon": 39.2173,
-        "lat": 21.5188,
-        "x": 1210.6,
-        "y": 327.9,
-        "id": "c-jeddah"
-    },
-    {
-        "nom": "Nairobi",
-        "pays": "KE",
-        "population": 3010000,
-        "capitale": true,
-        "lon": 36.8147,
-        "lat": -1.2814,
-        "x": 1204.5,
-        "y": 496.6,
-        "id": "c-nairobi"
-    },
-    {
-        "nom": "Hangzhou",
-        "pays": "CN",
-        "population": 3007000,
-        "capitale": false,
-        "lon": 120.1681,
-        "lat": 30.2519,
-        "x": 1623.7,
-        "y": 266.2,
-        "id": "c-hangzhou"
-    },
-    {
-        "nom": "Caracas",
-        "pays": "VE",
-        "population": 2985000,
-        "capitale": true,
-        "lon": -66.919,
-        "lat": 10.5029,
-        "x": 631.2,
-        "y": 408.6,
-        "id": "c-caracas"
-    },
-    {
-        "nom": "Milan",
-        "pays": "IT",
-        "population": 2945000,
-        "capitale": false,
-        "lon": 9.2031,
-        "lat": 45.4719,
-        "x": 1043.7,
-        "y": 166.3,
-        "id": "c-milan"
-    },
-    {
-        "nom": "Kunming",
-        "pays": "CN",
-        "population": 2931000,
-        "capitale": false,
-        "lon": 102.6974,
-        "lat": 25.0429,
-        "x": 1544.7,
-        "y": 302.7,
-        "id": "c-kunming"
-    },
-    {
-        "nom": "Dar es Salaam",
-        "pays": "TZ",
-        "population": 2930000,
-        "capitale": true,
-        "lon": 39.2664,
-        "lat": -6.7981,
-        "x": 1217.4,
-        "y": 537.8,
-        "id": "c-dar-es-salaam"
-    },
-    {
-        "nom": "Jaipur",
-        "pays": "IN",
-        "population": 2917000,
-        "capitale": false,
-        "lon": 75.808,
-        "lat": 26.9231,
-        "x": 1399.2,
-        "y": 289.4,
-        "id": "c-jaipur"
-    },
-    {
-        "nom": "San Diego",
-        "pays": "US",
-        "population": 2916000,
-        "capitale": false,
-        "lon": -117.1509,
-        "lat": 32.7189,
-        "x": 399.1,
-        "y": 249.2,
-        "id": "c-san-diego"
-    },
-    {
-        "nom": "Taiyuan",
-        "pays": "CN",
-        "population": 2913000,
-        "capitale": false,
-        "lon": 112.5431,
-        "lat": 37.877,
-        "x": 1561.3,
-        "y": 214.7,
-        "id": "c-taiyuan"
-    },
-    {
-        "nom": "Frankfurt",
-        "pays": "DE",
-        "population": 2895000,
-        "capitale": false,
-        "lon": 8.675,
-        "lat": 50.1,
-        "x": 1039.7,
-        "y": 138.6,
-        "id": "c-frankfurt"
-    },
-    {
-        "nom": "Qingdao",
-        "pays": "CN",
-        "population": 2866000,
-        "capitale": false,
-        "lon": 120.3281,
-        "lat": 36.0919,
-        "x": 1606.3,
-        "y": 226.5,
-        "id": "c-qingdao"
-    },
-    {
-        "nom": "Surabaya",
-        "pays": "ID",
-        "population": 2845000,
-        "capitale": false,
-        "lon": 112.7489,
-        "lat": -7.2473,
-        "x": 1624,
-        "y": 541.2,
-        "id": "c-surabaya"
-    },
-    {
-        "nom": "Lisbon",
-        "pays": "PT",
-        "population": 2812000,
-        "capitale": true,
-        "lon": -9.1468,
-        "lat": 38.7247,
-        "x": 954.6,
-        "y": 209.1,
-        "id": "c-lisbon"
-    },
-    {
-        "nom": "Jinan",
-        "pays": "CN",
-        "population": 2798000,
-        "capitale": false,
-        "lon": 116.9931,
-        "lat": 36.6769,
-        "x": 1587.6,
-        "y": 222.6,
-        "id": "c-jinan"
-    },
-    {
-        "nom": "Fukuoka",
-        "pays": "JP",
-        "population": 2792000,
-        "capitale": false,
-        "lon": 130.4081,
-        "lat": 33.597,
-        "x": 1666,
-        "y": 243.3,
-        "id": "c-fukuoka"
-    },
-    {
-        "nom": "Campinas",
-        "pays": "BR",
-        "population": 2791000,
-        "capitale": false,
-        "lon": -47.0559,
-        "lat": -22.9079,
-        "x": 748.5,
-        "y": 656,
-        "id": "c-campinas"
-    },
-    {
-        "nom": "Kaohsiung",
-        "pays": "TW",
-        "population": 2769072,
-        "capitale": false,
-        "lon": 120.2666,
-        "lat": 22.6333,
-        "x": 1643.4,
-        "y": 319.9,
-        "id": "c-kaohsiung"
-    },
-    {
-        "nom": "Aleppo",
-        "pays": "SY",
-        "population": 2738000,
-        "capitale": false,
-        "lon": 37.1681,
-        "lat": 36.2319,
-        "x": 1187.1,
-        "y": 225.6,
-        "id": "c-aleppo"
-    },
-    {
-        "nom": "Durban",
-        "pays": "ZA",
-        "population": 2729000,
-        "capitale": false,
-        "lon": 31.0109,
-        "lat": -29.8607,
-        "x": 1161.3,
-        "y": 705.1,
-        "id": "c-durban"
-    },
-    {
-        "nom": "Kyiv",
-        "pays": "UA",
-        "population": 2709000,
-        "capitale": true,
-        "lon": 30.5147,
-        "lat": 50.4353,
-        "x": 1139.3,
-        "y": 136.6,
-        "id": "c-kyiv"
-    },
-    {
-        "nom": "Lucknow",
-        "pays": "IN",
-        "population": 2695000,
-        "capitale": false,
-        "lon": 80.9131,
-        "lat": 26.857,
-        "x": 1426.2,
-        "y": 289.9,
-        "id": "c-lucknow"
-    },
-    {
-        "nom": "Zhengzhou",
-        "pays": "CN",
-        "population": 2636000,
-        "capitale": false,
-        "lon": 113.6631,
-        "lat": 34.7569,
-        "x": 1576.9,
-        "y": 235.4,
-        "id": "c-zhengzhou"
-    },
-    {
-        "nom": "Taichung",
-        "pays": "TW",
-        "population": 2629323,
-        "capitale": false,
-        "lon": 120.6817,
-        "lat": 24.1521,
-        "x": 1642.2,
-        "y": 309.1,
-        "id": "c-taichung"
-    },
-    {
-        "nom": "Ibadan",
-        "pays": "NG",
-        "population": 2628000,
-        "capitale": false,
-        "lon": 3.928,
-        "lat": 7.382,
-        "x": 1021.7,
-        "y": 431.8,
-        "id": "c-ibadan"
-    },
-    {
-        "nom": "Minneapolis",
-        "pays": "US",
-        "population": 2616000,
-        "capitale": false,
-        "lon": -93.2537,
-        "lat": 44.9819,
-        "x": 555.9,
-        "y": 169.3,
-        "id": "c-minneapolis"
-    },
-    {
-        "nom": "Fuzhou",
-        "pays": "CN",
-        "population": 2606000,
-        "capitale": false,
-        "lon": 119.2981,
-        "lat": 26.0819,
-        "x": 1630.3,
-        "y": 295.4,
-        "id": "c-fuzhou"
-    },
-    {
-        "nom": "Changsha",
-        "pays": "CN",
-        "population": 2604000,
-        "capitale": false,
-        "lon": 112.968,
-        "lat": 28.2019,
-        "x": 1591.7,
-        "y": 280.5,
-        "id": "c-changsha"
-    },
-    {
-        "nom": "Dakar",
-        "pays": "SN",
-        "population": 2604000,
-        "capitale": true,
-        "lon": -17.4751,
-        "lat": 14.7178,
-        "x": 904.4,
-        "y": 377.5,
-        "id": "c-dakar"
-    },
-    {
-        "nom": "İzmir",
-        "pays": "TR",
-        "population": 2587000,
-        "capitale": false,
-        "lon": 27.1498,
-        "lat": 38.4381,
-        "x": 1135,
-        "y": 211,
-        "id": "c-i̇zmir"
-    },
-    {
-        "nom": "Lanzhou",
-        "pays": "CN",
-        "population": 2561000,
-        "capitale": false,
-        "lon": 103.7901,
-        "lat": 36.058,
-        "x": 1523.1,
-        "y": 226.7,
-        "id": "c-lanzhou"
-    },
-    {
-        "nom": "Incheon",
-        "pays": "KR",
-        "population": 2550000,
-        "capitale": false,
-        "lon": 126.6403,
-        "lat": 37.4781,
-        "x": 1633.1,
-        "y": 217.3,
-        "id": "c-incheon"
-    },
-    {
-        "nom": "Sapporo",
-        "pays": "JP",
-        "population": 2544000,
-        "capitale": false,
-        "lon": 141.3381,
-        "lat": 43.0769,
-        "x": 1682.1,
-        "y": 181.2,
-        "id": "c-sapporo"
-    },
-    {
-        "nom": "Xiamen",
-        "pays": "CN",
-        "population": 2519000,
-        "capitale": false,
-        "lon": 118.0781,
-        "lat": 24.4519,
-        "x": 1627.7,
-        "y": 306.9,
-        "id": "c-xiamen"
-    },
-    {
-        "nom": "Guayaquil",
-        "pays": "EC",
-        "population": 2514000,
-        "capitale": false,
-        "lon": -79.922,
-        "lat": -2.2181,
-        "x": 556.1,
-        "y": 503.6,
-        "id": "c-guayaquil"
-    },
-    {
-        "nom": "George Town",
-        "pays": "MY",
-        "population": 2500000,
-        "capitale": false,
-        "lon": 100.3294,
-        "lat": 5.4136,
-        "x": 1556.2,
-        "y": 446.5,
-        "id": "c-george-town"
-    },
-    {
-        "nom": "San Juan",
-        "pays": "PR",
-        "population": 2478905,
-        "capitale": false,
-        "lon": -66.13,
-        "lat": 18.44,
-        "x": 641.7,
-        "y": 350.2,
-        "id": "c-san-juan"
-    },
-    {
-        "nom": "Mashhad",
-        "pays": "IR",
-        "population": 2469000,
-        "capitale": false,
-        "lon": 59.5681,
-        "lat": 36.272,
-        "x": 1299.9,
-        "y": 225.3,
-        "id": "c-mashhad"
-    },
-    {
-        "nom": "Damascus",
-        "pays": "SY",
-        "population": 2466000,
-        "capitale": true,
-        "lon": 36.2981,
-        "lat": 33.502,
-        "x": 1185.5,
-        "y": 243.9,
-        "id": "c-damascus"
-    },
-    {
-        "nom": "Nagpur",
-        "pays": "IN",
-        "population": 2454000,
-        "capitale": false,
-        "lon": 79.088,
-        "lat": 21.1719,
-        "x": 1425.1,
-        "y": 330.4,
-        "id": "c-nagpur"
-    },
-    {
-        "nom": "Jinxi",
-        "pays": "CN",
-        "population": 2426000,
-        "capitale": false,
-        "lon": 120.828,
-        "lat": 40.7523,
-        "x": 1592.1,
-        "y": 196,
-        "id": "c-jinxi"
-    },
-    {
-        "nom": "Shijiazhuang",
-        "pays": "CN",
-        "population": 2417000,
-        "capitale": false,
-        "lon": 114.478,
-        "lat": 38.052,
-        "x": 1570.4,
-        "y": 213.5,
-        "id": "c-shijiazhuang"
-    },
-    {
-        "nom": "Tunis",
-        "pays": "TN",
-        "population": 2412500,
-        "capitale": true,
-        "lon": 10.1797,
-        "lat": 36.8028,
-        "x": 1051.1,
-        "y": 221.8,
-        "id": "c-tunis"
-    },
-    {
-        "nom": "Vienna",
-        "pays": "AT",
-        "population": 2400000,
-        "capitale": true,
-        "lon": 16.3647,
-        "lat": 48.202,
-        "x": 1076.1,
-        "y": 149.7,
-        "id": "c-vienna"
-    },
-    {
-        "nom": "Jilin",
-        "pays": "CN",
-        "population": 2396000,
-        "capitale": false,
-        "lon": 126.5481,
-        "lat": 43.8519,
-        "x": 1607.5,
-        "y": 176.3,
-        "id": "c-jilin"
-    },
-    {
-        "nom": "Omdurman",
-        "pays": "SD",
-        "population": 2395159,
-        "capitale": false,
-        "lon": 32.48,
-        "lat": 15.6167,
-        "x": 1177.3,
-        "y": 370.9,
-        "id": "c-omdurman"
-    },
-    {
-        "nom": "Bandung",
-        "pays": "ID",
-        "population": 2394000,
-        "capitale": false,
-        "lon": 107.5681,
-        "lat": -6.9481,
-        "x": 1595.5,
-        "y": 538.9,
-        "id": "c-bandung"
-    },
-    {
-        "nom": "Wenzhou",
-        "pays": "CN",
-        "population": 2350000,
-        "capitale": false,
-        "lon": 120.6481,
-        "lat": 28.0219,
-        "x": 1632.4,
-        "y": 281.7,
-        "id": "c-wenzhou"
-    },
-    {
-        "nom": "Nanchang",
-        "pays": "CN",
-        "population": 2350000,
-        "capitale": false,
-        "lon": 115.8781,
-        "lat": 28.6819,
-        "x": 1605.7,
-        "y": 277.1,
-        "id": "c-nanchang"
-    },
-    {
-        "nom": "Tampa",
-        "pays": "US",
-        "population": 2314000,
-        "capitale": false,
-        "lon": -82.4606,
-        "lat": 27.9489,
-        "x": 567.6,
-        "y": 282.2,
-        "id": "c-tampa"
-    },
-    {
-        "nom": "Vancouver",
-        "pays": "CA",
-        "population": 2313328,
-        "capitale": false,
-        "lon": -123.1236,
-        "lat": 49.2754,
-        "x": 432.5,
-        "y": 143.4,
-        "id": "c-vancouver"
-    },
-    {
-        "nom": "Denver",
-        "pays": "US",
-        "population": 2313000,
-        "capitale": false,
-        "lon": -104.986,
-        "lat": 39.7411,
-        "x": 482.2,
-        "y": 202.5,
-        "id": "c-denver"
-    },
-    {
-        "nom": "Birmingham",
-        "pays": "GB",
-        "population": 2285000,
-        "capitale": false,
-        "lon": -1.9219,
-        "lat": 52.4769,
-        "x": 991.4,
-        "y": 124.9,
-        "id": "c-birmingham"
-    },
-    {
-        "nom": "Baltimore",
-        "pays": "US",
-        "population": 2255000,
-        "capitale": false,
-        "lon": -76.6146,
-        "lat": 39.2815,
-        "x": 621.1,
-        "y": 205.5,
-        "id": "c-baltimore"
-    },
-    {
-        "nom": "Cali",
-        "pays": "CO",
-        "population": 2254000,
-        "capitale": false,
-        "lon": -76.5019,
-        "lat": 3.4019,
-        "x": 575.3,
-        "y": 461.5,
-        "id": "c-cali"
-    },
-    {
-        "nom": "Sendai",
-        "pays": "JP",
-        "population": 2250000,
-        "capitale": false,
-        "lon": 140.8697,
-        "lat": 38.2684,
-        "x": 1701,
-        "y": 212.1,
-        "id": "c-sendai"
-    },
-    {
-        "nom": "Naples",
-        "pays": "IT",
-        "population": 2250000,
-        "capitale": false,
-        "lon": 14.2431,
-        "lat": 40.842,
-        "x": 1069.8,
-        "y": 195.4,
-        "id": "c-naples"
-    },
-    {
-        "nom": "Manchester",
-        "pays": "GB",
-        "population": 2230000,
-        "capitale": false,
-        "lon": -2.2487,
-        "lat": 53.4753,
-        "x": 990,
-        "y": 119.3,
-        "id": "c-manchester"
-    },
-    {
-        "nom": "St. Louis",
-        "pays": "US",
-        "population": 2199000,
-        "capitale": false,
-        "lon": -90.2419,
-        "lat": 38.637,
-        "x": 551.9,
-        "y": 209.7,
-        "id": "c-st.-louis"
-    },
-    {
-        "nom": "Puebla",
-        "pays": "MX",
-        "population": 2195000,
-        "capitale": false,
-        "lon": -98.2037,
-        "lat": 19.0326,
-        "x": 468.7,
-        "y": 345.9,
-        "id": "c-puebla"
-    },
-    {
-        "nom": "Tripoli",
-        "pays": "LY",
-        "population": 2189000,
-        "capitale": true,
-        "lon": 13.18,
-        "lat": 32.8925,
-        "x": 1067.5,
-        "y": 248.1,
-        "id": "c-tripoli"
-    },
-    {
-        "nom": "Tashkent",
-        "pays": "UZ",
-        "population": 2184000,
-        "capitale": true,
-        "lon": 69.2688,
-        "lat": 41.3038,
-        "x": 1338.3,
-        "y": 192.4,
-        "id": "c-tashkent"
-    },
-    {
-        "nom": "Nanchong",
-        "pays": "CN",
-        "population": 2174000,
-        "capitale": false,
-        "lon": 106.1281,
-        "lat": 30.7824,
-        "x": 1549.5,
-        "y": 262.5,
-        "id": "c-nanchong"
-    },
-    {
-        "nom": "Havana",
-        "pays": "CU",
-        "population": 2174000,
-        "capitale": true,
-        "lon": -82.3661,
-        "lat": 23.1339,
-        "x": 560.1,
-        "y": 316.3,
-        "id": "c-havana"
-    },
-    {
-        "nom": "Nanning",
-        "pays": "CN",
-        "population": 2167000,
-        "capitale": false,
-        "lon": 108.3181,
-        "lat": 22.8219,
-        "x": 1579.1,
-        "y": 318.6,
-        "id": "c-nanning"
-    },
-    {
-        "nom": "Belém",
-        "pays": "BR",
-        "population": 2167000,
-        "capitale": false,
-        "lon": -48.482,
-        "lat": -1.4481,
-        "x": 730.7,
-        "y": 497.8,
-        "id": "c-belém"
-    },
-    {
-        "nom": "Patna",
-        "pays": "IN",
-        "population": 2158000,
-        "capitale": false,
-        "lon": 85.1281,
-        "lat": 25.6269,
-        "x": 1450.5,
-        "y": 298.6,
-        "id": "c-patna"
-    },
-    {
-        "nom": "Santo Domingo",
-        "pays": "DO",
-        "population": 2154000,
-        "capitale": true,
-        "lon": -69.9297,
-        "lat": 18.4707,
-        "x": 621.1,
-        "y": 350,
-        "id": "c-santo-domingo"
-    },
-    {
-        "nom": "Zaozhuang",
-        "pays": "CN",
-        "population": 2145000,
-        "capitale": false,
-        "lon": 117.5681,
-        "lat": 34.8819,
-        "x": 1596.4,
-        "y": 234.6,
-        "id": "c-zaozhuang"
-    },
-    {
-        "nom": "Baku",
-        "pays": "AZ",
-        "population": 2122300,
-        "capitale": true,
-        "lon": 49.8603,
-        "lat": 40.3972,
-        "x": 1244.9,
-        "y": 198.2,
-        "id": "c-baku"
-    },
-    {
-        "nom": "Accra",
-        "pays": "GH",
-        "population": 2121000,
-        "capitale": true,
-        "lon": -0.2187,
-        "lat": 5.552,
-        "x": 998.8,
-        "y": 445.5,
-        "id": "c-accra"
-    },
-    {
-        "nom": "Yantai",
-        "pays": "CN",
-        "population": 2116000,
-        "capitale": false,
-        "lon": 121.3981,
-        "lat": 37.5324,
-        "x": 1606.7,
-        "y": 216.9,
-        "id": "c-yantai"
-    },
-    {
-        "nom": "Medan",
-        "pays": "ID",
-        "population": 2115000,
-        "capitale": false,
-        "lon": 98.6481,
-        "lat": 3.5819,
-        "x": 1547.5,
-        "y": 460.2,
-        "id": "c-medan"
-    },
-    {
-        "nom": "Santa Cruz",
-        "pays": "BO",
-        "population": 2102998,
-        "capitale": false,
-        "lon": -63.2279,
-        "lat": -17.752,
-        "x": 656.8,
-        "y": 618.7,
-        "id": "c-santa-cruz"
-    },
-    {
-        "nom": "Xuzhou",
-        "pays": "CN",
-        "population": 2091000,
-        "capitale": false,
-        "lon": 117.1781,
-        "lat": 34.282,
-        "x": 1596.3,
-        "y": 238.6,
-        "id": "c-xuzhou"
-    },
-    {
-        "nom": "Linyi",
-        "pays": "CN",
-        "population": 2082000,
-        "capitale": false,
-        "lon": 118.328,
-        "lat": 35.0819,
-        "x": 1599.6,
-        "y": 233.2,
-        "id": "c-linyi"
-    },
-    {
-        "nom": "Maracaibo",
-        "pays": "VE",
-        "population": 2072000,
-        "capitale": false,
-        "lon": -71.6619,
-        "lat": 10.7319,
-        "x": 605.2,
-        "y": 406.9,
-        "id": "c-maracaibo"
-    },
-    {
-        "nom": "Kuwait City",
-        "pays": "KW",
-        "population": 2063000,
-        "capitale": true,
-        "lon": 47.9764,
-        "lat": 29.3717,
-        "x": 1250,
-        "y": 272.3,
-        "id": "c-kuwait-city"
-    },
-    {
-        "nom": "Hiroshima",
-        "pays": "JP",
-        "population": 2045000,
-        "capitale": false,
-        "lon": 132.441,
-        "lat": 34.3898,
-        "x": 1673.6,
-        "y": 237.9,
-        "id": "c-hiroshima"
-    },
-    {
-        "nom": "Baotou",
-        "pays": "CN",
-        "population": 2036000,
-        "capitale": false,
-        "lon": 109.8201,
-        "lat": 40.6542,
-        "x": 1538.5,
-        "y": 196.6,
-        "id": "c-baotou"
-    },
-    {
-        "nom": "Hefei",
-        "pays": "CN",
-        "population": 2035000,
-        "capitale": false,
-        "lon": 117.2781,
-        "lat": 31.852,
-        "x": 1604.2,
-        "y": 255.2,
-        "id": "c-hefei"
-    },
-    {
-        "nom": "Indore",
-        "pays": "IN",
-        "population": 2026000,
-        "capitale": false,
-        "lon": 75.8631,
-        "lat": 22.717,
-        "x": 1405.8,
-        "y": 319.3,
-        "id": "c-indore"
-    },
-    {
-        "nom": "Goiânia",
-        "pays": "BR",
-        "population": 2022000,
-        "capitale": false,
-        "lon": -49.302,
-        "lat": -16.7181,
-        "x": 731.6,
-        "y": 611.2,
-        "id": "c-goiânia"
-    },
-    {
-        "nom": "Sanaa",
-        "pays": "YE",
-        "population": 2008000,
-        "capitale": true,
-        "lon": 44.2046,
-        "lat": 15.3567,
-        "x": 1241.4,
-        "y": 372.8,
-        "id": "c-sanaa"
-    },
-    {
-        "nom": "Port-au-Prince",
-        "pays": "HT",
-        "population": 1998000,
-        "capitale": true,
-        "lon": -72.338,
-        "lat": 18.543,
-        "x": 608.1,
-        "y": 349.5,
-        "id": "c-port-au-prince"
-    },
-    {
-        "nom": "Haiphong",
-        "pays": "VN",
-        "population": 1969000,
-        "capitale": false,
-        "lon": 106.6781,
-        "lat": 20.832,
-        "x": 1574.1,
-        "y": 332.9,
-        "id": "c-haiphong"
-    },
-    {
-        "nom": "Suzhou",
-        "pays": "CN",
-        "population": 1964000,
-        "capitale": false,
-        "lon": 116.9769,
-        "lat": 33.6381,
-        "x": 1597.2,
-        "y": 243,
-        "id": "c-suzhou"
-    },
-    {
-        "nom": "Nanyang",
-        "pays": "CN",
-        "population": 1944000,
-        "capitale": false,
-        "lon": 112.5281,
-        "lat": 33.0023,
-        "x": 1576.4,
-        "y": 247.3,
-        "id": "c-nanyang"
-    },
-    {
-        "nom": "Bucharest",
-        "pays": "RO",
-        "population": 1942000,
-        "capitale": true,
-        "lon": 26.098,
-        "lat": 44.4353,
-        "x": 1124.8,
-        "y": 172.7,
-        "id": "c-bucharest"
-    },
-    {
-        "nom": "Ningbo",
-        "pays": "CN",
-        "population": 1923000,
-        "capitale": false,
-        "lon": 121.5481,
-        "lat": 29.8819,
-        "x": 1632,
-        "y": 268.8,
-        "id": "c-ningbo"
-    },
-    {
-        "nom": "Douala",
-        "pays": "CM",
-        "population": 1906000,
-        "capitale": false,
-        "lon": 9.708,
-        "lat": 4.0624,
-        "x": 1053.9,
-        "y": 456.6,
-        "id": "c-douala"
-    },
-    {
-        "nom": "Cleveland",
-        "pays": "US",
-        "population": 1890000,
-        "capitale": false,
-        "lon": -81.6969,
-        "lat": 41.4719,
-        "x": 601.5,
-        "y": 191.3,
-        "id": "c-cleveland"
-    },
-    {
-        "nom": "Portland",
-        "pays": "US",
-        "population": 1875000,
-        "capitale": false,
-        "lon": -122.6819,
-        "lat": 45.522,
-        "x": 418.1,
-        "y": 166,
-        "id": "c-portland"
-    },
-    {
-        "nom": "Asunción",
-        "pays": "PY",
-        "population": 1870000,
-        "capitale": true,
-        "lon": -57.6258,
-        "lat": -25.2907,
-        "x": 694.6,
-        "y": 673,
-        "id": "c-asunción"
-    },
-    {
-        "nom": "Brisbane",
-        "pays": "AU",
-        "population": 1860000,
-        "capitale": false,
-        "lon": 153.0331,
-        "lat": -27.4531,
-        "x": 1804.1,
-        "y": 688.3,
-        "id": "c-brisbane"
-    },
-    {
-        "nom": "Beirut",
-        "pays": "LB",
-        "population": 1846000,
-        "capitale": true,
-        "lon": 35.5078,
-        "lat": 33.8739,
-        "x": 1181.1,
-        "y": 241.4,
-        "id": "c-beirut"
-    },
-    {
-        "nom": "Pittsburgh",
-        "pays": "US",
-        "population": 1838000,
-        "capitale": false,
-        "lon": -80.0019,
-        "lat": 40.4319,
-        "x": 607.1,
-        "y": 198,
-        "id": "c-pittsburgh"
-    },
-    {
-        "nom": "Las Vegas",
-        "pays": "US",
-        "population": 1823000,
-        "capitale": false,
-        "lon": -115.1514,
-        "lat": 36.1648,
-        "x": 420,
-        "y": 226,
-        "id": "c-las-vegas"
-    },
-    {
-        "nom": "Kyoto",
-        "pays": "JP",
-        "population": 1805000,
-        "capitale": false,
-        "lon": 135.7481,
-        "lat": 35.0319,
-        "x": 1688,
-        "y": 233.6,
-        "id": "c-kyoto"
-    },
-    {
-        "nom": "Minsk",
-        "pays": "BY",
-        "population": 1805000,
-        "capitale": true,
-        "lon": 27.5647,
-        "lat": 53.9019,
-        "x": 1122.2,
-        "y": 117,
-        "id": "c-minsk"
-    },
-    {
-        "nom": "Barranquilla",
-        "pays": "CO",
-        "population": 1798000,
-        "capitale": false,
-        "lon": -74.8019,
-        "lat": 10.9619,
-        "x": 588.1,
-        "y": 405.2,
-        "id": "c-barranquilla"
-    },
-    {
-        "nom": "Valencia",
-        "pays": "VE",
-        "population": 1770000,
-        "capitale": false,
-        "lon": -67.982,
-        "lat": 10.2319,
-        "x": 625.2,
-        "y": 410.6,
-        "id": "c-valencia"
-    },
-    {
-        "nom": "Hamburg",
-        "pays": "DE",
-        "population": 1757000,
-        "capitale": false,
-        "lon": 9.9981,
-        "lat": 53.552,
-        "x": 1044.5,
-        "y": 118.9,
-        "id": "c-hamburg"
-    },
-    {
-        "nom": "Vadodara",
-        "pays": "IN",
-        "population": 1756000,
-        "capitale": false,
-        "lon": 73.1781,
-        "lat": 22.312,
-        "x": 1391.9,
-        "y": 322.2,
-        "id": "c-vadodara"
-    },
-    {
-        "nom": "Manaus",
-        "pays": "BR",
-        "population": 1753000,
-        "capitale": false,
-        "lon": -60.002,
-        "lat": -3.0981,
-        "x": 666.9,
-        "y": 510.2,
-        "id": "c-manaus"
-    },
-    {
-        "nom": "Wuxi",
-        "pays": "CN",
-        "population": 1749000,
-        "capitale": false,
-        "lon": 120.298,
-        "lat": 31.5819,
-        "x": 1620.5,
-        "y": 257,
-        "id": "c-wuxi"
-    },
-    {
-        "nom": "Palembang",
-        "pays": "ID",
-        "population": 1749000,
-        "capitale": false,
-        "lon": 104.7481,
-        "lat": -2.9781,
-        "x": 1581.6,
-        "y": 509.3,
-        "id": "c-palembang"
-    },
-    {
-        "nom": "San Bernardino",
-        "pays": "US",
-        "population": 1745000,
-        "capitale": false,
-        "lon": -117.302,
-        "lat": 34.1223,
-        "x": 402.6,
-        "y": 239.7,
-        "id": "c-san-bernardino"
-    },
-    {
-        "nom": "Brussels",
-        "pays": "BE",
-        "population": 1743000,
-        "capitale": true,
-        "lon": 4.3314,
-        "lat": 50.8353,
-        "x": 1019.7,
-        "y": 134.3,
-        "id": "c-brussels"
-    },
-    {
-        "nom": "Bhopal",
-        "pays": "IN",
-        "population": 1727000,
-        "capitale": false,
-        "lon": 77.408,
-        "lat": 23.2519,
-        "x": 1413.3,
-        "y": 315.5,
-        "id": "c-bhopal"
-    },
-    {
-        "nom": "Hohhot",
-        "pays": "CN",
-        "population": 1726000,
-        "capitale": false,
-        "lon": 111.6581,
-        "lat": 40.8219,
-        "x": 1546.9,
-        "y": 195.5,
-        "id": "c-hohhot"
-    },
-    {
-        "nom": "Warsaw",
-        "pays": "PL",
-        "population": 1707000,
-        "capitale": true,
-        "lon": 21.0053,
-        "lat": 52.2309,
-        "x": 1094.5,
-        "y": 126.3,
-        "id": "c-warsaw"
-    },
-    {
-        "nom": "Rabat",
-        "pays": "MA",
-        "population": 1705000,
-        "capitale": true,
-        "lon": -6.8364,
-        "lat": 34.0253,
-        "x": 965.2,
-        "y": 240.4,
-        "id": "c-rabat"
-    },
-    {
-        "nom": "Quito",
-        "pays": "EC",
-        "population": 1701000,
-        "capitale": true,
-        "lon": -78.502,
-        "lat": -0.213,
-        "x": 563.9,
-        "y": 488.6,
-        "id": "c-quito"
-    },
-    {
-        "nom": "Antananarivo",
-        "pays": "MG",
-        "population": 1697000,
-        "capitale": true,
-        "lon": 47.5147,
-        "lat": -18.9147,
-        "x": 1257.1,
-        "y": 627.2,
-        "id": "c-antananarivo"
-    },
-    {
-        "nom": "Coimbatore",
-        "pays": "IN",
-        "population": 1696000,
-        "capitale": false,
-        "lon": 76.9481,
-        "lat": 11.0019,
-        "x": 1423.7,
-        "y": 404.9,
-        "id": "c-coimbatore"
-    },
-    {
-        "nom": "Daqing",
-        "pays": "CN",
-        "population": 1693000,
-        "capitale": false,
-        "lon": 124.9981,
-        "lat": 46.5819,
-        "x": 1588.3,
-        "y": 159.5,
-        "id": "c-daqing"
-    },
-    {
-        "nom": "Budapest",
-        "pays": "HU",
-        "population": 1679000,
-        "capitale": true,
-        "lon": 19.0814,
-        "lat": 47.502,
-        "x": 1089.2,
-        "y": 153.9,
-        "id": "c-budapest"
-    },
-    {
-        "nom": "San Jose",
-        "pays": "US",
-        "population": 1668000,
-        "capitale": false,
-        "lon": -121.8882,
-        "lat": 37.3309,
-        "x": 390.1,
-        "y": 218.3,
-        "id": "c-san-jose"
-    },
-    {
-        "nom": "Turin",
-        "pays": "IT",
-        "population": 1652000,
-        "capitale": false,
-        "lon": 7.668,
-        "lat": 45.0723,
-        "x": 1036.5,
-        "y": 168.7,
-        "id": "c-turin"
-    },
-    {
-        "nom": "Suzhou",
-        "pays": "CN",
-        "population": 1650000,
-        "capitale": false,
-        "lon": 120.6181,
-        "lat": 31.3024,
-        "x": 1623,
-        "y": 258.9,
-        "id": "c-suzhou"
-    },
-    {
-        "nom": "Ludhiana",
-        "pays": "IN",
-        "population": 1649000,
-        "capitale": false,
-        "lon": 75.8703,
-        "lat": 30.9297,
-        "x": 1392.6,
-        "y": 261.5,
-        "id": "c-ludhiana"
-    },
-    {
-        "nom": "Qiqihar",
-        "pays": "CN",
-        "population": 1641000,
-        "capitale": false,
-        "lon": 123.988,
-        "lat": 47.3469,
-        "x": 1580.2,
-        "y": 154.9,
-        "id": "c-qiqihar"
-    },
-    {
-        "nom": "Anshan",
-        "pays": "CN",
-        "population": 1639000,
-        "capitale": false,
-        "lon": 122.9381,
-        "lat": 41.117,
-        "x": 1601.1,
-        "y": 193.6,
-        "id": "c-anshan"
-    },
-    {
-        "nom": "Cincinnati",
-        "pays": "US",
-        "population": 1636000,
-        "capitale": false,
-        "lon": -84.4589,
-        "lat": 39.1638,
-        "x": 582,
-        "y": 206.2,
-        "id": "c-cincinnati"
-    },
-    {
-        "nom": "Handan",
-        "pays": "CN",
-        "population": 1631000,
-        "capitale": false,
-        "lon": 114.478,
-        "lat": 36.5819,
-        "x": 1575.3,
-        "y": 223.2,
-        "id": "c-handan"
-    },
-    {
-        "nom": "Isfahan",
-        "pays": "IR",
-        "population": 1628000,
-        "capitale": false,
-        "lon": 51.6981,
-        "lat": 32.702,
-        "x": 1265.2,
-        "y": 249.4,
-        "id": "c-isfahan"
-    },
-    {
-        "nom": "Yaoundé",
-        "pays": "CM",
-        "population": 1611000,
-        "capitale": true,
-        "lon": 11.5147,
-        "lat": 3.8686,
-        "x": 1063.9,
-        "y": 458.1,
-        "id": "c-yaoundé"
-    },
-    {
-        "nom": "Sacramento",
-        "pays": "US",
-        "population": 1604000,
-        "capitale": false,
-        "lon": -121.472,
-        "lat": 38.577,
-        "x": 396.6,
-        "y": 210.1,
-        "id": "c-sacramento"
-    },
-    {
-        "nom": "Shantou",
-        "pays": "CN",
-        "population": 1601000,
-        "capitale": false,
-        "lon": 116.6681,
-        "lat": 23.372,
-        "x": 1622.6,
-        "y": 314.6,
-        "id": "c-shantou"
-    },
-    {
-        "nom": "Agra",
-        "pays": "IN",
-        "population": 1592000,
-        "capitale": false,
-        "lon": 78.0131,
-        "lat": 27.1724,
-        "x": 1410.4,
-        "y": 287.7,
-        "id": "c-agra"
-    },
-    {
-        "nom": "Zhanjiang",
-        "pays": "CN",
-        "population": 1590000,
-        "capitale": false,
-        "lon": 110.3781,
-        "lat": 21.2019,
-        "x": 1593.3,
-        "y": 330.2,
-        "id": "c-zhanjiang"
-    },
-    {
-        "nom": "La Paz",
-        "pays": "BO",
-        "population": 1590000,
-        "capitale": true,
-        "lon": -68.1519,
-        "lat": -16.496,
-        "x": 628.8,
-        "y": 609.6,
-        "id": "c-la-paz"
-    },
-    {
-        "nom": "Abuja",
-        "pays": "NG",
-        "population": 1576000,
-        "capitale": true,
-        "lon": 7.4895,
-        "lat": 9.0546,
-        "x": 1041.4,
-        "y": 419.4,
-        "id": "c-abuja"
-    },
-    {
-        "nom": "Harare",
-        "pays": "ZW",
-        "population": 1572000,
-        "capitale": true,
-        "lon": 31.0428,
-        "lat": -17.8158,
-        "x": 1168.5,
-        "y": 619.2,
-        "id": "c-harare"
-    },
-    {
-        "nom": "Khulna",
-        "pays": "BD",
-        "population": 1553000,
-        "capitale": false,
-        "lon": 89.5581,
-        "lat": 22.8419,
-        "x": 1478.8,
-        "y": 318.4,
-        "id": "c-khulna"
-    },
-    {
-        "nom": "Tijuana",
-        "pays": "MX",
-        "population": 1553000,
-        "capitale": false,
-        "lon": -117.0819,
-        "lat": 32.502,
-        "x": 398.8,
-        "y": 250.7,
-        "id": "c-tijuana"
-    },
-    {
-        "nom": "Santiago",
-        "pays": "DO",
-        "population": 1550753,
-        "capitale": false,
-        "lon": -70.67,
-        "lat": 19.5,
-        "x": 618.2,
-        "y": 342.5,
-        "id": "c-santiago"
-    },
-    {
-        "nom": "Perth",
-        "pays": "AU",
-        "population": 1532000,
-        "capitale": false,
-        "lon": 115.8381,
-        "lat": -31.9531,
-        "x": 1596.4,
-        "y": 719.5,
-        "id": "c-perth"
-    },
-    {
-        "nom": "Vishakhapatnam",
-        "pays": "IN",
-        "population": 1529000,
-        "capitale": false,
-        "lon": 83.2198,
-        "lat": 17.6829,
-        "x": 1451.9,
-        "y": 355.8,
-        "id": "c-vishakhapatnam"
-    },
-    {
-        "nom": "Multan",
-        "pays": "PK",
-        "population": 1522000,
-        "capitale": false,
-        "lon": 71.4531,
-        "lat": 30.2019,
-        "x": 1371,
-        "y": 266.5,
-        "id": "c-multan"
-    },
-    {
-        "nom": "Kochi",
-        "pays": "IN",
-        "population": 1519000,
-        "capitale": false,
-        "lon": 76.222,
-        "lat": 10.017,
-        "x": 1420.4,
-        "y": 412.2,
-        "id": "c-kochi"
-    },
-    {
-        "nom": "Gujranwala",
-        "pays": "PK",
-        "population": 1513000,
-        "capitale": false,
-        "lon": 74.1831,
-        "lat": 32.1624,
-        "x": 1381.6,
-        "y": 253,
-        "id": "c-gujranwala"
-    },
-    {
-        "nom": "Montevideo",
-        "pays": "UY",
-        "population": 1513000,
-        "capitale": true,
-        "lon": -56.1868,
-        "lat": -34.9054,
-        "x": 715,
-        "y": 739.6,
-        "id": "c-montevideo"
-    },
-    {
-        "nom": "Florence",
-        "pays": "IT",
-        "population": 1500000,
-        "capitale": false,
-        "lon": 11.25,
-        "lat": 43.78,
-        "x": 1054,
-        "y": 176.8,
-        "id": "c-florence"
-    },
-    {
-        "nom": "Bamako",
-        "pays": "ML",
-        "population": 1494000,
-        "capitale": true,
-        "lon": -8.002,
-        "lat": 12.652,
-        "x": 956.1,
-        "y": 392.7,
-        "id": "c-bamako"
-    },
-    {
-        "nom": "Conakry",
-        "pays": "GN",
-        "population": 1494000,
-        "capitale": true,
-        "lon": -13.6822,
-        "lat": 9.5335,
-        "x": 924.5,
-        "y": 415.8,
-        "id": "c-conakry"
-    },
-    {
-        "nom": "Bursa",
-        "pays": "TR",
-        "population": 1492000,
-        "capitale": false,
-        "lon": 29.0681,
-        "lat": 40.2019,
-        "x": 1142.9,
-        "y": 199.5,
-        "id": "c-bursa"
-    },
-    {
-        "nom": "León",
-        "pays": "MX",
-        "population": 1488000,
-        "capitale": false,
-        "lon": -101.702,
-        "lat": 21.1519,
-        "x": 453.3,
-        "y": 330.6,
-        "id": "c-león"
-    },
-    {
-        "nom": "Nasik",
-        "pays": "IN",
-        "population": 1473000,
-        "capitale": false,
-        "lon": 73.778,
-        "lat": 20.0024,
-        "x": 1398,
-        "y": 338.9,
-        "id": "c-nasik"
-    },
-    {
-        "nom": "San Antonio",
-        "pays": "US",
-        "population": 1473000,
-        "capitale": false,
-        "lon": -98.4927,
-        "lat": 29.4198,
-        "x": 486.8,
-        "y": 272,
-        "id": "c-san-antonio"
-    },
-    {
-        "nom": "Kansas City",
-        "pays": "US",
-        "population": 1469000,
-        "capitale": false,
-        "lon": -94.606,
-        "lat": 39.109,
-        "x": 531.6,
-        "y": 206.6,
-        "id": "c-kansas-city"
-    },
-    {
-        "nom": "Daejeon",
-        "pays": "KR",
-        "population": 1468000,
-        "capitale": false,
-        "lon": 127.4231,
-        "lat": 36.3375,
-        "x": 1641.2,
-        "y": 224.8,
-        "id": "c-daejeon"
-    },
-    {
-        "nom": "Neijiang",
-        "pays": "CN",
-        "population": 1466000,
-        "capitale": false,
-        "lon": 105.0481,
-        "lat": 29.5823,
-        "x": 1546.9,
-        "y": 270.8,
-        "id": "c-neijiang"
-    },
-    {
-        "nom": "Phnom Penh",
-        "pays": "KH",
-        "population": 1466000,
-        "capitale": true,
-        "lon": 104.9147,
-        "lat": 11.552,
-        "x": 1577.2,
-        "y": 400.8,
-        "id": "c-phnom-penh"
-    },
-    {
-        "nom": "Quanzhou",
-        "pays": "CN",
-        "population": 1463000,
-        "capitale": false,
-        "lon": 118.578,
-        "lat": 24.902,
-        "x": 1629.3,
-        "y": 303.7,
-        "id": "c-quanzhou"
-    },
-    {
-        "nom": "Kharkiv",
-        "pays": "UA",
-        "population": 1461000,
-        "capitale": false,
-        "lon": 36.2481,
-        "lat": 50.0019,
-        "x": 1166.1,
-        "y": 139.1,
-        "id": "c-kharkiv"
-    },
-    {
-        "nom": "Hyderabad",
-        "pays": "PK",
-        "population": 1459000,
-        "capitale": false,
-        "lon": 68.373,
-        "lat": 25.3819,
-        "x": 1362.2,
-        "y": 300.3,
-        "id": "c-hyderabad"
-    },
-    {
-        "nom": "Lomé",
-        "pays": "TG",
-        "population": 1452000,
-        "capitale": true,
-        "lon": 1.2208,
-        "lat": 6.1339,
-        "x": 1006.8,
-        "y": 441.1,
-        "id": "c-lomé"
-    },
-    {
-        "nom": "Córdoba",
-        "pays": "AR",
-        "population": 1452000,
-        "capitale": false,
-        "lon": -64.1842,
-        "lat": -31.398,
-        "x": 668.6,
-        "y": 715.7,
-        "id": "c-córdoba"
-    },
-    {
-        "nom": "Huainan",
-        "pays": "CN",
-        "population": 1451000,
-        "capitale": false,
-        "lon": 116.978,
-        "lat": 32.6319,
-        "x": 1600.3,
-        "y": 249.8,
-        "id": "c-huainan"
-    },
-    {
-        "nom": "Doha",
-        "pays": "QA",
-        "population": 1450000,
-        "capitale": true,
-        "lon": 51.533,
-        "lat": 25.2866,
-        "x": 1273.1,
-        "y": 301,
-        "id": "c-doha"
-    },
-    {
-        "nom": "Kuala Lumpur",
-        "pays": "MY",
-        "population": 1448000,
-        "capitale": true,
-        "lon": 101.6887,
-        "lat": 3.1398,
-        "x": 1564.5,
-        "y": 463.5,
-        "id": "c-kuala-lumpur"
-    },
-    {
-        "nom": "Maputo",
-        "pays": "MZ",
-        "population": 1446000,
-        "capitale": true,
-        "lon": 32.5872,
-        "lat": -25.9533,
-        "x": 1172.3,
-        "y": 677.7,
-        "id": "c-maputo"
-    },
-    {
-        "nom": "Kaduna",
-        "pays": "NG",
-        "population": 1442000,
-        "capitale": false,
-        "lon": 7.4381,
-        "lat": 10.522,
-        "x": 1041,
-        "y": 408.5,
-        "id": "c-kaduna"
-    },
-    {
-        "nom": "Ft. Worth",
-        "pays": "US",
-        "population": 1440454,
-        "capitale": false,
-        "lon": -97.34,
-        "lat": 32.74,
-        "x": 500.7,
-        "y": 249.1,
-        "id": "c-ft.-worth"
-    },
-    {
-        "nom": "Gwangju",
-        "pays": "KR",
-        "population": 1440000,
-        "capitale": false,
-        "lon": 126.9085,
-        "lat": 35.1729,
-        "x": 1642.7,
-        "y": 232.6,
-        "id": "c-gwangju"
-    },
-    {
-        "nom": "Indianapolis",
-        "pays": "US",
-        "population": 1436000,
-        "capitale": false,
-        "lon": -86.172,
-        "lat": 39.7519,
-        "x": 575,
-        "y": 202.4,
-        "id": "c-indianapolis"
-    },
-    {
-        "nom": "San Salvador",
-        "pays": "SV",
-        "population": 1433000,
-        "capitale": true,
-        "lon": -89.2156,
-        "lat": 13.7033,
-        "x": 511.1,
-        "y": 384.9,
-        "id": "c-san-salvador"
-    },
-    {
-        "nom": "Lyon",
-        "pays": "FR",
-        "population": 1423000,
-        "capitale": false,
-        "lon": 4.8281,
-        "lat": 45.772,
-        "x": 1022.9,
-        "y": 164.4,
-        "id": "c-lyon"
-    },
-    {
-        "nom": "Kampala",
-        "pays": "UG",
-        "population": 1420000,
-        "capitale": true,
-        "lon": 32.5814,
-        "lat": 0.3186,
-        "x": 1181,
-        "y": 484.6,
-        "id": "c-kampala"
-    },
-    {
-        "nom": "Tabriz",
-        "pays": "IR",
-        "population": 1413000,
-        "capitale": false,
-        "lon": 46.2993,
-        "lat": 38.0882,
-        "x": 1230.6,
-        "y": 213.3,
-        "id": "c-tabriz"
-    },
-    {
-        "nom": "The Hague",
-        "pays": "NL",
-        "population": 1406000,
-        "capitale": false,
-        "lon": 4.27,
-        "lat": 52.08,
-        "x": 1019.2,
-        "y": 127.2,
-        "id": "c-the-hague"
-    },
-    {
-        "nom": "Davao",
-        "pays": "PH",
-        "population": 1402000,
-        "capitale": false,
-        "lon": 125.6281,
-        "lat": 7.112,
-        "x": 1695.4,
-        "y": 433.8,
-        "id": "c-davao"
-    },
-    {
-        "nom": "Marseille",
-        "pays": "FR",
-        "population": 1400000,
-        "capitale": false,
-        "lon": 5.3731,
-        "lat": 43.2919,
-        "x": 1025.9,
-        "y": 179.8,
-        "id": "c-marseille"
-    },
-    {
-        "nom": "Meerut",
-        "pays": "IN",
-        "population": 1398000,
-        "capitale": false,
-        "lon": 77.6981,
-        "lat": 29.0024,
-        "x": 1405.6,
-        "y": 274.9,
-        "id": "c-meerut"
-    },
-    {
-        "nom": "Mianyang",
-        "pays": "CN",
-        "population": 1396000,
-        "capitale": false,
-        "lon": 104.69,
-        "lat": 31.4648,
-        "x": 1540.3,
-        "y": 257.8,
-        "id": "c-mianyang"
-    },
-    {
-        "nom": "Semarang",
-        "pays": "ID",
-        "population": 1396000,
-        "capitale": false,
-        "lon": 110.4181,
-        "lat": -6.9647,
-        "x": 1611.3,
-        "y": 539.1,
-        "id": "c-semarang"
-    },
-    {
-        "nom": "Faridabad",
-        "pays": "IN",
-        "population": 1394000,
-        "capitale": false,
-        "lon": 77.3147,
-        "lat": 28.4353,
-        "x": 1404.6,
-        "y": 278.8,
-        "id": "c-faridabad"
-    },
-    {
-        "nom": "Novosibirsk",
-        "pays": "RU",
-        "population": 1389000,
-        "capitale": false,
-        "lon": 82.9581,
-        "lat": 55.0319,
-        "x": 1364,
-        "y": 110.8,
-        "id": "c-novosibirsk"
-    },
-    {
-        "nom": "Milwaukee",
-        "pays": "US",
-        "population": 1388000,
-        "capitale": false,
-        "lon": -87.9167,
-        "lat": 43.0296,
-        "x": 575.6,
-        "y": 181.5,
-        "id": "c-milwaukee"
-    },
-    {
-        "nom": "Makkah",
-        "pays": "SA",
-        "population": 1385000,
-        "capitale": false,
-        "lon": 39.8181,
-        "lat": 21.432,
-        "x": 1213.9,
-        "y": 328.6,
-        "id": "c-makkah"
-    },
-    {
-        "nom": "Dubai",
-        "pays": "AE",
-        "population": 1379000,
-        "capitale": false,
-        "lon": 55.2869,
-        "lat": 25.2149,
-        "x": 1293.1,
-        "y": 301.5,
-        "id": "c-dubai"
-    },
-    {
-        "nom": "Auckland",
-        "pays": "NZ",
-        "population": 1377200,
-        "capitale": false,
-        "lon": 174.763,
-        "lat": -36.8481,
-        "x": 1876.9,
-        "y": 752.5,
-        "id": "c-auckland"
-    },
-    {
-        "nom": "Brazzaville",
-        "pays": "CG",
-        "population": 1355000,
-        "capitale": true,
-        "lon": 15.2827,
-        "lat": -4.2572,
-        "x": 1084.8,
-        "y": 518.8,
-        "id": "c-brazzaville"
-    },
-    {
-        "nom": "Lubumbashi",
-        "pays": "CD",
-        "population": 1352000,
-        "capitale": false,
-        "lon": 27.4781,
-        "lat": -11.6781,
-        "x": 1151.1,
-        "y": 574.1,
-        "id": "c-lubumbashi"
-    },
-    {
-        "nom": "Varanasi",
-        "pays": "IN",
-        "population": 1352000,
-        "capitale": false,
-        "lon": 82.9981,
-        "lat": 25.3319,
-        "x": 1439.8,
-        "y": 300.7,
-        "id": "c-varanasi"
-    },
-    {
-        "nom": "Orlando",
-        "pays": "US",
-        "population": 1350000,
-        "capitale": false,
-        "lon": -81.382,
-        "lat": 28.5119,
-        "x": 574.3,
-        "y": 278.3,
-        "id": "c-orlando"
-    },
-    {
-        "nom": "Ghaziabad",
-        "pays": "IN",
-        "population": 1341000,
-        "capitale": false,
-        "lon": 77.4064,
-        "lat": 28.6623,
-        "x": 1404.6,
-        "y": 277.2,
-        "id": "c-ghaziabad"
-    },
-    {
-        "nom": "Pretoria",
-        "pays": "ZA",
-        "population": 1338000,
-        "capitale": true,
-        "lon": 28.2275,
-        "lat": -25.705,
-        "x": 1149.4,
-        "y": 676,
-        "id": "c-pretoria"
-    },
-    {
-        "nom": "Lusaka",
-        "pays": "ZM",
-        "population": 1328000,
-        "capitale": true,
-        "lon": 28.2814,
-        "lat": -15.4147,
-        "x": 1154.4,
-        "y": 601.6,
-        "id": "c-lusaka"
-    },
-    {
-        "nom": "Asansol",
-        "pays": "IN",
-        "population": 1328000,
-        "capitale": false,
-        "lon": 86.9814,
-        "lat": 23.6853,
-        "x": 1463.7,
-        "y": 312.4,
-        "id": "c-asansol"
-    },
-    {
-        "nom": "Mosul",
-        "pays": "IQ",
-        "population": 1316000,
-        "capitale": false,
-        "lon": 43.1431,
-        "lat": 36.3469,
-        "x": 1217.1,
-        "y": 224.8,
-        "id": "c-mosul"
-    },
-    {
-        "nom": "Yekaterinburg",
-        "pays": "RU",
-        "population": 1313000,
-        "capitale": false,
-        "lon": 60.598,
-        "lat": 56.852,
-        "x": 1261.5,
-        "y": 101,
-        "id": "c-yekaterinburg"
-    },
-    {
-        "nom": "Peshawar",
-        "pays": "PK",
-        "population": 1303000,
-        "capitale": false,
-        "lon": 71.5331,
-        "lat": 34.007,
-        "x": 1364.5,
-        "y": 240.5,
-        "id": "c-peshawar"
-    },
-    {
-        "nom": "Mandalay",
-        "pays": "MM",
-        "population": 1300000,
-        "capitale": false,
-        "lon": 96.0831,
-        "lat": 21.9719,
-        "x": 1515.2,
-        "y": 324.7,
-        "id": "c-mandalay"
-    },
-    {
-        "nom": "Jamshedpur",
-        "pays": "IN",
-        "population": 1300000,
-        "capitale": false,
-        "lon": 86.1956,
-        "lat": 22.7895,
-        "x": 1460.9,
-        "y": 318.8,
-        "id": "c-jamshedpur"
-    },
-    {
-        "nom": "Mbuji-Mayi",
-        "pays": "CD",
-        "population": 1295000,
-        "capitale": false,
-        "lon": 23.5981,
-        "lat": -6.1481,
-        "x": 1130.7,
-        "y": 533,
-        "id": "c-mbuji-mayi"
-    },
-    {
-        "nom": "Madurai",
-        "pays": "IN",
-        "population": 1294000,
-        "capitale": false,
-        "lon": 78.1181,
-        "lat": 9.922,
-        "x": 1430.9,
-        "y": 412.9,
-        "id": "c-madurai"
-    },
-    {
-        "nom": "Adana",
-        "pays": "TR",
-        "population": 1293000,
-        "capitale": false,
-        "lon": 35.3181,
-        "lat": 36.9969,
-        "x": 1177.1,
-        "y": 220.5,
-        "id": "c-adana"
-    },
-    {
-        "nom": "Jabalpur",
-        "pays": "IN",
-        "population": 1285000,
-        "capitale": false,
-        "lon": 79.9531,
-        "lat": 23.177,
-        "x": 1427,
-        "y": 316,
-        "id": "c-jabalpur"
-    },
-    {
-        "nom": "San José",
-        "pays": "CR",
-        "population": 1284000,
-        "capitale": true,
-        "lon": -84.0788,
-        "lat": 9.9304,
-        "x": 536.2,
-        "y": 412.9,
-        "id": "c-san-josé"
-    },
-    {
-        "nom": "Panama City",
-        "pays": "PA",
-        "population": 1281000,
-        "capitale": true,
-        "lon": -79.535,
-        "lat": 8.97,
-        "x": 560.7,
-        "y": 420,
-        "id": "c-panama-city"
-    },
-    {
-        "nom": "Nizhny Novgorod",
-        "pays": "RU",
-        "population": 1278000,
-        "capitale": false,
-        "lon": 43.9981,
-        "lat": 56.335,
-        "x": 1190.8,
-        "y": 103.8,
-        "id": "c-nizhny-novgorod"
-    },
-    {
-        "nom": "Chifeng",
-        "pays": "CN",
-        "population": 1277000,
-        "capitale": false,
-        "lon": 118.948,
-        "lat": 42.272,
-        "x": 1577.2,
-        "y": 186.3,
-        "id": "c-chifeng"
-    },
-    {
-        "nom": "Munich",
-        "pays": "DE",
-        "population": 1275000,
-        "capitale": false,
-        "lon": 11.573,
-        "lat": 48.1319,
-        "x": 1053.8,
-        "y": 150.2,
-        "id": "c-munich"
-    },
-    {
-        "nom": "Huaiyin",
-        "pays": "CN",
-        "population": 1264000,
-        "capitale": false,
-        "lon": 119.066,
-        "lat": 33.5852,
-        "x": 1608.1,
-        "y": 243.3,
-        "id": "c-huaiyin"
-    },
-    {
-        "nom": "Stockholm",
-        "pays": "SE",
-        "population": 1264000,
-        "capitale": true,
-        "lon": 18.0663,
-        "lat": 59.3241,
-        "x": 1076.1,
-        "y": 88.3,
-        "id": "c-stockholm"
-    },
-    {
-        "nom": "Makassar",
-        "pays": "ID",
-        "population": 1262000,
-        "capitale": false,
-        "lon": 119.4301,
-        "lat": -5.138,
-        "x": 1662.2,
-        "y": 525.4,
-        "id": "c-makassar"
-    },
-    {
-        "nom": "Rajkot",
-        "pays": "IN",
-        "population": 1260000,
-        "capitale": false,
-        "lon": 70.7981,
-        "lat": 22.312,
-        "x": 1379.2,
-        "y": 322.2,
-        "id": "c-rajkot"
-    },
-    {
-        "nom": "Dhanbad",
-        "pays": "IN",
-        "population": 1246000,
-        "capitale": false,
-        "lon": 86.418,
-        "lat": 23.8023,
-        "x": 1460.5,
-        "y": 311.6,
-        "id": "c-dhanbad"
-    },
-    {
-        "nom": "Shiraz",
-        "pays": "IR",
-        "population": 1240000,
-        "capitale": false,
-        "lon": 52.5681,
-        "lat": 29.6319,
-        "x": 1273.6,
-        "y": 270.5,
-        "id": "c-shiraz"
-    },
-    {
-        "nom": "Geneva",
-        "pays": "CH",
-        "population": 1240000,
-        "capitale": false,
-        "lon": 6.14,
-        "lat": 46.21,
-        "x": 1029,
-        "y": 161.8,
-        "id": "c-geneva"
-    },
-    {
-        "nom": "Tianshui",
-        "pays": "CN",
-        "population": 1225000,
-        "capitale": false,
-        "lon": 105.918,
-        "lat": 34.602,
-        "x": 1538.1,
-        "y": 236.5,
-        "id": "c-tianshui"
-    },
-    {
-        "nom": "Liupanshui",
-        "pays": "CN",
-        "population": 1221000,
-        "capitale": false,
-        "lon": 104.8314,
-        "lat": 26.5964,
-        "x": 1552.7,
-        "y": 291.7,
-        "id": "c-liupanshui"
-    },
-    {
-        "nom": "Seville",
-        "pays": "ES",
-        "population": 1212045,
-        "capitale": false,
-        "lon": -5.98,
-        "lat": 37.405,
-        "x": 970.1,
-        "y": 217.8,
-        "id": "c-seville"
-    },
-    {
-        "nom": "Amritsar",
-        "pays": "IN",
-        "population": 1212000,
-        "capitale": false,
-        "lon": 74.868,
-        "lat": 31.6419,
-        "x": 1386.1,
-        "y": 256.6,
-        "id": "c-amritsar"
-    },
-    {
-        "nom": "Vila Velha",
-        "pays": "BR",
-        "population": 1209091,
-        "capitale": false,
-        "lon": -40.2902,
-        "lat": -20.338,
-        "x": 782.9,
-        "y": 637.5,
-        "id": "c-vila-velha"
-    },
-    {
-        "nom": "Almaty",
-        "pays": "KZ",
-        "population": 1209000,
-        "capitale": false,
-        "lon": 76.9131,
-        "lat": 43.3269,
-        "x": 1370.5,
-        "y": 179.6,
-        "id": "c-almaty"
-    },
-    {
-        "nom": "Rosario",
-        "pays": "AR",
-        "population": 1203000,
-        "capitale": false,
-        "lon": -60.6683,
-        "lat": -32.9492,
-        "x": 689.2,
-        "y": 726.3,
-        "id": "c-rosario"
-    },
-    {
-        "nom": "Allahabad",
-        "pays": "IN",
-        "population": 1201000,
-        "capitale": false,
-        "lon": 81.8381,
-        "lat": 25.4569,
-        "x": 1433.4,
-        "y": 299.8,
-        "id": "c-allahabad"
-    },
-    {
-        "nom": "Benin City",
-        "pays": "NG",
-        "population": 1190000,
-        "capitale": false,
-        "lon": 5.6181,
-        "lat": 6.3424,
-        "x": 1031.1,
-        "y": 439.6,
-        "id": "c-benin-city"
-    },
-    {
-        "nom": "Maceió",
-        "pays": "BR",
-        "population": 1186000,
-        "capitale": false,
-        "lon": -35.7319,
-        "lat": -9.6181,
-        "x": 802.8,
-        "y": 558.8,
-        "id": "c-maceió"
-    },
-    {
-        "nom": "Sofia",
-        "pays": "BG",
-        "population": 1185000,
-        "capitale": true,
-        "lon": 23.3147,
-        "lat": 42.6853,
-        "x": 1112.8,
-        "y": 183.6,
-        "id": "c-sofia"
-    },
-    {
-        "nom": "Banghazi",
-        "pays": "LY",
-        "population": 1180000,
-        "capitale": false,
-        "lon": 20.0648,
-        "lat": 32.1187,
-        "x": 1103.2,
-        "y": 253.3,
-        "id": "c-banghazi"
-    },
-    {
-        "nom": "Raleigh",
-        "pays": "US",
-        "population": 1163515,
-        "capitale": false,
-        "lon": -78.647,
-        "lat": 35.7727,
-        "x": 603,
-        "y": 228.6,
-        "id": "c-raleigh"
-    },
-    {
-        "nom": "Prague",
-        "pays": "CZ",
-        "population": 1162000,
-        "capitale": true,
-        "lon": 14.4229,
-        "lat": 50.087,
-        "x": 1066,
-        "y": 138.6,
-        "id": "c-prague"
-    },
-    {
-        "nom": "Austin",
-        "pays": "US",
-        "population": 1161000,
-        "capitale": false,
-        "lon": -97.7447,
-        "lat": 30.2689,
-        "x": 492.7,
-        "y": 266.1,
-        "id": "c-austin"
-    },
-    {
-        "nom": "Glasgow",
-        "pays": "GB",
-        "population": 1160000,
-        "capitale": false,
-        "lon": -4.2391,
-        "lat": 55.8623,
-        "x": 981.5,
-        "y": 106.3,
-        "id": "c-glasgow"
-    },
-    {
-        "nom": "Ouagadougou",
-        "pays": "BF",
-        "population": 1149000,
-        "capitale": true,
-        "lon": -1.5267,
-        "lat": 12.3723,
-        "x": 991.6,
-        "y": 394.8,
-        "id": "c-ouagadougou"
-    },
-    {
-        "nom": "Ottawa",
-        "pays": "CA",
-        "population": 1145000,
-        "capitale": true,
-        "lon": -75.702,
-        "lat": 45.4186,
-        "x": 640.6,
-        "y": 166.6,
-        "id": "c-ottawa"
-    },
-    {
-        "nom": "Adelaide",
-        "pays": "AU",
-        "population": 1145000,
-        "capitale": false,
-        "lon": 138.5981,
-        "lat": -34.933,
-        "x": 1702.8,
-        "y": 739.8,
-        "id": "c-adelaide"
-    },
-    {
-        "nom": "Torreón",
-        "pays": "MX",
-        "population": 1144000,
-        "capitale": false,
-        "lon": -103.4219,
-        "lat": 25.572,
-        "x": 452.5,
-        "y": 299,
-        "id": "c-torreón"
-    },
-    {
-        "nom": "Srinagar",
-        "pays": "IN",
-        "population": 1140000,
-        "capitale": false,
-        "lon": 74.8283,
-        "lat": 34.0695,
-        "x": 1381.2,
-        "y": 240.1,
-        "id": "c-srinagar"
-    },
-    {
-        "nom": "Vijayawada",
-        "pays": "IN",
-        "population": 1137000,
-        "capitale": false,
-        "lon": 80.6281,
-        "lat": 16.5219,
-        "x": 1439.1,
-        "y": 364.2,
-        "id": "c-vijayawada"
-    },
-    {
-        "nom": "Samara",
-        "pays": "RU",
-        "population": 1137000,
-        "capitale": false,
-        "lon": 50.1493,
-        "lat": 53.197,
-        "x": 1223.7,
-        "y": 120.9,
-        "id": "c-samara"
-    },
-    {
-        "nom": "Omsk",
-        "pays": "RU",
-        "population": 1135000,
-        "capitale": false,
-        "lon": 73.398,
-        "lat": 54.9919,
-        "x": 1322.2,
-        "y": 111,
-        "id": "c-omsk"
-    },
-    {
-        "nom": "Yulin",
-        "pays": "CN",
-        "population": 1127000,
-        "capitale": false,
-        "lon": 110.1481,
-        "lat": 22.6319,
-        "x": 1589.3,
-        "y": 319.9,
-        "id": "c-yulin"
-    },
-    {
-        "nom": "Kazan",
-        "pays": "RU",
-        "population": 1115000,
-        "capitale": false,
-        "lon": 49.1244,
-        "lat": 55.7519,
-        "x": 1214.2,
-        "y": 106.9,
-        "id": "c-kazan"
-    },
-    {
-        "nom": "Helsinki",
-        "pays": "FI",
-        "population": 1115000,
-        "capitale": true,
-        "lon": 24.9325,
-        "lat": 60.1638,
-        "x": 1104.2,
-        "y": 84.1,
-        "id": "c-helsinki"
-    },
-    {
-        "nom": "Aurangabad",
-        "pays": "IN",
-        "population": 1113000,
-        "capitale": false,
-        "lon": 75.3289,
-        "lat": 19.8617,
-        "x": 1406.6,
-        "y": 339.9,
-        "id": "c-aurangabad"
-    },
-    {
-        "nom": "Calgary",
-        "pays": "CA",
-        "population": 1110000,
-        "capitale": false,
-        "lon": -114.0819,
-        "lat": 51.0849,
-        "x": 481.9,
-        "y": 132.9,
-        "id": "c-calgary"
-    },
-    {
-        "nom": "Zürich",
-        "pays": "CH",
-        "population": 1108000,
-        "capitale": false,
-        "lon": 8.5481,
-        "lat": 47.3819,
-        "x": 1040,
-        "y": 154.7,
-        "id": "c-zürich"
-    },
-    {
-        "nom": "Yerevan",
-        "pays": "AM",
-        "population": 1102000,
-        "capitale": true,
-        "lon": 44.5116,
-        "lat": 40.1831,
-        "x": 1218.9,
-        "y": 199.6,
-        "id": "c-yerevan"
-    },
-    {
-        "nom": "Ankang",
-        "pays": "CN",
-        "population": 1100000,
-        "capitale": false,
-        "lon": 109.02,
-        "lat": 32.68,
-        "x": 1559.3,
-        "y": 249.5,
-        "id": "c-ankang"
-    },
-    {
-        "nom": "Mogadishu",
-        "pays": "SO",
-        "population": 1100000,
-        "capitale": true,
-        "lon": 45.3647,
-        "lat": 2.0686,
-        "x": 1251.9,
-        "y": 471.5,
-        "id": "c-mogadishu"
-    },
-    {
-        "nom": "Tbilisi",
-        "pays": "GE",
-        "population": 1100000,
-        "capitale": true,
-        "lon": 44.7888,
-        "lat": 41.727,
-        "x": 1218.1,
-        "y": 189.7,
-        "id": "c-tbilisi"
-    },
-    {
-        "nom": "Huambo",
-        "pays": "AO",
-        "population": 1100000,
-        "capitale": false,
-        "lon": 15.7581,
-        "lat": -12.748,
-        "x": 1086.5,
-        "y": 582,
-        "id": "c-huambo"
-    },
-    {
-        "nom": "Belgrade",
-        "pays": "RS",
-        "population": 1099000,
-        "capitale": true,
-        "lon": 20.466,
-        "lat": 44.8206,
-        "x": 1097.6,
-        "y": 170.3,
-        "id": "c-belgrade"
-    },
-    {
-        "nom": "Bhilai",
-        "pays": "IN",
-        "population": 1097000,
-        "capitale": false,
-        "lon": 81.3722,
-        "lat": 21.2113,
-        "x": 1437.4,
-        "y": 330.2,
-        "id": "c-bhilai"
-    },
-    {
-        "nom": "Chelyabinsk",
-        "pays": "RU",
-        "population": 1091000,
-        "capitale": false,
-        "lon": 61.4367,
-        "lat": 55.1569,
-        "x": 1269.3,
-        "y": 110.1,
-        "id": "c-chelyabinsk"
-    },
-    {
-        "nom": "Natal",
-        "pays": "BR",
-        "population": 1088000,
-        "capitale": false,
-        "lon": -35.242,
-        "lat": -5.7781,
-        "x": 804.7,
-        "y": 530.2,
-        "id": "c-natal"
-    },
-    {
-        "nom": "Dushanbe",
-        "pays": "TJ",
-        "population": 1086244,
-        "capitale": true,
-        "lon": 68.7739,
-        "lat": 38.56,
-        "x": 1341.6,
-        "y": 210.2,
-        "id": "c-dushanbe"
-    },
-    {
-        "nom": "København",
-        "pays": "DK",
-        "population": 1085000,
-        "capitale": true,
-        "lon": 12.5615,
-        "lat": 55.6805,
-        "x": 1054.8,
-        "y": 107.3,
-        "id": "c-københavn"
-    },
-    {
-        "nom": "Memphis",
-        "pays": "US",
-        "population": 1081000,
-        "capitale": false,
-        "lon": -90.0288,
-        "lat": 35.1447,
-        "x": 544,
-        "y": 232.8,
-        "id": "c-memphis"
-    },
-    {
-        "nom": "Amman",
-        "pays": "JO",
-        "population": 1060000,
-        "capitale": true,
-        "lon": 35.9314,
-        "lat": 31.952,
-        "x": 1185,
-        "y": 254.5,
-        "id": "c-amman"
-    },
-    {
-        "nom": "Dublin",
-        "pays": "IE",
-        "population": 1059000,
-        "capitale": true,
-        "lon": -6.257,
-        "lat": 53.3467,
-        "x": 972.1,
-        "y": 120,
-        "id": "c-dublin"
-    },
-    {
-        "nom": "Edmonton",
-        "pays": "CA",
-        "population": 1058000,
-        "capitale": false,
-        "lon": -113.5019,
-        "lat": 53.552,
-        "x": 495.3,
-        "y": 118.9,
-        "id": "c-edmonton"
-    },
-    {
-        "nom": "Sholapur",
-        "pays": "IN",
-        "population": 1057000,
-        "capitale": false,
-        "lon": 75.8981,
-        "lat": 17.6724,
-        "x": 1412.1,
-        "y": 355.8,
-        "id": "c-sholapur"
-    },
-    {
-        "nom": "Rostov",
-        "pays": "RU",
-        "population": 1052000,
-        "capitale": false,
-        "lon": 39.7107,
-        "lat": 47.2366,
-        "x": 1186,
-        "y": 155.5,
-        "id": "c-rostov"
-    },
-    {
-        "nom": "Dnipro",
-        "pays": "UA",
-        "population": 1050000,
-        "capitale": false,
-        "lon": 34.9981,
-        "lat": 48.4819,
-        "x": 1162.3,
-        "y": 148.1,
-        "id": "c-dnipro"
-    },
-    {
-        "nom": "Xining",
-        "pays": "CN",
-        "population": 1048000,
-        "capitale": false,
-        "lon": 101.7681,
-        "lat": 36.6219,
-        "x": 1511.3,
-        "y": 223,
-        "id": "c-xining"
-    },
-    {
-        "nom": "Norfolk",
-        "pays": "US",
-        "population": 1047869,
-        "capitale": false,
-        "lon": -76.28,
-        "lat": 36.85,
-        "x": 617.3,
-        "y": 221.4,
-        "id": "c-norfolk"
-    },
-    {
-        "nom": "Lille",
-        "pays": "FR",
-        "population": 1044000,
-        "capitale": false,
-        "lon": 3.0781,
-        "lat": 50.6519,
-        "x": 1014,
-        "y": 135.3,
-        "id": "c-lille"
-    },
-    {
-        "nom": "Ranchi",
-        "pays": "IN",
-        "population": 1044000,
-        "capitale": false,
-        "lon": 85.3281,
-        "lat": 23.372,
-        "x": 1455.4,
-        "y": 314.6,
-        "id": "c-ranchi"
-    },
-    {
-        "nom": "Monrovia",
-        "pays": "LR",
-        "population": 1041000,
-        "capitale": true,
-        "lon": -10.7997,
-        "lat": 6.3146,
-        "x": 940.2,
-        "y": 439.8,
-        "id": "c-monrovia"
-    },
-    {
-        "nom": "São Luís",
-        "pays": "BR",
-        "population": 1038000,
-        "capitale": false,
-        "lon": -44.2679,
-        "lat": -2.514,
-        "x": 754.2,
-        "y": 505.8,
-        "id": "c-são-luís"
-    },
-    {
-        "nom": "Amsterdam",
-        "pays": "NL",
-        "population": 1031000,
-        "capitale": true,
-        "lon": 4.9147,
-        "lat": 52.3519,
-        "x": 1022.1,
-        "y": 125.6,
-        "id": "c-amsterdam"
-    },
-    {
-        "nom": "Jerusalem",
-        "pays": "IL",
-        "population": 1029300,
-        "capitale": true,
-        "lon": 35.2066,
-        "lat": 31.7784,
-        "x": 1181.4,
-        "y": 255.7,
-        "id": "c-jerusalem"
-    },
-    {
-        "nom": "Guatemala City",
-        "pays": "GT",
-        "population": 1024000,
-        "capitale": true,
-        "lon": -90.5289,
-        "lat": 14.6231,
-        "x": 504.9,
-        "y": 378.2,
-        "id": "c-guatemala-city"
-    },
-    {
-        "nom": "Florianópolis",
-        "pays": "BR",
-        "population": 1023000,
-        "capitale": false,
-        "lon": -48.522,
-        "lat": -27.578,
-        "x": 745.2,
-        "y": 689.2,
-        "id": "c-florianópolis"
-    },
-    {
-        "nom": "Port Elizabeth",
-        "pays": "ZA",
-        "population": 1021000,
-        "capitale": false,
-        "lon": 25.5981,
-        "lat": -33.9681,
-        "x": 1130.5,
-        "y": 733.2,
-        "id": "c-port-elizabeth"
-    },
-    {
-        "nom": "Port Harcourt",
-        "pays": "NG",
-        "population": 1020000,
-        "capitale": false,
-        "lon": 7.0081,
-        "lat": 4.8119,
-        "x": 1038.9,
-        "y": 451,
-        "id": "c-port-harcourt"
-    },
-    {
-        "nom": "Jiamusi",
-        "pays": "CN",
-        "population": 1020000,
-        "capitale": false,
-        "lon": 130.3481,
-        "lat": 46.832,
-        "x": 1612.3,
-        "y": 158,
-        "id": "c-jiamusi"
-    },
-    {
-        "nom": "Bridgeport",
-        "pays": "US",
-        "population": 1018000,
-        "capitale": false,
-        "lon": -73.2019,
-        "lat": 41.1819,
-        "x": 642.3,
-        "y": 193.2,
-        "id": "c-bridgeport"
-    },
-    {
-        "nom": "Ufa",
-        "pays": "RU",
-        "population": 1018000,
-        "capitale": false,
-        "lon": 56.0381,
-        "lat": 54.7919,
-        "x": 1246.4,
-        "y": 112.1,
-        "id": "c-ufa"
-    },
-    {
-        "nom": "Hengyang",
-        "pays": "CN",
-        "population": 1016000,
-        "capitale": false,
-        "lon": 112.5881,
-        "lat": 26.882,
-        "x": 1592.9,
-        "y": 289.7,
-        "id": "c-hengyang"
-    },
-    {
-        "nom": "Buffalo",
-        "pays": "US",
-        "population": 1016000,
-        "capitale": false,
-        "lon": -78.8819,
-        "lat": 42.8819,
-        "x": 618.8,
-        "y": 182.4,
-        "id": "c-buffalo"
-    },
-    {
-        "nom": "Medina",
-        "pays": "SA",
-        "population": 1010000,
-        "capitale": false,
-        "lon": 39.5781,
-        "lat": 24.5019,
-        "x": 1210.4,
-        "y": 306.6,
-        "id": "c-medina"
-    },
-    {
-        "nom": "Fez",
-        "pays": "MA",
-        "population": 1002000,
-        "capitale": false,
-        "lon": -5.0023,
-        "lat": 34.0565,
-        "x": 974.5,
-        "y": 240.2,
-        "id": "c-fez"
-    },
-    {
-        "nom": "Da Nang",
-        "pays": "VN",
-        "population": 1000000,
-        "capitale": false,
-        "lon": 108.25,
-        "lat": 16.06,
-        "x": 1590.1,
-        "y": 367.6,
-        "id": "c-da-nang"
-    },
-    {
-        "nom": "Baoshan",
-        "pays": "CN",
-        "population": 1000000,
-        "capitale": false,
-        "lon": 99.15,
-        "lat": 25.12,
-        "x": 1525.8,
-        "y": 302.2,
-        "id": "c-baoshan"
-    },
-    {
-        "nom": "Aden",
-        "pays": "YE",
-        "population": 1000000,
-        "capitale": false,
-        "lon": 45.0095,
-        "lat": 12.7797,
-        "x": 1247.1,
-        "y": 391.8,
-        "id": "c-aden"
-    }
-]
 
 const L_sommets = [
   { "nom": "Everest", "lat": 27.9881, "lon": 86.925, "id": "mt-everest", "alt_m": 8848 },
@@ -154338,487 +149259,1201 @@ const D_infosC = {
         "nom": {
             "fr": "Shanghai",
             "en": "Shanghai"
-        }
-    },
-    "b-Singapour": {
-        "nom": {
-            "fr": "Singapour",
-            "en": "Singapore"
-        }
+        },
+        "lat": 31.2219,
+        "lon": 121.4872
     },
     "b-Ningbo": {
         "nom": {
             "fr": "Ningbo",
             "en": "Ningbo"
-        }
+        },
+        "lat": 29.8667,
+        "lon": 121.5534
     },
     "b-Hong-Kong": {
         "nom": {
             "fr": "Hong Kong",
             "en": "Hong Kong"
-        }
+        },
+        "lat": 22.3211,
+        "lon": 114.1562
     },
     "b-Qingdao": {
         "nom": {
             "fr": "Qingdao",
             "en": "Qingdao"
-        }
+        },
+        "lat": 36.0958,
+        "lon": 120.317
+    },
+    "b-Shenzhen": {
+        "nom": {
+            "fr": "Shenzhen",
+            "en": "Shenzhen"
+        },
+        "lat": 22.48,
+        "lon": 113.88
     },
     "b-Canton": {
         "nom": {
             "fr": "Canton",
             "en": "Guangzhou"
-        }
-    },
-    "b-Dalian": {
-        "nom": {
-            "fr": "Dalian",
-            "en": "Dalian"
-        }
+        },
+        "lat": 22.75,
+        "lon": 113.6
     },
     "b-Tianjin": {
         "nom": {
             "fr": "Tianjin",
             "en": "Tianjin"
-        }
+        },
+        "lat": 38.98,
+        "lon": 117.75
+    },
+    "b-Dalian": {
+        "nom": {
+            "fr": "Dalian",
+            "en": "Dalian"
+        },
+        "lat": 38.93,
+        "lon": 121.65
     },
     "b-Xiamen": {
         "nom": {
             "fr": "Xiamen",
             "en": "Xiamen"
-        }
+        },
+        "lat": 24.46,
+        "lon": 118.07
+    },
+    "b-Yingkou": {
+        "nom": {
+            "fr": "Yingkou",
+            "en": "Yingkou"
+        },
+        "lat": 40.28,
+        "lon": 122.1
+    },
+    "b-Lianyungang": {
+        "nom": {
+            "fr": "Lianyungang",
+            "en": "Lianyungang"
+        },
+        "lat": 34.74,
+        "lon": 119.45
+    },
+    "b-Rizhao": {
+        "nom": {
+            "fr": "Rizhao",
+            "en": "Rizhao"
+        },
+        "lat": 35.38,
+        "lon": 119.55
+    },
+    "b-Tangshan": {
+        "nom": {
+            "fr": "Tangshan",
+            "en": "Tangshan"
+        },
+        "lat": 39.2,
+        "lon": 119
+    },
+    "b-Qinhuangdao": {
+        "nom": {
+            "fr": "Qinhuangdao",
+            "en": "Qinhuangdao"
+        },
+        "lat": 39.91,
+        "lon": 119.61
+    },
+    "b-Yantai": {
+        "nom": {
+            "fr": "Yantai",
+            "en": "Yantai"
+        },
+        "lat": 37.55,
+        "lon": 121.39
+    },
+    "b-Fuzhou": {
+        "nom": {
+            "fr": "Fuzhou",
+            "en": "Fuzhou"
+        },
+        "lat": 25.98,
+        "lon": 119.45
+    },
+    "b-Zhanjiang": {
+        "nom": {
+            "fr": "Zhanjiang",
+            "en": "Zhanjiang"
+        },
+        "lat": 21.18,
+        "lon": 110.41
+    },
+    "b-Haikou": {
+        "nom": {
+            "fr": "Haikou",
+            "en": "Haikou"
+        },
+        "lat": 20.03,
+        "lon": 110.28
     },
     "b-Kaohsiung": {
         "nom": {
             "fr": "Kaohsiung",
             "en": "Kaohsiung"
-        }
+        },
+        "lat": 22.58,
+        "lon": 120.29
+    },
+    "b-Keelung": {
+        "nom": {
+            "fr": "Keelung",
+            "en": "Keelung"
+        },
+        "lat": 25.14,
+        "lon": 121.75
+    },
+    "b-Busan": {
+        "nom": {
+            "fr": "Busan",
+            "en": "Busan"
+        },
+        "lat": 35.1,
+        "lon": 129.05
+    },
+    "b-Incheon": {
+        "nom": {
+            "fr": "Incheon",
+            "en": "Incheon"
+        },
+        "lat": 37.46,
+        "lon": 126.61
+    },
+    "b-Ulsan": {
+        "nom": {
+            "fr": "Ulsan",
+            "en": "Ulsan"
+        },
+        "lat": 35.5,
+        "lon": 129.38
+    },
+    "b-Gwangyang": {
+        "nom": {
+            "fr": "Gwangyang",
+            "en": "Gwangyang"
+        },
+        "lat": 34.91,
+        "lon": 127.69
     },
     "b-Tokyo": {
         "nom": {
             "fr": "Tokyo",
             "en": "Tokyo"
-        }
+        },
+        "lat": 35.62,
+        "lon": 139.79
     },
     "b-Yokohama": {
         "nom": {
             "fr": "Yokohama",
             "en": "Yokohama"
-        }
+        },
+        "lat": 35.45,
+        "lon": 139.66
     },
-    "b-Kobe": {
+    "b-Nagoya": {
         "nom": {
-            "fr": "Kobe",
-            "en": "Kobe"
-        }
+            "fr": "Nagoya",
+            "en": "Nagoya"
+        },
+        "lat": 35.06,
+        "lon": 136.86
     },
     "b-Osaka": {
         "nom": {
             "fr": "Osaka",
             "en": "Osaka"
-        }
+        },
+        "lat": 34.64,
+        "lon": 135.43
     },
-    "b-Manille": {
+    "b-Kobe": {
         "nom": {
-            "fr": "Manille",
-            "en": "Manila"
-        }
-    },
-    "b-Hô-Chi-Minh-Ville": {
-        "nom": {
-            "fr": "Hô Chi Minh-Ville",
-            "en": "Ho Chi Minh City"
-        }
-    },
-    "b-Bangkok": {
-        "nom": {
-            "fr": "Bangkok",
-            "en": "Bangkok"
-        }
-    },
-    "b-Surabaya": {
-        "nom": {
-            "fr": "Surabaya",
-            "en": "Surabaya"
-        }
-    },
-    "b-Colombo": {
-        "nom": {
-            "fr": "Colombo",
-            "en": "Colombo"
-        }
-    },
-    "b-Karachi": {
-        "nom": {
-            "fr": "Karachi",
-            "en": "Karachi"
-        }
-    },
-    "b-Chittagong": {
-        "nom": {
-            "fr": "Chittagong",
-            "en": "Chittagong"
-        }
-    },
-    "b-Dubaï": {
-        "nom": {
-            "fr": "Dubaï",
-            "en": "Dubai"
-        }
-    },
-    "b-Djeddah": {
-        "nom": {
-            "fr": "Djeddah",
-            "en": "Jeddah"
-        }
-    },
-    "b-Bandar-Abbas": {
-        "nom": {
-            "fr": "Bandar Abbas",
-            "en": "Bandar Abbas"
-        }
-    },
-    "b-Port-Saïd": {
-        "nom": {
-            "fr": "Port-Saïd",
-            "en": "Port Said"
-        }
-    },
-    "b-Haïfa": {
-        "nom": {
-            "fr": "Haïfa",
-            "en": "Haifa"
-        }
-    },
-    "b-Istanbul": {
-        "nom": {
-            "fr": "Istanbul",
-            "en": "Istanbul"
-        }
-    },
-    "b-Rotterdam": {
-        "nom": {
-            "fr": "Rotterdam",
-            "en": "Rotterdam"
-        }
-    },
-    "b-Anvers": {
-        "nom": {
-            "fr": "Anvers",
-            "en": "Antwerp"
-        }
-    },
-    "b-Hambourg": {
-        "nom": {
-            "fr": "Hambourg",
-            "en": "Hamburg"
-        }
-    },
-    "b-Le-Havre": {
-        "nom": {
-            "fr": "Le Havre",
-            "en": "Le Havre"
-        }
-    },
-    "b-Marseille": {
-        "nom": {
-            "fr": "Marseille",
-            "en": "Marseille"
-        }
-    },
-    "b-Barcelone": {
-        "nom": {
-            "fr": "Barcelone",
-            "en": "Barcelona"
-        }
-    },
-    "b-Valence": {
-        "nom": {
-            "fr": "Valence",
-            "en": "Valencia"
-        }
-    },
-    "b-Gibraltar": {
-        "nom": {
-            "fr": "Gibraltar",
-            "en": "Gibraltar"
-        }
-    },
-    "b-Southampton": {
-        "nom": {
-            "fr": "Southampton",
-            "en": "Southampton"
-        }
-    },
-    "b-Londres": {
-        "nom": {
-            "fr": "Londres",
-            "en": "London"
-        }
-    },
-    "b-Oslo": {
-        "nom": {
-            "fr": "Oslo",
-            "en": "Oslo"
-        }
-    },
-    "b-Stockholm": {
-        "nom": {
-            "fr": "Stockholm",
-            "en": "Stockholm"
-        }
-    },
-    "b-Saint-Pétersbourg": {
-        "nom": {
-            "fr": "Saint-Pétersbourg",
-            "en": "Saint Petersburg"
-        }
-    },
-    "b-Mourmansk": {
-        "nom": {
-            "fr": "Mourmansk",
-            "en": "Murmansk"
-        }
+            "fr": "Kobe",
+            "en": "Kobe"
+        },
+        "lat": 34.67,
+        "lon": 135.21
     },
     "b-Vladivostok": {
         "nom": {
             "fr": "Vladivostok",
             "en": "Vladivostok"
-        }
+        },
+        "lat": 43.11,
+        "lon": 131.89
+    },
+    "b-Singapour": {
+        "nom": {
+            "fr": "Singapour",
+            "en": "Singapore"
+        },
+        "lat": 1.2928,
+        "lon": 103.7221
+    },
+    "b-Port-Kelang": {
+        "nom": {
+            "fr": "Port Kelang",
+            "en": "Port Klang"
+        },
+        "lat": 3,
+        "lon": 101.36
+    },
+    "b-Tanjung-Pelepas": {
+        "nom": {
+            "fr": "Tanjung Pelepas",
+            "en": "Tanjung Pelepas"
+        },
+        "lat": 1.36,
+        "lon": 103.55
+    },
+    "b-Penang": {
+        "nom": {
+            "fr": "Penang",
+            "en": "Penang"
+        },
+        "lat": 5.4,
+        "lon": 100.36
+    },
+    "b-Laem-Chabang": {
+        "nom": {
+            "fr": "Laem Chabang",
+            "en": "Laem Chabang"
+        },
+        "lat": 13.08,
+        "lon": 100.89
+    },
+    "b-Bangkok": {
+        "nom": {
+            "fr": "Bangkok",
+            "en": "Bangkok"
+        },
+        "lat": 13.7,
+        "lon": 100.57
+    },
+    "b-Ho-Chi-Minh-Ville": {
+        "nom": {
+            "fr": "Hô Chi Minh-Ville",
+            "en": "Ho Chi Minh City"
+        },
+        "lat": 10.77,
+        "lon": 106.75
+    },
+    "b-Haiphong": {
+        "nom": {
+            "fr": "Haïphong",
+            "en": "Haiphong"
+        },
+        "lat": 20.87,
+        "lon": 106.69
+    },
+    "b-Da-Nang": {
+        "nom": {
+            "fr": "Da Nang",
+            "en": "Da Nang"
+        },
+        "lat": 16.12,
+        "lon": 108.22
+    },
+    "b-Sihanoukville": {
+        "nom": {
+            "fr": "Sihanoukville",
+            "en": "Sihanoukville"
+        },
+        "lat": 10.64,
+        "lon": 103.51
+    },
+    "b-Jakarta": {
+        "nom": {
+            "fr": "Jakarta",
+            "en": "Jakarta"
+        },
+        "lat": -6.1,
+        "lon": 106.88
+    },
+    "b-Surabaya": {
+        "nom": {
+            "fr": "Surabaya",
+            "en": "Surabaya"
+        },
+        "lat": -7.2,
+        "lon": 112.73
+    },
+    "b-Belawan": {
+        "nom": {
+            "fr": "Belawan",
+            "en": "Belawan"
+        },
+        "lat": 3.78,
+        "lon": 98.69
+    },
+    "b-Makassar": {
+        "nom": {
+            "fr": "Makassar",
+            "en": "Makassar"
+        },
+        "lat": -5.13,
+        "lon": 119.41
+    },
+    "b-Balikpapan": {
+        "nom": {
+            "fr": "Balikpapan",
+            "en": "Balikpapan"
+        },
+        "lat": -1.27,
+        "lon": 116.81
+    },
+    "b-Manille": {
+        "nom": {
+            "fr": "Manille",
+            "en": "Manila"
+        },
+        "lat": 14.6,
+        "lon": 120.95
+    },
+    "b-Cebu": {
+        "nom": {
+            "fr": "Cebu",
+            "en": "Cebu"
+        },
+        "lat": 10.3,
+        "lon": 123.91
+    },
+    "b-Davao": {
+        "nom": {
+            "fr": "Davao",
+            "en": "Davao"
+        },
+        "lat": 7.13,
+        "lon": 125.66
+    },
+    "b-Rangoun": {
+        "nom": {
+            "fr": "Rangoun",
+            "en": "Yangon"
+        },
+        "lat": 16.77,
+        "lon": 96.17
+    },
+    "b-Chittagong": {
+        "nom": {
+            "fr": "Chittagong",
+            "en": "Chittagong"
+        },
+        "lat": 22.31,
+        "lon": 91.8
+    },
+    "b-Colombo": {
+        "nom": {
+            "fr": "Colombo",
+            "en": "Colombo"
+        },
+        "lat": 6.95,
+        "lon": 79.85
+    },
+    "b-Hambantota": {
+        "nom": {
+            "fr": "Hambantota",
+            "en": "Hambantota"
+        },
+        "lat": 6.12,
+        "lon": 81.1
+    },
+    "b-Nhava-Sheva": {
+        "nom": {
+            "fr": "Nhava Sheva",
+            "en": "Nhava Sheva"
+        },
+        "lat": 18.95,
+        "lon": 72.95
+    },
+    "b-Bombay": {
+        "nom": {
+            "fr": "Bombay",
+            "en": "Mumbai"
+        },
+        "lat": 18.94,
+        "lon": 72.85
+    },
+    "b-Mundra": {
+        "nom": {
+            "fr": "Mundra",
+            "en": "Mundra"
+        },
+        "lat": 22.74,
+        "lon": 69.7
+    },
+    "b-Kandla": {
+        "nom": {
+            "fr": "Kandla",
+            "en": "Kandla"
+        },
+        "lat": 23.01,
+        "lon": 70.22
+    },
+    "b-Madras": {
+        "nom": {
+            "fr": "Madras",
+            "en": "Chennai"
+        },
+        "lat": 13.1,
+        "lon": 80.3
+    },
+    "b-Visakhapatnam": {
+        "nom": {
+            "fr": "Visakhapatnam",
+            "en": "Visakhapatnam"
+        },
+        "lat": 17.69,
+        "lon": 83.29
+    },
+    "b-Calcutta": {
+        "nom": {
+            "fr": "Calcutta",
+            "en": "Kolkata"
+        },
+        "lat": 22.54,
+        "lon": 88.31
+    },
+    "b-Karachi": {
+        "nom": {
+            "fr": "Karachi",
+            "en": "Karachi"
+        },
+        "lat": 24.83,
+        "lon": 66.98
+    },
+    "b-Dubai": {
+        "nom": {
+            "fr": "Dubaï",
+            "en": "Dubai"
+        },
+        "lat": 25.01,
+        "lon": 55.06
+    },
+    "b-Abou-Dabi": {
+        "nom": {
+            "fr": "Abou Dabi",
+            "en": "Abu Dhabi"
+        },
+        "lat": 24.82,
+        "lon": 54.65
+    },
+    "b-Fujairah": {
+        "nom": {
+            "fr": "Fujaïrah",
+            "en": "Fujairah"
+        },
+        "lat": 25.18,
+        "lon": 56.36
+    },
+    "b-Dammam": {
+        "nom": {
+            "fr": "Dammam",
+            "en": "Dammam"
+        },
+        "lat": 26.5,
+        "lon": 50.2
+    },
+    "b-Djeddah": {
+        "nom": {
+            "fr": "Djeddah",
+            "en": "Jeddah"
+        },
+        "lat": 21.47,
+        "lon": 39.16
+    },
+    "b-Yanbu": {
+        "nom": {
+            "fr": "Yanbu",
+            "en": "Yanbu"
+        },
+        "lat": 24.08,
+        "lon": 38.05
+    },
+    "b-Salalah": {
+        "nom": {
+            "fr": "Salalah",
+            "en": "Salalah"
+        },
+        "lat": 16.95,
+        "lon": 54
+    },
+    "b-Sohar": {
+        "nom": {
+            "fr": "Sohar",
+            "en": "Sohar"
+        },
+        "lat": 24.5,
+        "lon": 56.63
+    },
+    "b-Bandar-Abbas": {
+        "nom": {
+            "fr": "Bandar Abbas",
+            "en": "Bandar Abbas"
+        },
+        "lat": 27.13,
+        "lon": 56.2
+    },
+    "b-Bassora": {
+        "nom": {
+            "fr": "Bassora",
+            "en": "Basra"
+        },
+        "lat": 30.03,
+        "lon": 47.93
+    },
+    "b-Doha": {
+        "nom": {
+            "fr": "Doha",
+            "en": "Doha"
+        },
+        "lat": 25.03,
+        "lon": 51.61
+    },
+    "b-Koweit": {
+        "nom": {
+            "fr": "Koweït",
+            "en": "Kuwait City"
+        },
+        "lat": 29.36,
+        "lon": 47.93
+    },
+    "b-Aden": {
+        "nom": {
+            "fr": "Aden",
+            "en": "Aden"
+        },
+        "lat": 12.8,
+        "lon": 45
+    },
+    "b-Haifa": {
+        "nom": {
+            "fr": "Haïfa",
+            "en": "Haifa"
+        },
+        "lat": 32.82,
+        "lon": 35
+    },
+    "b-Ashdod": {
+        "nom": {
+            "fr": "Ashdod",
+            "en": "Ashdod"
+        },
+        "lat": 31.83,
+        "lon": 34.64
+    },
+    "b-Beyrouth": {
+        "nom": {
+            "fr": "Beyrouth",
+            "en": "Beirut"
+        },
+        "lat": 33.9,
+        "lon": 35.52
+    },
+    "b-Mersin": {
+        "nom": {
+            "fr": "Mersin",
+            "en": "Mersin"
+        },
+        "lat": 36.8,
+        "lon": 34.64
+    },
+    "b-Istanbul": {
+        "nom": {
+            "fr": "Istanbul",
+            "en": "Istanbul"
+        },
+        "lat": 40.97,
+        "lon": 28.68
+    },
+    "b-Izmir": {
+        "nom": {
+            "fr": "Izmir",
+            "en": "Izmir"
+        },
+        "lat": 38.44,
+        "lon": 27.15
+    },
+    "b-Limassol": {
+        "nom": {
+            "fr": "Limassol",
+            "en": "Limassol"
+        },
+        "lat": 34.65,
+        "lon": 33.02
+    },
+    "b-Rotterdam": {
+        "nom": {
+            "fr": "Rotterdam",
+            "en": "Rotterdam"
+        },
+        "lat": 51.95,
+        "lon": 4.14
+    },
+    "b-Anvers": {
+        "nom": {
+            "fr": "Anvers",
+            "en": "Antwerp"
+        },
+        "lat": 51.28,
+        "lon": 4.32
+    },
+    "b-Hambourg": {
+        "nom": {
+            "fr": "Hambourg",
+            "en": "Hamburg"
+        },
+        "lat": 53.53,
+        "lon": 9.94
+    },
+    "b-Amsterdam": {
+        "nom": {
+            "fr": "Amsterdam",
+            "en": "Amsterdam"
+        },
+        "lat": 52.41,
+        "lon": 4.82
+    },
+    "b-Bremerhaven": {
+        "nom": {
+            "fr": "Bremerhaven",
+            "en": "Bremerhaven"
+        },
+        "lat": 53.59,
+        "lon": 8.54
+    },
+    "b-Le-Havre": {
+        "nom": {
+            "fr": "Le Havre",
+            "en": "Le Havre"
+        },
+        "lat": 49.47,
+        "lon": 0.16
+    },
+    "b-Dunkerque": {
+        "nom": {
+            "fr": "Dunkerque",
+            "en": "Dunkirk"
+        },
+        "lat": 51.03,
+        "lon": 2.3
+    },
+    "b-Felixstowe": {
+        "nom": {
+            "fr": "Felixstowe",
+            "en": "Felixstowe"
+        },
+        "lat": 51.95,
+        "lon": 1.31
+    },
+    "b-Southampton": {
+        "nom": {
+            "fr": "Southampton",
+            "en": "Southampton"
+        },
+        "lat": 50.91,
+        "lon": -1.43
+    },
+    "b-Londres": {
+        "nom": {
+            "fr": "Londres",
+            "en": "London"
+        },
+        "lat": 51.5,
+        "lon": 0.47
+    },
+    "b-Liverpool": {
+        "nom": {
+            "fr": "Liverpool",
+            "en": "Liverpool"
+        },
+        "lat": 53.45,
+        "lon": -3.02
+    },
+    "b-Dublin": {
+        "nom": {
+            "fr": "Dublin",
+            "en": "Dublin"
+        },
+        "lat": 53.35,
+        "lon": -6.2
+    },
+    "b-Goteborg": {
+        "nom": {
+            "fr": "Göteborg",
+            "en": "Gothenburg"
+        },
+        "lat": 57.69,
+        "lon": 11.85
+    },
+    "b-Copenhague": {
+        "nom": {
+            "fr": "Copenhague",
+            "en": "Copenhagen"
+        },
+        "lat": 55.7,
+        "lon": 12.61
+    },
+    "b-Oslo": {
+        "nom": {
+            "fr": "Oslo",
+            "en": "Oslo"
+        },
+        "lat": 59.9,
+        "lon": 10.74
+    },
+    "b-Bergen": {
+        "nom": {
+            "fr": "Bergen",
+            "en": "Bergen"
+        },
+        "lat": 60.4,
+        "lon": 5.31
+    },
+    "b-Gdansk": {
+        "nom": {
+            "fr": "Gdansk",
+            "en": "Gdansk"
+        },
+        "lat": 54.39,
+        "lon": 18.69
+    },
+    "b-Riga": {
+        "nom": {
+            "fr": "Riga",
+            "en": "Riga"
+        },
+        "lat": 57.02,
+        "lon": 24.08
+    },
+    "b-Helsinki": {
+        "nom": {
+            "fr": "Helsinki",
+            "en": "Helsinki"
+        },
+        "lat": 60.21,
+        "lon": 25.19
+    },
+    "b-Saint-Petersbourg": {
+        "nom": {
+            "fr": "Saint-Pétersbourg",
+            "en": "Saint Petersburg"
+        },
+        "lat": 59.88,
+        "lon": 30.21
+    },
+    "b-Marseille": {
+        "nom": {
+            "fr": "Marseille",
+            "en": "Marseille"
+        },
+        "lat": 43.34,
+        "lon": 5.34
+    },
+    "b-Barcelone": {
+        "nom": {
+            "fr": "Barcelone",
+            "en": "Barcelona"
+        },
+        "lat": 41.34,
+        "lon": 2.16
+    },
+    "b-Valence": {
+        "nom": {
+            "fr": "Valence",
+            "en": "Valencia"
+        },
+        "lat": 39.44,
+        "lon": -0.32
+    },
+    "b-Algesiras": {
+        "nom": {
+            "fr": "Algésiras",
+            "en": "Algeciras"
+        },
+        "lat": 36.13,
+        "lon": -5.43
+    },
+    "b-Lisbonne": {
+        "nom": {
+            "fr": "Lisbonne",
+            "en": "Lisbon"
+        },
+        "lat": 38.7,
+        "lon": -9.15
+    },
+    "b-Sines": {
+        "nom": {
+            "fr": "Sines",
+            "en": "Sines"
+        },
+        "lat": 37.95,
+        "lon": -8.87
+    },
+    "b-Genes": {
+        "nom": {
+            "fr": "Gênes",
+            "en": "Genoa"
+        },
+        "lat": 44.41,
+        "lon": 8.9
+    },
+    "b-Gioia-Tauro": {
+        "nom": {
+            "fr": "Gioia Tauro",
+            "en": "Gioia Tauro"
+        },
+        "lat": 38.44,
+        "lon": 15.9
+    },
+    "b-Trieste": {
+        "nom": {
+            "fr": "Trieste",
+            "en": "Trieste"
+        },
+        "lat": 45.63,
+        "lon": 13.75
+    },
+    "b-Le-Piree": {
+        "nom": {
+            "fr": "Le Pirée",
+            "en": "Piraeus"
+        },
+        "lat": 37.95,
+        "lon": 23.61
+    },
+    "b-Marsaxlokk": {
+        "nom": {
+            "fr": "Marsaxlokk",
+            "en": "Marsaxlokk"
+        },
+        "lat": 35.82,
+        "lon": 14.54
+    },
+    "b-Constanta": {
+        "nom": {
+            "fr": "Constanta",
+            "en": "Constanta"
+        },
+        "lat": 44.15,
+        "lon": 28.65
     },
     "b-Odessa": {
         "nom": {
             "fr": "Odessa",
-            "en": "Odessa"
-        }
+            "en": "Odesa"
+        },
+        "lat": 46.5,
+        "lon": 30.75
     },
-    "b-Reykjavik": {
+    "b-Novorossiisk": {
         "nom": {
-            "fr": "Reykjavik",
-            "en": "Reykjavik"
-        }
+            "fr": "Novorossiïsk",
+            "en": "Novorossiysk"
+        },
+        "lat": 44.73,
+        "lon": 37.8
+    },
+    "b-Mourmansk": {
+        "nom": {
+            "fr": "Mourmansk",
+            "en": "Murmansk"
+        },
+        "lat": 68.98,
+        "lon": 33.05
+    },
+    "b-Tanger": {
+        "nom": {
+            "fr": "Tanger",
+            "en": "Tangier"
+        },
+        "lat": 35.89,
+        "lon": -5.5
     },
     "b-Casablanca": {
         "nom": {
             "fr": "Casablanca",
             "en": "Casablanca"
-        }
+        },
+        "lat": 33.61,
+        "lon": -7.6
     },
-    "b-Dakar": {
+    "b-Alger": {
         "nom": {
-            "fr": "Dakar",
-            "en": "Dakar"
-        }
+            "fr": "Alger",
+            "en": "Algiers"
+        },
+        "lat": 36.77,
+        "lon": 3.07
     },
-    "b-Abidjan": {
+    "b-Alexandrie": {
         "nom": {
-            "fr": "Abidjan",
-            "en": "Abidjan"
-        }
+            "fr": "Alexandrie",
+            "en": "Alexandria"
+        },
+        "lat": 31.19,
+        "lon": 29.87
     },
-    "b-Lomé": {
+    "b-Port-Said": {
         "nom": {
-            "fr": "Lomé",
-            "en": "Lome"
-        }
-    },
-    "b-Douala": {
-        "nom": {
-            "fr": "Douala",
-            "en": "Douala"
-        }
-    },
-    "b-Luanda": {
-        "nom": {
-            "fr": "Luanda",
-            "en": "Luanda"
-        }
-    },
-    "b-Le-Cap": {
-        "nom": {
-            "fr": "Le Cap",
-            "en": "Cape Town"
-        }
-    },
-    "b-Durban": {
-        "nom": {
-            "fr": "Durban",
-            "en": "Durban"
-        }
-    },
-    "b-Maputo": {
-        "nom": {
-            "fr": "Maputo",
-            "en": "Maputo"
-        }
-    },
-    "b-Dar-es-Salam": {
-        "nom": {
-            "fr": "Dar es Salam",
-            "en": "Dar es Salaam"
-        }
-    },
-    "b-Mombasa": {
-        "nom": {
-            "fr": "Mombasa",
-            "en": "Mombasa"
-        }
+            "fr": "Port-Saïd",
+            "en": "Port Said"
+        },
+        "lat": 31.25,
+        "lon": 32.31
     },
     "b-Djibouti": {
         "nom": {
             "fr": "Djibouti",
             "en": "Djibouti"
-        }
+        },
+        "lat": 11.6,
+        "lon": 43.14
     },
-    "b-New-York": {
+    "b-Mombasa": {
         "nom": {
-            "fr": "New York",
-            "en": "New York"
-        }
+            "fr": "Mombasa",
+            "en": "Mombasa"
+        },
+        "lat": -4.05,
+        "lon": 39.64
+    },
+    "b-Dar-es-Salam": {
+        "nom": {
+            "fr": "Dar es Salam",
+            "en": "Dar es Salaam"
+        },
+        "lat": -6.83,
+        "lon": 39.29
+    },
+    "b-Durban": {
+        "nom": {
+            "fr": "Durban",
+            "en": "Durban"
+        },
+        "lat": -29.88,
+        "lon": 31.03
+    },
+    "b-Le-Cap": {
+        "nom": {
+            "fr": "Le Cap",
+            "en": "Cape Town"
+        },
+        "lat": -33.91,
+        "lon": 18.44
+    },
+    "b-Lagos": {
+        "nom": {
+            "fr": "Lagos",
+            "en": "Lagos"
+        },
+        "lat": 6.44,
+        "lon": 3.38
+    },
+    "b-Lome": {
+        "nom": {
+            "fr": "Lomé",
+            "en": "Lomé"
+        },
+        "lat": 6.14,
+        "lon": 1.28
+    },
+    "b-Abidjan": {
+        "nom": {
+            "fr": "Abidjan",
+            "en": "Abidjan"
+        },
+        "lat": 5.29,
+        "lon": -4.01
+    },
+    "b-Dakar": {
+        "nom": {
+            "fr": "Dakar",
+            "en": "Dakar"
+        },
+        "lat": 14.68,
+        "lon": -17.43
+    },
+    "b-Luanda": {
+        "nom": {
+            "fr": "Luanda",
+            "en": "Luanda"
+        },
+        "lat": -8.79,
+        "lon": 13.24
     },
     "b-Los-Angeles": {
         "nom": {
             "fr": "Los Angeles",
             "en": "Los Angeles"
-        }
+        },
+        "lat": 33.74,
+        "lon": -118.26
     },
-    "b-Long-Beach": {
+    "b-Oakland": {
         "nom": {
-            "fr": "Long Beach",
-            "en": "Long Beach"
-        }
-    },
-    "b-San-Francisco": {
-        "nom": {
-            "fr": "San Francisco",
-            "en": "San Francisco"
-        }
+            "fr": "Oakland",
+            "en": "Oakland"
+        },
+        "lat": 37.8,
+        "lon": -122.31
     },
     "b-Seattle": {
         "nom": {
             "fr": "Seattle",
             "en": "Seattle"
-        }
-    },
-    "b-Houston": {
-        "nom": {
-            "fr": "Houston",
-            "en": "Houston"
-        }
-    },
-    "b-Miami": {
-        "nom": {
-            "fr": "Miami",
-            "en": "Miami"
-        }
-    },
-    "b-Savannah": {
-        "nom": {
-            "fr": "Savannah",
-            "en": "Savannah"
-        }
-    },
-    "b-Montréal": {
-        "nom": {
-            "fr": "Montréal",
-            "en": "Montreal"
-        }
+        },
+        "lat": 47.58,
+        "lon": -122.35
     },
     "b-Vancouver": {
         "nom": {
             "fr": "Vancouver",
             "en": "Vancouver"
-        }
+        },
+        "lat": 49.29,
+        "lon": -123.08
+    },
+    "b-Houston": {
+        "nom": {
+            "fr": "Houston",
+            "en": "Houston"
+        },
+        "lat": 29.68,
+        "lon": -95
+    },
+    "b-La-Nouvelle-Orleans": {
+        "nom": {
+            "fr": "La Nouvelle-Orléans",
+            "en": "New Orleans"
+        },
+        "lat": 29.93,
+        "lon": -90.06
+    },
+    "b-Savannah": {
+        "nom": {
+            "fr": "Savannah",
+            "en": "Savannah"
+        },
+        "lat": 32.13,
+        "lon": -81.14
+    },
+    "b-New-York": {
+        "nom": {
+            "fr": "New York",
+            "en": "New York"
+        },
+        "lat": 40.68,
+        "lon": -74.14
+    },
+    "b-Montreal": {
+        "nom": {
+            "fr": "Montréal",
+            "en": "Montreal"
+        },
+        "lat": 45.55,
+        "lon": -73.53
     },
     "b-Veracruz": {
         "nom": {
             "fr": "Veracruz",
             "en": "Veracruz"
-        }
+        },
+        "lat": 19.21,
+        "lon": -96.13
     },
-    "b-Colón": {
+    "b-Manzanillo": {
+        "nom": {
+            "fr": "Manzanillo",
+            "en": "Manzanillo"
+        },
+        "lat": 19.07,
+        "lon": -104.3
+    },
+    "b-Colon": {
         "nom": {
             "fr": "Colón",
-            "en": "Colon"
-        }
+            "en": "Colón"
+        },
+        "lat": 9.36,
+        "lon": -79.89
     },
-    "b-Carthagène-des-Indes": {
+    "b-Carthagene": {
         "nom": {
-            "fr": "Carthagène des Indes",
+            "fr": "Carthagène",
             "en": "Cartagena"
-        }
+        },
+        "lat": 10.4,
+        "lon": -75.53
     },
-    "b-Santos": {
+    "b-Callao": {
         "nom": {
-            "fr": "Santos",
-            "en": "Santos"
-        }
+            "fr": "Callao",
+            "en": "Callao"
+        },
+        "lat": -12.05,
+        "lon": -77.15
     },
-    "b-Rio-de-Janeiro": {
+    "b-Valparaiso": {
         "nom": {
-            "fr": "Rio de Janeiro",
-            "en": "Rio de Janeiro"
-        }
+            "fr": "Valparaíso",
+            "en": "Valparaíso"
+        },
+        "lat": -33.03,
+        "lon": -71.62
     },
     "b-Buenos-Aires": {
         "nom": {
             "fr": "Buenos Aires",
             "en": "Buenos Aires"
-        }
+        },
+        "lat": -34.58,
+        "lon": -58.37
     },
-    "b-Valparaíso": {
+    "b-Santos": {
         "nom": {
-            "fr": "Valparaíso",
-            "en": "Valparaiso"
-        }
-    },
-    "b-Guayaquil": {
-        "nom": {
-            "fr": "Guayaquil",
-            "en": "Guayaquil"
-        }
+            "fr": "Santos",
+            "en": "Santos"
+        },
+        "lat": -23.95,
+        "lon": -46.31
     },
     "b-Sydney": {
         "nom": {
             "fr": "Sydney",
             "en": "Sydney"
-        }
+        },
+        "lat": -33.97,
+        "lon": 151.21
     },
     "b-Melbourne": {
         "nom": {
             "fr": "Melbourne",
             "en": "Melbourne"
-        }
-    },
-    "b-Port-Hedland": {
-        "nom": {
-            "fr": "Port Hedland",
-            "en": "Port Hedland"
-        }
+        },
+        "lat": -37.83,
+        "lon": 144.91
     },
     "b-Auckland": {
         "nom": {
             "fr": "Auckland",
             "en": "Auckland"
-        }
-    },
-    "b-Honolulu": {
-        "nom": {
-            "fr": "Honolulu",
-            "en": "Honolulu"
-        }
-    },
-    "b-Fort-de-France": {
-        "nom": {
-            "fr": "Fort-de-France",
-            "en": "Fort-de-France"
-        }
-    },
-    "b-Pointe-à-Pitre": {
-        "nom": {
-            "fr": "Pointe-à-Pitre",
-            "en": "Pointe-a-Pitre"
-        }
+        },
+        "lat": -36.84,
+        "lon": 174.78
     }
 },
 "airports" : {
