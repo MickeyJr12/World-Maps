@@ -158748,2459 +158748,16301 @@ const D_infosC = {
     }
 },
 "city" : {
-    "c-tokyo": {
-        "nom": {
-            "fr": "Tokyo",
-            "en": "Tokyo"
-        },
-        "type": "capitale"
-    },
-    "c-new-york": {
-        "nom": {
-            "fr": "New York",
-            "en": "New York"
-        }
-    },
-    "c-mexico-city": {
-        "nom": {
-            "fr": "Mexico",
-            "en": "Mexico City"
-        },
-        "type": "capitale"
-    },
-    "c-mumbai": {
-        "nom": {
-            "fr": "Bombay",
-            "en": "Mumbai"
-        }
-    },
-    "c-são-paulo": {
-        "nom": {
-            "fr": "São Paulo",
-            "en": "São Paulo"
-        }
-    },
-    "c-delhi": {
-        "nom": {
-            "fr": "Delhi",
-            "en": "Delhi"
-        }
-    },
     "c-shanghai": {
         "nom": {
-            "fr": "Shanghai",
+            "fr": "Shanghaï",
             "en": "Shanghai"
-        }
-    },
-    "c-kolkata": {
-        "nom": {
-            "fr": "Calcutta",
-            "en": "Kolkata"
-        }
-    },
-    "c-dhaka": {
-        "nom": {
-            "fr": "Dacca",
-            "en": "Dhaka"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.45806,
+        "lat": 31.22222,
+        "x": 1627.584077289136,
+        "y": 259.20873189252006,
+        "val": 24874500,
+        "info": "population"
     },
-    "c-buenos-aires": {
+    "c-chongqing": {
         "nom": {
-            "fr": "Buenos Aires",
-            "en": "Buenos Aires"
+            "fr": "Chongqing",
+            "en": "Chongqing"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.55771,
+        "lat": 29.56026,
+        "x": 1554.8262946302116,
+        "y": 270.70027323037505,
+        "val": 22000000,
+        "info": "population"
     },
-    "c-los-angeles": {
+    "c-chengdu": {
         "nom": {
-            "fr": "Los Angeles",
-            "en": "Los Angeles"
-        }
-    },
-    "c-karachi": {
-        "nom": {
-            "fr": "Karachi",
-            "en": "Karachi"
-        }
-    },
-    "c-cairo": {
-        "nom": {
-            "fr": "Le Caire",
-            "en": "Cairo"
+            "fr": "Chengdu",
+            "en": "Chengdu"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.06667,
+        "lat": 30.66667,
+        "x": 1539.1271195801824,
+        "y": 263.03805426896446,
+        "val": 20937757,
+        "info": "population"
     },
-    "c-rio-de-janeiro": {
+    "c-shuntian-fu": {
         "nom": {
-            "fr": "Rio de Janeiro",
-            "en": "Rio de Janeiro"
-        }
-    },
-    "c-ōsaka": {
-        "nom": {
-            "fr": "Osaka",
-            "en": "Osaka"
-        }
-    },
-    "c-beijing": {
-        "nom": {
-            "fr": "Pékin",
-            "en": "Beijing"
+            "fr": "Shuntian Fu",
+            "en": "Shuntian Fu"
         },
-        "type": "capitale"
-    },
-    "c-manila": {
-        "nom": {
-            "fr": "Manille",
-            "en": "Manila"
-        },
-        "type": "capitale"
-    },
-    "c-moscow": {
-        "nom": {
-            "fr": "Moscou",
-            "en": "Moscow"
-        },
-        "type": "capitale"
-    },
-    "c-istanbul": {
-        "nom": {
-            "fr": "Istanbul",
-            "en": "Istanbul"
-        }
-    },
-    "c-paris": {
-        "nom": {
-            "fr": "Paris",
-            "en": "Paris"
-        },
-        "type": "capitale"
-    },
-    "c-seoul": {
-        "nom": {
-            "fr": "Séoul",
-            "en": "Seoul"
-        },
-        "type": "capitale"
-    },
-    "c-lagos": {
-        "nom": {
-            "fr": "Lagos",
-            "en": "Lagos"
-        }
-    },
-    "c-jakarta": {
-        "nom": {
-            "fr": "Jakarta",
-            "en": "Jakarta"
-        },
-        "type": "capitale"
-    },
-    "c-chicago": {
-        "nom": {
-            "fr": "Chicago",
-            "en": "Chicago"
-        }
+        "pays": "CN",
+        "capitale": true,
+        "lon": 116.39723,
+        "lat": 39.9075,
+        "x": 1573.4626804269758,
+        "y": 201.12161721766745,
+        "val": 18960744,
+        "info": "population"
     },
     "c-guangzhou": {
         "nom": {
             "fr": "Canton",
             "en": "Guangzhou"
-        }
-    },
-    "c-london": {
-        "nom": {
-            "fr": "Londres",
-            "en": "London"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.25,
+        "lat": 23.11667,
+        "x": 1604.8917315087747,
+        "y": 316.17921893314167,
+        "val": 18676605,
+        "info": "population"
     },
-    "c-lima": {
+    "c-shenzhen": {
         "nom": {
-            "fr": "Lima",
-            "en": "Lima"
+            "fr": "Shenzhen",
+            "en": "Shenzhen"
         },
-        "type": "capitale"
-    },
-    "c-tehran": {
-        "nom": {
-            "fr": "Téhéran",
-            "en": "Tehran"
-        },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.0683,
+        "lat": 22.54554,
+        "x": 1610.4467741192836,
+        "y": 320.27309039129693,
+        "val": 17494398,
+        "info": "population"
     },
     "c-kinshasa": {
         "nom": {
             "fr": "Kinshasa",
             "en": "Kinshasa"
         },
-        "type": "capitale"
+        "pays": "CD",
+        "capitale": true,
+        "lon": 15.31357,
+        "lat": -4.32758,
+        "x": 1084.9594988744211,
+        "y": 519.0911529294623,
+        "val": 16000000,
+        "info": "population"
     },
-    "c-bogota": {
+    "c-istanbul": {
         "nom": {
-            "fr": "Bogota",
-            "en": "Bogotá"
+            "fr": "Istanbul",
+            "en": "Istanbul"
         },
-        "type": "capitale"
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.94966,
+        "lat": 41.01384,
+        "x": 1141.63133530758,
+        "y": 193.99262240408325,
+        "val": 15701602,
+        "info": "population"
     },
-    "c-shenzhen": {
+    "c-lagos": {
         "nom": {
-            "fr": "Shenzhen",
-            "en": "Shenzhen"
-        }
-    },
-    "c-wuhan": {
-        "nom": {
-            "fr": "Wuhan",
-            "en": "Wuhan"
-        }
-    },
-    "c-hong-kong": {
-        "nom": {
-            "fr": "Hong Kong",
-            "en": "Hong Kong"
-        }
-    },
-    "c-tianjin": {
-        "nom": {
-            "fr": "Tianjin",
-            "en": "Tianjin"
-        }
-    },
-    "c-chennai": {
-        "nom": {
-            "fr": "Chennai",
-            "en": "Chennai"
-        }
-    },
-    "c-taipei": {
-        "nom": {
-            "fr": "Taipei",
-            "en": "Taipei"
+            "fr": "Lagos",
+            "en": "Lagos"
         },
-        "type": "capitale"
-    },
-    "c-bengaluru": {
-        "nom": {
-            "fr": "Bangalore",
-            "en": "Bengaluru"
-        }
-    },
-    "c-bangkok": {
-        "nom": {
-            "fr": "Bangkok",
-            "en": "Bangkok"
-        },
-        "type": "capitale"
-    },
-    "c-lahore": {
-        "nom": {
-            "fr": "Lahore",
-            "en": "Lahore"
-        }
-    },
-    "c-chongqing": {
-        "nom": {
-            "fr": "Chongqing",
-            "en": "Chongqing"
-        }
-    },
-    "c-hyderabad": {
-        "nom": {
-            "fr": "Hyderabad",
-            "en": "Hyderabad"
-        }
-    },
-    "c-amaravati": {
-        "nom": {
-            "fr": "Amaravati",
-            "en": "Amaravati"
-        }
-    },
-    "c-santiago": {
-        "nom": {
-            "fr": "Santiago",
-            "en": "Santiago"
-        }
-    },
-    "c-miami": {
-        "nom": {
-            "fr": "Miami",
-            "en": "Miami"
-        }
-    },
-    "c-belo-horizonte": {
-        "nom": {
-            "fr": "Belo Horizonte",
-            "en": "Belo Horizonte"
-        }
-    },
-    "c-madrid": {
-        "nom": {
-            "fr": "Madrid",
-            "en": "Madrid"
-        },
-        "type": "capitale"
-    },
-    "c-philadelphia": {
-        "nom": {
-            "fr": "Philadelphie",
-            "en": "Philadelphia"
-        }
-    },
-    "c-ahmedabad": {
-        "nom": {
-            "fr": "Ahmedabad",
-            "en": "Ahmedabad"
-        }
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.39467,
+        "lat": 6.45407,
+        "x": 1018.8021554228673,
+        "y": 438.46415478360376,
+        "val": 15388000,
+        "info": "population"
     },
     "c-ho-chi-minh-city": {
         "nom": {
             "fr": "Hô Chi Minh-Ville",
             "en": "Ho Chi Minh City"
-        }
-    },
-    "c-toronto": {
-        "nom": {
-            "fr": "Toronto",
-            "en": "Toronto"
-        }
-    },
-    "c-singapore": {
-        "nom": {
-            "fr": "Singapour",
-            "en": "Singapore"
         },
-        "type": "capitale"
+        "pays": "VN",
+        "capitale": false,
+        "lon": 106.62965,
+        "lat": 10.82302,
+        "x": 1587.3466316110453,
+        "y": 405.9631174945028,
+        "val": 14002598,
+        "info": "population"
     },
-    "c-luanda": {
+    "c-tianjin": {
         "nom": {
-            "fr": "Luanda",
-            "en": "Luanda"
+            "fr": "Tianjin",
+            "en": "Tianjin"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.17667,
+        "lat": 39.14222,
+        "x": 1580.0363629587564,
+        "y": 206.09178654213952,
+        "val": 13866009,
+        "info": "population"
     },
-    "c-baghdad": {
+    "c-wuhan": {
         "nom": {
-            "fr": "Bagdad",
-            "en": "Baghdad"
+            "fr": "Wuhan",
+            "en": "Wuhan"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.26667,
+        "lat": 30.58333,
+        "x": 1592.198484547749,
+        "y": 263.61355731850085,
+        "val": 13739000,
+        "info": "population"
     },
-    "c-barcelona": {
+    "c-lahore": {
         "nom": {
-            "fr": "Barcelone",
-            "en": "Barcelona"
-        }
-    },
-    "c-dallas": {
-        "nom": {
-            "fr": "Dallas",
-            "en": "Dallas"
-        }
-    },
-    "c-shenyeng": {
-        "nom": {
-            "fr": "Shenyang",
-            "en": "Shenyang"
-        }
-    },
-    "c-khartoum": {
-        "nom": {
-            "fr": "Khartoum",
-            "en": "Khartoum"
+            "fr": "Lahore",
+            "en": "Lahore"
         },
-        "type": "capitale"
+        "pays": "PK",
+        "capitale": false,
+        "lon": 74.35071,
+        "lat": 31.558,
+        "x": 1383.561121730772,
+        "y": 256.90024226136575,
+        "val": 13004135,
+        "info": "population"
     },
-    "c-pune": {
+    "c-xi-an": {
         "nom": {
-            "fr": "Pune",
-            "en": "Pune"
-        }
+            "fr": "Xi'an",
+            "en": "Xi'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 108.92861,
+        "lat": 34.25833,
+        "x": 1554.364985695598,
+        "y": 238.50698464267893,
+        "val": 12952907,
+        "info": "population"
     },
-    "c-sydney": {
+    "c-mumbai": {
         "nom": {
-            "fr": "Sydney",
-            "en": "Sydney"
-        }
+            "fr": "Bombay",
+            "en": "Mumbai"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.88261,
+        "lat": 19.07283,
+        "x": 1394.2422132160239,
+        "y": 345.3525428698779,
+        "val": 12691836,
+        "info": "population"
     },
-    "c-st.--petersburg": {
+    "c-sao-paulo": {
         "nom": {
-            "fr": "Saint-Pétersbourg",
-            "en": "Saint Petersburg"
-        }
+            "fr": "São Paulo",
+            "en": "São Paulo"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -46.63611,
+        "lat": -23.5475,
+        "x": 751.2798831829075,
+        "y": 660.3367533024406,
+        "val": 12400232,
+        "info": "population"
     },
-    "c-chattogram": {
+    "c-mexico-city": {
         "nom": {
-            "fr": "Chattogram",
-            "en": "Chattogram"
-        }
+            "fr": "Mexico",
+            "en": "Mexico City"
+        },
+        "pays": "MX",
+        "capitale": true,
+        "lon": -99.12766,
+        "lat": 19.42847,
+        "x": 464.3338559605494,
+        "y": 342.7702942576868,
+        "val": 12294193,
+        "info": "population"
+    },
+    "c-hangzhou": {
+        "nom": {
+            "fr": "Hangzhou",
+            "en": "Hangzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.16142,
+        "lat": 30.29365,
+        "x": 1623.5819770007067,
+        "y": 265.61605015677105,
+        "val": 11936010,
+        "info": "population"
+    },
+    "c-karachi": {
+        "nom": {
+            "fr": "Karachi",
+            "en": "Karachi"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 67.0104,
+        "lat": 24.8608,
+        "x": 1355.6876995067082,
+        "y": 303.7362350515468,
+        "val": 11624219,
+        "info": "population"
+    },
+    "c-delhi": {
+        "nom": {
+            "fr": "Delhi",
+            "en": "Delhi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.23149,
+        "lat": 28.65195,
+        "x": 1403.739929778396,
+        "y": 277.02516957481504,
+        "val": 11034555,
+        "info": "population"
+    },
+    "c-moscow": {
+        "nom": {
+            "fr": "Moscou",
+            "en": "Moscow"
+        },
+        "pays": "RU",
+        "capitale": true,
+        "lon": 37.61781,
+        "lat": 55.75204,
+        "x": 1163.991905528449,
+        "y": 106.60112160256176,
+        "val": 10381222,
+        "info": "population"
+    },
+    "c-dhaka": {
+        "nom": {
+            "fr": "Dacca",
+            "en": "Dhaka"
+        },
+        "pays": "BD",
+        "capitale": true,
+        "lon": 90.40744,
+        "lat": 23.7104,
+        "x": 1481.88498361984,
+        "y": 311.93327166158065,
+        "val": 10356500,
+        "info": "population"
+    },
+    "c-seoul": {
+        "nom": {
+            "fr": "Séoul",
+            "en": "Seoul"
+        },
+        "pays": "KR",
+        "capitale": true,
+        "lon": 126.9784,
+        "lat": 37.566,
+        "x": 1634.4933517639201,
+        "y": 216.425215072769,
+        "val": 10349312,
+        "info": "population"
+    },
+    "c-harbin": {
+        "nom": {
+            "fr": "Harbin",
+            "en": "Harbin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 126.65,
+        "lat": 45.75,
+        "x": 1599.7586675324587,
+        "y": 164.27989888052952,
+        "val": 10009854,
+        "info": "population"
+    },
+    "c-tokyo": {
+        "nom": {
+            "fr": "Tokyo",
+            "en": "Tokyo"
+        },
+        "pays": "JP",
+        "capitale": true,
+        "lon": 139.69171,
+        "lat": 35.6895,
+        "x": 1705.4762157713792,
+        "y": 228.8890787108217,
+        "val": 9733276,
+        "info": "population"
     },
     "c-dongguan": {
         "nom": {
             "fr": "Dongguan",
             "en": "Dongguan"
-        }
-    },
-    "c-atlanta": {
-        "nom": {
-            "fr": "Atlanta",
-            "en": "Atlanta"
-        }
-    },
-    "c-boston": {
-        "nom": {
-            "fr": "Boston",
-            "en": "Boston"
-        }
-    },
-    "c-riyadh": {
-        "nom": {
-            "fr": "Riyad",
-            "en": "Riyadh"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.74866,
+        "lat": 23.01797,
+        "x": 1607.7613203393175,
+        "y": 316.88604087321505,
+        "val": 9644871,
+        "info": "population"
     },
-    "c-houston": {
+    "c-cairo": {
         "nom": {
-            "fr": "Houston",
-            "en": "Houston"
-        }
+            "fr": "Le Caire",
+            "en": "Cairo"
+        },
+        "pays": "EG",
+        "capitale": true,
+        "lon": 31.24967,
+        "lat": 30.06263,
+        "x": 1162.3427212932065,
+        "y": 267.2153730684214,
+        "val": 9606916,
+        "info": "population"
+    },
+    "c-hefei": {
+        "nom": {
+            "fr": "Hefei",
+            "en": "Hefei"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.28083,
+        "lat": 31.86389,
+        "x": 1604.136767112701,
+        "y": 254.80123434292636,
+        "val": 9465881,
+        "info": "population"
+    },
+    "c-johannesburg": {
+        "nom": {
+            "fr": "Johannesbourg",
+            "en": "Johannesburg"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 28.04363,
+        "lat": -26.20227,
+        "x": 1148.0923449499514,
+        "y": 679.2041516362376,
+        "val": 9418183,
+        "info": "population"
+    },
+    "c-weifang": {
+        "nom": {
+            "fr": "Weifang",
+            "en": "Weifang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.10194,
+        "lat": 36.71,
+        "x": 1598.072775284124,
+        "y": 222.0895988240182,
+        "val": 9386705,
+        "info": "population"
+    },
+    "c-nanjing": {
+        "nom": {
+            "fr": "Nankin",
+            "en": "Nanjing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.77778,
+        "lat": 32.06167,
+        "x": 1611.2589691012531,
+        "y": 253.44611879459455,
+        "val": 9314685,
+        "info": "population"
+    },
+    "c-shenyang": {
+        "nom": {
+            "fr": "Shenyang",
+            "en": "Shenyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 123.43278,
+        "lat": 41.79222,
+        "x": 1600.821102275368,
+        "y": 189.01789127643445,
+        "val": 9070093,
+        "info": "population"
+    },
+    "c-foshan": {
+        "nom": {
+            "fr": "Foshan",
+            "en": "Foshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.13148,
+        "lat": 23.02677,
+        "x": 1604.445470247234,
+        "y": 316.82300997658643,
+        "val": 9042509,
+        "info": "population"
+    },
+    "c-london": {
+        "nom": {
+            "fr": "Londres",
+            "en": "London"
+        },
+        "pays": "GB",
+        "capitale": true,
+        "lon": -0.12574,
+        "lat": 51.50853,
+        "x": 999.4309287432958,
+        "y": 130.13955518420136,
+        "val": 8961989,
+        "info": "population"
+    },
+    "c-new-york-city": {
+        "nom": {
+            "fr": "New York",
+            "en": "New York City"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -74.00597,
+        "lat": 40.71427,
+        "x": 637.2419428733461,
+        "y": 195.91630901299976,
+        "val": 8804190,
+        "info": "population"
+    },
+    "c-jakarta": {
+        "nom": {
+            "fr": "Jakarta",
+            "en": "Jakarta"
+        },
+        "pays": "ID",
+        "capitale": true,
+        "lon": 106.84513,
+        "lat": -6.21462,
+        "x": 1591.9170256204116,
+        "y": 533.1833347673833,
+        "val": 8540121,
+        "info": "population"
+    },
+    "c-bengaluru": {
+        "nom": {
+            "fr": "Bengaluru",
+            "en": "Bengaluru"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.59369,
+        "lat": 12.97194,
+        "x": 1425.8109731623451,
+        "y": 390.06185813782804,
+        "val": 8495492,
+        "info": "population"
+    },
+    "c-jinan": {
+        "nom": {
+            "fr": "Jinan",
+            "en": "Jinan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.99722,
+        "lat": 36.66833,
+        "x": 1587.6427740417807,
+        "y": 222.3662598417227,
+        "val": 8352574,
+        "info": "population"
     },
     "c-hanoi": {
         "nom": {
             "fr": "Hanoï",
             "en": "Hanoi"
         },
-        "type": "capitale"
+        "pays": "VN",
+        "capitale": true,
+        "lon": 105.84117,
+        "lat": 21.0245,
+        "x": 1569.2149520364671,
+        "y": 331.21968020495143,
+        "val": 8053663,
+        "info": "population"
     },
-    "c-washington,-d.c.": {
+    "c-taipei": {
         "nom": {
-            "fr": "Washington",
-            "en": "Washington, D.C."
+            "fr": "Taipei",
+            "en": "Taipei"
         },
-        "type": "capitale"
+        "pays": "TW",
+        "capitale": true,
+        "lon": 121.52639,
+        "lat": 25.05306,
+        "x": 1644.5928400293612,
+        "y": 302.37026088220955,
+        "val": 7871900,
+        "info": "population"
     },
-    "c-guadalajara": {
+    "c-lima": {
         "nom": {
-            "fr": "Guadalajara",
-            "en": "Guadalajara"
-        }
+            "fr": "Lima",
+            "en": "Lima"
+        },
+        "pays": "PE",
+        "capitale": true,
+        "lon": -77.02824,
+        "lat": -12.04318,
+        "x": 576.5718817701859,
+        "y": 576.5077394308078,
+        "val": 7737002,
+        "info": "population"
     },
-    "c-melbourne": {
+    "c-bogota": {
         "nom": {
-            "fr": "Melbourne",
-            "en": "Melbourne"
-        }
+            "fr": "Bogota",
+            "en": "Bogotá"
+        },
+        "pays": "CO",
+        "capitale": true,
+        "lon": -74.08175,
+        "lat": 4.60971,
+        "x": 589.070818176622,
+        "y": 452.2345215280337,
+        "val": 7674366,
+        "info": "population"
     },
-    "c-alexandria": {
+    "c-dalian": {
         "nom": {
-            "fr": "Alexandrie",
-            "en": "Alexandria"
-        }
+            "fr": "Dalian",
+            "en": "Dalian"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.60222,
+        "lat": 38.91222,
+        "x": 1602.786178317677,
+        "y": 207.59161483715815,
+        "val": 7450785,
+        "info": "population"
     },
-    "c-chengdu": {
+    "c-hong-kong": {
         "nom": {
-            "fr": "Chengdu",
-            "en": "Chengdu"
-        }
+            "fr": "Hong Kong",
+            "en": "Hong Kong"
+        },
+        "pays": "HK",
+        "capitale": true,
+        "lon": 114.17469,
+        "lat": 22.27832,
+        "x": 1611.5608988127121,
+        "y": 322.19167068883047,
+        "val": 7396076,
+        "info": "population"
     },
-    "c-detroit": {
+    "c-baghdad": {
         "nom": {
-            "fr": "Detroit",
-            "en": "Detroit"
-        }
+            "fr": "Bagdad",
+            "en": "Baghdad"
+        },
+        "pays": "IQ",
+        "capitale": true,
+        "lon": 44.40088,
+        "lat": 33.34058,
+        "x": 1227.0433888372193,
+        "y": 244.72311666625438,
+        "val": 7216000,
+        "info": "population"
     },
-    "c-yangon": {
+    "c-wuzhong": {
         "nom": {
-            "fr": "Rangoun",
-            "en": "Yangon"
-        }
+            "fr": "Wuzhong",
+            "en": "Wuzhong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.201,
+        "lat": 37.9867,
+        "x": 1529.3643039718515,
+        "y": 213.6547248209132,
+        "val": 7202654,
+        "info": "population"
     },
-    "c-xian": {
+    "c-qingdao": {
         "nom": {
-            "fr": "Xi'an",
-            "en": "Xi'an"
-        }
+            "fr": "Qingdao",
+            "en": "Qingdao"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.38042,
+        "lat": 36.06488,
+        "x": 1606.688446100743,
+        "y": 226.38217418018206,
+        "val": 7172451,
+        "info": "population"
     },
-    "c-porto-alegre": {
+    "c-tehran": {
         "nom": {
-            "fr": "Porto Alegre",
-            "en": "Porto Alegre"
-        }
+            "fr": "Téhéran",
+            "en": "Tehran"
+        },
+        "pays": "IR",
+        "capitale": true,
+        "lon": 51.42151,
+        "lat": 35.69439,
+        "x": 1259.683818097922,
+        "y": 228.85637895710613,
+        "val": 7153309,
+        "info": "population"
     },
-    "c-surat": {
+    "c-yantai": {
         "nom": {
-            "fr": "Surat",
-            "en": "Surat"
-        }
+            "fr": "Yantai",
+            "en": "Yantai"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.44081,
+        "lat": 37.47649,
+        "x": 1607.1388847195456,
+        "y": 217.01582553282196,
+        "val": 7102100,
+        "info": "population"
+    },
+    "c-hyderabad": {
+        "nom": {
+            "fr": "Hyderabad",
+            "en": "Hyderabad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.45636,
+        "lat": 17.38405,
+        "x": 1426.3260515003738,
+        "y": 357.65383770960443,
+        "val": 6993262,
+        "info": "population"
+    },
+    "c-rio-de-janeiro": {
+        "nom": {
+            "fr": "Rio de Janeiro",
+            "en": "Rio de Janeiro"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.18223,
+        "lat": -22.90642,
+        "x": 769.1884427981632,
+        "y": 655.7487303444116,
+        "val": 6747815,
+        "info": "population"
+    },
+    "c-suzhou": {
+        "nom": {
+            "fr": "Suzhou",
+            "en": "Suzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.59538,
+        "lat": 31.30408,
+        "x": 1622.8841615046476,
+        "y": 258.6455244798428,
+        "val": 6715559,
+        "info": "population"
+    },
+    "c-zhengzhou": {
+        "nom": {
+            "fr": "Zhengzhou",
+            "en": "Zhengzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.64861,
+        "lat": 34.75778,
+        "x": 1576.8579913882604,
+        "y": 235.13986883186422,
+        "val": 6650532,
+        "info": "population"
+    },
+    "c-ahmedabad": {
+        "nom": {
+            "fr": "Ahmedabad",
+            "en": "Ahmedabad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.58727,
+        "lat": 23.02579,
+        "x": 1387.8248040277356,
+        "y": 316.83002921702155,
+        "val": 6357693,
+        "info": "population"
     },
     "c-abidjan": {
         "nom": {
             "fr": "Abidjan",
             "en": "Abidjan"
         },
-        "type": "capitale"
+        "pays": "CI",
+        "capitale": false,
+        "lon": -4.00167,
+        "lat": 5.35444,
+        "x": 977.8148541796215,
+        "y": 446.67154137473597,
+        "val": 6321017,
+        "info": "population"
     },
-    "c-brasília": {
+    "c-nanning": {
         "nom": {
-            "fr": "Brasília",
-            "en": "Brasília"
+            "fr": "Nanning",
+            "en": "Nanning"
         },
-        "type": "capitale"
-    },
-    "c-ankara": {
-        "nom": {
-            "fr": "Ankara",
-            "en": "Ankara"
-        },
-        "type": "capitale"
-    },
-    "c-monterrey": {
-        "nom": {
-            "fr": "Monterrey",
-            "en": "Monterrey"
-        }
-    },
-    "c-nanjing": {
-        "nom": {
-            "fr": "Nanjing",
-            "en": "Nanjing"
-        }
-    },
-    "c-montréal": {
-        "nom": {
-            "fr": "Montréal",
-            "en": "Montreal"
-        }
-    },
-    "c-guiyang": {
-        "nom": {
-            "fr": "Guiyang",
-            "en": "Guiyang"
-        }
-    },
-    "c-recife": {
-        "nom": {
-            "fr": "Recife",
-            "en": "Recife"
-        }
-    },
-    "c-harbin": {
-        "nom": {
-            "fr": "Harbin",
-            "en": "Harbin"
-        }
-    },
-    "c-fortaleza": {
-        "nom": {
-            "fr": "Fortaleza",
-            "en": "Fortaleza"
-        }
-    },
-    "c-ürümqi": {
-        "nom": {
-            "fr": "Ürümqi",
-            "en": "Ürümqi"
-        }
-    },
-    "c-phoenix": {
-        "nom": {
-            "fr": "Phoenix",
-            "en": "Phoenix"
-        }
-    },
-    "c-salvador": {
-        "nom": {
-            "fr": "Salvador",
-            "en": "Salvador"
-        }
-    },
-    "c-busan": {
-        "nom": {
-            "fr": "Busan",
-            "en": "Busan"
-        }
-    },
-    "c-san-francisco": {
-        "nom": {
-            "fr": "San Francisco",
-            "en": "San Francisco"
-        }
-    },
-    "c-johannesburg": {
-        "nom": {
-            "fr": "Johannesburg",
-            "en": "Johannesburg"
-        }
-    },
-    "c-berlin": {
-        "nom": {
-            "fr": "Berlin",
-            "en": "Berlin"
-        },
-        "type": "capitale"
-    },
-    "c-algiers": {
-        "nom": {
-            "fr": "Alger",
-            "en": "Algiers"
-        },
-        "type": "capitale"
-    },
-    "c-rome": {
-        "nom": {
-            "fr": "Rome",
-            "en": "Rome"
-        },
-        "type": "capitale"
-    },
-    "c-pyongyang": {
-        "nom": {
-            "fr": "Pyongyang",
-            "en": "Pyongyang"
-        },
-        "type": "capitale"
-    },
-    "c-medellín": {
-        "nom": {
-            "fr": "Medellín",
-            "en": "Medellín"
-        }
-    },
-    "c-kabul": {
-        "nom": {
-            "fr": "Kaboul",
-            "en": "Kabul"
-        },
-        "type": "capitale"
-    },
-    "c-athens": {
-        "nom": {
-            "fr": "Athènes",
-            "en": "Athens"
-        },
-        "type": "capitale"
-    },
-    "c-nagoya": {
-        "nom": {
-            "fr": "Nagoya",
-            "en": "Nagoya"
-        }
-    },
-    "c-cape-town": {
-        "nom": {
-            "fr": "Le Cap",
-            "en": "Cape Town"
-        },
-        "type": "capitale"
-    },
-    "c-changchun": {
-        "nom": {
-            "fr": "Changchun",
-            "en": "Changchun"
-        }
-    },
-    "c-casablanca": {
-        "nom": {
-            "fr": "Casablanca",
-            "en": "Casablanca"
-        }
-    },
-    "c-dalian": {
-        "nom": {
-            "fr": "Dalian",
-            "en": "Dalian"
-        }
-    },
-    "c-kanpur": {
-        "nom": {
-            "fr": "Kanpur",
-            "en": "Kanpur"
-        }
-    },
-    "c-kano": {
-        "nom": {
-            "fr": "Kano",
-            "en": "Kano"
-        }
-    },
-    "c-tel-aviv": {
-        "nom": {
-            "fr": "Tel-Aviv",
-            "en": "Tel Aviv"
-        }
-    },
-    "c-addis-ababa": {
-        "nom": {
-            "fr": "Addis-Abeba",
-            "en": "Addis Ababa"
-        },
-        "type": "capitale"
-    },
-    "c-curitiba": {
-        "nom": {
-            "fr": "Curitiba",
-            "en": "Curitiba"
-        }
-    },
-    "c-seattle": {
-        "nom": {
-            "fr": "Seattle",
-            "en": "Seattle"
-        }
-    },
-    "c-zibo": {
-        "nom": {
-            "fr": "Zibo",
-            "en": "Zibo"
-        }
-    },
-    "c-jeddah": {
-        "nom": {
-            "fr": "Djeddah",
-            "en": "Jeddah"
-        }
-    },
-    "c-nairobi": {
-        "nom": {
-            "fr": "Nairobi",
-            "en": "Nairobi"
-        },
-        "type": "capitale"
-    },
-    "c-hangzhou": {
-        "nom": {
-            "fr": "Hangzhou",
-            "en": "Hangzhou"
-        }
-    },
-    "c-caracas": {
-        "nom": {
-            "fr": "Caracas",
-            "en": "Caracas"
-        },
-        "type": "capitale"
-    },
-    "c-milan": {
-        "nom": {
-            "fr": "Milan",
-            "en": "Milan"
-        }
+        "pays": "CN",
+        "capitale": false,
+        "lon": 108.31667,
+        "lat": 22.81667,
+        "x": 1579.1359229243496,
+        "y": 318.32847449090264,
+        "val": 5977185,
+        "info": "population"
     },
     "c-kunming": {
         "nom": {
             "fr": "Kunming",
             "en": "Kunming"
-        }
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 102.71833,
+        "lat": 25.03889,
+        "x": 1544.8612139945835,
+        "y": 302.4708968979252,
+        "val": 5950578,
+        "info": "population"
+    },
+    "c-shijiazhuang": {
+        "nom": {
+            "fr": "Shijiazhuang",
+            "en": "Shijiazhuang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.47861,
+        "lat": 38.04139,
+        "x": 1570.4402353789546,
+        "y": 213.2952256754508,
+        "val": 5758403,
+        "info": "population"
+    },
+    "c-changchun": {
+        "nom": {
+            "fr": "Changchun",
+            "en": "Changchun"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 125.32278,
+        "lat": 43.88,
+        "x": 1601.453659649785,
+        "y": 175.84885320370194,
+        "val": 5691024,
+        "info": "population"
+    },
+    "c-pudong": {
+        "nom": {
+            "fr": "Pudong",
+            "en": "Pudong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.50094,
+        "lat": 31.23995,
+        "x": 1627.752802827822,
+        "y": 259.08672434254316,
+        "val": 5681512,
+        "info": "population"
+    },
+    "c-sydney": {
+        "nom": {
+            "fr": "Sydney",
+            "en": "Sydney"
+        },
+        "pays": "AU",
+        "capitale": false,
+        "lon": 151.20732,
+        "lat": -33.86785,
+        "x": 1771.1025921923556,
+        "y": 732.2866958135173,
+        "val": 5638830,
+        "info": "population"
+    },
+    "c-singapore": {
+        "nom": {
+            "fr": "Singapore",
+            "en": "Singapore"
+        },
+        "pays": "SG",
+        "capitale": true,
+        "lon": 103.85007,
+        "lat": 1.28967,
+        "x": 1576.8750188037989,
+        "y": 477.06471777002696,
+        "val": 5638700,
+        "info": "population"
+    },
+    "c-melbourne": {
+        "nom": {
+            "fr": "Melbourne",
+            "en": "Melbourne"
+        },
+        "pays": "AU",
+        "capitale": false,
+        "lon": 144.96332,
+        "lat": -37.814,
+        "x": 1723.31177245466,
+        "y": 758.6430035043644,
+        "val": 5435590,
+        "info": "population"
     },
     "c-dar-es-salaam": {
         "nom": {
             "fr": "Dar es Salam",
             "en": "Dar es Salaam"
         },
-        "type": "capitale"
+        "pays": "TZ",
+        "capitale": false,
+        "lon": 39.26951,
+        "lat": -6.82349,
+        "x": 1217.425393989966,
+        "y": 537.7250496460731,
+        "val": 5383728,
+        "info": "population"
     },
-    "c-jaipur": {
+    "c-saint-petersburg": {
         "nom": {
-            "fr": "Jaipur",
-            "en": "Jaipur"
-        }
-    },
-    "c-san-diego": {
-        "nom": {
-            "fr": "San Diego",
-            "en": "San Diego"
-        }
+            "fr": "Saint-Pétersbourg",
+            "en": "Saint Petersburg"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 30.31413,
+        "lat": 59.93863,
+        "x": 1126.9517487757105,
+        "y": 84.93498192255709,
+        "val": 5351935,
+        "info": "population"
     },
     "c-taiyuan": {
         "nom": {
             "fr": "Taiyuan",
             "en": "Taiyuan"
-        }
-    },
-    "c-frankfurt": {
-        "nom": {
-            "fr": "Francfort",
-            "en": "Frankfurt"
-        }
-    },
-    "c-qingdao": {
-        "nom": {
-            "fr": "Qingdao",
-            "en": "Qingdao"
-        }
-    },
-    "c-surabaya": {
-        "nom": {
-            "fr": "Surabaya",
-            "en": "Surabaya"
-        }
-    },
-    "c-lisbon": {
-        "nom": {
-            "fr": "Lisbonne",
-            "en": "Lisbon"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.56028,
+        "lat": 37.86944,
+        "x": 1561.4500629259855,
+        "y": 214.42603348686072,
+        "val": 5305061,
+        "info": "population"
     },
-    "c-jinan": {
+    "c-alexandria": {
         "nom": {
-            "fr": "Jinan",
-            "en": "Jinan"
-        }
+            "fr": "Alexandrie",
+            "en": "Alexandria"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 29.91582,
+        "lat": 31.20176,
+        "x": 1154.5925788382672,
+        "y": 259.3495413986411,
+        "val": 5263542,
+        "info": "population"
     },
-    "c-fukuoka": {
+    "c-bangkok": {
         "nom": {
-            "fr": "Fukuoka",
-            "en": "Fukuoka"
-        }
+            "fr": "Bangkok",
+            "en": "Bangkok"
+        },
+        "pays": "TH",
+        "capitale": true,
+        "lon": 100.50144,
+        "lat": 13.75398,
+        "x": 1550.6770931940782,
+        "y": 384.29231910197933,
+        "val": 5104476,
+        "info": "population"
     },
-    "c-campinas": {
+    "c-advanced-teachers-college": {
         "nom": {
-            "fr": "Campinas",
-            "en": "Campinas"
-        }
+            "fr": "Kano",
+            "en": "Advanced Teachers' College"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 8.51672,
+        "lat": 12.00012,
+        "x": 1046.8203886666581,
+        "y": 397.2447735578563,
+        "val": 4910000,
+        "info": "population"
     },
-    "c-kaohsiung": {
+    "c-santiago": {
         "nom": {
-            "fr": "Kaohsiung",
-            "en": "Kaohsiung"
-        }
+            "fr": "Santiago",
+            "en": "Santiago"
+        },
+        "pays": "CL",
+        "capitale": true,
+        "lon": -70.64827,
+        "lat": -33.45694,
+        "x": 638.9555974722077,
+        "y": 729.5010137652753,
+        "val": 4837295,
+        "info": "population"
     },
-    "c-aleppo": {
+    "c-cape-town": {
         "nom": {
-            "fr": "Alep",
-            "en": "Aleppo"
-        }
+            "fr": "Le Cap",
+            "en": "Cape Town"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 18.42322,
+        "lat": -33.92584,
+        "x": 1093.9234610146993,
+        "y": 732.6792292559772,
+        "val": 4772846,
+        "info": "population"
+    },
+    "c-peshawar": {
+        "nom": {
+            "fr": "Peshawar",
+            "en": "Peshawar"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 71.57849,
+        "lat": 34.008,
+        "x": 1364.7584356769457,
+        "y": 240.19883664899592,
+        "val": 4758762,
+        "info": "population"
+    },
+    "c-zibo": {
+        "nom": {
+            "fr": "Zibo",
+            "en": "Zibo"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.06333,
+        "lat": 36.79056,
+        "x": 1592.5859954241073,
+        "y": 221.5549740581713,
+        "val": 4704138,
+        "info": "population"
+    },
+    "c-jeddah": {
+        "nom": {
+            "fr": "Djeddah",
+            "en": "Jeddah"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 39.18624,
+        "lat": 21.49012,
+        "x": 1210.4345485465785,
+        "y": 327.8621377060641,
+        "val": 4697000,
+        "info": "population"
+    },
+    "c-chennai": {
+        "nom": {
+            "fr": "Madras",
+            "en": "Chennai"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 80.27847,
+        "lat": 13.08784,
+        "x": 1440.446706895329,
+        "y": 389.20618194825784,
+        "val": 4681087,
+        "info": "population"
+    },
+    "c-kolkata": {
+        "nom": {
+            "fr": "Calcutta",
+            "en": "Kolkata"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 88.36304,
+        "lat": 22.56263,
+        "x": 1472.8556316626778,
+        "y": 320.1504555280401,
+        "val": 4631392,
+        "info": "population"
+    },
+    "c-xiamen": {
+        "nom": {
+            "fr": "Xiamen",
+            "en": "Xiamen"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.08187,
+        "lat": 24.47979,
+        "x": 1627.6538490827452,
+        "y": 306.44662707933736,
+        "val": 4617251,
+        "info": "population"
+    },
+    "c-surat": {
+        "nom": {
+            "fr": "Surate",
+            "en": "Surat"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.83023,
+        "lat": 21.19594,
+        "x": 1391.4714095696686,
+        "y": 329.9827822550277,
+        "val": 4591246,
+        "info": "population"
+    },
+    "c-yangzhou": {
+        "nom": {
+            "fr": "Yangzhou",
+            "en": "Yangzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.43583,
+        "lat": 32.39722,
+        "x": 1613.6329754465373,
+        "y": 251.15076537674585,
+        "val": 4559797,
+        "info": "population"
+    },
+    "c-huai-an": {
+        "nom": {
+            "fr": "Huai'an",
+            "en": "Huai'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.01917,
+        "lat": 33.58861,
+        "x": 1607.8307052274786,
+        "y": 243.03950102552406,
+        "val": 4556230,
+        "info": "population"
+    },
+    "c-guiyang": {
+        "nom": {
+            "fr": "Guiyang",
+            "en": "Guiyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.71667,
+        "lat": 26.58333,
+        "x": 1562.6975632500657,
+        "y": 291.5400403729458,
+        "val": 4506134,
+        "info": "population"
+    },
+    "c-yangon": {
+        "nom": {
+            "fr": "Rangoun",
+            "en": "Yangon"
+        },
+        "pays": "MM",
+        "capitale": false,
+        "lon": 96.15611,
+        "lat": 16.80528,
+        "x": 1523.2678615331565,
+        "y": 361.88388291419596,
+        "val": 4477638,
+        "info": "population"
+    },
+    "c-bao-an": {
+        "nom": {
+            "fr": "Bao'an",
+            "en": "Bao'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.88288,
+        "lat": 22.55213,
+        "x": 1609.4410025293787,
+        "y": 320.22580073302925,
+        "val": 4476554,
+        "info": "population"
+    },
+    "c-kabul": {
+        "nom": {
+            "fr": "Kaboul",
+            "en": "Kabul"
+        },
+        "pays": "AF",
+        "capitale": true,
+        "lon": 69.17233,
+        "lat": 34.52813,
+        "x": 1351.5343914330601,
+        "y": 236.68668817639687,
+        "val": 4434550,
+        "info": "population"
+    },
+    "c-nairobi": {
+        "nom": {
+            "fr": "Nairobi",
+            "en": "Nairobi"
+        },
+        "pays": "KE",
+        "capitale": true,
+        "lon": 36.81667,
+        "lat": -1.28333,
+        "x": 1204.512547823515,
+        "y": 496.3217867942952,
+        "val": 4397073,
+        "info": "population"
+    },
+    "c-wuxi": {
+        "nom": {
+            "fr": "Wuxi",
+            "en": "Wuxi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.28857,
+        "lat": 31.56887,
+        "x": 1620.5133811248734,
+        "y": 256.8255872194045,
+        "val": 4396835,
+        "info": "population"
+    },
+    "c-giza": {
+        "nom": {
+            "fr": "Gizeh",
+            "en": "Giza"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 31.20861,
+        "lat": 30.00944,
+        "x": 1162.1686595860392,
+        "y": 267.5838919871011,
+        "val": 4367343,
+        "info": "population"
+    },
+    "c-lanzhou": {
+        "nom": {
+            "fr": "Lanzhou",
+            "en": "Lanzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 103.83987,
+        "lat": 36.05701,
+        "x": 1523.350956621594,
+        "y": 226.43466386321813,
+        "val": 4359446,
+        "info": "population"
+    },
+    "c-building-of-the-ministry-of-economy-and-finance": {
+        "nom": {
+            "fr": "Bamako",
+            "en": "Building of the Ministry of Economy and Finance"
+        },
+        "pays": "ML",
+        "capitale": true,
+        "lon": -7.97522,
+        "lat": 12.60915,
+        "x": 956.2045981729233,
+        "y": 392.7416438981371,
+        "val": 4227569,
+        "info": "population"
+    },
+    "c-riyadh": {
+        "nom": {
+            "fr": "Riyad",
+            "en": "Riyadh"
+        },
+        "pays": "SA",
+        "capitale": true,
+        "lon": 46.72185,
+        "lat": 24.68773,
+        "x": 1248.156204968039,
+        "y": 304.9668494818494,
+        "val": 4205961,
+        "info": "population"
+    },
+    "c-fuzhou": {
+        "nom": {
+            "fr": "Fuzhou",
+            "en": "Fuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.30611,
+        "lat": 26.06139,
+        "x": 1630.3777941318158,
+        "y": 295.22543183827827,
+        "val": 4094491,
+        "info": "population"
+    },
+    "c-urumqi": {
+        "nom": {
+            "fr": "Ürümqi",
+            "en": "Ürümqi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 87.60046,
+        "lat": 43.80096,
+        "x": 1420.6466778452927,
+        "y": 176.3426527363697,
+        "val": 4054000,
+        "info": "population"
+    },
+    "c-new-taipei-city": {
+        "nom": {
+            "fr": "New Taipei City",
+            "en": "New Taipei City"
+        },
+        "pays": "TW",
+        "capitale": false,
+        "lon": 121.45703,
+        "lat": 25.06199,
+        "x": 1644.2033740757092,
+        "y": 302.30684282596553,
+        "val": 4004367,
+        "info": "population"
+    },
+    "c-chittagong": {
+        "nom": {
+            "fr": "Chittagong",
+            "en": "Chittagong"
+        },
+        "pays": "BD",
+        "capitale": false,
+        "lon": 91.83168,
+        "lat": 22.3384,
+        "x": 1491.785591221494,
+        "y": 321.76013724309405,
+        "val": 3920222,
+        "info": "population"
+    },
+    "c-addis-ababa": {
+        "nom": {
+            "fr": "Addis-Abeba",
+            "en": "Addis Ababa"
+        },
+        "pays": "ET",
+        "capitale": true,
+        "lon": 38.74689,
+        "lat": 9.02497,
+        "x": 1213.9863267285057,
+        "y": 419.31470989600126,
+        "val": 3860000,
+        "info": "population"
+    },
+    "c-zaozhuang": {
+        "nom": {
+            "fr": "Zaozhuang",
+            "en": "Zaozhuang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.55417,
+        "lat": 34.86472,
+        "x": 1596.3406229319805,
+        "y": 234.4203880252199,
+        "val": 3855601,
+        "info": "population"
+    },
+    "c-zhongshan": {
+        "nom": {
+            "fr": "Zhongshan",
+            "en": "Zhongshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.37912,
+        "lat": 22.52306,
+        "x": 1606.804315892994,
+        "y": 320.4344153698284,
+        "val": 3841873,
+        "info": "population"
+    },
+    "c-shantou": {
+        "nom": {
+            "fr": "Shantou",
+            "en": "Shantou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.67876,
+        "lat": 23.35489,
+        "x": 1622.6914861912487,
+        "y": 314.4744035796387,
+        "val": 3838900,
+        "info": "population"
+    },
+    "c-los-angeles": {
+        "nom": {
+            "fr": "Los Angeles",
+            "en": "Los Angeles"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -118.24368,
+        "lat": 34.05223,
+        "x": 397.5783740375696,
+        "y": 239.89970572352993,
+        "val": 3820914,
+        "info": "population"
+    },
+    "c-faisalabad": {
+        "nom": {
+            "fr": "Faisalabad",
+            "en": "Faisalabad"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.08969,
+        "lat": 31.41554,
+        "x": 1377.313122287706,
+        "y": 257.8790992227914,
+        "val": 3800193,
+        "info": "population"
+    },
+    "c-dubai": {
+        "nom": {
+            "fr": "Dubaï",
+            "en": "Dubai"
+        },
+        "pays": "AE",
+        "capitale": false,
+        "lon": 55.30927,
+        "lat": 25.07725,
+        "x": 1293.3414280858733,
+        "y": 302.19847687969843,
+        "val": 3790000,
+        "info": "population"
+    },
+    "c-yokohama": {
+        "nom": {
+            "fr": "Yokohama",
+            "en": "Yokohama"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.65,
+        "lat": 35.43333,
+        "x": 1706.2559073614807,
+        "y": 230.6036734513043,
+        "val": 3777491,
+        "info": "population"
+    },
+    "c-ningbo": {
+        "nom": {
+            "fr": "Ningbo",
+            "en": "Ningbo"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.54945,
+        "lat": 29.87819,
+        "x": 1631.9809917087973,
+        "y": 268.4937016057263,
+        "val": 3731203,
+        "info": "population"
+    },
+    "c-casablanca": {
+        "nom": {
+            "fr": "Casablanca",
+            "en": "Casablanca"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -7.61138,
+        "lat": 33.58831,
+        "x": 961.1286349165266,
+        "y": 243.0415357902523,
+        "val": 3665954,
+        "info": "population"
+    },
+    "c-ibadan": {
+        "nom": {
+            "fr": "Ibadan",
+            "en": "Ibadan"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.90591,
+        "lat": 7.37756,
+        "x": 1021.6136358807847,
+        "y": 431.57857316643805,
+        "val": 3649000,
+        "info": "population"
+    },
+    "c-puyang-subdistrict": {
+        "nom": {
+            "fr": "sous-district de Puyang",
+            "en": "Puyang Subdistrict"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.88872,
+        "lat": 29.45679,
+        "x": 1624.526803467962,
+        "y": 271.41922378684444,
+        "val": 3590000,
+        "info": "population"
+    },
+    "c-ankara": {
+        "nom": {
+            "fr": "Ankara",
+            "en": "Ankara"
+        },
+        "pays": "TR",
+        "capitale": true,
+        "lon": 32.85427,
+        "lat": 39.91987,
+        "x": 1161.8530179574573,
+        "y": 201.0415374099514,
+        "val": 3517182,
+        "info": "population"
+    },
+    "c-shiyan": {
+        "nom": {
+            "fr": "Shiyan",
+            "en": "Shiyan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.77806,
+        "lat": 32.6475,
+        "x": 1568.445005234642,
+        "y": 249.44177713491155,
+        "val": 3460000,
+        "info": "population"
+    },
+    "c-hohhot": {
+        "nom": {
+            "fr": "Hohhot",
+            "en": "Hohhot"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.65222,
+        "lat": 40.81056,
+        "x": 1546.9532857581507,
+        "y": 195.29743790966654,
+        "val": 3446100,
+        "info": "population"
+    },
+    "c-berlin": {
+        "nom": {
+            "fr": "Berlin",
+            "en": "Berlin"
+        },
+        "pays": "DE",
+        "capitale": true,
+        "lon": 13.41053,
+        "lat": 52.52437,
+        "x": 1060.1701056446504,
+        "y": 124.3709344657874,
+        "val": 3426354,
+        "info": "population"
+    },
+    "c-tangshan": {
+        "nom": {
+            "fr": "Tangshan",
+            "en": "Tangshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.18319,
+        "lat": 39.64381,
+        "x": 1583.2171103346413,
+        "y": 202.83063378505585,
+        "val": 3372102,
+        "info": "population"
+    },
+    "c-rawalpindi": {
+        "nom": {
+            "fr": "Rawalpindi",
+            "en": "Rawalpindi"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.0479,
+        "lat": 33.59733,
+        "x": 1373.0387778572249,
+        "y": 242.98035891793808,
+        "val": 3357612,
+        "info": "population"
+    },
+    "c-luliang": {
+        "nom": {
+            "fr": "Lüliang",
+            "en": "Lüliang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.14436,
+        "lat": 37.5192,
+        "x": 1555.5241992315246,
+        "y": 216.73396373415216,
+        "val": 3346500,
+        "info": "population"
     },
     "c-durban": {
         "nom": {
             "fr": "Durban",
             "en": "Durban"
-        }
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 31.0292,
+        "lat": -29.8579,
+        "x": 1161.3472068888439,
+        "y": 704.799542520681,
+        "val": 3338026,
+        "info": "population"
+    },
+    "c-anshan": {
+        "nom": {
+            "fr": "Anshan",
+            "en": "Anshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.99,
+        "lat": 41.12361,
+        "x": 1601.281939197916,
+        "y": 193.2889916670744,
+        "val": 3325372,
+        "info": "population"
+    },
+    "c-changzhou": {
+        "nom": {
+            "fr": "Changzhou",
+            "en": "Changzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.95401,
+        "lat": 31.77359,
+        "x": 1618.1772264393599,
+        "y": 255.42047200053952,
+        "val": 3290918,
+        "info": "population"
+    },
+    "c-busan": {
+        "nom": {
+            "fr": "Busan",
+            "en": "Busan"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 129.03004,
+        "lat": 35.10168,
+        "x": 1653.7228795896672,
+        "y": 232.82801324371945,
+        "val": 3285147,
+        "info": "population"
+    },
+    "c-madrid-city": {
+        "nom": {
+            "fr": "Ville de Madrid",
+            "en": "Madrid city"
+        },
+        "pays": "ES",
+        "capitale": true,
+        "lon": -3.70256,
+        "lat": 40.4165,
+        "x": 981.8166102461282,
+        "y": 197.83337383799693,
+        "val": 3255944,
+        "info": "population"
+    },
+    "c-pyongyang": {
+        "nom": {
+            "fr": "Pyongyang",
+            "en": "Pyongyang"
+        },
+        "pays": "KP",
+        "capitale": true,
+        "lon": 125.75432,
+        "lat": 39.03385,
+        "x": 1622.907887034809,
+        "y": 206.79811995449097,
+        "val": 3222000,
+        "info": "population"
+    },
+    "c-pune": {
+        "nom": {
+            "fr": "Pune",
+            "en": "Pune"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.85535,
+        "lat": 18.51957,
+        "x": 1400.1186430315179,
+        "y": 349.3755296117803,
+        "val": 3124458,
+        "info": "population"
+    },
+    "c-datong": {
+        "nom": {
+            "fr": "Datong",
+            "en": "Datong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.29139,
+        "lat": 40.09361,
+        "x": 1557.5112210598884,
+        "y": 199.91767127915705,
+        "val": 3105591,
+        "info": "population"
+    },
+    "c-bursa": {
+        "nom": {
+            "fr": "Bursa",
+            "en": "Bursa"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 29.06013,
+        "lat": 40.19559,
+        "x": 1142.9143879840015,
+        "y": 199.25876116949377,
+        "val": 3101833,
+        "info": "population"
+    },
+    "c-changsha": {
+        "nom": {
+            "fr": "Changsha",
+            "en": "Changsha"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.97087,
+        "lat": 28.19874,
+        "x": 1591.7220798295937,
+        "y": 280.1923284625028,
+        "val": 3093980,
+        "info": "population"
+    },
+    "c-quezon-city": {
+        "nom": {
+            "fr": "Quezon City",
+            "en": "Quezon City"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.0509,
+        "lat": 14.6488,
+        "x": 1662.0372102233873,
+        "y": 377.70323872799287,
+        "val": 3084270,
+        "info": "population"
+    },
+    "c-jaipur": {
+        "nom": {
+            "fr": "Jaipur",
+            "en": "Jaipur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.78781,
+        "lat": 26.91962,
+        "x": 1399.0756021194943,
+        "y": 289.17032705151803,
+        "val": 3046163,
+        "info": "population"
+    },
+    "c-huainan": {
+        "nom": {
+            "fr": "Huainan",
+            "en": "Huainan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.99694,
+        "lat": 32.62639,
+        "x": 1600.4196139767057,
+        "y": 249.58582068053605,
+        "val": 3033528,
+        "info": "population"
+    },
+    "c-surabaya": {
+        "nom": {
+            "fr": "Surabaya",
+            "en": "Surabaya"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 112.75083,
+        "lat": -7.24917,
+        "x": 1624.0003403852065,
+        "y": 540.8985248653995,
+        "val": 3018022,
+        "info": "population"
+    },
+    "c-incheon": {
+        "nom": {
+            "fr": "Incheon",
+            "en": "Incheon"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.70515,
+        "lat": 37.45646,
+        "x": 1633.5314622585634,
+        "y": 217.14804358986862,
+        "val": 3015482,
+        "info": "population"
+    },
+    "c-haikou": {
+        "nom": {
+            "fr": "Haikou",
+            "en": "Haikou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.34651,
+        "lat": 20.03421,
+        "x": 1595.2362949036003,
+        "y": 338.379071156144,
+        "val": 3001600,
+        "info": "population"
+    },
+    "c-caracas": {
+        "nom": {
+            "fr": "Caracas",
+            "en": "Caracas"
+        },
+        "pays": "VE",
+        "capitale": true,
+        "lon": -66.87919,
+        "lat": 10.48801,
+        "x": 631.4178978912344,
+        "y": 408.447792657647,
+        "val": 3000000,
+        "info": "population"
     },
     "c-kyiv": {
         "nom": {
             "fr": "Kiev",
             "en": "Kyiv"
         },
-        "type": "capitale"
+        "pays": "UA",
+        "capitale": true,
+        "lon": 30.5238,
+        "lat": 50.45466,
+        "x": 1139.3605515470201,
+        "y": 136.2084712338634,
+        "val": 2952301,
+        "info": "population"
     },
-    "c-lucknow": {
+    "c-izmir": {
         "nom": {
-            "fr": "Lucknow",
-            "en": "Lucknow"
-        }
+            "fr": "Izmir",
+            "en": "İzmir"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 27.13838,
+        "lat": 38.41273,
+        "x": 1134.9309013940888,
+        "y": 210.85830125603695,
+        "val": 2938292,
+        "info": "population"
     },
-    "c-zhengzhou": {
+    "c-huizhou": {
         "nom": {
-            "fr": "Zhengzhou",
-            "en": "Zhengzhou"
-        }
+            "fr": "Huizhou",
+            "en": "Huizhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.41523,
+        "lat": 23.11147,
+        "x": 1611.126412206681,
+        "y": 316.21645081818826,
+        "val": 2900113,
+        "info": "population"
+    },
+    "c-buenos-aires": {
+        "nom": {
+            "fr": "Buenos Aires",
+            "en": "Buenos Aires"
+        },
+        "pays": "AR",
+        "capitale": true,
+        "lon": -58.37723,
+        "lat": -34.61315,
+        "x": 703.4602571175623,
+        "y": 737.3201981506589,
+        "val": 2891082,
+        "info": "population"
+    },
+    "c-yinchuan": {
+        "nom": {
+            "fr": "Yinchuan",
+            "en": "Yinchuan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.27306,
+        "lat": 38.46806,
+        "x": 1528.210457201541,
+        "y": 210.49580352557285,
+        "val": 2859074,
+        "info": "population"
     },
     "c-taichung": {
         "nom": {
             "fr": "Taichung",
             "en": "Taichung"
-        }
-    },
-    "c-ibadan": {
-        "nom": {
-            "fr": "Ibadan",
-            "en": "Ibadan"
-        }
-    },
-    "c-minneapolis": {
-        "nom": {
-            "fr": "Minneapolis",
-            "en": "Minneapolis"
-        }
-    },
-    "c-fuzhou": {
-        "nom": {
-            "fr": "Fuzhou",
-            "en": "Fuzhou"
-        }
-    },
-    "c-changsha": {
-        "nom": {
-            "fr": "Changsha",
-            "en": "Changsha"
-        }
-    },
-    "c-dakar": {
-        "nom": {
-            "fr": "Dakar",
-            "en": "Dakar"
         },
-        "type": "capitale"
+        "pays": "TW",
+        "capitale": false,
+        "lon": 120.6839,
+        "lat": 24.1469,
+        "x": 1642.2608353394212,
+        "y": 308.8183379123187,
+        "val": 2850285,
+        "info": "population"
     },
-    "c-i̇zmir": {
+    "c-kanpur": {
         "nom": {
-            "fr": "Izmir",
-            "en": "Izmir"
-        }
-    },
-    "c-lanzhou": {
-        "nom": {
-            "fr": "Lanzhou",
-            "en": "Lanzhou"
-        }
-    },
-    "c-incheon": {
-        "nom": {
-            "fr": "Incheon",
-            "en": "Incheon"
-        }
-    },
-    "c-sapporo": {
-        "nom": {
-            "fr": "Sapporo",
-            "en": "Sapporo"
-        }
-    },
-    "c-xiamen": {
-        "nom": {
-            "fr": "Xiamen",
-            "en": "Xiamen"
-        }
-    },
-    "c-guayaquil": {
-        "nom": {
-            "fr": "Guayaquil",
-            "en": "Guayaquil"
-        }
-    },
-    "c-george-town": {
-        "nom": {
-            "fr": "George Town",
-            "en": "George Town"
-        }
-    },
-    "c-san-juan": {
-        "nom": {
-            "fr": "San Juan",
-            "en": "San Juan"
-        }
-    },
-    "c-mashhad": {
-        "nom": {
-            "fr": "Mashhad",
-            "en": "Mashhad"
-        }
-    },
-    "c-damascus": {
-        "nom": {
-            "fr": "Damas",
-            "en": "Damascus"
+            "fr": "Kanpur",
+            "en": "Kanpur"
         },
-        "type": "capitale"
+        "pays": "IN",
+        "capitale": false,
+        "lon": 80.34975,
+        "lat": 26.46523,
+        "x": 1423.8689123101776,
+        "y": 292.37314809194015,
+        "val": 2823249,
+        "info": "population"
     },
-    "c-nagpur": {
+    "c-toronto": {
         "nom": {
-            "fr": "Nagpur",
-            "en": "Nagpur"
-        }
-    },
-    "c-jinxi": {
-        "nom": {
-            "fr": "Jinxi",
-            "en": "Jinxi"
-        }
-    },
-    "c-shijiazhuang": {
-        "nom": {
-            "fr": "Shijiazhuang",
-            "en": "Shijiazhuang"
-        }
-    },
-    "c-tunis": {
-        "nom": {
-            "fr": "Tunis",
-            "en": "Tunis"
+            "fr": "Toronto",
+            "en": "Toronto"
         },
-        "type": "capitale"
-    },
-    "c-vienna": {
-        "nom": {
-            "fr": "Vienne",
-            "en": "Vienna"
-        },
-        "type": "capitale"
-    },
-    "c-jilin": {
-        "nom": {
-            "fr": "Jilin",
-            "en": "Jilin"
-        }
-    },
-    "c-omdurman": {
-        "nom": {
-            "fr": "Omdourman",
-            "en": "Omdurman"
-        }
-    },
-    "c-bandung": {
-        "nom": {
-            "fr": "Bandung",
-            "en": "Bandung"
-        }
-    },
-    "c-wenzhou": {
-        "nom": {
-            "fr": "Wenzhou",
-            "en": "Wenzhou"
-        }
-    },
-    "c-nanchang": {
-        "nom": {
-            "fr": "Nanchang",
-            "en": "Nanchang"
-        }
-    },
-    "c-tampa": {
-        "nom": {
-            "fr": "Tampa",
-            "en": "Tampa"
-        }
-    },
-    "c-vancouver": {
-        "nom": {
-            "fr": "Vancouver",
-            "en": "Vancouver"
-        }
-    },
-    "c-denver": {
-        "nom": {
-            "fr": "Denver",
-            "en": "Denver"
-        }
-    },
-    "c-birmingham": {
-        "nom": {
-            "fr": "Birmingham",
-            "en": "Birmingham"
-        }
-    },
-    "c-baltimore": {
-        "nom": {
-            "fr": "Baltimore",
-            "en": "Baltimore"
-        }
-    },
-    "c-cali": {
-        "nom": {
-            "fr": "Cali",
-            "en": "Cali"
-        }
-    },
-    "c-sendai": {
-        "nom": {
-            "fr": "Sendai",
-            "en": "Sendai"
-        }
-    },
-    "c-naples": {
-        "nom": {
-            "fr": "Naples",
-            "en": "Naples"
-        }
-    },
-    "c-manchester": {
-        "nom": {
-            "fr": "Manchester",
-            "en": "Manchester"
-        }
-    },
-    "c-st.-louis": {
-        "nom": {
-            "fr": "St. Louis",
-            "en": "St. Louis"
-        }
-    },
-    "c-puebla": {
-        "nom": {
-            "fr": "Puebla",
-            "en": "Puebla"
-        }
-    },
-    "c-tripoli": {
-        "nom": {
-            "fr": "Tripoli",
-            "en": "Tripoli"
-        },
-        "type": "capitale"
-    },
-    "c-tashkent": {
-        "nom": {
-            "fr": "Tachkent",
-            "en": "Tashkent"
-        },
-        "type": "capitale"
-    },
-    "c-nanchong": {
-        "nom": {
-            "fr": "Nanchong",
-            "en": "Nanchong"
-        }
-    },
-    "c-havana": {
-        "nom": {
-            "fr": "La Havane",
-            "en": "Havana"
-        },
-        "type": "capitale"
-    },
-    "c-nanning": {
-        "nom": {
-            "fr": "Nanning",
-            "en": "Nanning"
-        }
-    },
-    "c-belém": {
-        "nom": {
-            "fr": "Belém",
-            "en": "Belém"
-        }
-    },
-    "c-patna": {
-        "nom": {
-            "fr": "Patna",
-            "en": "Patna"
-        }
-    },
-    "c-santo-domingo": {
-        "nom": {
-            "fr": "Saint-Domingue",
-            "en": "Santo Domingo"
-        },
-        "type": "capitale"
-    },
-    "c-zaozhuang": {
-        "nom": {
-            "fr": "Zaozhuang",
-            "en": "Zaozhuang"
-        }
-    },
-    "c-baku": {
-        "nom": {
-            "fr": "Bakou",
-            "en": "Baku"
-        },
-        "type": "capitale"
-    },
-    "c-accra": {
-        "nom": {
-            "fr": "Accra",
-            "en": "Accra"
-        },
-        "type": "capitale"
-    },
-    "c-yantai": {
-        "nom": {
-            "fr": "Yantai",
-            "en": "Yantai"
-        }
-    },
-    "c-medan": {
-        "nom": {
-            "fr": "Medan",
-            "en": "Medan"
-        }
-    },
-    "c-santa-cruz": {
-        "nom": {
-            "fr": "Santa Cruz",
-            "en": "Santa Cruz"
-        }
-    },
-    "c-xuzhou": {
-        "nom": {
-            "fr": "Xuzhou",
-            "en": "Xuzhou"
-        }
-    },
-    "c-linyi": {
-        "nom": {
-            "fr": "Linyi",
-            "en": "Linyi"
-        }
-    },
-    "c-maracaibo": {
-        "nom": {
-            "fr": "Maracaibo",
-            "en": "Maracaibo"
-        }
-    },
-    "c-kuwait-city": {
-        "nom": {
-            "fr": "Koweït",
-            "en": "Kuwait City"
-        },
-        "type": "capitale"
-    },
-    "c-hiroshima": {
-        "nom": {
-            "fr": "Hiroshima",
-            "en": "Hiroshima"
-        }
-    },
-    "c-baotou": {
-        "nom": {
-            "fr": "Baotou",
-            "en": "Baotou"
-        }
-    },
-    "c-hefei": {
-        "nom": {
-            "fr": "Hefei",
-            "en": "Hefei"
-        }
-    },
-    "c-indore": {
-        "nom": {
-            "fr": "Indore",
-            "en": "Indore"
-        }
-    },
-    "c-goiânia": {
-        "nom": {
-            "fr": "Goiânia",
-            "en": "Goiânia"
-        }
-    },
-    "c-sanaa": {
-        "nom": {
-            "fr": "Sanaa",
-            "en": "Sana'a"
-        },
-        "type": "capitale"
-    },
-    "c-port-au-prince": {
-        "nom": {
-            "fr": "Port-au-Prince",
-            "en": "Port-au-Prince"
-        },
-        "type": "capitale"
-    },
-    "c-haiphong": {
-        "nom": {
-            "fr": "Haiphong",
-            "en": "Haiphong"
-        }
-    },
-    "c-suzhou": {
-        "nom": {
-            "fr": "Suzhou",
-            "en": "Suzhou"
-        }
-    },
-    "c-nanyang": {
-        "nom": {
-            "fr": "Nanyang",
-            "en": "Nanyang"
-        }
-    },
-    "c-bucharest": {
-        "nom": {
-            "fr": "Bucarest",
-            "en": "Bucharest"
-        },
-        "type": "capitale"
-    },
-    "c-ningbo": {
-        "nom": {
-            "fr": "Ningbo",
-            "en": "Ningbo"
-        }
-    },
-    "c-douala": {
-        "nom": {
-            "fr": "Douala",
-            "en": "Douala"
-        }
-    },
-    "c-cleveland": {
-        "nom": {
-            "fr": "Cleveland",
-            "en": "Cleveland"
-        }
-    },
-    "c-portland": {
-        "nom": {
-            "fr": "Portland",
-            "en": "Portland"
-        }
-    },
-    "c-asunción": {
-        "nom": {
-            "fr": "Asunción",
-            "en": "Asunción"
-        },
-        "type": "capitale"
-    },
-    "c-brisbane": {
-        "nom": {
-            "fr": "Brisbane",
-            "en": "Brisbane"
-        }
-    },
-    "c-beirut": {
-        "nom": {
-            "fr": "Beyrouth",
-            "en": "Beirut"
-        },
-        "type": "capitale"
-    },
-    "c-pittsburgh": {
-        "nom": {
-            "fr": "Pittsburgh",
-            "en": "Pittsburgh"
-        }
-    },
-    "c-las-vegas": {
-        "nom": {
-            "fr": "Las Vegas",
-            "en": "Las Vegas"
-        }
-    },
-    "c-kyoto": {
-        "nom": {
-            "fr": "Kyoto",
-            "en": "Kyoto"
-        }
-    },
-    "c-minsk": {
-        "nom": {
-            "fr": "Minsk",
-            "en": "Minsk"
-        },
-        "type": "capitale"
-    },
-    "c-barranquilla": {
-        "nom": {
-            "fr": "Barranquilla",
-            "en": "Barranquilla"
-        }
-    },
-    "c-valencia": {
-        "nom": {
-            "fr": "Valence",
-            "en": "Valencia"
-        }
-    },
-    "c-hamburg": {
-        "nom": {
-            "fr": "Hambourg",
-            "en": "Hamburg"
-        }
-    },
-    "c-vadodara": {
-        "nom": {
-            "fr": "Vadodara",
-            "en": "Vadodara"
-        }
-    },
-    "c-manaus": {
-        "nom": {
-            "fr": "Manaus",
-            "en": "Manaus"
-        }
-    },
-    "c-wuxi": {
-        "nom": {
-            "fr": "Wuxi",
-            "en": "Wuxi"
-        }
-    },
-    "c-palembang": {
-        "nom": {
-            "fr": "Palembang",
-            "en": "Palembang"
-        }
-    },
-    "c-san-bernardino": {
-        "nom": {
-            "fr": "San Bernardino",
-            "en": "San Bernardino"
-        }
-    },
-    "c-brussels": {
-        "nom": {
-            "fr": "Bruxelles",
-            "en": "Brussels"
-        },
-        "type": "capitale"
-    },
-    "c-bhopal": {
-        "nom": {
-            "fr": "Bhopal",
-            "en": "Bhopal"
-        }
-    },
-    "c-hohhot": {
-        "nom": {
-            "fr": "Hohhot",
-            "en": "Hohhot"
-        }
-    },
-    "c-warsaw": {
-        "nom": {
-            "fr": "Varsovie",
-            "en": "Warsaw"
-        },
-        "type": "capitale"
-    },
-    "c-rabat": {
-        "nom": {
-            "fr": "Rabat",
-            "en": "Rabat"
-        },
-        "type": "capitale"
+        "pays": "CA",
+        "capitale": false,
+        "lon": -79.38389,
+        "lat": 43.65333,
+        "x": 618.4175759378506,
+        "y": 177.26598827505973,
+        "val": 2794356,
+        "info": "population"
     },
     "c-quito": {
         "nom": {
             "fr": "Quito",
             "en": "Quito"
         },
-        "type": "capitale"
+        "pays": "EC",
+        "capitale": true,
+        "lon": -78.52495,
+        "lat": -0.22985,
+        "x": 563.7519546044193,
+        "y": 488.4373117251514,
+        "val": 2781641,
+        "info": "population"
     },
-    "c-antananarivo": {
+    "c-brisbane": {
         "nom": {
-            "fr": "Antananarivo",
-            "en": "Antananarivo"
+            "fr": "Brisbane",
+            "en": "Brisbane"
         },
-        "type": "capitale"
+        "pays": "AU",
+        "capitale": false,
+        "lon": 153.02809,
+        "lat": -27.46794,
+        "x": 1803.9945224181122,
+        "y": 688.1191867388502,
+        "val": 2780063,
+        "info": "population"
     },
-    "c-coimbatore": {
+    "c-luanda": {
         "nom": {
-            "fr": "Coimbatore",
-            "en": "Coimbatore"
-        }
-    },
-    "c-daqing": {
-        "nom": {
-            "fr": "Daqing",
-            "en": "Daqing"
-        }
-    },
-    "c-budapest": {
-        "nom": {
-            "fr": "Budapest",
-            "en": "Budapest"
+            "fr": "Luanda",
+            "en": "Luanda"
         },
-        "type": "capitale"
+        "pays": "AO",
+        "capitale": true,
+        "lon": 13.23432,
+        "lat": -8.83682,
+        "x": 1073.1067328677393,
+        "y": 552.7199728840837,
+        "val": 2776168,
+        "info": "population"
     },
-    "c-san-jose": {
+    "c-baotou": {
         "nom": {
-            "fr": "San Jose",
-            "en": "San Jose"
-        }
-    },
-    "c-turin": {
-        "nom": {
-            "fr": "Turin",
-            "en": "Turin"
-        }
-    },
-    "c-ludhiana": {
-        "nom": {
-            "fr": "Ludhiana",
-            "en": "Ludhiana"
-        }
-    },
-    "c-qiqihar": {
-        "nom": {
-            "fr": "Qiqihar",
-            "en": "Qiqihar"
-        }
-    },
-    "c-anshan": {
-        "nom": {
-            "fr": "Anshan",
-            "en": "Anshan"
-        }
-    },
-    "c-cincinnati": {
-        "nom": {
-            "fr": "Cincinnati",
-            "en": "Cincinnati"
-        }
-    },
-    "c-handan": {
-        "nom": {
-            "fr": "Handan",
-            "en": "Handan"
-        }
-    },
-    "c-isfahan": {
-        "nom": {
-            "fr": "Ispahan",
-            "en": "Isfahan"
-        }
-    },
-    "c-yaoundé": {
-        "nom": {
-            "fr": "Yaoundé",
-            "en": "Yaoundé"
+            "fr": "Baotou",
+            "en": "Baotou"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.84389,
+        "lat": 40.6516,
+        "x": 1538.6415942269962,
+        "y": 196.3193756385457,
+        "val": 2761700,
+        "info": "population"
     },
-    "c-sacramento": {
+    "c-osaka": {
         "nom": {
-            "fr": "Sacramento",
-            "en": "Sacramento"
-        }
-    },
-    "c-shantou": {
-        "nom": {
-            "fr": "Shantou",
-            "en": "Shantou"
-        }
-    },
-    "c-agra": {
-        "nom": {
-            "fr": "Agra",
-            "en": "Agra"
-        }
-    },
-    "c-zhanjiang": {
-        "nom": {
-            "fr": "Zhanjiang",
-            "en": "Zhanjiang"
-        }
-    },
-    "c-la-paz": {
-        "nom": {
-            "fr": "La Paz",
-            "en": "La Paz"
+            "fr": "Osaka",
+            "en": "Osaka"
         },
-        "type": "capitale"
+        "pays": "JP",
+        "capitale": false,
+        "lon": 135.50107,
+        "lat": 34.69379,
+        "x": 1688.0115956436862,
+        "y": 235.570636022831,
+        "val": 2753862,
+        "info": "population"
     },
-    "c-abuja": {
+    "c-linyi": {
+        "nom": {
+            "fr": "Linyi",
+            "en": "Linyi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.34278,
+        "lat": 35.06306,
+        "x": 1599.7014726459483,
+        "y": 233.08736415569948,
+        "val": 2743843,
+        "info": "population"
+    },
+    "c-baoding": {
+        "nom": {
+            "fr": "Baoding",
+            "en": "Baoding"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.46246,
+        "lat": 38.87288,
+        "x": 1572.4876527300605,
+        "y": 207.8484287848512,
+        "val": 2739887,
+        "info": "population"
+    },
+    "c-kaohsiung": {
+        "nom": {
+            "fr": "Kaohsiung",
+            "en": "Kaohsiung"
+        },
+        "pays": "TW",
+        "capitale": false,
+        "lon": 120.31333,
+        "lat": 22.61626,
+        "x": 1643.7145784702604,
+        "y": 319.76566899831346,
+        "val": 2737660,
+        "info": "population"
+    },
+    "c-brooklyn": {
+        "nom": {
+            "fr": "Brooklyn",
+            "en": "Brooklyn"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -73.94958,
+        "lat": 40.6501,
+        "x": 637.3699022511406,
+        "y": 196.3290256647104,
+        "val": 2736074,
+        "info": "population"
+    },
+    "c-guayaquil": {
+        "nom": {
+            "fr": "Guayaquil",
+            "en": "Guayaquil"
+        },
+        "pays": "EC",
+        "capitale": false,
+        "lon": -79.88621,
+        "lat": -2.19616,
+        "x": 556.3434487675243,
+        "y": 503.15228482566187,
+        "val": 2723665,
+        "info": "population"
+    },
+    "c-belo-horizonte": {
+        "nom": {
+            "fr": "Belo Horizonte",
+            "en": "Belo Horizonte"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.93778,
+        "lat": -19.92083,
+        "x": 762.9092433817375,
+        "y": 634.2336258007081,
+        "val": 2721564,
+        "info": "population"
+    },
+    "c-minhang": {
+        "nom": {
+            "fr": "Minhang",
+            "en": "Minhang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.37471,
+        "lat": 31.10881,
+        "x": 1627.490367885429,
+        "y": 259.9894517437666,
+        "val": 2716600,
+        "info": "population"
+    },
+    "c-bazhong": {
+        "nom": {
+            "fr": "Bazhong",
+            "en": "Bazhong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.74432,
+        "lat": 31.8694,
+        "x": 1549.8464165826817,
+        "y": 254.76346002754053,
+        "val": 2712894,
+        "info": "population"
+    },
+    "c-salvador": {
+        "nom": {
+            "fr": "Salvador",
+            "en": "Salvador"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -38.49096,
+        "lat": -12.97563,
+        "x": 788.7746014128857,
+        "y": 583.3993387255758,
+        "val": 2711840,
+        "info": "population"
+    },
+    "c-infant-jesus-parish": {
         "nom": {
             "fr": "Abuja",
-            "en": "Abuja"
+            "en": "Infant Jesus parish"
         },
-        "type": "capitale"
+        "pays": "NG",
+        "capitale": true,
+        "lon": 7.49508,
+        "lat": 9.05785,
+        "x": 1041.3910640363624,
+        "y": 419.0702210189936,
+        "val": 2690000,
+        "info": "population"
     },
-    "c-harare": {
+    "c-gazipur": {
         "nom": {
-            "fr": "Harare",
-            "en": "Harare"
+            "fr": "Gazipur",
+            "en": "Gazipur"
         },
-        "type": "capitale"
+        "pays": "BD",
+        "capitale": false,
+        "lon": 90.42234,
+        "lat": 23.99844,
+        "x": 1481.4704081570758,
+        "y": 309.8771348301534,
+        "val": 2674697,
+        "info": "population"
     },
-    "c-khulna": {
+    "c-chicago": {
         "nom": {
-            "fr": "Khulna",
-            "en": "Khulna"
-        }
-    },
-    "c-tijuana": {
-        "nom": {
-            "fr": "Tijuana",
-            "en": "Tijuana"
-        }
-    },
-    "c-perth": {
-        "nom": {
-            "fr": "Perth",
-            "en": "Perth"
-        }
-    },
-    "c-vishakhapatnam": {
-        "nom": {
-            "fr": "Vishakhapatnam",
-            "en": "Vishakhapatnam"
-        }
-    },
-    "c-multan": {
-        "nom": {
-            "fr": "Multan",
-            "en": "Multan"
-        }
-    },
-    "c-kochi": {
-        "nom": {
-            "fr": "Kochi",
-            "en": "Kochi"
-        }
-    },
-    "c-gujranwala": {
-        "nom": {
-            "fr": "Gujranwala",
-            "en": "Gujranwala"
-        }
-    },
-    "c-montevideo": {
-        "nom": {
-            "fr": "Montevideo",
-            "en": "Montevideo"
+            "fr": "Chicago",
+            "en": "Chicago"
         },
-        "type": "capitale"
+        "pays": "US",
+        "capitale": false,
+        "lon": -87.65005,
+        "lat": 41.85003,
+        "x": 573.5172809683893,
+        "y": 188.64979760289032,
+        "val": 2664452,
+        "info": "population"
     },
-    "c-florence": {
+    "c-wenzhou": {
         "nom": {
-            "fr": "Florence",
-            "en": "Florence"
-        }
-    },
-    "c-bamako": {
-        "nom": {
-            "fr": "Bamako",
-            "en": "Bamako"
+            "fr": "Wenzhou",
+            "en": "Wenzhou"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.66682,
+        "lat": 27.99942,
+        "x": 1632.5659293053982,
+        "y": 281.58756390133647,
+        "val": 2650000,
+        "info": "population"
     },
-    "c-conakry": {
+    "c-bekasi": {
         "nom": {
-            "fr": "Conakry",
-            "en": "Conakry"
+            "fr": "Bekasi",
+            "en": "Bekasi"
         },
-        "type": "capitale"
+        "pays": "ID",
+        "capitale": false,
+        "lon": 106.9896,
+        "lat": -6.2349,
+        "x": 1592.7064761279312,
+        "y": 533.3346542014738,
+        "val": 2648272,
+        "info": "population"
     },
-    "c-bursa": {
+    "c-dakar": {
         "nom": {
-            "fr": "Bursa",
-            "en": "Bursa"
-        }
-    },
-    "c-león": {
-        "nom": {
-            "fr": "León",
-            "en": "León"
-        }
-    },
-    "c-nasik": {
-        "nom": {
-            "fr": "Nasik",
-            "en": "Nasik"
-        }
-    },
-    "c-san-antonio": {
-        "nom": {
-            "fr": "San Antonio",
-            "en": "San Antonio"
-        }
-    },
-    "c-kansas-city": {
-        "nom": {
-            "fr": "Kansas City",
-            "en": "Kansas City"
-        }
-    },
-    "c-daejeon": {
-        "nom": {
-            "fr": "Daejeon",
-            "en": "Daejeon"
-        }
-    },
-    "c-neijiang": {
-        "nom": {
-            "fr": "Neijiang",
-            "en": "Neijiang"
-        }
-    },
-    "c-phnom-penh": {
-        "nom": {
-            "fr": "Phnom Penh",
-            "en": "Phnom Penh"
+            "fr": "Dakar",
+            "en": "Dakar"
         },
-        "type": "capitale"
+        "pays": "SN",
+        "capitale": true,
+        "lon": -17.44406,
+        "lat": 14.6937,
+        "x": 904.6062509560726,
+        "y": 377.3729804313839,
+        "val": 2646503,
+        "info": "population"
     },
-    "c-quanzhou": {
+    "c-haiphong": {
         "nom": {
-            "fr": "Quanzhou",
-            "en": "Quanzhou"
-        }
-    },
-    "c-kharkiv": {
-        "nom": {
-            "fr": "Kharkiv",
-            "en": "Kharkiv"
-        }
-    },
-    "c-lomé": {
-        "nom": {
-            "fr": "Lomé",
-            "en": "Lomé"
+            "fr": "Haiphong",
+            "en": "Haiphong"
         },
-        "type": "capitale"
+        "pays": "VN",
+        "capitale": false,
+        "lon": 106.68345,
+        "lat": 20.86481,
+        "x": 1574.0295609402197,
+        "y": 332.37248953787775,
+        "val": 2625200,
+        "info": "population"
     },
-    "c-córdoba": {
+    "c-yunfu": {
         "nom": {
-            "fr": "Córdoba",
-            "en": "Córdoba"
-        }
-    },
-    "c-huainan": {
-        "nom": {
-            "fr": "Huainan",
-            "en": "Huainan"
-        }
-    },
-    "c-doha": {
-        "nom": {
-            "fr": "Doha",
-            "en": "Doha"
+            "fr": "Yunfu",
+            "en": "Yunfu"
         },
-        "type": "capitale"
-    },
-    "c-kuala-lumpur": {
-        "nom": {
-            "fr": "Kuala Lumpur",
-            "en": "Kuala Lumpur"
-        },
-        "type": "capitale"
-    },
-    "c-maputo": {
-        "nom": {
-            "fr": "Maputo",
-            "en": "Maputo"
-        },
-        "type": "capitale"
-    },
-    "c-kaduna": {
-        "nom": {
-            "fr": "Kaduna",
-            "en": "Kaduna"
-        }
-    },
-    "c-ft.-worth": {
-        "nom": {
-            "fr": "Fort Worth",
-            "en": "Fort Worth"
-        }
-    },
-    "c-gwangju": {
-        "nom": {
-            "fr": "Gwangju",
-            "en": "Gwangju"
-        }
-    },
-    "c-indianapolis": {
-        "nom": {
-            "fr": "Indianapolis",
-            "en": "Indianapolis"
-        }
-    },
-    "c-san-salvador": {
-        "nom": {
-            "fr": "San Salvador",
-            "en": "San Salvador"
-        },
-        "type": "capitale"
-    },
-    "c-lyon": {
-        "nom": {
-            "fr": "Lyon",
-            "en": "Lyon"
-        }
-    },
-    "c-kampala": {
-        "nom": {
-            "fr": "Kampala",
-            "en": "Kampala"
-        },
-        "type": "capitale"
-    },
-    "c-tabriz": {
-        "nom": {
-            "fr": "Tabriz",
-            "en": "Tabriz"
-        }
-    },
-    "c-the-hague": {
-        "nom": {
-            "fr": "La Haye",
-            "en": "The Hague"
-        }
-    },
-    "c-davao": {
-        "nom": {
-            "fr": "Davao",
-            "en": "Davao"
-        }
-    },
-    "c-marseille": {
-        "nom": {
-            "fr": "Marseille",
-            "en": "Marseille"
-        }
-    },
-    "c-meerut": {
-        "nom": {
-            "fr": "Meerut",
-            "en": "Meerut"
-        }
-    },
-    "c-mianyang": {
-        "nom": {
-            "fr": "Mianyang",
-            "en": "Mianyang"
-        }
-    },
-    "c-semarang": {
-        "nom": {
-            "fr": "Semarang",
-            "en": "Semarang"
-        }
-    },
-    "c-faridabad": {
-        "nom": {
-            "fr": "Faridabad",
-            "en": "Faridabad"
-        }
-    },
-    "c-novosibirsk": {
-        "nom": {
-            "fr": "Novossibirsk",
-            "en": "Novosibirsk"
-        }
-    },
-    "c-milwaukee": {
-        "nom": {
-            "fr": "Milwaukee",
-            "en": "Milwaukee"
-        }
-    },
-    "c-makkah": {
-        "nom": {
-            "fr": "La Mecque",
-            "en": "Mecca"
-        }
-    },
-    "c-dubai": {
-        "nom": {
-            "fr": "Dubaï",
-            "en": "Dubai"
-        }
-    },
-    "c-auckland": {
-        "nom": {
-            "fr": "Auckland",
-            "en": "Auckland"
-        }
-    },
-    "c-brazzaville": {
-        "nom": {
-            "fr": "Brazzaville",
-            "en": "Brazzaville"
-        },
-        "type": "capitale"
-    },
-    "c-lubumbashi": {
-        "nom": {
-            "fr": "Lubumbashi",
-            "en": "Lubumbashi"
-        }
-    },
-    "c-varanasi": {
-        "nom": {
-            "fr": "Varanasi",
-            "en": "Varanasi"
-        }
-    },
-    "c-orlando": {
-        "nom": {
-            "fr": "Orlando",
-            "en": "Orlando"
-        }
-    },
-    "c-ghaziabad": {
-        "nom": {
-            "fr": "Ghaziabad",
-            "en": "Ghaziabad"
-        }
-    },
-    "c-pretoria": {
-        "nom": {
-            "fr": "Pretoria",
-            "en": "Pretoria"
-        },
-        "type": "capitale"
-    },
-    "c-lusaka": {
-        "nom": {
-            "fr": "Lusaka",
-            "en": "Lusaka"
-        },
-        "type": "capitale"
-    },
-    "c-asansol": {
-        "nom": {
-            "fr": "Asansol",
-            "en": "Asansol"
-        }
-    },
-    "c-mosul": {
-        "nom": {
-            "fr": "Mossoul",
-            "en": "Mosul"
-        }
-    },
-    "c-yekaterinburg": {
-        "nom": {
-            "fr": "Iekaterinbourg",
-            "en": "Yekaterinburg"
-        }
-    },
-    "c-peshawar": {
-        "nom": {
-            "fr": "Peshawar",
-            "en": "Peshawar"
-        }
-    },
-    "c-mandalay": {
-        "nom": {
-            "fr": "Mandalay",
-            "en": "Mandalay"
-        }
-    },
-    "c-jamshedpur": {
-        "nom": {
-            "fr": "Jamshedpur",
-            "en": "Jamshedpur"
-        }
-    },
-    "c-mbuji-mayi": {
-        "nom": {
-            "fr": "Mbuji-Mayi",
-            "en": "Mbuji-Mayi"
-        }
-    },
-    "c-madurai": {
-        "nom": {
-            "fr": "Madurai",
-            "en": "Madurai"
-        }
-    },
-    "c-adana": {
-        "nom": {
-            "fr": "Adana",
-            "en": "Adana"
-        }
-    },
-    "c-jabalpur": {
-        "nom": {
-            "fr": "Jabalpur",
-            "en": "Jabalpur"
-        }
-    },
-    "c-san-josé": {
-        "nom": {
-            "fr": "San José",
-            "en": "San José"
-        },
-        "type": "capitale"
-    },
-    "c-panama-city": {
-        "nom": {
-            "fr": "Panama",
-            "en": "Panama City"
-        },
-        "type": "capitale"
-    },
-    "c-nizhny-novgorod": {
-        "nom": {
-            "fr": "Nijni Novgorod",
-            "en": "Nizhny Novgorod"
-        }
-    },
-    "c-chifeng": {
-        "nom": {
-            "fr": "Chifeng",
-            "en": "Chifeng"
-        }
-    },
-    "c-munich": {
-        "nom": {
-            "fr": "Munich",
-            "en": "Munich"
-        }
-    },
-    "c-huaiyin": {
-        "nom": {
-            "fr": "Huaiyin",
-            "en": "Huaiyin"
-        }
-    },
-    "c-stockholm": {
-        "nom": {
-            "fr": "Stockholm",
-            "en": "Stockholm"
-        },
-        "type": "capitale"
-    },
-    "c-makassar": {
-        "nom": {
-            "fr": "Makassar",
-            "en": "Makassar"
-        }
-    },
-    "c-rajkot": {
-        "nom": {
-            "fr": "Rajkot",
-            "en": "Rajkot"
-        }
-    },
-    "c-dhanbad": {
-        "nom": {
-            "fr": "Dhanbad",
-            "en": "Dhanbad"
-        }
-    },
-    "c-shiraz": {
-        "nom": {
-            "fr": "Shiraz",
-            "en": "Shiraz"
-        }
-    },
-    "c-geneva": {
-        "nom": {
-            "fr": "Genève",
-            "en": "Geneva"
-        }
-    },
-    "c-tianshui": {
-        "nom": {
-            "fr": "Tianshui",
-            "en": "Tianshui"
-        }
-    },
-    "c-liupanshui": {
-        "nom": {
-            "fr": "Liupanshui",
-            "en": "Liupanshui"
-        }
-    },
-    "c-seville": {
-        "nom": {
-            "fr": "Séville",
-            "en": "Seville"
-        }
-    },
-    "c-amritsar": {
-        "nom": {
-            "fr": "Amritsar",
-            "en": "Amritsar"
-        }
-    },
-    "c-vila-velha": {
-        "nom": {
-            "fr": "Vila Velha",
-            "en": "Vila Velha"
-        }
-    },
-    "c-almaty": {
-        "nom": {
-            "fr": "Almaty",
-            "en": "Almaty"
-        }
-    },
-    "c-rosario": {
-        "nom": {
-            "fr": "Rosario",
-            "en": "Rosario"
-        }
-    },
-    "c-allahabad": {
-        "nom": {
-            "fr": "Allahabad",
-            "en": "Allahabad"
-        }
-    },
-    "c-benin-city": {
-        "nom": {
-            "fr": "Benin City",
-            "en": "Benin City"
-        }
-    },
-    "c-maceió": {
-        "nom": {
-            "fr": "Maceió",
-            "en": "Maceió"
-        }
-    },
-    "c-sofia": {
-        "nom": {
-            "fr": "Sofia",
-            "en": "Sofia"
-        },
-        "type": "capitale"
-    },
-    "c-banghazi": {
-        "nom": {
-            "fr": "Benghazi",
-            "en": "Benghazi"
-        }
-    },
-    "c-raleigh": {
-        "nom": {
-            "fr": "Raleigh",
-            "en": "Raleigh"
-        }
-    },
-    "c-prague": {
-        "nom": {
-            "fr": "Prague",
-            "en": "Prague"
-        },
-        "type": "capitale"
-    },
-    "c-austin": {
-        "nom": {
-            "fr": "Austin",
-            "en": "Austin"
-        }
-    },
-    "c-glasgow": {
-        "nom": {
-            "fr": "Glasgow",
-            "en": "Glasgow"
-        }
-    },
-    "c-ouagadougou": {
-        "nom": {
-            "fr": "Ouagadougou",
-            "en": "Ouagadougou"
-        },
-        "type": "capitale"
-    },
-    "c-ottawa": {
-        "nom": {
-            "fr": "Ottawa",
-            "en": "Ottawa"
-        },
-        "type": "capitale"
-    },
-    "c-adelaide": {
-        "nom": {
-            "fr": "Adelaide",
-            "en": "Adelaide"
-        }
-    },
-    "c-torreón": {
-        "nom": {
-            "fr": "Torreón",
-            "en": "Torreón"
-        }
-    },
-    "c-srinagar": {
-        "nom": {
-            "fr": "Srinagar",
-            "en": "Srinagar"
-        }
-    },
-    "c-vijayawada": {
-        "nom": {
-            "fr": "Vijayawada",
-            "en": "Vijayawada"
-        }
-    },
-    "c-samara": {
-        "nom": {
-            "fr": "Samara",
-            "en": "Samara"
-        }
-    },
-    "c-omsk": {
-        "nom": {
-            "fr": "Omsk",
-            "en": "Omsk"
-        }
-    },
-    "c-yulin": {
-        "nom": {
-            "fr": "Yulin",
-            "en": "Yulin"
-        }
-    },
-    "c-kazan": {
-        "nom": {
-            "fr": "Kazan",
-            "en": "Kazan"
-        }
-    },
-    "c-helsinki": {
-        "nom": {
-            "fr": "Helsinki",
-            "en": "Helsinki"
-        },
-        "type": "capitale"
-    },
-    "c-aurangabad": {
-        "nom": {
-            "fr": "Aurangabad",
-            "en": "Aurangabad"
-        }
-    },
-    "c-calgary": {
-        "nom": {
-            "fr": "Calgary",
-            "en": "Calgary"
-        }
-    },
-    "c-zürich": {
-        "nom": {
-            "fr": "Zürich",
-            "en": "Zurich"
-        }
-    },
-    "c-yerevan": {
-        "nom": {
-            "fr": "Erevan",
-            "en": "Yerevan"
-        },
-        "type": "capitale"
-    },
-    "c-ankang": {
-        "nom": {
-            "fr": "Ankang",
-            "en": "Ankang"
-        }
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.03809,
+        "lat": 22.92787,
+        "x": 1598.8063275741788,
+        "y": 317.5315183327912,
+        "val": 2612800,
+        "info": "population"
     },
     "c-mogadishu": {
         "nom": {
             "fr": "Mogadiscio",
             "en": "Mogadishu"
         },
-        "type": "capitale"
+        "pays": "SO",
+        "capitale": true,
+        "lon": 45.34375,
+        "lat": 2.03711,
+        "x": 1251.833669754337,
+        "y": 471.4716694067076,
+        "val": 2587183,
+        "info": "population"
     },
-    "c-tbilisi": {
+    "c-kumasi": {
         "nom": {
-            "fr": "Tbilissi",
-            "en": "Tbilisi"
+            "fr": "Kumasi",
+            "en": "Kumasi"
         },
-        "type": "capitale"
+        "pays": "GH",
+        "capitale": false,
+        "lon": -1.62443,
+        "lat": 6.68848,
+        "x": 991.0047436437678,
+        "y": 436.71572348304744,
+        "val": 2544530,
+        "info": "population"
     },
-    "c-huambo": {
+    "c-university-of-bandung-raya": {
         "nom": {
-            "fr": "Huambo",
-            "en": "Huambo"
-        }
-    },
-    "c-belgrade": {
-        "nom": {
-            "fr": "Belgrade",
-            "en": "Belgrade"
+            "fr": "Bandung",
+            "en": "University of Bandung Raya"
         },
-        "type": "capitale"
+        "pays": "ID",
+        "capitale": false,
+        "lon": 107.60694,
+        "lat": -6.92222,
+        "x": 1595.73359627936,
+        "y": 538.461223941,
+        "val": 2528163,
+        "info": "population"
     },
-    "c-bhilai": {
+    "c-gujranwala": {
         "nom": {
-            "fr": "Bhilai",
-            "en": "Bhilai"
-        }
-    },
-    "c-chelyabinsk": {
-        "nom": {
-            "fr": "Tcheliabinsk",
-            "en": "Chelyabinsk"
-        }
-    },
-    "c-natal": {
-        "nom": {
-            "fr": "Natal",
-            "en": "Natal"
-        }
-    },
-    "c-dushanbe": {
-        "nom": {
-            "fr": "Douchanbé",
-            "en": "Dushanbe"
+            "fr": "Gujranwala",
+            "en": "Gujranwala"
         },
-        "type": "capitale"
+        "pays": "PK",
+        "capitale": false,
+        "lon": 74.18705,
+        "lat": 32.15567,
+        "x": 1381.6088097312486,
+        "y": 252.80263262102457,
+        "val": 2511118,
+        "info": "population"
     },
-    "c-københavn": {
+    "c-medan": {
         "nom": {
-            "fr": "Copenhague",
-            "en": "Copenhagen"
+            "fr": "Medan",
+            "en": "Medan"
         },
-        "type": "capitale"
+        "pays": "ID",
+        "capitale": false,
+        "lon": 98.66667,
+        "lat": 3.58333,
+        "x": 1547.6361797884006,
+        "y": 459.906264701171,
+        "val": 2486283,
+        "info": "population"
     },
-    "c-memphis": {
+    "c-lucknow": {
         "nom": {
-            "fr": "Memphis",
-            "en": "Memphis"
-        }
-    },
-    "c-amman": {
-        "nom": {
-            "fr": "Amman",
-            "en": "Amman"
+            "fr": "Lucknow",
+            "en": "Lucknow"
         },
-        "type": "capitale"
-    },
-    "c-dublin": {
-        "nom": {
-            "fr": "Dublin",
-            "en": "Dublin"
-        },
-        "type": "capitale"
-    },
-    "c-edmonton": {
-        "nom": {
-            "fr": "Edmonton",
-            "en": "Edmonton"
-        }
-    },
-    "c-sholapur": {
-        "nom": {
-            "fr": "Sholapur",
-            "en": "Sholapur"
-        }
-    },
-    "c-rostov": {
-        "nom": {
-            "fr": "Rostov-sur-le-Don",
-            "en": "Rostov-on-Don"
-        }
-    },
-    "c-dnipro": {
-        "nom": {
-            "fr": "Dnipro",
-            "en": "Dnipro"
-        }
+        "pays": "IN",
+        "capitale": false,
+        "lon": 80.92313,
+        "lat": 26.83928,
+        "x": 1426.2549438172462,
+        "y": 289.7361071570359,
+        "val": 2472011,
+        "info": "population"
     },
     "c-xining": {
         "nom": {
             "fr": "Xining",
             "en": "Xining"
-        }
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 101.75739,
+        "lat": 36.62554,
+        "x": 1511.2214873370674,
+        "y": 222.6504448081194,
+        "val": 2467965,
+        "info": "population"
     },
-    "c-norfolk": {
+    "c-ouagadougou": {
         "nom": {
-            "fr": "Norfolk",
-            "en": "Norfolk"
-        }
+            "fr": "Ouagadougou",
+            "en": "Ouagadougou"
+        },
+        "pays": "BF",
+        "capitale": true,
+        "lon": -1.53388,
+        "lat": 12.36566,
+        "x": 991.5730440593944,
+        "y": 394.54133308233736,
+        "val": 2415266,
+        "info": "population"
     },
-    "c-lille": {
+    "c-nagpur": {
         "nom": {
-            "fr": "Lille",
-            "en": "Lille"
-        }
+            "fr": "Nagpur",
+            "en": "Nagpur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 79.08491,
+        "lat": 21.14631,
+        "x": 1425.1573907408763,
+        "y": 330.34077198502143,
+        "val": 2405665,
+        "info": "population"
     },
-    "c-ranchi": {
+    "c-fortaleza": {
         "nom": {
-            "fr": "Ranchi",
-            "en": "Ranchi"
-        }
+            "fr": "Fortaleza",
+            "en": "Fortaleza"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -38.54306,
+        "lat": -3.71722,
+        "x": 786.0871133341492,
+        "y": 514.5287382768716,
+        "val": 2400000,
+        "info": "population"
+    },
+    "c-cali": {
+        "nom": {
+            "fr": "Cali",
+            "en": "Cali"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -76.5199,
+        "lat": 3.43054,
+        "x": 575.2533767047632,
+        "y": 461.04871946818815,
+        "val": 2392877,
+        "info": "population"
+    },
+    "c-perth": {
+        "nom": {
+            "fr": "Perth",
+            "en": "Perth"
+        },
+        "pays": "AU",
+        "capitale": false,
+        "lon": 115.8614,
+        "lat": -31.95224,
+        "x": 1596.56881376468,
+        "y": 719.2382574335998,
+        "val": 2384371,
+        "info": "population"
+    },
+    "c-daegu": {
+        "nom": {
+            "fr": "Daegu",
+            "en": "Daegu"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 128.60121,
+        "lat": 35.87102,
+        "x": 1648.816675935121,
+        "y": 227.67599842070564,
+        "val": 2365523,
+        "info": "population"
+    },
+    "c-algiers": {
+        "nom": {
+            "fr": "Alger",
+            "en": "Algiers"
+        },
+        "pays": "DZ",
+        "capitale": true,
+        "lon": 3.08746,
+        "lat": 36.73225,
+        "x": 1015.5017835272109,
+        "y": 221.9419082890318,
+        "val": 2364230,
+        "info": "population"
+    },
+    "c-nanchang": {
+        "nom": {
+            "fr": "Nanchang",
+            "en": "Nanchang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.85306,
+        "lat": 28.68396,
+        "x": 1605.5564584089911,
+        "y": 276.8017556329719,
+        "val": 2357839,
+        "info": "population"
+    },
+    "c-baku": {
+        "nom": {
+            "fr": "Baku",
+            "en": "Baku"
+        },
+        "pays": "AZ",
+        "capitale": true,
+        "lon": 49.89201,
+        "lat": 40.37767,
+        "x": 1245.0814710553182,
+        "y": 198.08372451735596,
+        "val": 2351300,
+        "info": "population"
+    },
+    "c-nagoya": {
+        "nom": {
+            "fr": "Nagoya",
+            "en": "Nagoya"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 136.90641,
+        "lat": 35.18147,
+        "x": 1693.3289248428953,
+        "y": 232.29240497074477,
+        "val": 2332176,
+        "info": "population"
+    },
+    "c-rome": {
+        "nom": {
+            "fr": "Rome",
+            "en": "Rome"
+        },
+        "pays": "IT",
+        "capitale": true,
+        "lon": 12.51133,
+        "lat": 41.89193,
+        "x": 1060.8601061817417,
+        "y": 188.3831278689711,
+        "val": 2318895,
+        "info": "population"
+    },
+    "c-queens": {
+        "nom": {
+            "fr": "Queens",
+            "en": "Queens"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -73.83652,
+        "lat": 40.68149,
+        "x": 637.9967999600146,
+        "y": 196.12710878082527,
+        "val": 2316841,
+        "info": "population"
+    },
+    "c-houston": {
+        "nom": {
+            "fr": "Houston",
+            "en": "Houston"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -95.36327,
+        "lat": 29.76328,
+        "x": 503.9134185364385,
+        "y": 269.2907840439751,
+        "val": 2314157,
+        "info": "population"
+    },
+    "c-mashhad": {
+        "nom": {
+            "fr": "Machhad",
+            "en": "Mashhad"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 59.60567,
+        "lat": 36.29807,
+        "x": 1300.007330606651,
+        "y": 224.82823520380936,
+        "val": 2307177,
+        "info": "population"
+    },
+    "c-shaoxing": {
+        "nom": {
+            "fr": "Shaoxing",
+            "en": "Shaoxing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.57864,
+        "lat": 30.00237,
+        "x": 1626.5804478959835,
+        "y": 267.63288359337923,
+        "val": 2300000,
+        "info": "population"
+    },
+    "c-nantong": {
+        "nom": {
+            "fr": "Nantong",
+            "en": "Nantong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.87472,
+        "lat": 32.03028,
+        "x": 1622.1456705892779,
+        "y": 253.66108365408763,
+        "val": 2273326,
+        "info": "population"
+    },
+    "c-baoshan": {
+        "nom": {
+            "fr": "Baoshan",
+            "en": "Baoshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.48956,
+        "lat": 31.40845,
+        "x": 1627.190481086771,
+        "y": 257.9278367969853,
+        "val": 2265900,
+        "info": "population"
+    },
+    "c-gaziantep": {
+        "nom": {
+            "fr": "Gaziantep",
+            "en": "Gaziantep"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 37.3825,
+        "lat": 37.05944,
+        "x": 1187.3430036593825,
+        "y": 219.77289024660848,
+        "val": 2222415,
+        "info": "population"
+    },
+    "c-lubumbashi": {
+        "nom": {
+            "fr": "Lubumbashi",
+            "en": "Lubumbashi"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 27.47938,
+        "lat": -11.66089,
+        "x": 1151.155790622937,
+        "y": 573.6785907881447,
+        "val": 2221925,
+        "info": "population"
+    },
+    "c-manaus": {
+        "nom": {
+            "fr": "Manaus",
+            "en": "Manaus"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -60.025,
+        "lat": -3.10194,
+        "x": 666.7611950726163,
+        "y": 509.92787675191244,
+        "val": 2219580,
+        "info": "population"
+    },
+    "c-lusaka": {
+        "nom": {
+            "fr": "Lusaka",
+            "en": "Lusaka"
+        },
+        "pays": "ZM",
+        "capitale": true,
+        "lon": 28.28713,
+        "lat": -15.40669,
+        "x": 1154.4458350655525,
+        "y": 601.3004301366419,
+        "val": 2212301,
+        "info": "population"
+    },
+    "c-brasilia": {
+        "nom": {
+            "fr": "Brasilia",
+            "en": "Brasília"
+        },
+        "pays": "BR",
+        "capitale": true,
+        "lon": -47.92972,
+        "lat": -15.77972,
+        "x": 738.5307625226612,
+        "y": 604.0379142811893,
+        "val": 2207718,
+        "info": "population"
+    },
+    "c-zhuhai": {
+        "nom": {
+            "fr": "Zhuhai",
+            "en": "Zhuhai"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.56778,
+        "lat": 22.27694,
+        "x": 1608.3128516539914,
+        "y": 322.2015839117368,
+        "val": 2207090,
+        "info": "population"
+    },
+    "c-santo-domingo": {
+        "nom": {
+            "fr": "Saint-Domingue",
+            "en": "Santo Domingo"
+        },
+        "pays": "DO",
+        "capitale": true,
+        "lon": -69.89232,
+        "lat": 18.47186,
+        "x": 621.3020917677873,
+        "y": 349.7227767381421,
+        "val": 2201941,
+        "info": "population"
+    },
+    "c-lome": {
+        "nom": {
+            "fr": "Lomé",
+            "en": "Lomé"
+        },
+        "pays": "TG",
+        "capitale": true,
+        "lon": 1.22154,
+        "lat": 6.12874,
+        "x": 1006.7677973344394,
+        "y": 440.891444246836,
+        "val": 2188376,
+        "info": "population"
+    },
+    "c-multan": {
+        "nom": {
+            "fr": "Multan",
+            "en": "Multan"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 71.47824,
+        "lat": 30.19679,
+        "x": 1371.1036386416517,
+        "y": 266.2863491216151,
+        "val": 2169915,
+        "info": "population"
+    },
+    "c-havana": {
+        "nom": {
+            "fr": "La Havane",
+            "en": "Havana"
+        },
+        "pays": "CU",
+        "capitale": true,
+        "lon": -82.38304,
+        "lat": 23.13302,
+        "x": 559.9998935877504,
+        "y": 316.0621583480933,
+        "val": 2163824,
+        "info": "population"
+    },
+    "c-depok": {
+        "nom": {
+            "fr": "Depok",
+            "en": "Depok"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 106.81861,
+        "lat": -6.4,
+        "x": 1591.669251352674,
+        "y": 534.5664347569552,
+        "val": 2163635,
+        "info": "population"
+    },
+    "c-ordos-city": {
+        "nom": {
+            "fr": "Ordos",
+            "en": "Ordos City"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.78157,
+        "lat": 39.6086,
+        "x": 1541.8744237265164,
+        "y": 203.05911831075832,
+        "val": 2153638,
+        "info": "population"
+    },
+    "c-paris": {
+        "nom": {
+            "fr": "Paris",
+            "en": "Paris"
+        },
+        "pays": "FR",
+        "capitale": true,
+        "lon": 2.3488,
+        "lat": 48.85341,
+        "x": 1010.8631445311976,
+        "y": 145.58797809461265,
+        "val": 2138551,
+        "info": "population"
+    },
+    "c-coimbatore": {
+        "nom": {
+            "fr": "Coimbatore",
+            "en": "Coimbatore"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.96612,
+        "lat": 11.00555,
+        "x": 1423.827880097364,
+        "y": 404.6099548685778,
+        "val": 2136916,
+        "info": "population"
+    },
+    "c-qingyang": {
+        "nom": {
+            "fr": "Qingyang",
+            "en": "Qingyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 107.64455,
+        "lat": 35.70976,
+        "x": 1543.5698790773504,
+        "y": 228.75360607838502,
+        "val": 2125400,
+        "info": "population"
+    },
+    "c-port-harcourt": {
+        "nom": {
+            "fr": "Port Harcourt",
+            "en": "Port Harcourt"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.0134,
+        "lat": 4.77742,
+        "x": 1038.8986533091197,
+        "y": 450.9814786251368,
+        "val": 2120000,
+        "info": "population"
+    },
+    "c-pretoria": {
+        "nom": {
+            "fr": "Pretoria",
+            "en": "Pretoria"
+        },
+        "pays": "ZA",
+        "capitale": true,
+        "lon": 28.18783,
+        "lat": -25.74486,
+        "x": 1149.1192585600159,
+        "y": 675.9691635600191,
+        "val": 2112693,
+        "info": "population"
+    },
+    "c-cordoba": {
+        "nom": {
+            "fr": "Córdoba",
+            "en": "Córdoba"
+        },
+        "pays": "AR",
+        "capitale": false,
+        "lon": -64.18853,
+        "lat": -31.40648,
+        "x": 668.6232641927054,
+        "y": 715.4925715830391,
+        "val": 2106734,
+        "info": "population"
+    },
+    "c-mbuji-mayi": {
+        "nom": {
+            "fr": "Mbuji-Mayi",
+            "en": "Mbuji-Mayi"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 23.58979,
+        "lat": -6.13603,
+        "x": 1130.6955790108627,
+        "y": 532.5969059088743,
+        "val": 2101332,
+        "info": "population"
+    },
+    "c-aleppo": {
+        "nom": {
+            "fr": "Alep",
+            "en": "Aleppo"
+        },
+        "pays": "SY",
+        "capitale": false,
+        "lon": 37.16117,
+        "lat": 36.20124,
+        "x": 1187.1410314117225,
+        "y": 225.47317808321952,
+        "val": 2098210,
+        "info": "population"
+    },
+    "c-kunshan": {
+        "nom": {
+            "fr": "Kunshan",
+            "en": "Kunshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.95431,
+        "lat": 31.37762,
+        "x": 1624.5191624823196,
+        "y": 258.13978981461344,
+        "val": 2092496,
+        "info": "population"
+    },
+    "c-zunyi": {
+        "nom": {
+            "fr": "Zunyi",
+            "en": "Zunyi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.90722,
+        "lat": 27.68667,
+        "x": 1561.1702324878793,
+        "y": 283.77964044275484,
+        "val": 2037775,
+        "info": "population"
+    },
+    "c-la-paz": {
+        "nom": {
+            "fr": "La Paz",
+            "en": "La Paz"
+        },
+        "pays": "BO",
+        "capitale": false,
+        "lon": -68.15,
+        "lat": -16.5,
+        "x": 628.8595356773329,
+        "y": 609.3160995180766,
+        "val": 2004652,
+        "info": "population"
+    },
+    "c-lianyungang": {
+        "nom": {
+            "fr": "Lianyungang",
+            "en": "Lianyungang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.21556,
+        "lat": 34.59845,
+        "x": 1605.6284820081933,
+        "y": 236.2127900544748,
+        "val": 2001009,
+        "info": "population"
+    },
+    "c-medellin": {
+        "nom": {
+            "fr": "Medellín",
+            "en": "Medellín"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -75.57151,
+        "lat": 6.245,
+        "x": 581.3489170711728,
+        "y": 440.0239364584746,
+        "val": 1999979,
+        "info": "population"
+    },
+    "c-puning": {
+        "nom": {
+            "fr": "Puning",
+            "en": "Puning"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.16869,
+        "lat": 23.31072,
+        "x": 1620.0646075752493,
+        "y": 314.79038131432856,
+        "val": 1998619,
+        "info": "population"
+    },
+    "c-indore": {
+        "nom": {
+            "fr": "Indore",
+            "en": "Indore"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.8333,
+        "lat": 22.71792,
+        "x": 1405.593100430249,
+        "y": 319.03649627986704,
+        "val": 1994397,
+        "info": "population"
+    },
+    "c-brazzaville": {
+        "nom": {
+            "fr": "Brazzaville",
+            "en": "Brazzaville"
+        },
+        "pays": "CG",
+        "capitale": true,
+        "lon": 15.28318,
+        "lat": -4.26613,
+        "x": 1084.794156041519,
+        "y": 518.631899352563,
+        "val": 1982000,
+        "info": "population"
+    },
+    "c-tashkent": {
+        "nom": {
+            "fr": "Tachkent",
+            "en": "Tashkent"
+        },
+        "pays": "UZ",
+        "capitale": true,
+        "lon": 69.21627,
+        "lat": 41.26465,
+        "x": 1338.0804252168878,
+        "y": 192.38591378720025,
+        "val": 1978028,
+        "info": "population"
+    },
+    "c-ganzhou": {
+        "nom": {
+            "fr": "Ganzhou",
+            "en": "Ganzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.9326,
+        "lat": 25.84664,
+        "x": 1607.777210668427,
+        "y": 296.7443692748666,
+        "val": 1977253,
+        "info": "population"
+    },
+    "c-almaty": {
+        "nom": {
+            "fr": "Almaty",
+            "en": "Almaty"
+        },
+        "pays": "KZ",
+        "capitale": false,
+        "lon": 76.9115,
+        "lat": 43.25249,
+        "x": 1370.7203314606004,
+        "y": 179.77967189996247,
+        "val": 1977011,
+        "info": "population"
+    },
+    "c-khartoum": {
+        "nom": {
+            "fr": "Khartoum",
+            "en": "Khartoum"
+        },
+        "pays": "SD",
+        "capitale": true,
+        "lon": 32.53241,
+        "lat": 15.55177,
+        "x": 1177.5661198573364,
+        "y": 371.0685372765977,
+        "val": 1974647,
+        "info": "population"
+    },
+    "c-hamburg": {
+        "nom": {
+            "fr": "Hambourg",
+            "en": "Hamburg"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 9.99302,
+        "lat": 53.55073,
+        "x": 1044.4372636246571,
+        "y": 118.62620319293347,
+        "val": 1973896,
+        "info": "population"
+    },
+    "c-sapporo": {
+        "nom": {
+            "fr": "Sapporo",
+            "en": "Sapporo"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 141.35,
+        "lat": 43.06667,
+        "x": 1682.1854326403163,
+        "y": 180.94824086707632,
+        "val": 1973832,
+        "info": "population"
+    },
+    "c-songjiang": {
+        "nom": {
+            "fr": "Songjiang",
+            "en": "Songjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.22326,
+        "lat": 31.03443,
+        "x": 1626.9274908994619,
+        "y": 260.50176653869516,
+        "val": 1973500,
+        "info": "population"
+    },
+    "c-accra": {
+        "nom": {
+            "fr": "Accra",
+            "en": "Accra"
+        },
+        "pays": "GH",
+        "capitale": true,
+        "lon": -0.1969,
+        "lat": 5.55602,
+        "x": 998.908566835252,
+        "y": 445.1663689437097,
+        "val": 1963264,
+        "info": "population"
+    },
+    "c-curitiba": {
+        "nom": {
+            "fr": "Curitiba",
+            "en": "Curitiba"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -49.27306,
+        "lat": -25.42778,
+        "x": 739.0186345095233,
+        "y": 673.7226754784019,
+        "val": 1948626,
+        "info": "population"
+    },
+    "c-university-of-science-and-technology-sanaa": {
+        "nom": {
+            "fr": "Sanaa",
+            "en": "University of Science and Technology, Sanaa"
+        },
+        "pays": "YE",
+        "capitale": true,
+        "lon": 44.20646,
+        "lat": 15.35452,
+        "x": 1241.3927934927392,
+        "y": 372.5165793159744,
+        "val": 1937451,
+        "info": "population"
+    },
+    "c-conakry": {
+        "nom": {
+            "fr": "Conakry",
+            "en": "Conakry"
+        },
+        "pays": "GN",
+        "capitale": true,
+        "lon": -13.67729,
+        "lat": 9.53795,
+        "x": 924.5173430010758,
+        "y": 415.5016553972054,
+        "val": 1928389,
+        "info": "population"
+    },
+    "c-tangerang": {
+        "nom": {
+            "fr": "Tangerang",
+            "en": "Tangerang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 106.63,
+        "lat": -6.17806,
+        "x": 1590.7447220034442,
+        "y": 532.9105342366529,
+        "val": 1927815,
+        "info": "population"
+    },
+    "c-tijuana": {
+        "nom": {
+            "fr": "Tijuana",
+            "en": "Tijuana"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -117.00371,
+        "lat": 32.5027,
+        "x": 399.17646795615894,
+        "y": 250.43019425751385,
+        "val": 1922523,
+        "info": "population"
+    },
+    "c-hyderabad-pk": {
+        "nom": {
+            "fr": "Hyderâbâd",
+            "en": "Hyderabad"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 68.37718,
+        "lat": 25.39689,
+        "x": 1362.2114761950343,
+        "y": 299.93030041892825,
+        "val": 1921275,
+        "info": "population"
+    },
+    "c-beirut": {
+        "nom": {
+            "fr": "Beyrouth",
+            "en": "Beirut"
+        },
+        "pays": "LB",
+        "capitale": true,
+        "lon": 35.50157,
+        "lat": 33.89332,
+        "x": 1181.02122056534,
+        "y": 240.97483059841034,
+        "val": 1916100,
+        "info": "population"
+    },
+    "c-jieyang": {
+        "nom": {
+            "fr": "Jieyang",
+            "en": "Jieyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.36581,
+        "lat": 23.5418,
+        "x": 1620.6155958133268,
+        "y": 313.1379382526695,
+        "val": 1899394,
+        "info": "population"
+    },
+    "c-jilin-city": {
+        "nom": {
+            "fr": "Jilin",
+            "en": "Jilin City"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 126.5608,
+        "lat": 43.84652,
+        "x": 1607.5368557639235,
+        "y": 176.0579715892145,
+        "val": 1895865,
+        "info": "population"
+    },
+    "c-jiading-subdistrict": {
+        "nom": {
+            "fr": "sous-district de Jiading Zhen",
+            "en": "Jiading Subdistrict"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.24465,
+        "lat": 31.38575,
+        "x": 1625.9939772814548,
+        "y": 258.08389318932734,
+        "val": 1886100,
+        "info": "population"
+    },
+    "c-bucharest": {
+        "nom": {
+            "fr": "Bucarest",
+            "en": "Bucharest"
+        },
+        "pays": "RO",
+        "capitale": true,
+        "lon": 26.10626,
+        "lat": 44.43225,
+        "x": 1124.8053874955206,
+        "y": 172.40942971213286,
+        "val": 1877155,
+        "info": "population"
+    },
+    "c-camayenne": {
+        "nom": {
+            "fr": "Camayenne",
+            "en": "Camayenne"
+        },
+        "pays": "GN",
+        "capitale": false,
+        "lon": -13.68778,
+        "lat": 9.535,
+        "x": 924.459139960303,
+        "y": 415.52357472816857,
+        "val": 1871242,
+        "info": "population"
+    },
+    "c-kakamega": {
+        "nom": {
+            "fr": "Kakamega",
+            "en": "Kakamega"
+        },
+        "pays": "KE",
+        "capitale": false,
+        "lon": 34.75229,
+        "lat": 0.28422,
+        "x": 1193.0671430700538,
+        "y": 484.5897026812332,
+        "val": 1867579,
+        "info": "population"
+    },
+    "c-shangqiu": {
+        "nom": {
+            "fr": "Shangqiu",
+            "en": "Shangqiu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.65613,
+        "lat": 34.4143,
+        "x": 1588.1195817044,
+        "y": 237.4542810078301,
+        "val": 1859723,
+        "info": "population"
+    },
+    "c-nanchong": {
+        "nom": {
+            "fr": "Nanchong",
+            "en": "Nanchong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.08473,
+        "lat": 30.79508,
+        "x": 1549.2527772194119,
+        "y": 262.15185591164163,
+        "val": 1858875,
+        "info": "population"
+    },
+    "c-tainan-city": {
+        "nom": {
+            "fr": "municipalité de Tainan",
+            "en": "Tainan City"
+        },
+        "pays": "TW",
+        "capitale": false,
+        "lon": 120.20507,
+        "lat": 22.99259,
+        "x": 1642.3139164702147,
+        "y": 317.06784008824377,
+        "val": 1856642,
+        "info": "population"
+    },
+    "c-blue-horizon-schools": {
+        "nom": {
+            "fr": "Kaduna",
+            "en": "Blue Horizon Schools"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.43879,
+        "lat": 10.52641,
+        "x": 1040.99396371156,
+        "y": 408.16291805624314,
+        "val": 1850000,
+        "info": "population"
+    },
+    "c-omdurman": {
+        "nom": {
+            "fr": "Omdourman",
+            "en": "Omdurman"
+        },
+        "pays": "SD",
+        "capitale": false,
+        "lon": 32.47773,
+        "lat": 15.64453,
+        "x": 1177.2299434501965,
+        "y": 370.38782519025114,
+        "val": 1849659,
+        "info": "population"
+    },
+    "c-davao-city": {
+        "nom": {
+            "fr": "Davao",
+            "en": "Davao City"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 125.61278,
+        "lat": 7.07306,
+        "x": 1695.3105001883582,
+        "y": 433.84815356934973,
+        "val": 1848947,
+        "info": "population"
+    },
+    "c-thane": {
+        "nom": {
+            "fr": "Thane",
+            "en": "Thane"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.96355,
+        "lat": 19.19704,
+        "x": 1394.5413185625557,
+        "y": 344.45033416396876,
+        "val": 1841488,
+        "info": "population"
+    },
+    "c-iztapalapa-de-cuitlahuac": {
+        "nom": {
+            "fr": "Iztapalapa",
+            "en": "Iztapalapa de Cuitláhuac"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.06224,
+        "lat": 19.35529,
+        "x": 464.5749515676823,
+        "y": 343.3013990909434,
+        "val": 1835486,
+        "info": "population"
+    },
+    "c-diyarbak-r": {
+        "nom": {
+            "fr": "Diyarbakır",
+            "en": "Diyarbakır"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 40.21721,
+        "lat": 37.91363,
+        "x": 1200.551079830699,
+        "y": 214.13528019494277,
+        "val": 1833684,
+        "info": "population"
+    },
+    "c-santa-cruz-de-la-sierra": {
+        "nom": {
+            "fr": "Santa Cruz de la Sierra",
+            "en": "Santa Cruz de la Sierra"
+        },
+        "pays": "BO",
+        "capitale": false,
+        "lon": -63.18117,
+        "lat": -17.78629,
+        "x": 657.0362978132616,
+        "y": 618.7157928928651,
+        "val": 1831434,
+        "info": "population"
+    },
+    "c-vadodara": {
+        "nom": {
+            "fr": "Vadodara",
+            "en": "Vadodara"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.20812,
+        "lat": 22.29941,
+        "x": 1392.1017244361487,
+        "y": 322.0401773138284,
+        "val": 1822221,
+        "info": "population"
+    },
+    "c-adana": {
+        "nom": {
+            "fr": "Adana",
+            "en": "Adana"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 35.32531,
+        "lat": 36.98615,
+        "x": 1177.1077347714142,
+        "y": 220.2582900813082,
+        "val": 1816750,
+        "info": "population"
+    },
+    "c-nanyang": {
+        "nom": {
+            "fr": "Nanyang",
+            "en": "Nanyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.54659,
+        "lat": 33.00524,
+        "x": 1576.4852351447998,
+        "y": 247.00362527180587,
+        "val": 1811812,
+        "info": "population"
+    },
+    "c-abu-dhabi": {
+        "nom": {
+            "fr": "Abou Dabi",
+            "en": "Abu Dhabi"
+        },
+        "pays": "AE",
+        "capitale": true,
+        "lon": 54.39696,
+        "lat": 24.45118,
+        "x": 1289.1725289610408,
+        "y": 306.650329953751,
+        "val": 1807000,
+        "info": "population"
+    },
+    "c-palembang": {
+        "nom": {
+            "fr": "Palembang",
+            "en": "Palembang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 104.7458,
+        "lat": -2.91673,
+        "x": 1581.5609723684433,
+        "y": 508.54265056221567,
+        "val": 1801367,
+        "info": "population"
+    },
+    "c-sharjah": {
+        "nom": {
+            "fr": "Charjah",
+            "en": "Sharjah"
+        },
+        "pays": "AE",
+        "capitale": false,
+        "lon": 55.41221,
+        "lat": 25.3342,
+        "x": 1293.6026054540266,
+        "y": 300.37489620806605,
+        "val": 1800000,
+        "info": "population"
+    },
+    "c-bhopal": {
+        "nom": {
+            "fr": "Bhopal",
+            "en": "Bhopal"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.40289,
+        "lat": 23.25469,
+        "x": 1413.22775362445,
+        "y": 315.1912828376139,
+        "val": 1798218,
+        "info": "population"
+    },
+    "c-jiangmen": {
+        "nom": {
+            "fr": "Jiangmen",
+            "en": "Jiangmen"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.08333,
+        "lat": 22.58333,
+        "x": 1605.098810709114,
+        "y": 320.0019268610126,
+        "val": 1795459,
+        "info": "population"
+    },
+    "c-benin-city": {
+        "nom": {
+            "fr": "Benin City",
+            "en": "Benin City"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 5.62575,
+        "lat": 6.33815,
+        "x": 1031.1628698561176,
+        "y": 439.32894330636077,
+        "val": 1782000,
+        "info": "population"
+    },
+    "c-jiangyin": {
+        "nom": {
+            "fr": "Jiangyin",
+            "en": "Jiangyin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.26302,
+        "lat": 31.91102,
+        "x": 1619.356849229799,
+        "y": 254.4781706063602,
+        "val": 1779515,
+        "info": "population"
+    },
+    "c-fuyang": {
+        "nom": {
+            "fr": "Fuyang",
+            "en": "Fuyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.81667,
+        "lat": 32.9,
+        "x": 1593.5495944732768,
+        "y": 247.7203149896527,
+        "val": 1768947,
+        "info": "population"
+    },
+    "c-montreal": {
+        "nom": {
+            "fr": "Montréal",
+            "en": "Montreal"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -73.58781,
+        "lat": 45.50884,
+        "x": 650.9068393103541,
+        "y": 165.7593791551938,
+        "val": 1762949,
+        "info": "population"
+    },
+    "c-bayan-nur": {
+        "nom": {
+            "fr": "Bayan Nur",
+            "en": "Bayan Nur"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 107.38599,
+        "lat": 40.74143,
+        "x": 1526.2869193150486,
+        "y": 195.7416952046068,
+        "val": 1760000,
+        "info": "population"
+    },
+    "c-chengtangcun": {
+        "nom": {
+            "fr": "Chengtangcun",
+            "en": "Chengtangcun"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.19071,
+        "lat": 35.08357,
+        "x": 1593.7976685422796,
+        "y": 232.94962159306866,
+        "val": 1756300,
+        "info": "population"
+    },
+    "c-maracaibo": {
+        "nom": {
+            "fr": "Maracaibo",
+            "en": "Maracaibo"
+        },
+        "pays": "VE",
+        "capitale": false,
+        "lon": -71.61089,
+        "lat": 10.64232,
+        "x": 605.4348125011331,
+        "y": 407.3031403528866,
+        "val": 1752602,
+        "info": "population"
+    },
+    "c-chaozhou": {
+        "nom": {
+            "fr": "Chaozhou",
+            "en": "Chaozhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.62262,
+        "lat": 23.65396,
+        "x": 1621.7397297777372,
+        "y": 312.3364490264951,
+        "val": 1750945,
+        "info": "population"
+    },
+    "c-minsk": {
+        "nom": {
+            "fr": "Minsk",
+            "en": "Minsk"
+        },
+        "pays": "BY",
+        "capitale": true,
+        "lon": 27.56653,
+        "lat": 53.90019,
+        "x": 1122.205369027243,
+        "y": 116.6898644562628,
+        "val": 1742124,
+        "info": "population"
+    },
+    "c-budapest": {
+        "nom": {
+            "fr": "Budapest",
+            "en": "Budapest"
+        },
+        "pays": "HU",
+        "capitale": true,
+        "lon": 19.04045,
+        "lat": 47.49835,
+        "x": 1088.994999929509,
+        "y": 153.66872114860752,
+        "val": 1741041,
+        "info": "population"
+    },
+    "c-qingyuan": {
+        "nom": {
+            "fr": "Qingyuan",
+            "en": "Qingyuan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.03333,
+        "lat": 23.7,
+        "x": 1602.5064745737145,
+        "y": 312.0075566835122,
+        "val": 1738424,
+        "info": "population"
+    },
+    "c-tai-an": {
+        "nom": {
+            "fr": "Tai’an",
+            "en": "Tai’an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.12,
+        "lat": 36.18528,
+        "x": 1589.8606522904145,
+        "y": 225.5795238978538,
+        "val": 1735425,
+        "info": "population"
+    },
+    "c-rasapudipalem": {
+        "nom": {
+            "fr": "Rasapūdipalem",
+            "en": "Rasapūdipalem"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 83.31622,
+        "lat": 17.73308,
+        "x": 1452.3250275312714,
+        "y": 355.10630232485806,
+        "val": 1728128,
+        "info": "population"
+    },
+    "c-pimpri-chinchwad": {
+        "nom": {
+            "fr": "Pimpri Chinchwad",
+            "en": "Pimpri-Chinchwad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.80375,
+        "lat": 18.61867,
+        "x": 1399.7303844752787,
+        "y": 348.6544160696826,
+        "val": 1727692,
+        "info": "population"
+    },
+    "c-caloocan": {
+        "nom": {
+            "fr": "Caloocan",
+            "en": "Caloocan"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 120.96788,
+        "lat": 14.64953,
+        "x": 1661.5821276851311,
+        "y": 377.69786898628223,
+        "val": 1712945,
+        "info": "population"
+    },
+    "c-warsaw": {
+        "nom": {
+            "fr": "Varsovie",
+            "en": "Warsaw"
+        },
+        "pays": "PL",
+        "capitale": true,
+        "lon": 21.01178,
+        "lat": 52.22977,
+        "x": 1094.5140709949198,
+        "y": 126.0355067902272,
+        "val": 1702139,
+        "info": "population"
+    },
+    "c-soweto": {
+        "nom": {
+            "fr": "Soweto",
+            "en": "Soweto"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 27.85849,
+        "lat": -26.26781,
+        "x": 1147.076710843692,
+        "y": 679.6671161572061,
+        "val": 1695047,
+        "info": "population"
+    },
+    "c-semarang": {
+        "nom": {
+            "fr": "Semarang",
+            "en": "Semarang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 110.42083,
+        "lat": -6.99306,
+        "x": 1611.2679186629264,
+        "y": 538.9893885123646,
+        "val": 1694740,
+        "info": "population"
+    },
+    "c-puebla": {
+        "nom": {
+            "fr": "Puebla",
+            "en": "Puebla"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -98.20723,
+        "lat": 19.04778,
+        "x": 468.732394562144,
+        "y": 345.53453916335377,
+        "val": 1692181,
+        "info": "population"
+    },
+    "c-vienna": {
+        "nom": {
+            "fr": "Vienne",
+            "en": "Vienna"
+        },
+        "pays": "AT",
+        "capitale": true,
+        "lon": 16.37208,
+        "lat": 48.20849,
+        "x": 1076.1047364678548,
+        "y": 149.41786845874645,
+        "val": 1691468,
+        "info": "population"
+    },
+    "c-barcelona": {
+        "nom": {
+            "fr": "Barcelona",
+            "en": "Barcelona"
+        },
+        "pays": "ES",
+        "capitale": false,
+        "lon": 2.15899,
+        "lat": 41.38879,
+        "x": 1010.5368829311801,
+        "y": 191.59197607600794,
+        "val": 1686208,
+        "info": "population"
+    },
+    "c-patna": {
+        "nom": {
+            "fr": "Patna",
+            "en": "Patna"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 85.13563,
+        "lat": 25.59408,
+        "x": 1450.645799570227,
+        "y": 298.5326503611795,
+        "val": 1684297,
+        "info": "population"
+    },
+    "c-mosul": {
+        "nom": {
+            "fr": "Mossoul",
+            "en": "Mosul"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 43.11889,
+        "lat": 36.335,
+        "x": 1216.9811068541785,
+        "y": 224.58237896745686,
+        "val": 1683000,
+        "info": "population"
+    },
+    "c-kallakurichi": {
+        "nom": {
+            "fr": "Kallakurichi",
+            "en": "Kallakurichi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.95925,
+        "lat": 11.73379,
+        "x": 1434.2768247354165,
+        "y": 399.21570104799747,
+        "val": 1682687,
+        "info": "population"
+    },
+    "c-kampala": {
+        "nom": {
+            "fr": "Kampala",
+            "en": "Kampala"
+        },
+        "pays": "UG",
+        "capitale": true,
+        "lon": 32.58219,
+        "lat": 0.31628,
+        "x": 1181.0108492749453,
+        "y": 484.3497476482603,
+        "val": 1680600,
+        "info": "population"
+    },
+    "c-changshu-city": {
+        "nom": {
+            "fr": "Changshu",
+            "en": "Changshu City"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.74221,
+        "lat": 31.64615,
+        "x": 1622.6220373398908,
+        "y": 256.2949676398257,
+        "val": 1677050,
+        "info": "population"
+    },
+    "c-rabat": {
+        "nom": {
+            "fr": "Rabat",
+            "en": "Rabat"
+        },
+        "pays": "MA",
+        "capitale": true,
+        "lon": -6.83255,
+        "lat": 34.01325,
+        "x": 965.1828077808907,
+        "y": 240.16332594583022,
+        "val": 1655753,
+        "info": "population"
+    },
+    "c-recife": {
+        "nom": {
+            "fr": "Recife",
+            "en": "Recife"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -34.88111,
+        "lat": -8.05389,
+        "x": 807.1297531065879,
+        "y": 546.8934049153744,
+        "val": 1653461,
+        "info": "population"
+    },
+    "c-phoenix": {
+        "nom": {
+            "fr": "Phoenix",
+            "en": "Phoenix"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -112.07404,
+        "lat": 33.44838,
+        "x": 427.2262050114796,
+        "y": 243.99104635783317,
+        "val": 1650070,
+        "info": "population"
+    },
+    "c-suzhou-cn": {
+        "nom": {
+            "fr": "Suzhou",
+            "en": "Suzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.97889,
+        "lat": 33.63611,
+        "x": 1597.2650054163046,
+        "y": 242.7173796320386,
+        "val": 1647642,
+        "info": "population"
+    },
+    "c-ecatepec-de-morelos": {
+        "nom": {
+            "fr": "Ecatepec de Morelos",
+            "en": "Ecatepec de Morelos"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.04855,
+        "lat": 19.60006,
+        "x": 465.0265412822681,
+        "y": 341.52547840572447,
+        "val": 1645352,
+        "info": "population"
+    },
+    "c-lu-an": {
+        "nom": {
+            "fr": "Lu’an",
+            "en": "Lu’an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.51688,
+        "lat": 31.73561,
+        "x": 1600.5743959701422,
+        "y": 255.68102199903666,
+        "val": 1644344,
+        "info": "population"
+    },
+    "c-valencia": {
+        "nom": {
+            "fr": "Valencia",
+            "en": "Valencia"
+        },
+        "pays": "VE",
+        "capitale": false,
+        "lon": -68.00044,
+        "lat": 10.16153,
+        "x": 625.053760943219,
+        "y": 410.87056330859104,
+        "val": 1619470,
+        "info": "population"
+    },
+    "c-ludhiana": {
+        "nom": {
+            "fr": "Ludhiana",
+            "en": "Ludhiana"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.85379,
+        "lat": 30.91204,
+        "x": 1392.5172111925217,
+        "y": 261.3452445066887,
+        "val": 1618879,
+        "info": "population"
+    },
+    "c-yancheng": {
+        "nom": {
+            "fr": "Yancheng",
+            "en": "Yancheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.1573,
+        "lat": 33.3575,
+        "x": 1614.369943127604,
+        "y": 244.60817947933793,
+        "val": 1615717,
+        "info": "population"
+    },
+    "c-novosibirsk": {
+        "nom": {
+            "fr": "Novossibirsk",
+            "en": "Novosibirsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 82.93175,
+        "lat": 55.02259,
+        "x": 1363.9570370197664,
+        "y": 110.53998979708894,
+        "val": 1612833,
+        "info": "population"
+    },
+    "c-erbil": {
+        "nom": {
+            "fr": "Erbil",
+            "en": "Erbil"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 44.00943,
+        "lat": 36.19117,
+        "x": 1221.6408557066861,
+        "y": 225.54027580858877,
+        "val": 1612700,
+        "info": "population"
+    },
+    "c-fukuoka": {
+        "nom": {
+            "fr": "Fukuoka",
+            "en": "Fukuoka"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 130.41667,
+        "lat": 33.6,
+        "x": 1665.9987093908403,
+        "y": 242.96225070398538,
+        "val": 1612392,
+        "info": "population"
+    },
+    "c-taizhou": {
+        "nom": {
+            "fr": "Taizhou",
+            "en": "Taizhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.90812,
+        "lat": 32.49069,
+        "x": 1615.7745769580615,
+        "y": 250.5122152240914,
+        "val": 1607108,
+        "info": "population"
+    },
+    "c-daqing": {
+        "nom": {
+            "fr": "Daqing",
+            "en": "Daqing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 125,
+        "lat": 46.58333,
+        "x": 1588.3071420538386,
+        "y": 159.1967920021525,
+        "val": 1604027,
+        "info": "population"
+    },
+    "c-kisangani": {
+        "nom": {
+            "fr": "Kisangani",
+            "en": "Kisangani"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 25.19099,
+        "lat": 0.51528,
+        "x": 1139.9472409715863,
+        "y": 482.8603301466962,
+        "val": 1602144,
+        "info": "population"
+    },
+    "c-manila": {
+        "nom": {
+            "fr": "Manille",
+            "en": "Manila"
+        },
+        "pays": "PH",
+        "capitale": true,
+        "lon": 120.9822,
+        "lat": 14.6042,
+        "x": 1661.7248985516762,
+        "y": 378.0313257805218,
+        "val": 1600000,
+        "info": "population"
+    },
+    "c-wuhu": {
+        "nom": {
+            "fr": "Wuhu",
+            "en": "Wuhu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.42947,
+        "lat": 31.35259,
+        "x": 1611.5557465346556,
+        "y": 258.31189667000086,
+        "val": 1598165,
+        "info": "population"
+    },
+    "c-queretaro": {
+        "nom": {
+            "fr": "Santiago de Querétaro",
+            "en": "Querétaro"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -100.38806,
+        "lat": 20.58806,
+        "x": 459.38416143670406,
+        "y": 334.3719083812253,
+        "val": 1594212,
+        "info": "population"
+    },
+    "c-dazhou": {
+        "nom": {
+            "fr": "Dazhou",
+            "en": "Dazhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 107.46308,
+        "lat": 31.2106,
+        "x": 1555.3014463802026,
+        "y": 259.2887008217335,
+        "val": 1589435,
+        "info": "population"
+    },
+    "c-leon": {
+        "nom": {
+            "fr": "León",
+            "en": "León"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -101.68253,
+        "lat": 21.12183,
+        "x": 453.31670432583746,
+        "y": 330.51737408259964,
+        "val": 1579803,
+        "info": "population"
+    },
+    "c-mecca": {
+        "nom": {
+            "fr": "La Mecque",
+            "en": "Mecca"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 39.82563,
+        "lat": 21.42664,
+        "x": 1213.9114199834726,
+        "y": 328.31955068661466,
+        "val": 1578722,
+        "info": "population"
+    },
+    "c-philadelphia": {
+        "nom": {
+            "fr": "Philadelphie",
+            "en": "Philadelphia"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -75.16362,
+        "lat": 39.95238,
+        "x": 629.7897181822594,
+        "y": 200.83111654714196,
+        "val": 1573916,
+        "info": "population"
+    },
+    "c-phnom-penh": {
+        "nom": {
+            "fr": "Phnom Penh",
+            "en": "Phnom Penh"
+        },
+        "pays": "KH",
+        "capitale": true,
+        "lon": 104.91601,
+        "lat": 11.56245,
+        "x": 1577.207942377937,
+        "y": 400.4842028348359,
+        "val": 1573544,
+        "info": "population"
+    },
+    "c-guilin": {
+        "nom": {
+            "fr": "Guilin",
+            "en": "Guilin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.29639,
+        "lat": 25.28022,
+        "x": 1584.526978777441,
+        "y": 300.75782075214875,
+        "val": 1572300,
+        "info": "population"
+    },
+    "c-damascus": {
+        "nom": {
+            "fr": "Damas",
+            "en": "Damascus"
+        },
+        "pays": "SY",
+        "capitale": true,
+        "lon": 36.29128,
+        "lat": 33.5102,
+        "x": 1185.4141430237341,
+        "y": 243.57145453407887,
+        "val": 1569394,
+        "info": "population"
+    },
+    "c-quetta": {
+        "nom": {
+            "fr": "Quetta",
+            "en": "Quetta"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 67.00141,
+        "lat": 30.18414,
+        "x": 1347.880786039149,
+        "y": 266.37391753034774,
+        "val": 1565546,
+        "info": "population"
+    },
+    "c-zhaoqing": {
+        "nom": {
+            "fr": "Zhaoqing",
+            "en": "Zhaoqing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.46091,
+        "lat": 23.04893,
+        "x": 1600.8170074725367,
+        "y": 316.66429651765304,
+        "val": 1553109,
+        "info": "population"
+    },
+    "c-onitsha": {
+        "nom": {
+            "fr": "Onitsha",
+            "en": "Onitsha"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 6.78569,
+        "lat": 6.14978,
+        "x": 1037.5946019473156,
+        "y": 440.7344407839212,
+        "val": 1553000,
+        "info": "population"
+    },
+    "c-mianyang": {
+        "nom": {
+            "fr": "Mianyang",
+            "en": "Mianyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.68168,
+        "lat": 31.46784,
+        "x": 1540.2662701541735,
+        "y": 257.51964511109134,
+        "val": 1550000,
+        "info": "population"
+    },
+    "c-auckland": {
+        "nom": {
+            "fr": "Auckland",
+            "en": "Auckland"
+        },
+        "pays": "NZ",
+        "capitale": false,
+        "lon": 174.76349,
+        "lat": -36.84853,
+        "x": 1876.8870891120491,
+        "y": 752.2634901576239,
+        "val": 1547200,
+        "info": "population"
+    },
+    "c-isfahan": {
+        "nom": {
+            "fr": "Ispahan",
+            "en": "Isfahan"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 51.67462,
+        "lat": 32.65246,
+        "x": 1265.1558762864172,
+        "y": 249.40793543577664,
+        "val": 1547164,
+        "info": "population"
+    },
+    "c-wanzhou": {
+        "nom": {
+            "fr": "Wanzhou",
+            "en": "Wanzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 108.39586,
+        "lat": 30.76451,
+        "x": 1561.2988050570111,
+        "y": 262.3627702614103,
+        "val": 1545900,
+        "info": "population"
+    },
+    "c-astana": {
+        "nom": {
+            "fr": "Astana",
+            "en": "Astana"
+        },
+        "pays": "KZ",
+        "capitale": true,
+        "lon": 71.44598,
+        "lat": 51.1801,
+        "x": 1324.240826527765,
+        "y": 132.02179649802974,
+        "val": 1544142,
+        "info": "population"
+    },
+    "c-harare": {
+        "nom": {
+            "fr": "Harare",
+            "en": "Harare"
+        },
+        "pays": "ZW",
+        "capitale": true,
+        "lon": 31.05337,
+        "lat": -17.82772,
+        "x": 1168.5473568041782,
+        "y": 619.0179646996852,
+        "val": 1542813,
+        "info": "population"
     },
     "c-monrovia": {
         "nom": {
             "fr": "Monrovia",
             "en": "Monrovia"
         },
-        "type": "capitale"
+        "pays": "LR",
+        "capitale": true,
+        "lon": -10.7969,
+        "lat": 6.30054,
+        "x": 940.1903663014774,
+        "y": 439.6095440690893,
+        "val": 1542549,
+        "info": "population"
     },
-    "c-são-luís": {
+    "c-putian": {
         "nom": {
-            "fr": "São Luís",
-            "en": "São Luís"
-        }
-    },
-    "c-amsterdam": {
-        "nom": {
-            "fr": "Amsterdam",
-            "en": "Amsterdam"
+            "fr": "Putian",
+            "en": "Putian"
         },
-        "type": "capitale"
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.01028,
+        "lat": 25.43944,
+        "x": 1630.3259007421134,
+        "y": 299.6286081199627,
+        "val": 1539389,
+        "info": "population"
+    },
+    "c-kawasaki": {
+        "nom": {
+            "fr": "Kawasaki",
+            "en": "Kawasaki"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.71722,
+        "lat": 35.52056,
+        "x": 1706.2592120308695,
+        "y": 230.01948134299778,
+        "val": 1538262,
+        "info": "population"
+    },
+    "c-goiania": {
+        "nom": {
+            "fr": "Goiânia",
+            "en": "Goiânia"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -49.25389,
+        "lat": -16.67861,
+        "x": 731.8835758844286,
+        "y": 610.6233553263348,
+        "val": 1536097,
+        "info": "population"
+    },
+    "c-san-antonio": {
+        "nom": {
+            "fr": "San Antonio",
+            "en": "San Antonio"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -98.49363,
+        "lat": 29.42412,
+        "x": 486.85029479125956,
+        "y": 271.64631145655994,
+        "val": 1526656,
+        "info": "population"
+    },
+    "c-kobe": {
+        "nom": {
+            "fr": "Kobe",
+            "en": "Kobe"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 135.183,
+        "lat": 34.6913,
+        "x": 1686.4056913705165,
+        "y": 235.58740194425644,
+        "val": 1525152,
+        "info": "population"
+    },
+    "c-jinzhou": {
+        "nom": {
+            "fr": "Jinzhou",
+            "en": "Jinzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.14167,
+        "lat": 41.10778,
+        "x": 1592.306257496608,
+        "y": 193.3904209350793,
+        "val": 1524362,
+        "info": "population"
+    },
+    "c-stockholm": {
+        "nom": {
+            "fr": "Stockholm",
+            "en": "Stockholm"
+        },
+        "pays": "SE",
+        "capitale": true,
+        "lon": 18.06871,
+        "lat": 59.32938,
+        "x": 1076.126732231529,
+        "y": 87.98374094277949,
+        "val": 1515017,
+        "info": "population"
+    },
+    "c-ciudad-juarez": {
+        "nom": {
+            "fr": "Juárezville",
+            "en": "Ciudad Juárez"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -106.46084,
+        "lat": 31.72024,
+        "x": 451.2177031431896,
+        "y": 255.78647989181187,
+        "val": 1512450,
+        "info": "population"
+    },
+    "c-can-tho": {
+        "nom": {
+            "fr": "Cần Thơ",
+            "en": "Cần Thơ"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 105.78825,
+        "lat": 10.03711,
+        "x": 1583.410826335733,
+        "y": 411.7942142164701,
+        "val": 1507187,
+        "info": "population"
+    },
+    "c-munich": {
+        "nom": {
+            "fr": "Munich",
+            "en": "Munich"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 11.57549,
+        "lat": 48.13743,
+        "x": 1053.837800888786,
+        "y": 149.84165253608802,
+        "val": 1505005,
+        "info": "population"
+    },
+    "c-khulna": {
+        "nom": {
+            "fr": "Khulnâ",
+            "en": "Khulna"
+        },
+        "pays": "BD",
+        "capitale": false,
+        "lon": 89.56439,
+        "lat": 22.80979,
+        "x": 1478.884442398414,
+        "y": 318.3777940747308,
+        "val": 1500689,
+        "info": "population"
+    },
+    "c-belem": {
+        "nom": {
+            "fr": "Belém",
+            "en": "Belém"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -48.50444,
+        "lat": -1.45583,
+        "x": 730.5724399305698,
+        "y": 497.61268994589074,
+        "val": 1499641,
+        "info": "population"
+    },
+    "c-yekaterinburg": {
+        "nom": {
+            "fr": "Iekaterinbourg",
+            "en": "Yekaterinburg"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 60.61529,
+        "lat": 56.85733,
+        "x": 1261.5387684188959,
+        "y": 100.72249054498695,
+        "val": 1495066,
+        "info": "population"
+    },
+    "c-porto-alegre": {
+        "nom": {
+            "fr": "Porto Alegre",
+            "en": "Porto Alegre"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -51.23019,
+        "lat": -30.03283,
+        "x": 733.8219318825159,
+        "y": 706.0121262649201,
+        "val": 1488252,
+        "info": "population"
+    },
+    "c-manhattan": {
+        "nom": {
+            "fr": "Manhattan",
+            "en": "Manhattan"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -73.96625,
+        "lat": 40.78343,
+        "x": 637.5969037371021,
+        "y": 195.4717545544322,
+        "val": 1487536,
+        "info": "population"
+    },
+    "c-nashik": {
+        "nom": {
+            "fr": "Nasik",
+            "en": "Nashik"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.79096,
+        "lat": 19.99727,
+        "x": 1398.0902403798545,
+        "y": 338.64660678101734,
+        "val": 1486053,
+        "info": "population"
+    },
+    "c-taizhou-cn": {
+        "nom": {
+            "fr": "Taizhou",
+            "en": "Taizhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.43312,
+        "lat": 28.66266,
+        "x": 1634.7815905033922,
+        "y": 276.9504149290924,
+        "val": 1485502,
+        "info": "population"
+    },
+    "c-asuncion": {
+        "nom": {
+            "fr": "Asuncion",
+            "en": "Asunción"
+        },
+        "pays": "PY",
+        "capitale": true,
+        "lon": -57.647,
+        "lat": -25.28646,
+        "x": 694.5010545154255,
+        "y": 672.7204001907161,
+        "val": 1482200,
+        "info": "population"
+    },
+    "c-yiwu": {
+        "nom": {
+            "fr": "Yiwu",
+            "en": "Yiwu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.07676,
+        "lat": 29.31506,
+        "x": 1625.9004550486811,
+        "y": 272.4046720035442,
+        "val": 1481384,
+        "info": "population"
+    },
+    "c-zapopan": {
+        "nom": {
+            "fr": "Zapopan",
+            "en": "Zapopan"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -103.38742,
+        "lat": 20.72111,
+        "x": 443.45869562387725,
+        "y": 333.4104263845579,
+        "val": 1476491,
+        "info": "population"
+    },
+    "c-makassar": {
+        "nom": {
+            "fr": "Makassar",
+            "en": "Makassar"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 119.43194,
+        "lat": -5.14861,
+        "x": 1662.2315937874591,
+        "y": 525.2252349083269,
+        "val": 1474393,
+        "info": "population"
+    },
+    "c-adelaide": {
+        "nom": {
+            "fr": "Adélaïde",
+            "en": "Adelaide"
+        },
+        "pays": "AU",
+        "capitale": false,
+        "lon": 138.59863,
+        "lat": -34.92866,
+        "x": 1702.8559887272008,
+        "y": 739.4434944169553,
+        "val": 1469163,
+        "info": "population"
+    },
+    "c-quanzhou": {
+        "nom": {
+            "fr": "Quanzhou",
+            "en": "Quanzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.58583,
+        "lat": 24.91389,
+        "x": 1629.3229936807406,
+        "y": 303.35892462635803,
+        "val": 1469157,
+        "info": "population"
+    },
+    "c-madurai": {
+        "nom": {
+            "fr": "Madurai",
+            "en": "Madurai"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.11953,
+        "lat": 9.919,
+        "x": 1430.8950271935664,
+        "y": 412.67119439005785,
+        "val": 1465625,
+        "info": "population"
+    },
+    "c-jinhua": {
+        "nom": {
+            "fr": "Jinhua",
+            "en": "Jinhua"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.64421,
+        "lat": 29.10678,
+        "x": 1624.2196083045687,
+        "y": 273.85420188936826,
+        "val": 1463990,
+        "info": "population"
+    },
+    "c-kyoto": {
+        "nom": {
+            "fr": "Kyoto",
+            "en": "Kyoto"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 135.75385,
+        "lat": 35.02107,
+        "x": 1688.0876595788307,
+        "y": 233.3694240984292,
+        "val": 1463723,
+        "info": "population"
+    },
+    "c-cixi-city": {
+        "nom": {
+            "fr": "Cixi",
+            "en": "Cixi City"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.2457,
+        "lat": 30.1764,
+        "x": 1629.5470904156457,
+        "y": 266.42749998280067,
+        "val": 1457510,
+        "info": "population"
+    },
+    "c-changde": {
+        "nom": {
+            "fr": "Changde",
+            "en": "Changde"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.69844,
+        "lat": 29.03205,
+        "x": 1582.9554794440764,
+        "y": 274.3746795067101,
+        "val": 1457419,
+        "info": "population"
+    },
+    "c-kuala-lumpur": {
+        "nom": {
+            "fr": "Kuala Lumpur",
+            "en": "Kuala Lumpur"
+        },
+        "pays": "MY",
+        "capitale": true,
+        "lon": 101.68653,
+        "lat": 3.1412,
+        "x": 1564.5196700733,
+        "y": 463.2124559093353,
+        "val": 1453975,
+        "info": "population"
+    },
+    "c-kayseri": {
+        "nom": {
+            "fr": "Kayseri",
+            "en": "Kayseri"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 35.48528,
+        "lat": 38.73222,
+        "x": 1176.0932754727044,
+        "y": 208.76732751702104,
+        "val": 1452458,
+        "info": "population"
+    },
+    "c-kaifeng": {
+        "nom": {
+            "fr": "Kaifeng",
+            "en": "Kaifeng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.30742,
+        "lat": 34.7986,
+        "x": 1580.0754420803225,
+        "y": 234.86517465988734,
+        "val": 1451741,
+        "info": "population"
+    },
+    "c-karaj": {
+        "nom": {
+            "fr": "Karadj",
+            "en": "Karaj"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 50.99155,
+        "lat": 35.83266,
+        "x": 1257.3162724324175,
+        "y": 227.93222483757762,
+        "val": 1448075,
+        "info": "population"
+    },
+    "c-kathmandu": {
+        "nom": {
+            "fr": "Katmandou",
+            "en": "Kathmandu"
+        },
+        "pays": "NP",
+        "capitale": true,
+        "lon": 85.3206,
+        "lat": 27.70169,
+        "x": 1447.8311392649468,
+        "y": 283.6742860984458,
+        "val": 1442271,
+        "info": "population"
+    },
+    "c-daejeon": {
+        "nom": {
+            "fr": "Daejeon",
+            "en": "Daejeon"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 127.3848,
+        "lat": 36.35022,
+        "x": 1640.9658015433483,
+        "y": 224.48107306039833,
+        "val": 1441203,
+        "info": "population"
+    },
+    "c-baoji": {
+        "nom": {
+            "fr": "Baoji",
+            "en": "Baoji"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 107.23705,
+        "lat": 34.36775,
+        "x": 1545.4419451378376,
+        "y": 237.76835107694595,
+        "val": 1437802,
+        "info": "population"
+    },
+    "c-suqian": {
+        "nom": {
+            "fr": "Suqian",
+            "en": "Suqian"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.29583,
+        "lat": 33.94917,
+        "x": 1603.011082674479,
+        "y": 240.59684307360854,
+        "val": 1437685,
+        "info": "population"
+    },
+    "c-liuzhou": {
+        "nom": {
+            "fr": "Liuzhou",
+            "en": "Liuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.40698,
+        "lat": 24.32405,
+        "x": 1581.8735610586255,
+        "y": 307.5557954983732,
+        "val": 1436599,
+        "info": "population"
+    },
+    "c-tirunelveli": {
+        "nom": {
+            "fr": "Tirunelveli",
+            "en": "Tirunelveli"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.6838,
+        "lat": 8.72742,
+        "x": 1429.1875661969912,
+        "y": 421.52775641325195,
+        "val": 1435844,
+        "info": "population"
+    },
+    "c-konya": {
+        "nom": {
+            "fr": "Konya",
+            "en": "Konya"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 32.48464,
+        "lat": 37.87135,
+        "x": 1162.0313876605546,
+        "y": 214.4134643725247,
+        "val": 1433861,
+        "info": "population"
+    },
+    "c-zhangjiagang": {
+        "nom": {
+            "fr": "Zhangjiagang",
+            "en": "Zhangjiagang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.53889,
+        "lat": 31.865,
+        "x": 1620.916334680504,
+        "y": 254.79362453471342,
+        "val": 1432044,
+        "info": "population"
+    },
+    "c-agra": {
+        "nom": {
+            "fr": "Agra",
+            "en": "Agra"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.01667,
+        "lat": 27.18333,
+        "x": 1410.3717532565631,
+        "y": 287.31473875619395,
+        "val": 1430055,
+        "info": "population"
+    },
+    "c-south-tangerang": {
+        "nom": {
+            "fr": "Tangerang du Sud",
+            "en": "South Tangerang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 106.71789,
+        "lat": -6.28862,
+        "x": 1591.1722550854652,
+        "y": 533.7354717216141,
+        "val": 1429529,
+        "info": "population"
+    },
+    "c-tabriz": {
+        "nom": {
+            "fr": "Tabriz",
+            "en": "Tabriz"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 46.2919,
+        "lat": 38.08,
+        "x": 1230.6171826136974,
+        "y": 213.04151845792848,
+        "val": 1424641,
+        "info": "population"
+    },
+    "c-kharkiv": {
+        "nom": {
+            "fr": "Kharkiv",
+            "en": "Kharkiv"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 36.25475,
+        "lat": 49.98177,
+        "x": 1166.1669839009107,
+        "y": 138.95890557699647,
+        "val": 1421125,
+        "info": "population"
+    },
+    "c-xinyang": {
+        "nom": {
+            "fr": "Xinyang",
+            "en": "Xinyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.06556,
+        "lat": 32.12278,
+        "x": 1586.833355893942,
+        "y": 253.02774263497028,
+        "val": 1416800,
+        "info": "population"
+    },
+    "c-jinjiang": {
+        "nom": {
+            "fr": "Jinjiang",
+            "en": "Jinjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.57415,
+        "lat": 24.81978,
+        "x": 1629.4813152500096,
+        "y": 304.0278239775088,
+        "val": 1416151,
+        "info": "population"
+    },
+    "c-faridabad": {
+        "nom": {
+            "fr": "Faridabad",
+            "en": "Faridabad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.31316,
+        "lat": 28.41124,
+        "x": 1404.585939197717,
+        "y": 278.7063968599794,
+        "val": 1414050,
+        "info": "population"
+    },
+    "c-bozhou": {
+        "nom": {
+            "fr": "Bozhou",
+            "en": "Bozhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.77028,
+        "lat": 33.87722,
+        "x": 1590.3578103330967,
+        "y": 241.0838195004306,
+        "val": 1409436,
+        "info": "population"
+    },
+    "c-qujing": {
+        "nom": {
+            "fr": "Qujing",
+            "en": "Qujing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 103.78333,
+        "lat": 25.48333,
+        "x": 1549.5859065983548,
+        "y": 299.3174752312901,
+        "val": 1408500,
+        "info": "population"
+    },
+    "c-san-diego": {
+        "nom": {
+            "fr": "San Diego",
+            "en": "San Diego"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -117.16472,
+        "lat": 32.71571,
+        "x": 398.98712620183665,
+        "y": 248.9764768638865,
+        "val": 1404452,
+        "info": "population"
+    },
+    "c-gwangju": {
+        "nom": {
+            "fr": "Gwangju",
+            "en": "Gwangju"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.91556,
+        "lat": 35.15472,
+        "x": 1642.8257400479904,
+        "y": 232.47193757949609,
+        "val": 1401235,
+        "info": "population"
+    },
+    "c-zhanjiang": {
+        "nom": {
+            "fr": "Zhanjiang",
+            "en": "Zhanjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.38749,
+        "lat": 21.23391,
+        "x": 1593.2753301335272,
+        "y": 329.7089415444501,
+        "val": 1400709,
+        "info": "population"
+    },
+    "c-fushun": {
+        "nom": {
+            "fr": "Fushun",
+            "en": "Fushun"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 123.94363,
+        "lat": 41.88669,
+        "x": 1602.9321720627117,
+        "y": 188.41647196541481,
+        "val": 1400646,
+        "info": "population"
+    },
+    "c-rajkot": {
+        "nom": {
+            "fr": "Rajkot",
+            "en": "Rajkot"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 70.79322,
+        "lat": 22.29161,
+        "x": 1379.1773618408931,
+        "y": 322.096204728972,
+        "val": 1390640,
+        "info": "population"
+    },
+    "c-luoyang": {
+        "nom": {
+            "fr": "Luoyang",
+            "en": "Luoyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.43684,
+        "lat": 34.67345,
+        "x": 1570.9639962603815,
+        "y": 235.70759963360047,
+        "val": 1390581,
+        "info": "population"
+    },
+    "c-guadalajara": {
+        "nom": {
+            "fr": "Guadalajara",
+            "en": "Guadalajara"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -103.34749,
+        "lat": 20.67738,
+        "x": 443.5989474778265,
+        "y": 333.7263903290938,
+        "val": 1385629,
+        "info": "population"
+    },
+    "c-the-bronx": {
+        "nom": {
+            "fr": "Bronx",
+            "en": "The Bronx"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -73.86641,
+        "lat": 40.84985,
+        "x": 638.2400119573967,
+        "y": 195.04506306097903,
+        "val": 1385108,
+        "info": "population"
+    },
+    "c-guankou": {
+        "nom": {
+            "fr": "sous-district de Guankou",
+            "en": "Guankou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.62709,
+        "lat": 28.15861,
+        "x": 1595.2607195232818,
+        "y": 280.47312379216567,
+        "val": 1380000,
+        "info": "population"
+    },
+    "c-hue": {
+        "nom": {
+            "fr": "Huế",
+            "en": "Huế"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 107.59546,
+        "lat": 16.4619,
+        "x": 1586.0120674871969,
+        "y": 364.3967901657942,
+        "val": 1380000,
+        "info": "population"
+    },
+    "c-milan": {
+        "nom": {
+            "fr": "Milan",
+            "en": "Milan"
+        },
+        "pays": "IT",
+        "capitale": false,
+        "lon": 9.18951,
+        "lat": 45.46427,
+        "x": 1043.608235681074,
+        "y": 166.0332206332464,
+        "val": 1371498,
+        "info": "population"
+    },
+    "c-najafgarh": {
+        "nom": {
+            "fr": "Najafgarh",
+            "en": "Najafgarh"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.97982,
+        "lat": 28.60922,
+        "x": 1402.4985994550339,
+        "y": 277.3234618856709,
+        "val": 1365000,
+        "info": "population"
+    },
+    "c-lianjiang": {
+        "nom": {
+            "fr": "Lianjiang",
+            "en": "Lianjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.28172,
+        "lat": 21.64673,
+        "x": 1591.9282209861367,
+        "y": 326.7341225893273,
+        "val": 1363470,
+        "info": "population"
+    },
+    "c-n-djamena": {
+        "nom": {
+            "fr": "N'Djaména",
+            "en": "N'Djamena"
+        },
+        "pays": "TD",
+        "capitale": true,
+        "lon": 15.0444,
+        "lat": 12.10672,
+        "x": 1082.6905323361282,
+        "y": 396.45618515582566,
+        "val": 1359526,
+        "info": "population"
+    },
+    "c-handan": {
+        "nom": {
+            "fr": "Handan",
+            "en": "Handan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.48764,
+        "lat": 36.60999,
+        "x": 1575.2279357726084,
+        "y": 222.75374042059764,
+        "val": 1358318,
+        "info": "population"
+    },
+    "c-bannu": {
+        "nom": {
+            "fr": "Bannu",
+            "en": "Bannu"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 70.60403,
+        "lat": 32.98527,
+        "x": 1361.6838041624774,
+        "y": 247.139585556512,
+        "val": 1357890,
+        "info": "population"
+    },
+    "c-yichang": {
+        "nom": {
+            "fr": "Yichang",
+            "en": "Yichang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.28472,
+        "lat": 30.71444,
+        "x": 1576.3926350705494,
+        "y": 262.7083023663256,
+        "val": 1350150,
+        "info": "population"
+    },
+    "c-antananarivo": {
+        "nom": {
+            "fr": "Antananarivo",
+            "en": "Antananarivo"
+        },
+        "pays": "MG",
+        "capitale": true,
+        "lon": 47.53613,
+        "lat": -18.91368,
+        "x": 1257.2510481443137,
+        "y": 626.9248837528423,
+        "val": 1349501,
+        "info": "population"
+    },
+    "c-heze": {
+        "nom": {
+            "fr": "Heze",
+            "en": "Heze"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.47358,
+        "lat": 35.23929,
+        "x": 1584.6044691492798,
+        "y": 231.9044591815657,
+        "val": 1346717,
+        "info": "population"
+    },
+    "c-guarulhos": {
+        "nom": {
+            "fr": "Guarulhos",
+            "en": "Guarulhos"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -46.53333,
+        "lat": -23.46278,
+        "x": 751.7543157340499,
+        "y": 659.7311188420485,
+        "val": 1345364,
+        "info": "population"
+    },
+    "c-abobo": {
+        "nom": {
+            "fr": "Abobo",
+            "en": "Abobo"
+        },
+        "pays": "CI",
+        "capitale": false,
+        "lon": -4.0159,
+        "lat": 5.41613,
+        "x": 977.7370411136102,
+        "y": 446.21088190133906,
+        "val": 1340083,
+        "info": "population"
+    },
+    "c-jamshedpur": {
+        "nom": {
+            "fr": "Jamshedpur",
+            "en": "Jamshedpur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 86.18545,
+        "lat": 22.80278,
+        "x": 1460.8288386595402,
+        "y": 318.4280469455033,
+        "val": 1339438,
+        "info": "population"
+    },
+    "c-douala": {
+        "nom": {
+            "fr": "Douala",
+            "en": "Douala"
+        },
+        "pays": "CM",
+        "capitale": false,
+        "lon": 9.70428,
+        "lat": 4.04827,
+        "x": 1053.8483985335622,
+        "y": 456.4304058377307,
+        "val": 1338082,
+        "info": "population"
+    },
+    "c-antalya": {
+        "nom": {
+            "fr": "Antalya",
+            "en": "Antalya"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 30.69556,
+        "lat": 36.90812,
+        "x": 1153.9645962522864,
+        "y": 220.7753731728298,
+        "val": 1335002,
+        "info": "population"
+    },
+    "c-tbilisi": {
+        "nom": {
+            "fr": "Tbilissi",
+            "en": "Tbilisi"
+        },
+        "pays": "GE",
+        "capitale": true,
+        "lon": 44.83412,
+        "lat": 41.69143,
+        "x": 1218.3790879533608,
+        "y": 189.66011041545778,
+        "val": 1331485,
+        "info": "population"
+    },
+    "c-basra": {
+        "nom": {
+            "fr": "Bassorah",
+            "en": "Basra"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 47.7804,
+        "lat": 30.50852,
+        "x": 1247.7125801910668,
+        "y": 264.13038847985996,
+        "val": 1326564,
+        "info": "population"
+    },
+    "c-dallas": {
+        "nom": {
+            "fr": "Dallas",
+            "en": "Dallas"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -96.80667,
+        "lat": 32.78306,
+        "x": 503.5838016893113,
+        "y": 248.51723671488995,
+        "val": 1326087,
+        "info": "population"
+    },
+    "c-saitama": {
+        "nom": {
+            "fr": "Saitama",
+            "en": "Saitama"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.65657,
+        "lat": 35.90807,
+        "x": 1704.4485365096366,
+        "y": 227.42858831982073,
+        "val": 1324854,
+        "info": "population"
+    },
+    "c-niamey": {
+        "nom": {
+            "fr": "Niamey",
+            "en": "Niamey"
+        },
+        "pays": "NE",
+        "capitale": true,
+        "lon": 2.1098,
+        "lat": 13.51366,
+        "x": 1011.5657766744438,
+        "y": 386.0642380434665,
+        "val": 1323691,
+        "info": "population"
+    },
+    "c-liupanshui": {
+        "nom": {
+            "fr": "Liupanshui",
+            "en": "Liupanshui"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.83333,
+        "lat": 26.59444,
+        "x": 1552.7425338169414,
+        "y": 291.46169154631707,
+        "val": 1320825,
+        "info": "population"
+    },
+    "c-taguig": {
+        "nom": {
+            "fr": "Taguig",
+            "en": "Taguig"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.0792,
+        "lat": 14.5243,
+        "x": 1662.368668707222,
+        "y": 378.6191749364044,
+        "val": 1308085,
+        "info": "population"
+    },
+    "c-maoming": {
+        "nom": {
+            "fr": "Maoming",
+            "en": "Maoming"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.91364,
+        "lat": 21.66625,
+        "x": 1595.282608442876,
+        "y": 326.5935716752112,
+        "val": 1307802,
+        "info": "population"
+    },
+    "c-calgary": {
+        "nom": {
+            "fr": "Calgary",
+            "en": "Calgary"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -114.08529,
+        "lat": 51.05011,
+        "x": 481.68866217269,
+        "y": 132.76905916567688,
+        "val": 1306784,
+        "info": "population"
+    },
+    "c-tripoli": {
+        "nom": {
+            "fr": "Tripoli",
+            "en": "Tripoli"
+        },
+        "pays": "LY",
+        "capitale": true,
+        "lon": 13.18733,
+        "lat": 32.88743,
+        "x": 1067.588100519101,
+        "y": 247.80594896416252,
+        "val": 1302947,
+        "info": "population"
+    },
+    "c-medina": {
+        "nom": {
+            "fr": "Médine",
+            "en": "Medina"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 39.61417,
+        "lat": 24.46861,
+        "x": 1210.5742654426472,
+        "y": 306.5262255793491,
+        "val": 1300000,
+        "info": "population"
+    },
+    "c-yaounde": {
+        "nom": {
+            "fr": "Yaoundé",
+            "en": "Yaoundé"
+        },
+        "pays": "CM",
+        "capitale": true,
+        "lon": 11.51667,
+        "lat": 3.86667,
+        "x": 1063.911916990983,
+        "y": 457.7879171605496,
+        "val": 1299369,
+        "info": "population"
+    },
+    "c-batam": {
+        "nom": {
+            "fr": "Batam",
+            "en": "Batam"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 104.02491,
+        "lat": 1.14937,
+        "x": 1577.8606221819718,
+        "y": 478.11468486387264,
+        "val": 1296960,
+        "info": "population"
+    },
+    "c-qinzhou": {
+        "nom": {
+            "fr": "Qinzhou",
+            "en": "Qinzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 108.65061,
+        "lat": 21.98247,
+        "x": 1582.538887135477,
+        "y": 324.3181022563699,
+        "val": 1296300,
+        "info": "population"
+    },
+    "c-luohe": {
+        "nom": {
+            "fr": "Luohe",
+            "en": "Luohe"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.03261,
+        "lat": 33.57424,
+        "x": 1582.4073690144332,
+        "y": 243.13697067748967,
+        "val": 1294974,
+        "info": "population"
+    },
+    "c-xiangyang": {
+        "nom": {
+            "fr": "Xiangfan",
+            "en": "Xiangyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.14479,
+        "lat": 32.0422,
+        "x": 1577.1788873935025,
+        "y": 253.57944836073264,
+        "val": 1294733,
+        "info": "population"
+    },
+    "c-yangjiang": {
+        "nom": {
+            "fr": "Yangjiang",
+            "en": "Yangjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.96272,
+        "lat": 21.85563,
+        "x": 1600.5451871656264,
+        "y": 325.23049907799884,
+        "val": 1292987,
+        "info": "population"
+    },
+    "c-yicheng-subdistrict-yixing": {
+        "nom": {
+            "fr": "sous-district de Yicheng",
+            "en": "Yicheng Subdistrict, Yixing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.82016,
+        "lat": 31.36059,
+        "x": 1618.713504195313,
+        "y": 258.256885736991,
+        "val": 1285785,
+        "info": "population"
+    },
+    "c-pimpri": {
+        "nom": {
+            "fr": "Pimpri",
+            "en": "Pimpri"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.80696,
+        "lat": 18.62292,
+        "x": 1399.7430951717229,
+        "y": 348.6234954031969,
+        "val": 1284606,
+        "info": "population"
+    },
+    "c-da-nang": {
+        "nom": {
+            "fr": "Da Nang",
+            "en": "Da Nang"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 108.22083,
+        "lat": 16.06778,
+        "x": 1589.9747021220123,
+        "y": 367.2839251495348,
+        "val": 1276000,
+        "info": "population"
+    },
+    "c-amman": {
+        "nom": {
+            "fr": "Amman",
+            "en": "Amman"
+        },
+        "pays": "JO",
+        "capitale": true,
+        "lon": 35.94503,
+        "lat": 31.95522,
+        "x": 1185.0777988713128,
+        "y": 254.1752743614681,
+        "val": 1275857,
+        "info": "population"
+    },
+    "c-budta": {
+        "nom": {
+            "fr": "Budta",
+            "en": "Budta"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 124.43972,
+        "lat": 7.20417,
+        "x": 1688.7231854455645,
+        "y": 432.870831556483,
+        "val": 1273715,
+        "info": "population"
+    },
+    "c-belgrade": {
+        "nom": {
+            "fr": "Belgrade",
+            "en": "Belgrade"
+        },
+        "pays": "RS",
+        "capitale": true,
+        "lon": 20.46513,
+        "lat": 44.80401,
+        "x": 1097.5789098207974,
+        "y": 170.10479186982997,
+        "val": 1273651,
+        "info": "population"
+    },
+    "c-bien-hoa": {
+        "nom": {
+            "fr": "Biên Hòa",
+            "en": "Biên Hòa"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 106.82432,
+        "lat": 10.94469,
+        "x": 1588.3049529795212,
+        "y": 405.06108403786857,
+        "val": 1272235,
+        "info": "population"
+    },
+    "c-kananga": {
+        "nom": {
+            "fr": "Kananga",
+            "en": "Kananga"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 22.41659,
+        "lat": -5.89624,
+        "x": 1124.221761887784,
+        "y": 530.8073453484403,
+        "val": 1271704,
+        "info": "population"
+    },
+    "c-qingpu": {
+        "nom": {
+            "fr": "Qingpu",
+            "en": "Qingpu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.11408,
+        "lat": 31.15394,
+        "x": 1626.0092813080068,
+        "y": 259.678712956083,
+        "val": 1271424,
+        "info": "population"
+    },
+    "c-montevideo": {
+        "nom": {
+            "fr": "Montevideo",
+            "en": "Montevideo"
+        },
+        "pays": "UY",
+        "capitale": true,
+        "lon": -56.18816,
+        "lat": -34.90328,
+        "x": 715.0219702406264,
+        "y": 739.272862060727,
+        "val": 1270737,
+        "info": "population"
+    },
+    "c-xuchang": {
+        "nom": {
+            "fr": "Xuchang",
+            "en": "Xuchang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.86299,
+        "lat": 34.03189,
+        "x": 1580.1646927302618,
+        "y": 240.03725592817875,
+        "val": 1265536,
+        "info": "population"
+    },
+    "c-kalyan": {
+        "nom": {
+            "fr": "Kalyan",
+            "en": "Kalyan"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.13554,
+        "lat": 19.2437,
+        "x": 1395.418870799482,
+        "y": 344.1115093155563,
+        "val": 1262255,
+        "info": "population"
+    },
+    "c-zigong": {
+        "nom": {
+            "fr": "Zigong",
+            "en": "Zigong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.77689,
+        "lat": 29.34162,
+        "x": 1546.08551346129,
+        "y": 272.2199431830393,
+        "val": 1262064,
+        "info": "population"
+    },
+    "c-nizhny-novgorod": {
+        "nom": {
+            "fr": "Nijni Novgorod",
+            "en": "Nizhny Novgorod"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 44.00205,
+        "lat": 56.32867,
+        "x": 1190.80033453347,
+        "y": 103.52057311707188,
+        "val": 1259013,
+        "info": "population"
+    },
+    "c-jepara": {
+        "nom": {
+            "fr": "Jepara",
+            "en": "Jepara"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 110.671,
+        "lat": -6.5924,
+        "x": 1612.895985369964,
+        "y": 536.0016322777841,
+        "val": 1257912,
+        "info": "population"
+    },
+    "c-maputo": {
+        "nom": {
+            "fr": "Maputo",
+            "en": "Maputo"
+        },
+        "pays": "MZ",
+        "capitale": true,
+        "lon": 32.58322,
+        "lat": -25.96553,
+        "x": 1172.2243810068842,
+        "y": 677.5306819608793,
+        "val": 1254837,
+        "info": "population"
+    },
+    "c-xuzhou": {
+        "nom": {
+            "fr": "Xuzhou",
+            "en": "Xuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.28386,
+        "lat": 34.20442,
+        "x": 1597.0559146736664,
+        "y": 238.8710983788182,
+        "val": 1253991,
+        "info": "population"
+    },
+    "c-dammam": {
+        "nom": {
+            "fr": "Dammam",
+            "en": "Dammam"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 50.10326,
+        "lat": 26.43442,
+        "x": 1264.3419869448176,
+        "y": 292.5905661639308,
+        "val": 1252523,
+        "info": "population"
+    },
+    "c-neijiang": {
+        "nom": {
+            "fr": "Neijiang",
+            "en": "Neijiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.06216,
+        "lat": 29.58354,
+        "x": 1546.98226248694,
+        "y": 270.53857012056125,
+        "val": 1251095,
+        "info": "population"
+    },
+    "c-shiraz": {
+        "nom": {
+            "fr": "Chiraz",
+            "en": "Shiraz"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 52.53113,
+        "lat": 29.61031,
+        "x": 1273.4586043378035,
+        "y": 270.35265071164434,
+        "val": 1249942,
+        "info": "population"
+    },
+    "c-heshan": {
+        "nom": {
+            "fr": "Heshan",
+            "en": "Heshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.34733,
+        "lat": 28.56938,
+        "x": 1587.5230247544537,
+        "y": 277.60163923444406,
+        "val": 1249807,
+        "info": "population"
+    },
+    "c-dombivli": {
+        "nom": {
+            "fr": "Dombivli",
+            "en": "Dombivli"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.08333,
+        "lat": 19.21667,
+        "x": 1395.166973895025,
+        "y": 344.30778330369594,
+        "val": 1247327,
+        "info": "population"
+    },
+    "c-kazan": {
+        "nom": {
+            "fr": "Kazan",
+            "en": "Kazan"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 49.12214,
+        "lat": 55.78874,
+        "x": 1214.0716401205336,
+        "y": 106.40417956450653,
+        "val": 1243500,
+        "info": "population"
+    },
+    "c-jining": {
+        "nom": {
+            "fr": "Jining",
+            "en": "Jining"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.58139,
+        "lat": 35.405,
+        "x": 1589.681464295541,
+        "y": 230.79348002546953,
+        "val": 1241012,
+        "info": "population"
+    },
+    "c-barquisimeto": {
+        "nom": {
+            "fr": "Barquisimeto",
+            "en": "Barquisimeto"
+        },
+        "pays": "VE",
+        "capitale": false,
+        "lon": -69.35703,
+        "lat": 10.0647,
+        "x": 617.518939483429,
+        "y": 411.58937946144374,
+        "val": 1240714,
+        "info": "population"
+    },
+    "c-shobra-elkhema": {
+        "nom": {
+            "fr": "Shubra El-Kheima",
+            "en": "Shobra Elkhema"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 31.25053,
+        "lat": 30.12511,
+        "x": 1162.3009426337585,
+        "y": 266.7826286598248,
+        "val": 1240289,
+        "info": "population"
+    },
+    "c-putuo": {
+        "nom": {
+            "fr": "Putuo",
+            "en": "Putuo"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.3897,
+        "lat": 31.251,
+        "x": 1627.1451493247296,
+        "y": 259.0106910553264,
+        "val": 1239100,
+        "info": "population"
+    },
+    "c-port-au-prince": {
+        "nom": {
+            "fr": "Port-au-Prince",
+            "en": "Port-au-Prince"
+        },
+        "pays": "HT",
+        "capitale": true,
+        "lon": -72.33881,
+        "lat": 18.54349,
+        "x": 608.1230298558164,
+        "y": 349.20145234166336,
+        "val": 1234742,
+        "info": "population"
+    },
+    "c-suwon": {
+        "nom": {
+            "fr": "Suwon",
+            "en": "Suwon"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 127.03164,
+        "lat": 37.27818,
+        "x": 1635.820027329391,
+        "y": 218.32575134066684,
+        "val": 1234582,
+        "info": "population"
+    },
+    "c-liaocheng": {
+        "nom": {
+            "fr": "Liaocheng",
+            "en": "Liaocheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.00247,
+        "lat": 36.45064,
+        "x": 1583.3635281916663,
+        "y": 223.8129467563163,
+        "val": 1229768,
+        "info": "population"
+    },
+    "c-jinzhong": {
+        "nom": {
+            "fr": "Jinzhong",
+            "en": "Jinzhong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.75471,
+        "lat": 37.68403,
+        "x": 1563.0315799335167,
+        "y": 215.6470362312172,
+        "val": 1226617,
+        "info": "population"
+    },
+    "c-callao": {
+        "nom": {
+            "fr": "Callao",
+            "en": "Callao"
+        },
+        "pays": "PE",
+        "capitale": false,
+        "lon": -77.13452,
+        "lat": -12.05162,
+        "x": 575.9939696807637,
+        "y": 576.570176252607,
+        "val": 1226200,
+        "info": "population"
+    },
+    "c-meerut": {
+        "nom": {
+            "fr": "Meerut",
+            "en": "Meerut"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.70636,
+        "lat": 28.98002,
+        "x": 1405.642892018864,
+        "y": 274.7371785427882,
+        "val": 1223184,
+        "info": "population"
+    },
+    "c-virar": {
+        "nom": {
+            "fr": "Virar",
+            "en": "Virar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.81136,
+        "lat": 19.45591,
+        "x": 1393.4270348188707,
+        "y": 342.5711809297921,
+        "val": 1222390,
+        "info": "population"
+    },
+    "c-nabarangpur": {
+        "nom": {
+            "fr": "Nabarangpur",
+            "en": "Nabarangpur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 82.54826,
+        "lat": 19.23114,
+        "x": 1446.3261842705745,
+        "y": 344.2027095908434,
+        "val": 1220946,
+        "info": "population"
+    },
+    "c-karbala": {
+        "nom": {
+            "fr": "Kerbala",
+            "en": "Karbala"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 44.02488,
+        "lat": 32.61603,
+        "x": 1225.9440708156483,
+        "y": 249.6565187665279,
+        "val": 1218732,
+        "info": "population"
+    },
+    "c-changzhi": {
+        "nom": {
+            "fr": "Changzhi",
+            "en": "Changzhi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.10528,
+        "lat": 36.18389,
+        "x": 1569.6454251076984,
+        "y": 225.588786422525,
+        "val": 1214940,
+        "info": "population"
+    },
+    "c-tianshui": {
+        "nom": {
+            "fr": "Tianshui",
+            "en": "Tianshui"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.74238,
+        "lat": 34.57952,
+        "x": 1537.2372201611324,
+        "y": 236.34034043632357,
+        "val": 1212791,
+        "info": "population"
+    },
+    "c-sadr-city": {
+        "nom": {
+            "fr": "Sadr City",
+            "en": "Sadr City"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 44.4583,
+        "lat": 33.3889,
+        "x": 1227.280949562489,
+        "y": 244.39491289175342,
+        "val": 1211849,
+        "info": "population"
+    },
+    "c-yangpu": {
+        "nom": {
+            "fr": "Yangpu",
+            "en": "Yangpu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.51904,
+        "lat": 31.26193,
+        "x": 1627.7807653305777,
+        "y": 258.93548829642316,
+        "val": 1210800,
+        "info": "population"
+    },
+    "c-mombasa": {
+        "nom": {
+            "fr": "Mombasa",
+            "en": "Mombasa"
+        },
+        "pays": "KE",
+        "capitale": false,
+        "lon": 39.66359,
+        "lat": -4.05466,
+        "x": 1220.0897696473978,
+        "y": 517.0513091358426,
+        "val": 1208333,
+        "info": "population"
+    },
+    "c-mandalay": {
+        "nom": {
+            "fr": "Mandalay",
+            "en": "Mandalay"
+        },
+        "pays": "MM",
+        "capitale": false,
+        "lon": 96.08359,
+        "lat": 21.97473,
+        "x": 1515.1728395842056,
+        "y": 324.37376582361674,
+        "val": 1208099,
+        "info": "population"
+    },
+    "c-srinagar": {
+        "nom": {
+            "fr": "Srinagar",
+            "en": "Srinagar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 74.80555,
+        "lat": 34.08565,
+        "x": 1381.0488312609932,
+        "y": 239.67374135569938,
+        "val": 1206419,
+        "info": "population"
+    },
+    "c-barranquilla": {
+        "nom": {
+            "fr": "Barranquilla",
+            "en": "Barranquilla"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -74.78132,
+        "lat": 10.96854,
+        "x": 588.1786180083309,
+        "y": 404.88428836204173,
+        "val": 1206319,
+        "info": "population"
+    },
+    "c-chelyabinsk": {
+        "nom": {
+            "fr": "Tcheliabinsk",
+            "en": "Chelyabinsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 61.42877,
+        "lat": 55.1611,
+        "x": 1269.248725665685,
+        "y": 109.78850962839505,
+        "val": 1202371,
+        "info": "population"
+    },
+    "c-merida": {
+        "nom": {
+            "fr": "Mérida",
+            "en": "Mérida"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -89.62318,
+        "lat": 20.967,
+        "x": 517.9192130800751,
+        "y": 331.63469950707486,
+        "val": 1201000,
+        "info": "population"
+    },
+    "c-hiroshima": {
+        "nom": {
+            "fr": "Hiroshima",
+            "en": "Hiroshima"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 132.45,
+        "lat": 34.4,
+        "x": 1673.5684525263964,
+        "y": 237.5507518769953,
+        "val": 1200754,
+        "info": "population"
+    },
+    "c-santiago-de-los-caballeros": {
+        "nom": {
+            "fr": "Santiago de los Caballeros",
+            "en": "Santiago de los Caballeros"
+        },
+        "pays": "DO",
+        "capitale": false,
+        "lon": -70.69085,
+        "lat": 19.45036,
+        "x": 618.0247715321318,
+        "y": 342.61145203944983,
+        "val": 1200000,
+        "info": "population"
+    },
+    "c-shymkent": {
+        "nom": {
+            "fr": "Chimkent",
+            "en": "Shymkent"
+        },
+        "pays": "KZ",
+        "capitale": false,
+        "lon": 69.60042,
+        "lat": 42.30988,
+        "x": 1337.6261031390939,
+        "y": 185.72867194325067,
+        "val": 1200000,
+        "info": "population"
+    },
+    "c-weinan": {
+        "nom": {
+            "fr": "Weinan",
+            "en": "Weinan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.50891,
+        "lat": 34.50355,
+        "x": 1556.5977344286534,
+        "y": 236.85238962466596,
+        "val": 1199290,
+        "info": "population"
+    },
+    "c-ghaziabad": {
+        "nom": {
+            "fr": "Ghaziabad",
+            "en": "Ghaziabad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.43915,
+        "lat": 28.66535,
+        "x": 1404.802039771238,
+        "y": 276.9316396748461,
+        "val": 1199191,
+        "info": "population"
+    },
+    "c-matola": {
+        "nom": {
+            "fr": "Matola",
+            "en": "Matola"
+        },
+        "pays": "MZ",
+        "capitale": false,
+        "lon": 32.45889,
+        "lat": -25.96222,
+        "x": 1171.5694237278094,
+        "y": 677.5072712202174,
+        "val": 1198988,
+        "info": "population"
+    },
+    "c-dhanbad": {
+        "nom": {
+            "fr": "Dhanbad",
+            "en": "Dhanbad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 86.42992,
+        "lat": 23.79759,
+        "x": 1460.5418664549868,
+        "y": 311.3106173282,
+        "val": 1196214,
+        "info": "population"
+    },
+    "c-arequipa": {
+        "nom": {
+            "fr": "Arequipa",
+            "en": "Arequipa"
+        },
+        "pays": "PE",
+        "capitale": false,
+        "lon": -71.53747,
+        "lat": -16.39899,
+        "x": 610.316243633875,
+        "y": 608.576518416856,
+        "val": 1195700,
+        "info": "population"
+    },
+    "c-fes": {
+        "nom": {
+            "fr": "Fes",
+            "en": "Fes"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -5.00028,
+        "lat": 34.03313,
+        "x": 974.5222996091535,
+        "y": 240.02886984366344,
+        "val": 1191905,
+        "info": "population"
+    },
+    "c-gustavo-a-madero": {
+        "nom": {
+            "fr": "Gustavo Adolfo Madero",
+            "en": "Gustavo A. Madero"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.11075,
+        "lat": 19.49392,
+        "x": 464.52618101616815,
+        "y": 342.2953980003999,
+        "val": 1185772,
+        "info": "population"
+    },
+    "c-nouakchott": {
+        "nom": {
+            "fr": "Nouakchott",
+            "en": "Nouakchott"
+        },
+        "pays": "MR",
+        "capitale": true,
+        "lon": -15.9785,
+        "lat": 18.08581,
+        "x": 913.3333330585857,
+        "y": 352.5344376640019,
+        "val": 1184530,
+        "info": "population"
+    },
+    "c-jiaxing": {
+        "nom": {
+            "fr": "Jiaxing",
+            "en": "Jiaxing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.75,
+        "lat": 30.7522,
+        "x": 1625.3073358470465,
+        "y": 262.4477121693197,
+        "val": 1180000,
+        "info": "population"
+    },
+    "c-aurangabad": {
+        "nom": {
+            "fr": "Aurangābād",
+            "en": "Aurangabad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.34226,
+        "lat": 19.87757,
+        "x": 1406.6029505224878,
+        "y": 339.51375630105287,
+        "val": 1175116,
+        "info": "population"
+    },
+    "c-zhongwei": {
+        "nom": {
+            "fr": "Zhongwei",
+            "en": "Zhongwei"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.19067,
+        "lat": 37.51129,
+        "x": 1525.7905263559478,
+        "y": 216.78615836835615,
+        "val": 1174600,
+        "info": "population"
+    },
+    "c-omsk": {
+        "nom": {
+            "fr": "Omsk",
+            "en": "Omsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 73.36859,
+        "lat": 54.99244,
+        "x": 1322.0760456455182,
+        "y": 110.70378660139329,
+        "val": 1172070,
+        "info": "population"
+    },
+    "c-pikine": {
+        "nom": {
+            "fr": "Pikine",
+            "en": "Pikine"
+        },
+        "pays": "SN",
+        "capitale": false,
+        "lon": -17.39071,
+        "lat": 14.76457,
+        "x": 904.9125832887994,
+        "y": 376.8517749108655,
+        "val": 1170791,
+        "info": "population"
+    },
+    "c-pekanbaru": {
+        "nom": {
+            "fr": "Pekanbaru",
+            "en": "Pekanbaru"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 101.44167,
+        "lat": 0.51667,
+        "x": 1563.5538878970208,
+        "y": 482.8499267522519,
+        "val": 1167599,
+        "info": "population"
+    },
+    "c-panjin": {
+        "nom": {
+            "fr": "Panjin",
+            "en": "Panjin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.0739,
+        "lat": 41.121,
+        "x": 1596.813310072665,
+        "y": 193.3057140318403,
+        "val": 1166481,
+        "info": "population"
+    },
+    "c-prague": {
+        "nom": {
+            "fr": "Prague",
+            "en": "Prague"
+        },
+        "pays": "CZ",
+        "capitale": true,
+        "lon": 14.42076,
+        "lat": 50.08804,
+        "x": 1066.0377679172586,
+        "y": 138.3393683528874,
+        "val": 1165581,
+        "info": "population"
+    },
+    "c-varanasi": {
+        "nom": {
+            "fr": "Bénarès",
+            "en": "Varanasi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 83.01041,
+        "lat": 25.31668,
+        "x": 1439.8613930745214,
+        "y": 300.49916986525494,
+        "val": 1164404,
+        "info": "population"
+    },
+    "c-jiujiang": {
+        "nom": {
+            "fr": "Jiujiang",
+            "en": "Jiujiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.00206,
+        "lat": 29.70475,
+        "x": 1603.610044680364,
+        "y": 269.69697505170745,
+        "val": 1164268,
+        "info": "population"
+    },
+    "c-samara": {
+        "nom": {
+            "fr": "Samara",
+            "en": "Samara"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 50.13553,
+        "lat": 53.20767,
+        "x": 1223.6166660174472,
+        "y": 120.53685969790337,
+        "val": 1163399,
+        "info": "population"
+    },
+    "c-aba": {
+        "nom": {
+            "fr": "Aba",
+            "en": "Aba"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.36667,
+        "lat": 5.10658,
+        "x": 1040.8483256974114,
+        "y": 448.5226356076464,
+        "val": 1160000,
+        "info": "population"
+    },
+    "c-amritsar": {
+        "nom": {
+            "fr": "Amritsar",
+            "en": "Amritsar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 74.87534,
+        "lat": 31.62234,
+        "x": 1386.1481469123962,
+        "y": 256.45842582493947,
+        "val": 1159227,
+        "info": "population"
+    },
+    "c-birmingham": {
+        "nom": {
+            "fr": "Birmingham",
+            "en": "Birmingham"
+        },
+        "pays": "GB",
+        "capitale": false,
+        "lon": -1.89983,
+        "lat": 52.48142,
+        "x": 991.4727260327049,
+        "y": 124.61318428848381,
+        "val": 1157603,
+        "info": "population"
+    },
+    "c-copenhagen": {
+        "nom": {
+            "fr": "Copenhague",
+            "en": "Copenhagen"
+        },
+        "pays": "DK",
+        "capitale": true,
+        "lon": 12.56553,
+        "lat": 55.67594,
+        "x": 1054.8168762723296,
+        "y": 107.0098725939286,
+        "val": 1153615,
+        "info": "population"
+    },
+    "c-sofia": {
+        "nom": {
+            "fr": "Sofia",
+            "en": "Sofia"
+        },
+        "pays": "BG",
+        "capitale": true,
+        "lon": 23.32415,
+        "lat": 42.69751,
+        "x": 1112.8495634009134,
+        "y": 183.27589440090054,
+        "val": 1152556,
+        "info": "population"
+    },
+    "c-anyang": {
+        "nom": {
+            "fr": "Anyang",
+            "en": "Anyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.38278,
+        "lat": 36.096,
+        "x": 1576.3619149389235,
+        "y": 226.17464542391036,
+        "val": 1146839,
+        "info": "population"
+    },
+    "c-yerevan": {
+        "nom": {
+            "fr": "Yerevan",
+            "en": "Yerevan"
+        },
+        "pays": "AM",
+        "capitale": true,
+        "lon": 44.5126,
+        "lat": 40.17765,
+        "x": 1218.9325729830791,
+        "y": 199.37463345231555,
+        "val": 1144700,
+        "info": "population"
+    },
+    "c-vijayawada": {
+        "nom": {
+            "fr": "Vijayawada",
+            "en": "Vijayawada"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 80.6466,
+        "lat": 16.50745,
+        "x": 1439.1881807328991,
+        "y": 364.0633114850084,
+        "val": 1143232,
+        "info": "population"
+    },
+    "c-fengxiang": {
+        "nom": {
+            "fr": "Fengxiang",
+            "en": "Fengxiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.46779,
+        "lat": 30.85841,
+        "x": 1628.7120536303034,
+        "y": 261.7150350718837,
+        "val": 1140872,
+        "info": "population"
+    },
+    "c-bijie": {
+        "nom": {
+            "fr": "préfecture de Bijie",
+            "en": "Bijie"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.28627,
+        "lat": 27.30193,
+        "x": 1553.5422040066155,
+        "y": 286.4809887485723,
+        "val": 1137383,
+        "info": "population"
+    },
+    "c-monterrey": {
+        "nom": {
+            "fr": "Monterrey",
+            "en": "Monterrey"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -100.31721,
+        "lat": 25.68435,
+        "x": 469.1781287125092,
+        "y": 297.893246893523,
+        "val": 1135512,
+        "info": "population"
+    },
+    "c-kigali": {
+        "nom": {
+            "fr": "Kigali",
+            "en": "Kigali"
+        },
+        "pays": "RW",
+        "capitale": true,
+        "lon": 30.05885,
+        "lat": -1.94995,
+        "x": 1166.9474168194204,
+        "y": 501.31012864023904,
+        "val": 1132686,
+        "info": "population"
+    },
+    "c-rostov-on-don": {
+        "nom": {
+            "fr": "Rostov-sur-le-Don",
+            "en": "Rostov-on-Don"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 39.70769,
+        "lat": 47.21997,
+        "x": 1185.9879454258303,
+        "y": 155.34455098003542,
+        "val": 1130305,
+        "info": "population"
+    },
+    "c-zhuzhou": {
+        "nom": {
+            "fr": "Zhuzhou",
+            "en": "Zhuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.15,
+        "lat": 27.83333,
+        "x": 1593.5753608271193,
+        "y": 282.75126608389996,
+        "val": 1129687,
+        "info": "population"
+    },
+    "c-rui-an": {
+        "nom": {
+            "fr": "Rui'an",
+            "en": "Rui'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.65859,
+        "lat": 27.77605,
+        "x": 1633.1166456088044,
+        "y": 283.15282140000977,
+        "val": 1125000,
+        "info": "population"
+    },
+    "c-malingao": {
+        "nom": {
+            "fr": "Malingao",
+            "en": "Malingao"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 124.475,
+        "lat": 7.16083,
+        "x": 1688.9497243658473,
+        "y": 433.1938809495449,
+        "val": 1121974,
+        "info": "population"
+    },
+    "c-touba": {
+        "nom": {
+            "fr": "Touba",
+            "en": "Touba"
+        },
+        "pays": "SN",
+        "capitale": false,
+        "lon": -15.87532,
+        "lat": 14.86229,
+        "x": 913.2167635225612,
+        "y": 376.1332513669519,
+        "val": 1120824,
+        "info": "population"
+    },
+    "c-ufa": {
+        "nom": {
+            "fr": "Oufa",
+            "en": "Ufa"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 55.96779,
+        "lat": 54.74306,
+        "x": 1246.2450818872135,
+        "y": 112.06159345241758,
+        "val": 1120547,
+        "info": "population"
+    },
+    "c-ranchi": {
+        "nom": {
+            "fr": "Ranchi",
+            "en": "Ranchi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 85.3094,
+        "lat": 23.34316,
+        "x": 1455.298001393962,
+        "y": 314.55831065045936,
+        "val": 1120374,
+        "info": "population"
+    },
+    "c-zoucheng": {
+        "nom": {
+            "fr": "Zoucheng",
+            "en": "Zoucheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.96556,
+        "lat": 35.40056,
+        "x": 1591.638955706234,
+        "y": 230.82323072298166,
+        "val": 1116692,
+        "info": "population"
+    },
+    "c-shangrao": {
+        "nom": {
+            "fr": "Shangrao",
+            "en": "Shangrao"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.94287,
+        "lat": 28.45179,
+        "x": 1617.097119194447,
+        "y": 278.42303058726634,
+        "val": 1116486,
+        "info": "population"
+    },
+    "c-lilongwe": {
+        "nom": {
+            "fr": "Lilongwe",
+            "en": "Lilongwe"
+        },
+        "pays": "MW",
+        "capitale": true,
+        "lon": 33.78725,
+        "lat": -13.96692,
+        "x": 1185.050151431814,
+        "y": 590.7108722205106,
+        "val": 1115815,
+        "info": "population"
+    },
+    "c-huaibei": {
+        "nom": {
+            "fr": "Huaibei",
+            "en": "Huaibei"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.79167,
+        "lat": 33.97444,
+        "x": 1595.2653577402457,
+        "y": 240.42586349427876,
+        "val": 1113321,
+        "info": "population"
+    },
+    "c-maiduguri": {
+        "nom": {
+            "fr": "Maiduguri",
+            "en": "Maiduguri"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 13.15712,
+        "lat": 11.84692,
+        "x": 1072.3501866688568,
+        "y": 398.3783790507588,
+        "val": 1110000,
+        "info": "population"
+    },
+    "c-xuhui": {
+        "nom": {
+            "fr": "Xuhui",
+            "en": "Xuhui"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.44709,
+        "lat": 31.19594,
+        "x": 1627.6056275854455,
+        "y": 259.38959878396804,
+        "val": 1109800,
+        "info": "population"
+    },
+    "c-meishan": {
+        "nom": {
+            "fr": "Meishan",
+            "en": "Meishan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 103.83696,
+        "lat": 30.04392,
+        "x": 1539.4812424061777,
+        "y": 267.3449901065389,
+        "val": 1107742,
+        "info": "population"
+    },
+    "c-mwanza": {
+        "nom": {
+            "fr": "Mwanza",
+            "en": "Mwanza"
+        },
+        "pays": "TZ",
+        "capitale": false,
+        "lon": 32.9,
+        "lat": -2.51667,
+        "x": 1182.6935602949336,
+        "y": 505.55011723585807,
+        "val": 1104521,
+        "info": "population"
+    },
+    "c-ulsan": {
+        "nom": {
+            "fr": "Ulsan",
+            "en": "Ulsan"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 129.31239,
+        "lat": 35.53917,
+        "x": 1653.5970756457011,
+        "y": 229.89489348343557,
+        "val": 1098421,
+        "info": "population"
+    },
+    "c-sendai": {
+        "nom": {
+            "fr": "Sendai",
+            "en": "Sendai"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 140.86667,
+        "lat": 38.26667,
+        "x": 1700.9934216691104,
+        "y": 211.81597911761986,
+        "val": 1096704,
+        "info": "population"
+    },
+    "c-krasnoyarsk": {
+        "nom": {
+            "fr": "Krasnoïarsk",
+            "en": "Krasnoyarsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 92.93136,
+        "lat": 56.03742,
+        "x": 1404.0591585538564,
+        "y": 105.07283276354553,
+        "val": 1090811,
+        "info": "population"
+    },
+    "c-fuzhou-cn": {
+        "nom": {
+            "fr": "Fuzhou",
+            "en": "Fuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.33333,
+        "lat": 27.95999,
+        "x": 1609.9500706809931,
+        "y": 281.8637401809151,
+        "val": 1089888,
+        "info": "population"
+    },
+    "c-bandar-lampung": {
+        "nom": {
+            "fr": "Bandar Lampung",
+            "en": "Bandar Lampung"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 105.26111,
+        "lat": -5.42917,
+        "x": 1583.5303718570894,
+        "y": 527.3204396925642,
+        "val": 1088200,
+        "info": "population"
+    },
+    "c-guigang": {
+        "nom": {
+            "fr": "Guigang",
+            "en": "Guigang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.59472,
+        "lat": 23.11603,
+        "x": 1585.369413658871,
+        "y": 316.18380127714715,
+        "val": 1086327,
+        "info": "population"
+    },
+    "c-christiania": {
+        "nom": {
+            "fr": "Christiania",
+            "en": "Christiania"
+        },
+        "pays": "NO",
+        "capitale": true,
+        "lon": 10.74609,
+        "lat": 59.91273,
+        "x": 1045.0148485635027,
+        "y": 85.06383403132952,
+        "val": 1082575,
+        "info": "population"
+    },
+    "c-jabalpur": {
+        "nom": {
+            "fr": "Jabalpur",
+            "en": "Jabalpur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 79.95006,
+        "lat": 23.16697,
+        "x": 1426.9557768329084,
+        "y": 315.819112105911,
+        "val": 1081677,
+        "info": "population"
+    },
+    "c-ilorin": {
+        "nom": {
+            "fr": "Ilorin",
+            "en": "Ilorin"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 4.54214,
+        "lat": 8.49664,
+        "x": 1025.101704008388,
+        "y": 423.24483576230875,
+        "val": 1080000,
+        "info": "population"
+    },
+    "c-aden": {
+        "nom": {
+            "fr": "Aden",
+            "en": "Aden"
+        },
+        "pays": "YE",
+        "capitale": false,
+        "lon": 45.03852,
+        "lat": 12.77957,
+        "x": 1247.247693755059,
+        "y": 391.48256631886346,
+        "val": 1079670,
+        "info": "population"
+    },
+    "c-bogor": {
+        "nom": {
+            "fr": "Bogor",
+            "en": "Bogor"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 106.78917,
+        "lat": -6.59444,
+        "x": 1591.3972515195114,
+        "y": 536.0168480019215,
+        "val": 1078351,
+        "info": "population"
+    },
+    "c-ciudad-nezahualcoyotl": {
+        "nom": {
+            "fr": "Nezahualcóyotl",
+            "en": "Ciudad Nezahualcóyotl"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.01483,
+        "lat": 19.40061,
+        "x": 464.90073916194535,
+        "y": 342.97247357897214,
+        "val": 1077208,
+        "info": "population"
+    },
+    "c-hengyang": {
+        "nom": {
+            "fr": "Hengyang",
+            "en": "Hengyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.61888,
+        "lat": 26.88946,
+        "x": 1593.0891577311822,
+        "y": 289.38269784437676,
+        "val": 1075516,
+        "info": "population"
+    },
+    "c-prayagraj": {
+        "nom": {
+            "fr": "Prayagraj",
+            "en": "Prayagraj"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 81.84322,
+        "lat": 25.44478,
+        "x": 1433.4655096330614,
+        "y": 299.59074998372,
+        "val": 1073438,
+        "info": "population"
+    },
+    "c-trujillo": {
+        "nom": {
+            "fr": "Trujillo",
+            "en": "Trujillo"
+        },
+        "pays": "PE",
+        "capitale": false,
+        "lon": -79.02998,
+        "lat": -8.11599,
+        "x": 563.0467339480095,
+        "y": 547.3557766647886,
+        "val": 1067700,
+        "info": "population"
+    },
+    "c-visakhapatnam": {
+        "nom": {
+            "fr": "Visakhapatnam",
+            "en": "Visakhapatnam"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 83.20161,
+        "lat": 17.68009,
+        "x": 1451.7653525012674,
+        "y": 355.4929028091075,
+        "val": 1063178,
+        "info": "population"
+    },
+    "c-goyang": {
+        "nom": {
+            "fr": "Goyang",
+            "en": "Goyang"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.835,
+        "lat": 37.65639,
+        "x": 1633.4426892546296,
+        "y": 215.82920564917555,
+        "val": 1061752,
+        "info": "population"
+    },
+    "c-yulin": {
+        "nom": {
+            "fr": "Yulin",
+            "en": "Yulin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.14686,
+        "lat": 22.6305,
+        "x": 1589.2924682652601,
+        "y": 319.66351283994277,
+        "val": 1056743,
+        "info": "population"
+    },
+    "c-jodhpur": {
+        "nom": {
+            "fr": "Jodhpur",
+            "en": "Jodhpur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.00594,
+        "lat": 26.26841,
+        "x": 1385.4282171400412,
+        "y": 293.76259696365327,
+        "val": 1056191,
+        "info": "population"
+    },
+    "c-gwalior": {
+        "nom": {
+            "fr": "Gwâlior",
+            "en": "Gwalior"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.17337,
+        "lat": 26.22983,
+        "x": 1412.7719112952443,
+        "y": 294.0351022753,
+        "val": 1054420,
+        "info": "population"
+    },
+    "c-jingzhou": {
+        "nom": {
+            "fr": "Jingzhou",
+            "en": "Jingzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.19028,
+        "lat": 30.35028,
+        "x": 1582.063903684913,
+        "y": 265.2243227270201,
+        "val": 1052282,
+        "info": "population"
+    },
+    "c-gqeberha": {
+        "nom": {
+            "fr": "Port Elizabeth",
+            "en": "Gqeberha"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 25.61494,
+        "lat": -33.96109,
+        "x": 1130.5636445029397,
+        "y": 732.9177632494742,
+        "val": 1050078,
+        "info": "population"
+    },
+    "c-voronezh": {
+        "nom": {
+            "fr": "Voronej",
+            "en": "Voronezh"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 39.19204,
+        "lat": 51.66833,
+        "x": 1177.135473192798,
+        "y": 129.22674935235915,
+        "val": 1047549,
+        "info": "population"
+    },
+    "c-xinxiang": {
+        "nom": {
+            "fr": "Xinxiang",
+            "en": "Xinxiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.80151,
+        "lat": 35.19033,
+        "x": 1576.2921871827077,
+        "y": 232.23294837989366,
+        "val": 1047088,
+        "info": "population"
+    },
+    "c-yichun": {
+        "nom": {
+            "fr": "Yichun",
+            "en": "Yichun"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.4,
+        "lat": 27.83333,
+        "x": 1600.1327554451827,
+        "y": 282.75126608389996,
+        "val": 1045952,
+        "info": "population"
+    },
+    "c-jos": {
+        "nom": {
+            "fr": "Jos",
+            "en": "Jos"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 8.89212,
+        "lat": 9.92849,
+        "x": 1049.0468587064313,
+        "y": 412.60072390221296,
+        "val": 1040000,
+        "info": "population"
+    },
+    "c-sokoto": {
+        "nom": {
+            "fr": "Sokoto",
+            "en": "Sokoto"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 5.24322,
+        "lat": 13.06269,
+        "x": 1028.7682405825585,
+        "y": 389.3918435178031,
+        "val": 1040000,
+        "info": "population"
+    },
+    "c-tangier": {
+        "nom": {
+            "fr": "Tangier",
+            "en": "Tangier"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -5.79975,
+        "lat": 35.76727,
+        "x": 970.7224294366083,
+        "y": 228.36915905424064,
+        "val": 1035141,
+        "info": "population"
+    },
+    "c-xianyang": {
+        "nom": {
+            "fr": "Xianyang",
+            "en": "Xianyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 108.70261,
+        "lat": 34.33778,
+        "x": 1552.9835998725243,
+        "y": 237.97060843915978,
+        "val": 1034081,
+        "info": "population"
+    },
+    "c-mexicali": {
+        "nom": {
+            "fr": "Mexicali",
+            "en": "Mexicali"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -115.45446,
+        "lat": 32.62781,
+        "x": 407.5004685567541,
+        "y": 249.57613075579786,
+        "val": 1032686,
+        "info": "population"
+    },
+    "c-pointe-noire": {
+        "nom": {
+            "fr": "Pointe-Noire",
+            "en": "Pointe-Noire"
+        },
+        "pays": "CG",
+        "capitale": false,
+        "lon": 11.86352,
+        "lat": -4.77609,
+        "x": 1065.7990958096427,
+        "y": 522.4425356964729,
+        "val": 1032000,
+        "info": "population"
+    },
+    "c-maceio": {
+        "nom": {
+            "fr": "Maceió",
+            "en": "Maceió"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -35.73528,
+        "lat": -9.66583,
+        "x": 802.818396145193,
+        "y": 558.8823837171717,
+        "val": 1031597,
+        "info": "population"
+    },
+    "c-campinas": {
+        "nom": {
+            "fr": "Campinas",
+            "en": "Campinas"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -47.06083,
+        "lat": -22.90556,
+        "x": 748.4563597580915,
+        "y": 655.7425676567946,
+        "val": 1031554,
+        "info": "population"
+    },
+    "c-sanya": {
+        "nom": {
+            "fr": "Sanya",
+            "en": "Sanya"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.50947,
+        "lat": 18.25435,
+        "x": 1593.7058997252198,
+        "y": 351.306526175876,
+        "val": 1031396,
+        "info": "population"
+    },
+    "c-rangpur": {
+        "nom": {
+            "fr": "Rangpur",
+            "en": "Rangpur"
+        },
+        "pays": "BD",
+        "capitale": false,
+        "lon": 89.25166,
+        "lat": 25.74664,
+        "x": 1472.1558897193672,
+        "y": 297.45218516444004,
+        "val": 1031388,
+        "info": "population"
+    },
+    "c-kirkuk": {
+        "nom": {
+            "fr": "Kirkouk",
+            "en": "Kirkuk"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 44.39222,
+        "lat": 35.46806,
+        "x": 1224.463476224942,
+        "y": 230.3710389605061,
+        "val": 1031000,
+        "info": "population"
+    },
+    "c-ashgabat": {
+        "nom": {
+            "fr": "Achgabat",
+            "en": "Ashgabat"
+        },
+        "pays": "TM",
+        "capitale": true,
+        "lon": 58.38333,
+        "lat": 37.95,
+        "x": 1291.0776712079173,
+        "y": 213.8960537775743,
+        "val": 1030063,
+        "info": "population"
+    },
+    "c-shaoguan": {
+        "nom": {
+            "fr": "Shaoguan",
+            "en": "Shaoguan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.58333,
+        "lat": 24.8,
+        "x": 1603.0305231657826,
+        "y": 304.1684479095571,
+        "val": 1028460,
+        "info": "population"
+    },
+    "c-howrah": {
+        "nom": {
+            "fr": "Howrah",
+            "en": "Howrah"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 88.31857,
+        "lat": 22.57688,
+        "x": 1472.5950347215723,
+        "y": 320.04820624803733,
+        "val": 1027672,
+        "info": "population"
+    },
+    "c-raipur": {
+        "nom": {
+            "fr": "Raipur",
+            "en": "Raipur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 81.63333,
+        "lat": 21.23333,
+        "x": 1438.737481559076,
+        "y": 329.71312423721076,
+        "val": 1027264,
+        "info": "population"
+    },
+    "c-changwon": {
+        "nom": {
+            "fr": "Changwon",
+            "en": "Changwon"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 128.68111,
+        "lat": 35.22806,
+        "x": 1651.5094808542963,
+        "y": 231.97979523963608,
+        "val": 1025702,
+        "info": "population"
+    },
+    "c-longyan": {
+        "nom": {
+            "fr": "Longyan",
+            "en": "Longyan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.01775,
+        "lat": 25.07485,
+        "x": 1620.6276640853216,
+        "y": 302.2155195330893,
+        "val": 1025087,
+        "info": "population"
+    },
+    "c-koln": {
+        "nom": {
+            "fr": "Köln",
+            "en": "Köln"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 6.95,
+        "lat": 50.93333,
+        "x": 1031.605883599871,
+        "y": 133.44148190040448,
+        "val": 1024621,
+        "info": "population"
+    },
+    "c-dublin": {
+        "nom": {
+            "fr": "Dublin",
+            "en": "Dublin"
+        },
+        "pays": "IE",
+        "capitale": true,
+        "lon": -6.24889,
+        "lat": 53.33306,
+        "x": 972.1590224231388,
+        "y": 119.83738895135122,
+        "val": 1024027,
+        "info": "population"
+    },
+    "c-tiruchirappalli": {
+        "nom": {
+            "fr": "Tiruchirappalli",
+            "en": "Tiruchirappalli"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.69651,
+        "lat": 10.8155,
+        "x": 1433.488060529788,
+        "y": 406.01887538672327,
+        "val": 1022518,
+        "info": "population"
+    },
+    "c-yongzhou": {
+        "nom": {
+            "fr": "Yongzhou",
+            "en": "Yongzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.61306,
+        "lat": 26.42389,
+        "x": 1588.8888397624019,
+        "y": 292.66488084116315,
+        "val": 1020715,
+        "info": "population"
+    },
+    "c-brussels": {
+        "nom": {
+            "fr": "Bruxelles",
+            "en": "Brussels"
+        },
+        "pays": "BE",
+        "capitale": true,
+        "lon": 4.34878,
+        "lat": 50.85045,
+        "x": 1019.7901655844324,
+        "y": 133.9193365555323,
+        "val": 1019022,
+        "info": "population"
+    },
+    "c-zamboanga": {
+        "nom": {
+            "fr": "Zamboanga",
+            "en": "Zamboanga"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 122.07389,
+        "lat": 6.91028,
+        "x": 1675.8336707341612,
+        "y": 435.0617524609061,
+        "val": 1018849,
+        "info": "population"
+    },
+    "c-ottawa": {
+        "nom": {
+            "fr": "Ottawa",
+            "en": "Ottawa"
+        },
+        "pays": "CA",
+        "capitale": true,
+        "lon": -75.69812,
+        "lat": 45.41117,
+        "x": 640.6408809337256,
+        "y": 166.35963797952996,
+        "val": 1017449,
+        "info": "population"
+    },
+    "c-huzhou": {
+        "nom": {
+            "fr": "Huzhou",
+            "en": "Huzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.0933,
+        "lat": 30.8703,
+        "x": 1621.5631156794518,
+        "y": 261.63304108911814,
+        "val": 1015937,
+        "info": "population"
+    },
+    "c-xinyi": {
+        "nom": {
+            "fr": "Xinyi",
+            "en": "Xinyi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.94746,
+        "lat": 22.37303,
+        "x": 1594.087765811004,
+        "y": 321.5114474730623,
+        "val": 1014577,
+        "info": "population"
+    },
+    "c-volgograd": {
+        "nom": {
+            "fr": "Volgograd",
+            "en": "Volgograd"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 44.4976,
+        "lat": 48.71378,
+        "x": 1206.027407940142,
+        "y": 146.41468033256882,
+        "val": 1013533,
+        "info": "population"
+    },
+    "c-khartoum-north": {
+        "nom": {
+            "fr": "Bahri",
+            "en": "Khartoum North"
+        },
+        "pays": "SD",
+        "capitale": false,
+        "lon": 32.53458,
+        "lat": 15.64925,
+        "x": 1177.5382431720668,
+        "y": 370.3531921922841,
+        "val": 1012211,
+        "info": "population"
+    },
+    "c-edmonton": {
+        "nom": {
+            "fr": "Edmonton",
+            "en": "Edmonton"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -113.46871,
+        "lat": 53.55014,
+        "x": 495.4212846968758,
+        "y": 118.6294808821674,
+        "val": 1010899,
+        "info": "population"
+    },
+    "c-wuwei": {
+        "nom": {
+            "fr": "Wuwei",
+            "en": "Wuwei"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 102.63202,
+        "lat": 37.92672,
+        "x": 1511.7554416559824,
+        "y": 214.0491720038653,
+        "val": 1010295,
+        "info": "population"
+    },
+    "c-jacksonville": {
+        "nom": {
+            "fr": "Jacksonville",
+            "en": "Jacksonville"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -81.65565,
+        "lat": 30.33218,
+        "x": 576.3201212590071,
+        "y": 265.34951255596934,
+        "val": 1009833,
+        "info": "population"
+    },
+    "c-fort-worth": {
+        "nom": {
+            "fr": "Fort Worth",
+            "en": "Fort Worth"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -97.32085,
+        "lat": 32.72541,
+        "x": 500.80323110827163,
+        "y": 248.91032350599716,
+        "val": 1008106,
+        "info": "population"
+    },
+    "c-yishui-county": {
+        "nom": {
+            "fr": "xian de Yishui",
+            "en": "Yishui County"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.62806,
+        "lat": 35.78472,
+        "x": 1598.7856703697414,
+        "y": 228.25253887119197,
+        "val": 1007100,
+        "info": "population"
+    },
+    "c-hanzhong": {
+        "nom": {
+            "fr": "Hanzhong",
+            "en": "Hanzhong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 107.02214,
+        "lat": 33.07507,
+        "x": 1547.994702020162,
+        "y": 246.52834122407185,
+        "val": 1006557,
+        "info": "population"
+    },
+    "c-hezhou": {
+        "nom": {
+            "fr": "Hezhou",
+            "en": "Hezhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.56675,
+        "lat": 24.40357,
+        "x": 1593.188414792958,
+        "y": 306.9893679171132,
+        "val": 1005490,
+        "info": "population"
+    },
+    "c-kota": {
+        "nom": {
+            "fr": "Kota",
+            "en": "Kota"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.83907,
+        "lat": 25.18254,
+        "x": 1402.0652072976306,
+        "y": 301.4509794631118,
+        "val": 1001694,
+        "info": "population"
+    },
+    "c-zhucheng": {
+        "nom": {
+            "fr": "Zhucheng",
+            "en": "Zhucheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.40259,
+        "lat": 35.99502,
+        "x": 1601.9941350969448,
+        "y": 226.848214935133,
+        "val": 1000000,
+        "info": "population"
+    },
+    "c-shengli-subdistrict": {
+        "nom": {
+            "fr": "Dongying",
+            "en": "Shengli Subdistrict"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.49165,
+        "lat": 37.46271,
+        "x": 1592.4420888608092,
+        "y": 217.10678518034365,
+        "val": 998968,
+        "info": "population"
+    },
+    "c-luzhou": {
+        "nom": {
+            "fr": "Luzhou",
+            "en": "Luzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.42575,
+        "lat": 28.8903,
+        "x": 1550.5595625101441,
+        "y": 275.36250238898816,
+        "val": 998900,
+        "info": "population"
+    },
+    "c-san-jose": {
+        "nom": {
+            "fr": "San José",
+            "en": "San Jose"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -121.89496,
+        "lat": 37.33939,
+        "x": 390.10597958475125,
+        "y": 217.92122314892129,
+        "val": 997368,
+        "info": "population"
+    },
+    "c-solapur": {
+        "nom": {
+            "fr": "Solapur",
+            "en": "Solapur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.91044,
+        "lat": 17.67152,
+        "x": 1412.185211629411,
+        "y": 355.5554328665139,
+        "val": 997281,
+        "info": "population"
+    },
+    "c-marrakech": {
+        "nom": {
+            "fr": "Marrakech",
+            "en": "Marrakech"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -7.99994,
+        "lat": 31.63416,
+        "x": 958.7449450284254,
+        "y": 256.37727737795484,
+        "val": 995871,
+        "info": "population"
+    },
+    "c-guatemala-city": {
+        "nom": {
+            "fr": "Guatemala City",
+            "en": "Guatemala City"
+        },
+        "pays": "GT",
+        "capitale": true,
+        "lon": -90.51327,
+        "lat": 14.64072,
+        "x": 504.9669643641336,
+        "y": 377.7626743081899,
+        "val": 994938,
+        "info": "population"
+    },
+    "c-meizhou": {
+        "nom": {
+            "fr": "Meizhou",
+            "en": "Meizhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.11768,
+        "lat": 24.28859,
+        "x": 1617.6434851065792,
+        "y": 307.808441874011,
+        "val": 992351,
+        "info": "population"
+    },
+    "c-yueyang": {
+        "nom": {
+            "fr": "Yueyang",
+            "en": "Yueyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.09481,
+        "lat": 29.37455,
+        "x": 1589.3514216925246,
+        "y": 271.99094666024325,
+        "val": 991465,
+        "info": "population"
+    },
+    "c-laiwu": {
+        "nom": {
+            "fr": "Laiwu",
+            "en": "Laiwu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.65694,
+        "lat": 36.19278,
+        "x": 1592.5400604903098,
+        "y": 225.52954784226387,
+        "val": 989535,
+        "info": "population"
+    },
+    "c-lviv": {
+        "nom": {
+            "fr": "Lviv",
+            "en": "Lviv"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 24.02324,
+        "lat": 49.83826,
+        "x": 1110.2343905257537,
+        "y": 139.79686918414308,
+        "val": 986000,
+        "info": "population"
+    },
+    "c-esenyurt": {
+        "nom": {
+            "fr": "Esenyurt",
+            "en": "Esenyurt"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.67732,
+        "lat": 41.02697,
+        "x": 1140.287091244737,
+        "y": 193.90842290053337,
+        "val": 983571,
+        "info": "population"
+    },
+    "c-perm": {
+        "nom": {
+            "fr": "Perm",
+            "en": "Perm"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 56.25017,
+        "lat": 58.01046,
+        "x": 1240.0538856357462,
+        "y": 94.7082357198488,
+        "val": 982419,
+        "info": "population"
+    },
+    "c-zaria": {
+        "nom": {
+            "fr": "Zaria",
+            "en": "Zaria"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.7227,
+        "lat": 11.11128,
+        "x": 1042.5191719816676,
+        "y": 403.8263401933443,
+        "val": 980000,
+        "info": "population"
+    },
+    "c-chiba": {
+        "nom": {
+            "fr": "Chiba",
+            "en": "Chiba"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 140.11667,
+        "lat": 35.6,
+        "x": 1707.9702720246469,
+        "y": 229.48776971065956,
+        "val": 979768,
+        "info": "population"
+    },
+    "c-pingdingshan": {
+        "nom": {
+            "fr": "Pingdingshan",
+            "en": "Pingdingshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.31554,
+        "lat": 33.73091,
+        "x": 1578.2780519582348,
+        "y": 242.07478886398002,
+        "val": 979130,
+        "info": "population"
+    },
+    "c-ciudad-guayana": {
+        "nom": {
+            "fr": "Ciudad Guayana",
+            "en": "Ciudad Guayana"
+        },
+        "pays": "VE",
+        "capitale": false,
+        "lon": -62.64102,
+        "lat": 8.35122,
+        "x": 653.7584604166781,
+        "y": 424.32708774119055,
+        "val": 978202,
+        "info": "population"
+    },
+    "c-sargodha": {
+        "nom": {
+            "fr": "Sargodha",
+            "en": "Sargodha"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 72.67418,
+        "lat": 32.08586,
+        "x": 1373.9545641729137,
+        "y": 253.28048877638795,
+        "val": 975886,
+        "info": "population"
+    },
+    "c-dnipro": {
+        "nom": {
+            "fr": "Dnipro",
+            "en": "Dnipro"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 35.04066,
+        "lat": 48.46664,
+        "x": 1162.5564936717851,
+        "y": 147.88130575000986,
+        "val": 975000,
+        "info": "population"
+    },
+    "c-austin": {
+        "nom": {
+            "fr": "Austin",
+            "en": "Austin"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -97.74306,
+        "lat": 30.26715,
+        "x": 492.6971935708017,
+        "y": 265.79940166706285,
+        "val": 974447,
+        "info": "population"
+    },
+    "c-managua": {
+        "nom": {
+            "fr": "Managua",
+            "en": "Managua"
+        },
+        "pays": "NI",
+        "capitale": true,
+        "lon": -86.2504,
+        "lat": 12.13282,
+        "x": 525.9524443891381,
+        "y": 396.2631319412708,
+        "val": 973087,
+        "info": "population"
+    },
+    "c-bengbu": {
+        "nom": {
+            "fr": "Bengbu",
+            "en": "Bengbu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.36083,
+        "lat": 32.94083,
+        "x": 1601.339785650905,
+        "y": 247.44220440271906,
+        "val": 972784,
+        "info": "population"
+    },
+    "c-sale": {
+        "nom": {
+            "fr": "Salé",
+            "en": "Salé"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -6.79846,
+        "lat": 34.0531,
+        "x": 965.3637240654074,
+        "y": 239.893822717857,
+        "val": 972299,
+        "info": "population"
     },
     "c-jerusalem": {
         "nom": {
             "fr": "Jérusalem",
             "en": "Jerusalem"
         },
-        "type": "capitale"
+        "pays": "IL",
+        "capitale": false,
+        "lon": 35.21633,
+        "lat": 31.76904,
+        "x": 1181.4896585289246,
+        "y": 255.451682748465,
+        "val": 971800,
+        "info": "population"
     },
-    "c-guatemala-city": {
+    "c-chandigarh": {
         "nom": {
-            "fr": "Guatemala",
-            "en": "Guatemala City"
+            "fr": "Chandigarh",
+            "en": "Chandigarh"
         },
-        "type": "capitale"
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.7884,
+        "lat": 30.73629,
+        "x": 1397.6804564930144,
+        "y": 262.55750378245784,
+        "val": 970602,
+        "info": "population"
     },
-    "c-florianópolis": {
+    "c-feicheng": {
         "nom": {
-            "fr": "Florianópolis",
-            "en": "Florianópolis"
-        }
+            "fr": "Feicheng",
+            "en": "Feicheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.76583,
+        "lat": 36.24861,
+        "x": 1587.8687369730455,
+        "y": 225.15761075486125,
+        "val": 968100,
+        "info": "population"
     },
-    "c-port-elizabeth": {
+    "c-cebu-city": {
         "nom": {
-            "fr": "Port Elizabeth",
-            "en": "Port Elizabeth"
-        }
+            "fr": "Cebu City",
+            "en": "Cebu City"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 123.89071,
+        "lat": 10.31672,
+        "x": 1682.959782171847,
+        "y": 409.7187514347352,
+        "val": 965332,
+        "info": "population"
     },
-    "c-port-harcourt": {
+    "c-sanhe": {
         "nom": {
-            "fr": "Port Harcourt",
-            "en": "Port Harcourt"
-        }
+            "fr": "Sanhe",
+            "en": "Sanhe"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.06887,
+        "lat": 39.98049,
+        "x": 1576.5087352913797,
+        "y": 200.64922082425227,
+        "val": 965075,
+        "info": "population"
+    },
+    "c-guli": {
+        "nom": {
+            "fr": "Guli",
+            "en": "Guli"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.03308,
+        "lat": 28.88162,
+        "x": 1626.8664214856854,
+        "y": 275.42301531213957,
+        "val": 964203,
+        "info": "population"
+    },
+    "c-tiruppur": {
+        "nom": {
+            "fr": "Tiruppur",
+            "en": "Tiruppur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.35456,
+        "lat": 11.11541,
+        "x": 1425.8911716949976,
+        "y": 403.795733844207,
+        "val": 963173,
+        "info": "population"
+    },
+    "c-guwahati": {
+        "nom": {
+            "fr": "Guwahati",
+            "en": "Guwahati"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 91.7458,
+        "lat": 26.1844,
+        "x": 1484.5237523433366,
+        "y": 294.3560546220441,
+        "val": 962334,
+        "info": "population"
+    },
+    "c-xiangtan": {
+        "nom": {
+            "fr": "Xiangtan",
+            "en": "Xiangtan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.9,
+        "lat": 27.85,
+        "x": 1592.2224775053405,
+        "y": 282.6344245187333,
+        "val": 959303,
+        "info": "population"
+    },
+    "c-linfen": {
+        "nom": {
+            "fr": "Linfen",
+            "en": "Linfen"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.51889,
+        "lat": 36.08889,
+        "x": 1561.9533480634614,
+        "y": 226.22205553884965,
+        "val": 959198,
+        "info": "population"
+    },
+    "c-victoria": {
+        "nom": {
+            "fr": "Victoria",
+            "en": "Victoria"
+        },
+        "pays": "HK",
+        "capitale": false,
+        "lon": 114.14417,
+        "lat": 22.2875,
+        "x": 1611.3788173132648,
+        "y": 322.12572754188307,
+        "val": 956800,
+        "info": "population"
+    },
+    "c-zhenjiang": {
+        "nom": {
+            "fr": "Zhenjiang",
+            "en": "Zhenjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.45508,
+        "lat": 32.21086,
+        "x": 1614.295503440554,
+        "y": 252.4249950638023,
+        "val": 950516,
+        "info": "population"
+    },
+    "c-enugu": {
+        "nom": {
+            "fr": "Enugu",
+            "en": "Enugu"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.49883,
+        "lat": 6.44132,
+        "x": 1041.5344810879335,
+        "y": 438.5592675321195,
+        "val": 950000,
+        "info": "population"
+    },
+    "c-rosario": {
+        "nom": {
+            "fr": "Rosario",
+            "en": "Rosario"
+        },
+        "pays": "AR",
+        "capitale": false,
+        "lon": -60.63932,
+        "lat": -32.94682,
+        "x": 689.3023300247846,
+        "y": 726.0325408315347,
+        "val": 948312,
+        "info": "population"
+    },
+    "c-sultanah": {
+        "nom": {
+            "fr": "Sulţānah",
+            "en": "Sultanah"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 39.58572,
+        "lat": 24.49258,
+        "x": 1210.4045831445903,
+        "y": 306.355570505546,
+        "val": 946697,
+        "info": "population"
+    },
+    "c-huludao": {
+        "nom": {
+            "fr": "Huludao",
+            "en": "Huludao"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.83552,
+        "lat": 40.75243,
+        "x": 1592.1599452639884,
+        "y": 195.67098698491844,
+        "val": 944495,
+        "info": "population"
+    },
+    "c-hubballi": {
+        "nom": {
+            "fr": "Hubballi",
+            "en": "Hubballi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.13378,
+        "lat": 15.34776,
+        "x": 1410.280077015791,
+        "y": 372.5662183855392,
+        "val": 943788,
+        "info": "population"
+    },
+    "c-padang": {
+        "nom": {
+            "fr": "Padang",
+            "en": "Padang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 100.35427,
+        "lat": -0.94924,
+        "x": 1557.487173321953,
+        "y": 493.82150152586007,
+        "val": 942938,
+        "info": "population"
+    },
+    "c-kitakyushu": {
+        "nom": {
+            "fr": "Kitakyūshū",
+            "en": "Kitakyūshū"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 130.85034,
+        "lat": 33.85181,
+        "x": 1667.3448869978315,
+        "y": 241.25585572365208,
+        "val": 940978,
+        "info": "population"
+    },
+    "c-ta-izz": {
+        "nom": {
+            "fr": "Ta'izz",
+            "en": "Ta'izz"
+        },
+        "pays": "YE",
+        "capitale": false,
+        "lon": 44.02091,
+        "lat": 13.57952,
+        "x": 1241.2879779360314,
+        "y": 385.57854696500556,
+        "val": 940600,
+        "info": "population"
+    },
+    "c-kingston": {
+        "nom": {
+            "fr": "Kingston",
+            "en": "Kingston"
+        },
+        "pays": "JM",
+        "capitale": true,
+        "lon": -76.79358,
+        "lat": 17.99702,
+        "x": 583.376545965272,
+        "y": 353.18157682402375,
+        "val": 937700,
+        "info": "population"
+    },
+    "c-baoshan-cn": {
+        "nom": {
+            "fr": "Baoshan",
+            "en": "Baoshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 99.16366,
+        "lat": 25.11626,
+        "x": 1525.853044640311,
+        "y": 301.9214880844169,
+        "val": 935618,
+        "info": "population"
+    },
+    "c-chihuahua-city": {
+        "nom": {
+            "fr": "Chihuahua",
+            "en": "Chihuahua City"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -106.08889,
+        "lat": 28.63528,
+        "x": 445.36343771042164,
+        "y": 277.14153267929544,
+        "val": 925762,
+        "info": "population"
+    },
+    "c-naypyidaw": {
+        "nom": {
+            "fr": "Naypyidaw",
+            "en": "Naypyidaw"
+        },
+        "pays": "MM",
+        "capitale": true,
+        "lon": 96.12972,
+        "lat": 19.745,
+        "x": 1518.9893720161865,
+        "y": 340.47454848800896,
+        "val": 925000,
+        "info": "population"
+    },
+    "c-eskisehir": {
+        "nom": {
+            "fr": "Eskişehir",
+            "en": "Eskişehir"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 30.52056,
+        "lat": 39.77667,
+        "x": 1150.4904584973826,
+        "y": 201.9690789563748,
+        "val": 921630,
+        "info": "population"
+    },
+    "c-mysore": {
+        "nom": {
+            "fr": "Mysore",
+            "en": "Mysore"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.63925,
+        "lat": 12.29791,
+        "x": 1421.098547623947,
+        "y": 395.04224632152517,
+        "val": 920550,
+        "info": "population"
+    },
+    "c-chengde": {
+        "nom": {
+            "fr": "Chengde",
+            "en": "Chengde"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.95883,
+        "lat": 40.9519,
+        "x": 1577.3237802776462,
+        "y": 194.3899588159087,
+        "val": 920395,
+        "info": "population"
+    },
+    "c-salem": {
+        "nom": {
+            "fr": "Salem",
+            "en": "Salem"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.15538,
+        "lat": 11.65376,
+        "x": 1429.9144307048248,
+        "y": 399.80814545379195,
+        "val": 917414,
+        "info": "population"
+    },
+    "c-sao-luis": {
+        "nom": {
+            "fr": "São Luís",
+            "en": "São Luís"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -44.30278,
+        "lat": -2.52972,
+        "x": 753.9880298502233,
+        "y": 505.6477419794849,
+        "val": 917237,
+        "info": "population"
+    },
+    "c-seongnam-si": {
+        "nom": {
+            "fr": "Seongnam-si",
+            "en": "Seongnam-si"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 127.13778,
+        "lat": 37.43861,
+        "x": 1635.760506485595,
+        "y": 217.26588834740977,
+        "val": 914832,
+        "info": "population"
+    },
+    "c-cartagena": {
+        "nom": {
+            "fr": "Cartagena",
+            "en": "Cartagena"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -75.49328,
+        "lat": 10.39817,
+        "x": 583.8871633075809,
+        "y": 409.1143529444026,
+        "val": 914552,
+        "info": "population"
+    },
+    "c-antipolo": {
+        "nom": {
+            "fr": "Antipolo",
+            "en": "Antipolo"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.12251,
+        "lat": 14.62578,
+        "x": 1662.4616438003798,
+        "y": 377.8725743306128,
+        "val": 913712,
+        "info": "population"
+    },
+    "c-columbus": {
+        "nom": {
+            "fr": "Columbus",
+            "en": "Columbus"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -82.99879,
+        "lat": 39.96118,
+        "x": 591.2209194141825,
+        "y": 200.77416842195112,
+        "val": 913175,
+        "info": "population"
+    },
+    "c-sialkot": {
+        "nom": {
+            "fr": "Sialkot",
+            "en": "Sialkot"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 74.53134,
+        "lat": 32.49268,
+        "x": 1382.7434842581895,
+        "y": 250.4986243198185,
+        "val": 911817,
+        "info": "population"
+    },
+    "c-charlotte": {
+        "nom": {
+            "fr": "Charlotte",
+            "en": "Charlotte"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -80.84313,
+        "lat": 35.22709,
+        "x": 590.6909523649758,
+        "y": 231.98630272445394,
+        "val": 911311,
+        "info": "population"
+    },
+    "c-laibin": {
+        "nom": {
+            "fr": "Laibin",
+            "en": "Laibin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.22222,
+        "lat": 23.74743,
+        "x": 1582.0942135280443,
+        "y": 311.6688000273437,
+        "val": 910282,
+        "info": "population"
+    },
+    "c-warri": {
+        "nom": {
+            "fr": "Warri",
+            "en": "Warri"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 5.75006,
+        "lat": 5.51737,
+        "x": 1031.8740572591926,
+        "y": 445.45494304028387,
+        "val": 910000,
+        "info": "population"
+    },
+    "c-naples": {
+        "nom": {
+            "fr": "Naples",
+            "en": "Naples"
+        },
+        "pays": "IT",
+        "capitale": false,
+        "lon": 14.26811,
+        "lat": 40.85216,
+        "x": 1069.8768880086923,
+        "y": 195.03022771619516,
+        "val": 909048,
+        "info": "population"
+    },
+    "c-xiaogan": {
+        "nom": {
+            "fr": "Xiaogan",
+            "en": "Xiaogan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.92221,
+        "lat": 30.92689,
+        "x": 1589.4670541260366,
+        "y": 261.2428706805353,
+        "val": 908266,
+        "info": "population"
+    },
+    "c-wuchuan": {
+        "nom": {
+            "fr": "Wuchuan",
+            "en": "Wuchuan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.76591,
+        "lat": 21.45713,
+        "x": 1594.8880789017524,
+        "y": 328.0998379145026,
+        "val": 907354,
+        "info": "population"
+    },
+    "c-odesa": {
+        "nom": {
+            "fr": "Odessa",
+            "en": "Odesa"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 30.74383,
+        "lat": 46.48572,
+        "x": 1144.800021502282,
+        "y": 159.7898197317275,
+        "val": 907000,
+        "info": "population"
+    },
+    "c-campo-grande": {
+        "nom": {
+            "fr": "Campo Grande",
+            "en": "Campo Grande"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -54.64639,
+        "lat": -20.44278,
+        "x": 705.5848869773822,
+        "y": 638.0116688160795,
+        "val": 906092,
+        "info": "population"
+    },
+    "c-ziyang": {
+        "nom": {
+            "fr": "Ziyang",
+            "en": "Ziyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.64811,
+        "lat": 30.12108,
+        "x": 1543.5043610882858,
+        "y": 266.810536418285,
+        "val": 905729,
+        "info": "population"
+    },
+    "c-bobo-dioulasso": {
+        "nom": {
+            "fr": "Bobo-Dioulasso",
+            "en": "Bobo-Dioulasso"
+        },
+        "pays": "BF",
+        "capitale": false,
+        "lon": -4.29489,
+        "lat": 11.18064,
+        "x": 976.3561306178285,
+        "y": 403.31236166246794,
+        "val": 904920,
+        "info": "population"
+    },
+    "c-bahawalpur": {
+        "nom": {
+            "fr": "Bahawâlpur",
+            "en": "Bahawalpur"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 71.6752,
+        "lat": 29.39779,
+        "x": 1373.4699974111445,
+        "y": 271.82935920349615,
+        "val": 903795,
+        "info": "population"
+    },
+    "c-quzhou": {
+        "nom": {
+            "fr": "Quzhou",
+            "en": "Quzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.86861,
+        "lat": 28.95944,
+        "x": 1620.5740397858804,
+        "y": 274.88058933096653,
+        "val": 902767,
+        "info": "population"
+    },
+    "c-blantyre": {
+        "nom": {
+            "fr": "Blantyre",
+            "en": "Blantyre"
+        },
+        "pays": "MW",
+        "capitale": false,
+        "lon": 35.00854,
+        "lat": -15.78499,
+        "x": 1190.978462544606,
+        "y": 604.0765692938838,
+        "val": 902588,
+        "info": "population"
+    },
+    "c-donetsk": {
+        "nom": {
+            "fr": "Donetsk",
+            "en": "Donetsk"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 37.80224,
+        "lat": 48.023,
+        "x": 1175.9750992873187,
+        "y": 150.52482523054186,
+        "val": 901645,
+        "info": "population"
+    },
+    "c-abu-ghraib": {
+        "nom": {
+            "fr": "Abou Ghraib",
+            "en": "Abu Ghraib"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 44.18477,
+        "lat": 33.30563,
+        "x": 1225.9785618335347,
+        "y": 244.9605705407112,
+        "val": 900000,
+        "info": "population"
+    },
+    "c-bishkek": {
+        "nom": {
+            "fr": "Bishkek",
+            "en": "Bishkek"
+        },
+        "pays": "KG",
+        "capitale": true,
+        "lon": 74.59,
+        "lat": 42.87,
+        "x": 1360.4690010923127,
+        "y": 182.18729040032105,
+        "val": 900000,
+        "info": "population"
+    },
+    "c-qom": {
+        "nom": {
+            "fr": "Qom",
+            "en": "Qom"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 50.8764,
+        "lat": 34.6401,
+        "x": 1258.400623882517,
+        "y": 235.932209454751,
+        "val": 900000,
+        "info": "population"
+    },
+    "c-krasnodar": {
+        "nom": {
+            "fr": "Krasnodar",
+            "en": "Krasnodar"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 38.98178,
+        "lat": 45.04534,
+        "x": 1185.54633031893,
+        "y": 168.6133838557414,
+        "val": 899541,
+        "info": "population"
+    },
+    "c-natal": {
+        "nom": {
+            "fr": "Natal",
+            "en": "Natal"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -35.20944,
+        "lat": -5.795,
+        "x": 804.8697007336477,
+        "y": 530.0516654581845,
+        "val": 896708,
+        "info": "population"
+    },
+    "c-pingxiang": {
+        "nom": {
+            "fr": "Pingxiang",
+            "en": "Pingxiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.85353,
+        "lat": 27.61672,
+        "x": 1597.8064055779646,
+        "y": 284.2703925968103,
+        "val": 893550,
+        "info": "population"
+    },
+    "c-malang": {
+        "nom": {
+            "fr": "Malang",
+            "en": "Malang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 112.6304,
+        "lat": -7.9797,
+        "x": 1622.8281898118362,
+        "y": 546.3409671662841,
+        "val": 889359,
+        "info": "population"
+    },
+    "c-cancun": {
+        "nom": {
+            "fr": "Cancún",
+            "en": "Cancún"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -86.84656,
+        "lat": 21.17429,
+        "x": 533.1573138145855,
+        "y": 330.1389395282689,
+        "val": 888797,
+        "info": "population"
+    },
+    "c-indianapolis": {
+        "nom": {
+            "fr": "Indianapolis",
+            "en": "Indianapolis"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -86.15804,
+        "lat": 39.76838,
+        "x": 575.1509403847851,
+        "y": 202.02280919589975,
+        "val": 887642,
+        "info": "population"
+    },
+    "c-gurgaon": {
+        "nom": {
+            "fr": "Gurgaon",
+            "en": "Gurgaon"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.02635,
+        "lat": 28.4601,
+        "x": 1403.0005627129162,
+        "y": 278.3649670420763,
+        "val": 886519,
+        "info": "population"
+    },
+    "c-bhubaneswar": {
+        "nom": {
+            "fr": "Bhubaneswar",
+            "en": "Bhubaneswar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 85.83385,
+        "lat": 20.27241,
+        "x": 1462.6797402527416,
+        "y": 336.6547315385522,
+        "val": 885363,
+        "info": "population"
+    },
+    "c-zhoushan": {
+        "nom": {
+            "fr": "Zhoushan",
+            "en": "Zhoushan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.20488,
+        "lat": 29.98869,
+        "x": 1635.0705909422886,
+        "y": 267.7276846743734,
+        "val": 882932,
+        "info": "population"
+    },
+    "c-qiqihar": {
+        "nom": {
+            "fr": "Qiqihar",
+            "en": "Qiqihar"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 123.96154,
+        "lat": 47.33922,
+        "x": 1580.100262181581,
+        "y": 154.6260266413563,
+        "val": 882364,
+        "info": "population"
+    },
+    "c-mulenvos": {
+        "nom": {
+            "fr": "Mulenvos",
+            "en": "Mulenvos"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.3344,
+        "lat": -8.86695,
+        "x": 1073.6567087556741,
+        "y": 552.9440745316384,
+        "val": 882014,
+        "info": "population"
+    },
+    "c-sulaymaniyah": {
+        "nom": {
+            "fr": "Souleimaniye",
+            "en": "Sulaymaniyah"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 45.4329,
+        "lat": 35.56496,
+        "x": 1229.60380777202,
+        "y": 229.72226467974104,
+        "val": 878146,
+        "info": "population"
+    },
+    "c-marseille": {
+        "nom": {
+            "fr": "Marseille",
+            "en": "Marseille"
+        },
+        "pays": "FR",
+        "capitale": false,
+        "lon": 5.38107,
+        "lat": 43.29695,
+        "x": 1025.9293361600617,
+        "y": 179.50038296255212,
+        "val": 877215,
+        "info": "population"
+    },
+    "c-bhiwandi": {
+        "nom": {
+            "fr": "Bhiwandi",
+            "en": "Bhiwandi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.05881,
+        "lat": 19.30023,
+        "x": 1394.9403582470754,
+        "y": 343.70108152873024,
+        "val": 874032,
+        "info": "population"
+    },
+    "c-soshanguve": {
+        "nom": {
+            "fr": "Soshanguve",
+            "en": "Soshanguve"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 28.09919,
+        "lat": -25.47288,
+        "x": 1148.8055419975647,
+        "y": 674.0424018550443,
+        "val": 872309,
+        "info": "population"
+    },
+    "c-laiyang": {
+        "nom": {
+            "fr": "Laiyang",
+            "en": "Laiyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.71361,
+        "lat": 36.97583,
+        "x": 1605.248103260686,
+        "y": 220.32666068931593,
+        "val": 872000,
+        "info": "population"
+    },
+    "c-daye": {
+        "nom": {
+            "fr": "Daye",
+            "en": "Daye"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.95,
+        "lat": 30.08333,
+        "x": 1597.1114506663673,
+        "y": 267.0719856067186,
+        "val": 871214,
+        "info": "population"
+    },
+    "c-teresina": {
+        "nom": {
+            "fr": "Teresina",
+            "en": "Teresina"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -42.80194,
+        "lat": -5.08917,
+        "x": 762.6593573460525,
+        "y": 524.7812776841274,
+        "val": 871126,
+        "info": "population"
+    },
+    "c-ankang": {
+        "nom": {
+            "fr": "Ankang",
+            "en": "Ankang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.01722,
+        "lat": 32.68,
+        "x": 1559.3188169160728,
+        "y": 249.22005106807413,
+        "val": 870126,
+        "info": "population"
+    },
+    "c-jalandhar": {
+        "nom": {
+            "fr": "Jalandhar",
+            "en": "Jalandhar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.57917,
+        "lat": 31.32556,
+        "x": 1390.3321478640964,
+        "y": 258.4977839537614,
+        "val": 868929,
+        "info": "population"
+    },
+    "c-rotterdam": {
+        "nom": {
+            "fr": "Rotterdam",
+            "en": "Rotterdam"
+        },
+        "pays": "NL",
+        "capitale": false,
+        "lon": 4.47917,
+        "lat": 51.9225,
+        "x": 1020.2008445873508,
+        "y": 127.77897860645231,
+        "val": 868135,
+        "info": "population"
+    },
+    "c-langfang": {
+        "nom": {
+            "fr": "Langfang",
+            "en": "Langfang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.71471,
+        "lat": 39.52079,
+        "x": 1576.4086385460057,
+        "y": 203.62922367204357,
+        "val": 868066,
+        "info": "population"
+    },
+    "c-lhasa": {
+        "nom": {
+            "fr": "Lhassa",
+            "en": "Lhasa"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 91.1,
+        "lat": 29.65,
+        "x": 1474.150197378619,
+        "y": 270.0770508720369,
+        "val": 867900,
+        "info": "population"
+    },
+    "c-duque-de-caxias": {
+        "nom": {
+            "fr": "Duque de Caxias",
+            "en": "Duque de Caxias"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.31167,
+        "lat": -22.78556,
+        "x": 768.4013565650782,
+        "y": 654.8824522238815,
+        "val": 866347,
+        "info": "population"
+    },
+    "c-viana": {
+        "nom": {
+            "fr": "Viana",
+            "en": "Viana"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.37499,
+        "lat": -8.90553,
+        "x": 1073.8772216413654,
+        "y": 553.231011713243,
+        "val": 865863,
+        "info": "population"
+    },
+    "c-jiaozuo": {
+        "nom": {
+            "fr": "Jiaozuo",
+            "en": "Jiaozuo"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.23914,
+        "lat": 35.23925,
+        "x": 1573.292364236231,
+        "y": 231.90472750978302,
+        "val": 865413,
+        "info": "population"
+    },
+    "c-samarinda": {
+        "nom": {
+            "fr": "Samarinda",
+            "en": "Samarinda"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 117.14583,
+        "lat": -0.49167,
+        "x": 1650.7987203804278,
+        "y": 490.39691243319237,
+        "val": 865306,
+        "info": "population"
+    },
+    "c-benxi": {
+        "nom": {
+            "fr": "Benxi",
+            "en": "Benxi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 123.765,
+        "lat": 41.28861,
+        "x": 1604.4246427407934,
+        "y": 192.2326096405239,
+        "val": 865215,
+        "info": "population"
+    },
+    "c-wan-county": {
+        "nom": {
+            "fr": "Wanxian",
+            "en": "Wan County"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 108.37407,
+        "lat": 30.81601,
+        "x": 1561.0508926449347,
+        "y": 262.0074729716846,
+        "val": 859662,
+        "info": "population"
+    },
+    "c-guang-an": {
+        "nom": {
+            "fr": "Guang'an",
+            "en": "Guang'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.63696,
+        "lat": 30.47413,
+        "x": 1552.9363178040505,
+        "y": 264.36804810750834,
+        "val": 858159,
+        "info": "population"
+    },
+    "c-johor-bahru": {
+        "nom": {
+            "fr": "Johor Bahru",
+            "en": "Johor Bahru"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 103.7578,
+        "lat": 1.4655,
+        "x": 1576.3421540555346,
+        "y": 475.7488968877585,
+        "val": 858118,
+        "info": "population"
+    },
+    "c-arif-wala": {
+        "nom": {
+            "fr": "Arifwala",
+            "en": "Arif Wala"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.06574,
+        "lat": 30.29058,
+        "x": 1379.1826110013685,
+        "y": 265.6372898624896,
+        "val": 854462,
+        "info": "population"
+    },
+    "c-pasig": {
+        "nom": {
+            "fr": "Pasig",
+            "en": "Pasig"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.0614,
+        "lat": 14.58691,
+        "x": 1662.1826396640718,
+        "y": 378.15852414609225,
+        "val": 853050,
+        "info": "population"
+    },
+    "c-cheongju": {
+        "nom": {
+            "fr": "Cheongju",
+            "en": "Cheongju"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 127.48972,
+        "lat": 36.63722,
+        "x": 1640.4564199026067,
+        "y": 222.57286457338614,
+        "val": 852147,
+        "info": "population"
+    },
+    "c-kanayannur": {
+        "nom": {
+            "fr": "Kanayannur",
+            "en": "Kanayannur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.26667,
+        "lat": 9.96667,
+        "x": 1420.645801712046,
+        "y": 412.3172191321647,
+        "val": 851406,
+        "info": "population"
+    },
+    "c-tegucigalpa": {
+        "nom": {
+            "fr": "Tegucigalpa",
+            "en": "Tegucigalpa"
+        },
+        "pays": "HN",
+        "capitale": true,
+        "lon": -87.20681,
+        "lat": 14.0818,
+        "x": 522.4880052753397,
+        "y": 381.8767986370643,
+        "val": 850848,
+        "info": "population"
+    },
+    "c-bucheon": {
+        "nom": {
+            "fr": "Bucheon",
+            "en": "Bucheon"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.78306,
+        "lat": 37.49889,
+        "x": 1633.7647517278485,
+        "y": 216.8679868503682,
+        "val": 850731,
+        "info": "population"
+    },
+    "c-thanh-hoa": {
+        "nom": {
+            "fr": "Thanh Hóa",
+            "en": "Thanh Hóa"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 105.76667,
+        "lat": 19.8,
+        "x": 1570.9258218504833,
+        "y": 340.0758878362623,
+        "val": 850000,
+        "info": "population"
+    },
+    "c-torino": {
+        "nom": {
+            "fr": "Turin",
+            "en": "Torino"
+        },
+        "pays": "IT",
+        "capitale": false,
+        "lon": 7.68682,
+        "lat": 45.07049,
+        "x": 1036.5812804045365,
+        "y": 168.4581705101,
+        "val": 847287,
+        "info": "population"
+    },
+    "c-al-ain": {
+        "nom": {
+            "fr": "Al-Aïn",
+            "en": "Al Ain"
+        },
+        "pays": "AE",
+        "capitale": false,
+        "lon": 55.76056,
+        "lat": 24.19167,
+        "x": 1296.7010249458147,
+        "y": 308.4991741270632,
+        "val": 846747,
+        "info": "population"
+    },
+    "c-libreville": {
+        "nom": {
+            "fr": "Libreville",
+            "en": "Libreville"
+        },
+        "pays": "GA",
+        "capitale": true,
+        "lon": 9.45356,
+        "lat": 0.39241,
+        "x": 1052.5191893862757,
+        "y": 483.77994962513384,
+        "val": 846090,
+        "info": "population"
+    },
+    "c-saratov": {
+        "nom": {
+            "fr": "Saratov",
+            "en": "Saratov"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 45.9901,
+        "lat": 51.54048,
+        "x": 1208.0849405930555,
+        "y": 129.95689284788062,
+        "val": 844858,
+        "info": "population"
+    },
+    "c-ulan-bator": {
+        "nom": {
+            "fr": "Ulan Bator",
+            "en": "Ulan Bator"
+        },
+        "pays": "MN",
+        "capitale": true,
+        "lon": 106.88324,
+        "lat": 47.90771,
+        "x": 1498.0017257516815,
+        "y": 151.2140538191963,
+        "val": 844818,
+        "info": "population"
+    },
+    "c-weihai": {
+        "nom": {
+            "fr": "Weihai",
+            "en": "Weihai"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.11356,
+        "lat": 37.50914,
+        "x": 1610.386414148686,
+        "y": 216.80034582011706,
+        "val": 844310,
+        "info": "population"
+    },
+    "c-takeo": {
+        "nom": {
+            "fr": "Takeo",
+            "en": "Takeo"
+        },
+        "pays": "KH",
+        "capitale": false,
+        "lon": 104.78498,
+        "lat": 10.99081,
+        "x": 1577.0311569914497,
+        "y": 404.719211704292,
+        "val": 843931,
+        "info": "population"
+    },
+    "c-nova-iguacu": {
+        "nom": {
+            "fr": "Nova Iguaçu",
+            "en": "Nova Iguaçu"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.45111,
+        "lat": -22.75917,
+        "x": 767.6349413368318,
+        "y": 654.6932438841516,
+        "val": 843046,
+        "info": "population"
+    },
+    "c-cochabamba": {
+        "nom": {
+            "fr": "Cochabamba",
+            "en": "Cochabamba"
+        },
+        "pays": "BO",
+        "capitale": false,
+        "lon": -66.15995,
+        "lat": -17.38195,
+        "x": 640.4897944560984,
+        "y": 615.7647775103301,
+        "val": 841276,
+        "info": "population"
+    },
+    "c-ahvaz": {
+        "nom": {
+            "fr": "Ahvaz",
+            "en": "Ahvaz"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 48.6842,
+        "lat": 31.31901,
+        "x": 1251.4396642200552,
+        "y": 258.54283321513464,
+        "val": 841145,
+        "info": "population"
+    },
+    "c-vientiane": {
+        "nom": {
+            "fr": "Vientiane",
+            "en": "Vientiane"
+        },
+        "pays": "LA",
+        "capitale": true,
+        "lon": 102.6,
+        "lat": 17.96667,
+        "x": 1556.6742743465907,
+        "y": 353.4028202431457,
+        "val": 840940,
+        "info": "population"
+    },
+    "c-sao-bernardo-do-campo": {
+        "nom": {
+            "fr": "São Bernardo do Campo",
+            "en": "São Bernardo do Campo"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -46.565,
+        "lat": -23.69389,
+        "x": 751.7871935808456,
+        "y": 661.382750154515,
+        "val": 840499,
+        "info": "population"
+    },
+    "c-shangyu-district": {
+        "nom": {
+            "fr": "Shangyu",
+            "en": "Shangyu District"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.87111,
+        "lat": 30.01556,
+        "x": 1628.0625920147354,
+        "y": 267.5414849592214,
+        "val": 839747,
+        "info": "population"
+    },
+    "c-xinyu": {
+        "nom": {
+            "fr": "Xinyu",
+            "en": "Xinyu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.93335,
+        "lat": 27.80429,
+        "x": 1603.0040347802878,
+        "y": 282.95483348030973,
+        "val": 839488,
+        "info": "population"
+    },
+    "c-pietermaritzburg": {
+        "nom": {
+            "fr": "Pietermaritzburg",
+            "en": "Pietermaritzburg"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 30.39278,
+        "lat": -29.61679,
+        "x": 1158.209538971476,
+        "y": 703.126300021431,
+        "val": 839327,
+        "info": "population"
+    },
+    "c-yibin": {
+        "nom": {
+            "fr": "Yibin",
+            "en": "Yibin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.63994,
+        "lat": 28.7593,
+        "x": 1546.767556692847,
+        "y": 276.2760671332776,
+        "val": 836340,
+        "info": "population"
+    },
+    "c-naucalpan-de-juarez": {
+        "nom": {
+            "fr": "Naucalpan de Juárez",
+            "en": "Naucalpan de Juárez"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.23963,
+        "lat": 19.47851,
+        "x": 463.8060419929492,
+        "y": 342.4072016559535,
+        "val": 834434,
+        "info": "population"
+    },
+    "c-kampung-baru-subang": {
+        "nom": {
+            "fr": "Kampung Baru Subang",
+            "en": "Kampung Baru Subang"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 101.53333,
+        "lat": 3.15,
+        "x": 1563.6668984577236,
+        "y": 463.1466431629853,
+        "val": 833571,
+        "info": "population"
+    },
+    "c-bouake": {
+        "nom": {
+            "fr": "Bouaké",
+            "en": "Bouaké"
+        },
+        "pays": "CI",
+        "capitale": false,
+        "lon": -5.03031,
+        "lat": 7.69385,
+        "x": 972.1740922561461,
+        "y": 429.22198286949765,
+        "val": 832371,
+        "info": "population"
+    },
+    "c-taicang": {
+        "nom": {
+            "fr": "Taicang",
+            "en": "Taicang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.09389,
+        "lat": 31.44778,
+        "x": 1625.0303210683187,
+        "y": 257.6575029491952,
+        "val": 831113,
+        "info": "population"
+    },
+    "c-san-francisco": {
+        "nom": {
+            "fr": "San Francisco",
+            "en": "San Francisco"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -122.41942,
+        "lat": 37.77493,
+        "x": 389.03369763399985,
+        "y": 215.04820475201365,
+        "val": 827526,
+        "info": "population"
+    },
+    "c-sakai": {
+        "nom": {
+            "fr": "Sakai",
+            "en": "Sakai"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 135.46653,
+        "lat": 34.58216,
+        "x": 1688.2447872695907,
+        "y": 236.32255113633448,
+        "val": 826161,
+        "info": "population"
+    },
+    "c-city-of-valencia": {
+        "nom": {
+            "fr": "ville de Valence",
+            "en": "City of Valencia"
+        },
+        "pays": "ES",
+        "capitale": false,
+        "lon": -0.37966,
+        "lat": 39.47391,
+        "x": 998.124464437225,
+        "y": 203.93376025416956,
+        "val": 824340,
+        "info": "population"
+    },
+    "c-jinshan": {
+        "nom": {
+            "fr": "Jinshan",
+            "en": "Jinshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.29373,
+        "lat": 30.83556,
+        "x": 1627.8783208178688,
+        "y": 261.87262543165014,
+        "val": 822776,
+        "info": "population"
+    },
+    "c-chenzhou": {
+        "nom": {
+            "fr": "Chenzhou",
+            "en": "Chenzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.03333,
+        "lat": 25.8,
+        "x": 1597.841570844652,
+        "y": 297.0744543587433,
+        "val": 822534,
+        "info": "population"
+    },
+    "c-joao-pessoa": {
+        "nom": {
+            "fr": "João Pessoa",
+            "en": "João Pessoa"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -34.86306,
+        "lat": -7.115,
+        "x": 807.0291901676309,
+        "y": 539.8984428838448,
+        "val": 817511,
+        "info": "population"
+    },
+    "c-bukavu": {
+        "nom": {
+            "fr": "Bukavu",
+            "en": "Bukavu"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 28.84281,
+        "lat": -2.49077,
+        "x": 1160.1655131673365,
+        "y": 505.3563624034416,
+        "val": 816811,
+        "info": "population"
+    },
+    "c-krakow": {
+        "nom": {
+            "fr": "Cracovie",
+            "en": "Kraków"
+        },
+        "pays": "PL",
+        "capitale": false,
+        "lon": 19.93658,
+        "lat": 50.06143,
+        "x": 1091.3164525231584,
+        "y": 138.49442200905804,
+        "val": 816614,
+        "info": "population"
+    },
+    "c-dandong": {
+        "nom": {
+            "fr": "Dandong",
+            "en": "Dandong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 124.39472,
+        "lat": 40.12917,
+        "x": 1612.0144868931225,
+        "y": 199.6878477143124,
+        "val": 815858,
+        "info": "population"
+    },
+    "c-barcelona-ve": {
+        "nom": {
+            "fr": "Barcelona",
+            "en": "Barcelona"
+        },
+        "pays": "VE",
+        "capitale": false,
+        "lon": -64.68769,
+        "lat": 10.1384,
+        "x": 643.307624174567,
+        "y": 411.04225818866,
+        "val": 815141,
+        "info": "population"
+    },
+    "c-bangui": {
+        "nom": {
+            "fr": "Bangui",
+            "en": "Bangui"
+        },
+        "pays": "CF",
+        "capitale": true,
+        "lon": 18.55496,
+        "lat": 4.36122,
+        "x": 1102.9404999178928,
+        "y": 454.0913937085071,
+        "val": 812407,
+        "info": "population"
+    },
+    "c-hermosillo": {
+        "nom": {
+            "fr": "Hermosillo",
+            "en": "Hermosillo"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -110.96677,
+        "lat": 29.08874,
+        "x": 421.00726304901775,
+        "y": 273.9798275116026,
+        "val": 812229,
+        "info": "population"
+    },
+    "c-bhayandar": {
+        "nom": {
+            "fr": "Bhayandar",
+            "en": "Bhayandar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.85107,
+        "lat": 19.30157,
+        "x": 1393.8158531539846,
+        "y": 343.69135357071895,
+        "val": 809378,
+        "info": "population"
+    },
+    "c-culiacan": {
+        "nom": {
+            "fr": "Culiacán",
+            "en": "Culiacán"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -107.39421,
+        "lat": 24.80209,
+        "x": 429.8328407407298,
+        "y": 304.15358869090824,
+        "val": 808416,
+        "info": "population"
+    },
+    "c-petaling-jaya": {
+        "nom": {
+            "fr": "Petaling Jaya",
+            "en": "Petaling Jaya"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 101.60671,
+        "lat": 3.10726,
+        "x": 1564.0852511948053,
+        "y": 463.4662864139007,
+        "val": 807879,
+        "info": "population"
+    },
+    "c-anqing": {
+        "nom": {
+            "fr": "Anqing",
+            "en": "Anqing"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.04723,
+        "lat": 30.51365,
+        "x": 1606.8049436155911,
+        "y": 264.09494045176257,
+        "val": 804493,
+        "info": "population"
+    },
+    "c-oran": {
+        "nom": {
+            "fr": "Oran",
+            "en": "Oran"
+        },
+        "pays": "DZ",
+        "capitale": false,
+        "lon": -0.63588,
+        "lat": 35.69906,
+        "x": 996.7888242829247,
+        "y": 228.82515140855935,
+        "val": 803329,
+        "info": "population"
+    },
+    "c-freetown": {
+        "nom": {
+            "fr": "Freetown",
+            "en": "Freetown"
+        },
+        "pays": "SL",
+        "capitale": true,
+        "lon": -13.2356,
+        "lat": 8.48714,
+        "x": 926.8538560427236,
+        "y": 423.3155306090312,
+        "val": 802639,
+        "info": "population"
+    },
+    "c-san-pedro-sula": {
+        "nom": {
+            "fr": "San Pedro Sula",
+            "en": "San Pedro Sula"
+        },
+        "pays": "HN",
+        "capitale": false,
+        "lon": -88.02588,
+        "lat": 15.50585,
+        "x": 519.4929159251251,
+        "y": 371.40557775796253,
+        "val": 801259,
+        "info": "population"
+    },
+    "c-narela": {
+        "nom": {
+            "fr": "Narela",
+            "en": "Narela"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.09288,
+        "lat": 28.85267,
+        "x": 1402.6643131656328,
+        "y": 275.6248612378338,
+        "val": 800000,
+        "info": "population"
+    },
+    "c-xingtai": {
+        "nom": {
+            "fr": "Xingtai",
+            "en": "Xingtai"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.49272,
+        "lat": 37.06217,
+        "x": 1573.7731316946458,
+        "y": 219.75481456039165,
+        "val": 798770,
+        "info": "population"
+    },
+    "c-niigata": {
+        "nom": {
+            "fr": "Niigata",
+            "en": "Niigata"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.04125,
+        "lat": 37.92259,
+        "x": 1693.3201440366238,
+        "y": 214.0763388905794,
+        "val": 797591,
+        "info": "population"
+    },
+    "c-muscat": {
+        "nom": {
+            "fr": "Mascate",
+            "en": "Muscat"
+        },
+        "pays": "OM",
+        "capitale": true,
+        "lon": 58.40778,
+        "lat": 23.58413,
+        "x": 1311.4607874413928,
+        "y": 312.83540704907705,
+        "val": 797000,
+        "info": "population"
+    },
+    "c-zarqa": {
+        "nom": {
+            "fr": "Zarka",
+            "en": "Zarqa"
+        },
+        "pays": "JO",
+        "capitale": false,
+        "lon": 36.08796,
+        "lat": 32.07275,
+        "x": 1185.7072511832957,
+        "y": 253.37025052748928,
+        "val": 792665,
+        "info": "population"
+    },
+    "c-cankaya": {
+        "nom": {
+            "fr": "Çankaya",
+            "en": "Çankaya"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 32.86268,
+        "lat": 39.9179,
+        "x": 1161.8964401080373,
+        "y": 201.05429006674547,
+        "val": 792189,
+        "info": "population"
+    },
+    "c-kucukcekmece": {
+        "nom": {
+            "fr": "Küçükçekmece",
+            "en": "Küçükçekmece"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.77123,
+        "lat": 40.99104,
+        "x": 1140.7790619307293,
+        "y": 194.13885622307208,
+        "val": 792030,
+        "info": "population"
+    },
+    "c-hamamatsu": {
+        "nom": {
+            "fr": "Hamamatsu",
+            "en": "Hamamatsu"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 137.73333,
+        "lat": 34.7,
+        "x": 1699.3228311719004,
+        "y": 235.5288234472143,
+        "val": 791707,
+        "info": "population"
+    },
+    "c-kolwezi": {
+        "nom": {
+            "fr": "Kolwezi",
+            "en": "Kolwezi"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 25.46674,
+        "lat": -10.71484,
+        "x": 1140.3019987825428,
+        "y": 566.6686498787047,
+        "val": 790248,
+        "info": "population"
+    },
+    "c-vinh": {
+        "nom": {
+            "fr": "Vinh",
+            "en": "Vinh"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 105.69232,
+        "lat": 18.67337,
+        "x": 1572.356607222604,
+        "y": 348.2564803451393,
+        "val": 790000,
+        "info": "population"
+    },
+    "c-thiruvananthapuram": {
+        "nom": {
+            "fr": "Trivandrum",
+            "en": "Thiruvananthapuram"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.94924,
+        "lat": 8.4855,
+        "x": 1425.2585165844725,
+        "y": 423.327734864892,
+        "val": 788271,
+        "info": "population"
+    },
+    "c-zhaotong": {
+        "nom": {
+            "fr": "Zhaotong",
+            "en": "Zhaotong"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 103.71667,
+        "lat": 27.31667,
+        "x": 1545.2570183244966,
+        "y": 286.37740134929373,
+        "val": 787845,
+        "info": "population"
+    },
+    "c-panzhihua": {
+        "nom": {
+            "fr": "Panzhihua",
+            "en": "Panzhihua"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 101.71276,
+        "lat": 26.58509,
+        "x": 1536.3090890491521,
+        "y": 291.52762840245043,
+        "val": 787177,
+        "info": "population"
+    },
+    "c-chuzhou": {
+        "nom": {
+            "fr": "Chuzhou",
+            "en": "Chuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.29778,
+        "lat": 32.32194,
+        "x": 1608.011777946048,
+        "y": 251.66531492602547,
+        "val": 782671,
+        "info": "population"
+    },
+    "c-seattle": {
+        "nom": {
+            "fr": "Seattle",
+            "en": "Seattle"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -122.33207,
+        "lat": 47.60621,
+        "x": 428.69260183800793,
+        "y": 153.0208349779462,
+        "val": 780995,
+        "info": "population"
+    },
+    "c-port-said": {
+        "nom": {
+            "fr": "Port-Saïd",
+            "en": "Port Said"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 32.3019,
+        "lat": 31.26531,
+        "x": 1166.8724979737965,
+        "y": 258.9122335206905,
+        "val": 780515,
+        "info": "population"
+    },
+    "c-cucuta": {
+        "nom": {
+            "fr": "Cúcuta",
+            "en": "Cúcuta"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -72.5049,
+        "lat": 7.90745,
+        "x": 599.0258603074841,
+        "y": 427.6310261325274,
+        "val": 777106,
+        "info": "population"
+    },
+    "c-homs": {
+        "nom": {
+            "fr": "Homs",
+            "en": "Homs"
+        },
+        "pays": "SY",
+        "capitale": false,
+        "lon": 36.72559,
+        "lat": 34.72405,
+        "x": 1186.445432240485,
+        "y": 235.36690885017867,
+        "val": 775404,
+        "info": "population"
+    },
+    "c-xuanzhou": {
+        "nom": {
+            "fr": "Xuancheng",
+            "en": "Xuanzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.75528,
+        "lat": 30.9525,
+        "x": 1614.4008380954592,
+        "y": 261.06633949077434,
+        "val": 774332,
+        "info": "population"
+    },
+    "c-ibb": {
+        "nom": {
+            "fr": "Ibb",
+            "en": "Ibb"
+        },
+        "pays": "YE",
+        "capitale": false,
+        "lon": 44.18333,
+        "lat": 13.96667,
+        "x": 1241.988800445349,
+        "y": 382.72492045854915,
+        "val": 771514,
+        "info": "population"
+    },
+    "c-tasikmalaya": {
+        "nom": {
+            "fr": "Tasikmalaya",
+            "en": "Tasikmalaya"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 108.2207,
+        "lat": -7.3274,
+        "x": 1598.8792975504653,
+        "y": 541.481567112061,
+        "val": 770839,
+        "info": "population"
+    },
+    "c-nampula": {
+        "nom": {
+            "fr": "Nampula",
+            "en": "Nampula"
+        },
+        "pays": "MZ",
+        "capitale": false,
+        "lon": 39.2666,
+        "lat": -15.11646,
+        "x": 1214.5326798183085,
+        "y": 599.1687735747748,
+        "val": 770379,
+        "info": "population"
+    },
+    "c-bujumbura": {
+        "nom": {
+            "fr": "Bujumbura-Mairie",
+            "en": "Bujumbura"
+        },
+        "pays": "BI",
+        "capitale": false,
+        "lon": 29.36142,
+        "lat": -3.38193,
+        "x": 1162.9832844975917,
+        "y": 512.02174014027,
+        "val": 769317,
+        "info": "population"
+    },
+    "c-tyumen": {
+        "nom": {
+            "fr": "Tioumen",
+            "en": "Tyumen"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 65.52722,
+        "lat": 57.15222,
+        "x": 1281.9458196414134,
+        "y": 99.17274843747924,
+        "val": 768358,
+        "info": "population"
+    },
+    "c-erzurum": {
+        "nom": {
+            "fr": "Erzurum",
+            "en": "Erzurum"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 41.27694,
+        "lat": 39.90861,
+        "x": 1203.360687058471,
+        "y": 201.11443106010734,
+        "val": 767848,
+        "info": "population"
+    },
+    "c-anshun": {
+        "nom": {
+            "fr": "Anshun",
+            "en": "Anshun"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.93333,
+        "lat": 26.25,
+        "x": 1559.3059474059792,
+        "y": 293.8926277207464,
+        "val": 765313,
+        "info": "population"
+    },
+    "c-dodoma": {
+        "nom": {
+            "fr": "Dodoma",
+            "en": "Dodoma"
+        },
+        "pays": "TZ",
+        "capitale": true,
+        "lon": 35.73947,
+        "lat": -6.17221,
+        "x": 1198.0025737677784,
+        "y": 532.8668822502963,
+        "val": 765179,
+        "info": "population"
+    },
+    "c-rajshahi": {
+        "nom": {
+            "fr": "Râjshâhî",
+            "en": "Rajshahi"
+        },
+        "pays": "BD",
+        "capitale": false,
+        "lon": 88.60114,
+        "lat": 24.374,
+        "x": 1471.133501096245,
+        "y": 307.1999750570402,
+        "val": 763580,
+        "info": "population"
+    },
+    "c-dera-ismail-khan": {
+        "nom": {
+            "fr": "Dera Ismail Khan",
+            "en": "Dera Ismail Khan"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 70.9017,
+        "lat": 31.83129,
+        "x": 1365.2864344763232,
+        "y": 255.02475219041284,
+        "val": 763195,
+        "info": "population"
+    },
+    "c-sorocaba": {
+        "nom": {
+            "fr": "Sorocaba",
+            "en": "Sorocaba"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -47.45806,
+        "lat": -23.50167,
+        "x": 746.8555505894137,
+        "y": 660.0091562469688,
+        "val": 762172,
+        "info": "population"
+    },
+    "c-wuzhou": {
+        "nom": {
+            "fr": "Wuzhou",
+            "en": "Wuzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.28848,
+        "lat": 23.48054,
+        "x": 1593.6641006264829,
+        "y": 313.5758543759174,
+        "val": 761948,
+        "info": "population"
+    },
+    "c-ipoh": {
+        "nom": {
+            "fr": "Ipoh",
+            "en": "Ipoh"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 101.0829,
+        "lat": 4.5841,
+        "x": 1560.7133422497132,
+        "y": 452.4258800329649,
+        "val": 759952,
+        "info": "population"
+    },
+    "c-qinhuangdao": {
+        "nom": {
+            "fr": "Qinhuangdao",
+            "en": "Qinhuangdao"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.58936,
+        "lat": 39.94104,
+        "x": 1589.0661968311688,
+        "y": 200.90450815830593,
+        "val": 759718,
+        "info": "population"
+    },
+    "c-benghazi": {
+        "nom": {
+            "fr": "Benghazi",
+            "en": "Benghazi"
+        },
+        "pays": "LY",
+        "capitale": false,
+        "lon": 20.06859,
+        "lat": 32.11486,
+        "x": 1103.2509249140558,
+        "y": 253.08195643730838,
+        "val": 757490,
+        "info": "population"
+    },
+    "c-uberlandia": {
+        "nom": {
+            "fr": "Uberlândia",
+            "en": "Uberlândia"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -48.27722,
+        "lat": -18.91861,
+        "x": 738.742000961237,
+        "y": 626.9607183019014,
+        "val": 754954,
+        "info": "population"
+    },
+    "c-aligarh": {
+        "nom": {
+            "fr": "Aligarh",
+            "en": "Aligarh"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.07464,
+        "lat": 27.88145,
+        "x": 1409.4902829861378,
+        "y": 282.4140152349927,
+        "val": 753207,
+        "info": "population"
+    },
+    "c-shaoyang": {
+        "nom": {
+            "fr": "Shaoyang",
+            "en": "Shaoyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.46214,
+        "lat": 27.23818,
+        "x": 1586.1650797237685,
+        "y": 286.9290868706149,
+        "val": 753194,
+        "info": "population"
+    },
+    "c-malatya": {
+        "nom": {
+            "fr": "Malatya",
+            "en": "Malatya"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 38.31667,
+        "lat": 38.35018,
+        "x": 1190.5800434326516,
+        "y": 211.26829122491648,
+        "val": 750491,
+        "info": "population"
+    },
+    "c-winnipeg": {
+        "nom": {
+            "fr": "Winnipeg",
+            "en": "Winnipeg"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -97.14704,
+        "lat": 49.8844,
+        "x": 554.3922898296373,
+        "y": 139.52728943589688,
+        "val": 749607,
+        "info": "population"
+    },
+    "c-ota": {
+        "nom": {
+            "fr": "Ōta",
+            "en": "Ōta"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.71605,
+        "lat": 35.56126,
+        "x": 1706.0959633606826,
+        "y": 229.74702920883107,
+        "val": 748081,
+        "info": "population"
+    },
+    "c-andijan": {
+        "nom": {
+            "fr": "Andijan",
+            "en": "Andijan"
+        },
+        "pays": "UZ",
+        "capitale": false,
+        "lon": 72.35067,
+        "lat": 40.78338,
+        "x": 1354.4875563370017,
+        "y": 195.4720758540306,
+        "val": 747800,
+        "info": "population"
+    },
+    "c-bareilly": {
+        "nom": {
+            "fr": "Bareli",
+            "en": "Bareilly"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 79.43167,
+        "lat": 28.36678,
+        "x": 1415.751417331286,
+        "y": 279.0171545771426,
+        "val": 745435,
+        "info": "population"
+    },
+    "c-burayda": {
+        "nom": {
+            "fr": "Buraydah",
+            "en": "Burayda"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 43.97497,
+        "lat": 26.32599,
+        "x": 1232.1091044585328,
+        "y": 293.35597875709175,
+        "val": 745353,
+        "info": "population"
+    },
+    "c-hegang": {
+        "nom": {
+            "fr": "Hegang",
+            "en": "Hegang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 130.29033,
+        "lat": 47.34727,
+        "x": 1609.6795643029686,
+        "y": 154.5775573660593,
+        "val": 743307,
+        "info": "population"
+    },
+    "c-morelia": {
+        "nom": {
+            "fr": "Morelia",
+            "en": "Morelia"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -101.18443,
+        "lat": 19.70078,
+        "x": 453.65049212891176,
+        "y": 340.7951247950658,
+        "val": 743275,
+        "info": "population"
+    },
+    "c-riga": {
+        "nom": {
+            "fr": "Riga",
+            "en": "Riga"
+        },
+        "pays": "LV",
+        "capitale": true,
+        "lon": 24.10589,
+        "lat": 56.946,
+        "x": 1103.9235408684156,
+        "y": 100.25566397857085,
+        "val": 742572,
+        "info": "population"
+    },
+    "c-zhuanghe": {
+        "nom": {
+            "fr": "Zhuanghe",
+            "en": "Zhuanghe"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.99111,
+        "lat": 39.70083,
+        "x": 1606.729007329794,
+        "y": 202.46076101136532,
+        "val": 742496,
+        "info": "population"
+    },
+    "c-amsterdam": {
+        "nom": {
+            "fr": "Amsterdam",
+            "en": "Amsterdam"
+        },
+        "pays": "NL",
+        "capitale": true,
+        "lon": 4.88969,
+        "lat": 52.37403,
+        "x": 1021.9673563241714,
+        "y": 125.21953622408671,
+        "val": 741636,
+        "info": "population"
+    },
+    "c-cagayan-de-oro": {
+        "nom": {
+            "fr": "Cagayán de Oro",
+            "en": "Cagayan de Oro"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 124.64722,
+        "lat": 8.48222,
+        "x": 1688.8632974640072,
+        "y": 423.35214345857923,
+        "val": 741617,
+        "info": "population"
+    },
+    "c-ma-anshan": {
+        "nom": {
+            "fr": "Ma'anshan",
+            "en": "Ma'anshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.51008,
+        "lat": 31.68579,
+        "x": 1610.9950502771871,
+        "y": 256.022886114029,
+        "val": 741531,
+        "info": "population"
+    },
+    "c-shah-alam": {
+        "nom": {
+            "fr": "Shah Alam",
+            "en": "Shah Alam"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 101.53281,
+        "lat": 3.08507,
+        "x": 1563.680621601779,
+        "y": 463.6322433161449,
+        "val": 740750,
+        "info": "population"
+    },
+    "c-bagc-lar": {
+        "nom": {
+            "fr": "Bağcılar",
+            "en": "Bağcılar"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.85671,
+        "lat": 41.03903,
+        "x": 1141.153681739915,
+        "y": 193.8310935631642,
+        "val": 740069,
+        "info": "population"
+    },
+    "c-shizuishan": {
+        "nom": {
+            "fr": "Shizuishan",
+            "en": "Shizuishan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.3892,
+        "lat": 38.98082,
+        "x": 1527.1552010769756,
+        "y": 207.14398380808433,
+        "val": 739400,
+        "info": "population"
+    },
+    "c-kumamoto": {
+        "nom": {
+            "fr": "Kumamoto",
+            "en": "Kumamoto"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 130.69181,
+        "lat": 32.80589,
+        "x": 1670.0996399845703,
+        "y": 248.36160928602587,
+        "val": 738907,
+        "info": "population"
+    },
+    "c-oyo": {
+        "nom": {
+            "fr": "Oyo",
+            "en": "Oyo"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.93235,
+        "lat": 7.85367,
+        "x": 1021.7484359340344,
+        "y": 428.03155547681047,
+        "val": 736072,
+        "info": "population"
+    },
+    "c-serang": {
+        "nom": {
+            "fr": "Serang",
+            "en": "Serang"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 106.15417,
+        "lat": -6.11528,
+        "x": 1588.1416389459396,
+        "y": 532.4420643997049,
+        "val": 735651,
+        "info": "population"
+    },
+    "c-torreon": {
+        "nom": {
+            "fr": "Torreón",
+            "en": "Torreón"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -103.41898,
+        "lat": 25.54389,
+        "x": 452.4702527051353,
+        "y": 298.8882709155897,
+        "val": 735340,
+        "info": "population"
+    },
+    "c-deyang": {
+        "nom": {
+            "fr": "Deyang",
+            "en": "Deyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.38198,
+        "lat": 31.13019,
+        "x": 1539.5857620568217,
+        "y": 259.84223140907164,
+        "val": 735070,
+        "info": "population"
+    },
+    "c-abeokuta": {
+        "nom": {
+            "fr": "Abeokuta",
+            "en": "Abeokuta"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.34509,
+        "lat": 7.15571,
+        "x": 1018.5146507520313,
+        "y": 433.23204567032315,
+        "val": 735000,
+        "info": "population"
+    },
+    "c-al-hudaydah": {
+        "nom": {
+            "fr": "Al Hudaydah",
+            "en": "Al Hudaydah"
+        },
+        "pays": "YE",
+        "capitale": false,
+        "lon": 42.95452,
+        "lat": 14.79781,
+        "x": 1234.84604560666,
+        "y": 376.60734593079053,
+        "val": 734699,
+        "info": "population"
+    },
+    "c-yangquan": {
+        "nom": {
+            "fr": "Yangquan",
+            "en": "Yangquan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.56333,
+        "lat": 37.8575,
+        "x": 1566.4930285372307,
+        "y": 214.50461108862737,
+        "val": 731228,
+        "info": "population"
+    },
+    "c-akure": {
+        "nom": {
+            "fr": "Akure",
+            "en": "Akure"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 5.19312,
+        "lat": 7.25256,
+        "x": 1028.7403385841226,
+        "y": 432.51015939344506,
+        "val": 730000,
+        "info": "population"
+    },
+    "c-denver": {
+        "nom": {
+            "fr": "Denver",
+            "en": "Denver"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -104.9847,
+        "lat": 39.73915,
+        "x": 482.2218241909404,
+        "y": 202.21228804547638,
+        "val": 729019,
+        "info": "population"
+    },
+    "c-osasco": {
+        "nom": {
+            "fr": "Osasco",
+            "en": "Osasco"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -46.79167,
+        "lat": -23.5325,
+        "x": 750.4371064691364,
+        "y": 660.2295386823664,
+        "val": 728615,
+        "info": "population"
+    },
+    "c-kikolo": {
+        "nom": {
+            "fr": "Kikolo",
+            "en": "Kikolo"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.33384,
+        "lat": -8.7815,
+        "x": 1073.6617254514401,
+        "y": 552.308487448515,
+        "val": 728205,
+        "info": "population"
+    },
+    "c-maianga": {
+        "nom": {
+            "fr": "Maianga",
+            "en": "Maianga"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.23698,
+        "lat": -8.84693,
+        "x": 1073.1204723146284,
+        "y": 552.7951703610249,
+        "val": 727681,
+        "info": "population"
+    },
+    "c-sao-jose-dos-campos": {
+        "nom": {
+            "fr": "São José dos Campos",
+            "en": "São José dos Campos"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -45.88694,
+        "lat": -23.17944,
+        "x": 754.9614048522743,
+        "y": 657.7041024171897,
+        "val": 727078,
+        "info": "population"
+    },
+    "c-aihara": {
+        "nom": {
+            "fr": "Aihara",
+            "en": "Aihara"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.31667,
+        "lat": 35.6,
+        "x": 1703.9280961891825,
+        "y": 229.48776971065956,
+        "val": 725493,
+        "info": "population"
+    },
+    "c-evaton": {
+        "nom": {
+            "fr": "Evaton",
+            "en": "Evaton"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 27.85,
+        "lat": -26.53333,
+        "x": 1146.87726168371,
+        "y": 681.5412543624352,
+        "val": 725468,
+        "info": "population"
+    },
+    "c-valenzuela": {
+        "nom": {
+            "fr": "Valenzuela",
+            "en": "Valenzuela"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 120.9667,
+        "lat": 14.7,
+        "x": 1661.5036891220352,
+        "y": 377.32664415953246,
+        "val": 725173,
+        "info": "population"
+    },
+    "c-muzaffarabad": {
+        "nom": {
+            "fr": "Muzaffarabad",
+            "en": "Muzaffarabad"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.47082,
+        "lat": 34.37002,
+        "x": 1373.6916228018695,
+        "y": 237.7530332617167,
+        "val": 725000,
+        "info": "population"
+    },
+    "c-okayama": {
+        "nom": {
+            "fr": "Okayama",
+            "en": "Okayama"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 133.93333,
+        "lat": 34.65,
+        "x": 1680.2099416769197,
+        "y": 235.8655284046333,
+        "val": 724691,
+        "info": "population"
+    },
+    "c-san-luis-potosi": {
+        "nom": {
+            "fr": "San Luis Potosí",
+            "en": "San Luis Potosí"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -100.97135,
+        "lat": 22.15234,
+        "x": 458.93576528731285,
+        "y": 323.0968632090658,
+        "val": 722772,
+        "info": "population"
+    },
+    "c-aguascalientes": {
+        "nom": {
+            "fr": "Aguascalientes",
+            "en": "Aguascalientes"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -102.2843,
+        "lat": 21.88262,
+        "x": 451.41601688532387,
+        "y": 325.036315732349,
+        "val": 722250,
+        "info": "population"
+    },
+    "c-general-santos": {
+        "nom": {
+            "fr": "General Santos",
+            "en": "General Santos"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 125.17167,
+        "lat": 6.11278,
+        "x": 1693.508650275649,
+        "y": 441.01054219106067,
+        "val": 722059,
+        "info": "population"
+    },
+    "c-zhumadian": {
+        "nom": {
+            "fr": "Zhumadian",
+            "en": "Zhumadian"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.02586,
+        "lat": 32.98385,
+        "x": 1584.1253247443328,
+        "y": 247.14925388860627,
+        "val": 721670,
+        "info": "population"
+    },
+    "c-moradabad": {
+        "nom": {
+            "fr": "Moradabad",
+            "en": "Moradabad"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.77684,
+        "lat": 28.83893,
+        "x": 1411.4844439827107,
+        "y": 275.7206703707765,
+        "val": 721139,
+        "info": "population"
+    },
+    "c-sagamihara": {
+        "nom": {
+            "fr": "Sagamihara",
+            "en": "Sagamihara"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.24167,
+        "lat": 35.56707,
+        "x": 1703.676148121669,
+        "y": 229.7081424922523,
+        "val": 720780,
+        "info": "population"
+    },
+    "c-mississauga": {
+        "nom": {
+            "fr": "Mississauga",
+            "en": "Mississauga"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -79.6583,
+        "lat": 43.5789,
+        "x": 616.9013153643335,
+        "y": 177.73200593630787,
+        "val": 717961,
+        "info": "population"
+    },
+    "c-namangan": {
+        "nom": {
+            "fr": "Namangan",
+            "en": "Namangan"
+        },
+        "pays": "UZ",
+        "capitale": false,
+        "lon": 71.67257,
+        "lat": 40.9983,
+        "x": 1350.6810666339638,
+        "y": 194.09228913649144,
+        "val": 713220,
+        "info": "population"
+    },
+    "c-zaporizhzhia": {
+        "nom": {
+            "fr": "Zaporijjia",
+            "en": "Zaporizhzhia"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 35.11714,
+        "lat": 47.85167,
+        "x": 1163.6923406462074,
+        "y": 151.5494061806226,
+        "val": 710052,
+        "info": "population"
+    },
+    "c-zanzibar-city": {
+        "nom": {
+            "fr": "Zanzibar",
+            "en": "Zanzibar City"
+        },
+        "pays": "TZ",
+        "capitale": false,
+        "lon": 39.19793,
+        "lat": -6.16394,
+        "x": 1217.1646287293684,
+        "y": 532.8051720888539,
+        "val": 709809,
+        "info": "population"
+    },
+    "c-saltillo": {
+        "nom": {
+            "fr": "Saltillo",
+            "en": "Saltillo"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -100.97963,
+        "lat": 25.42595,
+        "x": 465.1441299282518,
+        "y": 299.7242500403878,
+        "val": 709671,
+        "info": "population"
+    },
+    "c-latakia": {
+        "nom": {
+            "fr": "Lattaquié",
+            "en": "Latakia"
+        },
+        "pays": "SY",
+        "capitale": false,
+        "lon": 35.79088,
+        "lat": 35.53125,
+        "x": 1180.9094128262434,
+        "y": 229.94791331025016,
+        "val": 709000,
+        "info": "population"
+    },
+    "c-warangal": {
+        "nom": {
+            "fr": "Varangal",
+            "en": "Warangal"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 79.58333,
+        "lat": 18,
+        "x": 1431.7550931811556,
+        "y": 353.1598545076055,
+        "val": 704570,
+        "info": "population"
+    },
+    "c-paranaque-city": {
+        "nom": {
+            "fr": "Paranaque City",
+            "en": "Paranaque City"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.01749,
+        "lat": 14.48156,
+        "x": 1662.091361687645,
+        "y": 378.93367250551125,
+        "val": 703245,
+        "info": "population"
+    },
+    "c-tolyatti": {
+        "nom": {
+            "fr": "Togliatti",
+            "en": "Tolyatti"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 49.3461,
+        "lat": 53.5303,
+        "x": 1219.4732284486538,
+        "y": 118.73971680753465,
+        "val": 702879,
+        "info": "population"
+    },
+    "c-santo-domingo-oeste": {
+        "nom": {
+            "fr": "Santo Domingo Oeste",
+            "en": "Santo Domingo Oeste"
+        },
+        "pays": "DO",
+        "capitale": false,
+        "lon": -70,
+        "lat": 18.5,
+        "x": 620.7477981693391,
+        "y": 349.5179594859973,
+        "val": 701269,
+        "info": "population"
+    },
+    "c-battagram": {
+        "nom": {
+            "fr": "Battagram",
+            "en": "Battagram"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.02329,
+        "lat": 34.67719,
+        "x": 1370.811194978245,
+        "y": 235.68241415656064,
+        "val": 700000,
+        "info": "population"
+    },
+    "c-santo-domingo-este": {
+        "nom": {
+            "fr": "Santo Domingo Este",
+            "en": "Santo Domingo Este"
+        },
+        "pays": "DO",
+        "capitale": false,
+        "lon": -69.84757,
+        "lat": 18.48511,
+        "x": 621.558250951512,
+        "y": 349.62633426124296,
+        "val": 700000,
+        "info": "population"
+    },
+    "c-suez": {
+        "nom": {
+            "fr": "Suez",
+            "en": "Suez"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 32.52627,
+        "lat": 29.97371,
+        "x": 1169.0430269811566,
+        "y": 267.83150285575266,
+        "val": 699541,
+        "info": "population"
+    },
+    "c-changzhi-cn": {
+        "nom": {
+            "fr": "Changzhi",
+            "en": "Changzhi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.73861,
+        "lat": 35.20889,
+        "x": 1565.788765558615,
+        "y": 232.1084100025125,
+        "val": 699514,
+        "info": "population"
+    },
+    "c-ribeirao-preto": {
+        "nom": {
+            "fr": "Ribeirão Preto",
+            "en": "Ribeirão Preto"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -47.81028,
+        "lat": -21.1775,
+        "x": 742.9989821276495,
+        "y": 643.3181651298231,
+        "val": 698642,
+        "info": "population"
+    },
+    "c-agadir": {
+        "nom": {
+            "fr": "Agadir",
+            "en": "Agadir"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -9.59815,
+        "lat": 30.42018,
+        "x": 950.2190601983904,
+        "y": 264.7409743943637,
+        "val": 698310,
+        "info": "population"
+    },
+    "c-sarajevo": {
+        "nom": {
+            "fr": "Sarajevo",
+            "en": "Sarajevo"
+        },
+        "pays": "BA",
+        "capitale": true,
+        "lon": 18.35644,
+        "lat": 43.84864,
+        "x": 1088.1161406173946,
+        "y": 176.04472788678152,
+        "val": 696731,
+        "info": "population"
+    },
+    "c-balikpapan": {
+        "nom": {
+            "fr": "Balikpapan",
+            "en": "Balikpapan"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 116.82887,
+        "lat": -1.26753,
+        "x": 1648.973411489529,
+        "y": 496.20354518287195,
+        "val": 695287,
+        "info": "population"
+    },
+    "c-changning": {
+        "nom": {
+            "fr": "Changning",
+            "en": "Changning"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.42105,
+        "lat": 31.21739,
+        "x": 1627.407223529256,
+        "y": 259.2419713314378,
+        "val": 694900,
+        "info": "population"
+    },
+    "c-bauchi": {
+        "nom": {
+            "fr": "Bauchi",
+            "en": "Bauchi"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 9.84388,
+        "lat": 10.31032,
+        "x": 1054.2658850046746,
+        "y": 409.76624602746585,
+        "val": 693700,
+        "info": "population"
+    },
+    "c-shizuoka": {
+        "nom": {
+            "fr": "Shizuoka",
+            "en": "Shizuoka"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 138.38333,
+        "lat": 34.98333,
+        "x": 1701.5580287808639,
+        "y": 233.62300465983787,
+        "val": 693389,
+        "info": "population"
+    },
+    "c-tunis": {
+        "nom": {
+            "fr": "Tunis",
+            "en": "Tunis"
+        },
+        "pays": "TN",
+        "capitale": true,
+        "lon": 10.16579,
+        "lat": 36.81897,
+        "x": 1051.016099267291,
+        "y": 221.3665107687849,
+        "val": 693210,
+        "info": "population"
+    },
+    "c-zhangjiakou": {
+        "nom": {
+            "fr": "Zhangjiakou",
+            "en": "Zhangjiakou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.87139,
+        "lat": 40.78341,
+        "x": 1562.8209181330544,
+        "y": 195.47188307425483,
+        "val": 692602,
+        "info": "population"
+    },
+    "c-washington-d-c": {
+        "nom": {
+            "fr": "Washington",
+            "en": "Washington, D.C."
+        },
+        "pays": "US",
+        "capitale": true,
+        "lon": -77.03637,
+        "lat": 38.89511,
+        "x": 618.0885864294623,
+        "y": 207.70330001689433,
+        "val": 689545,
+        "info": "population"
+    },
+    "c-nashville": {
+        "nom": {
+            "fr": "Nashville",
+            "en": "Nashville"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -86.78444,
+        "lat": 36.16589,
+        "x": 562.8733866780996,
+        "y": 225.70874113459223,
+        "val": 689447,
+        "info": "population"
+    },
+    "c-fuxin": {
+        "nom": {
+            "fr": "Fuxin",
+            "en": "Fuxin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.65889,
+        "lat": 42.01556,
+        "x": 1591.3138654901313,
+        "y": 187.59688310443744,
+        "val": 689050,
+        "info": "population"
+    },
+    "c-ta-if": {
+        "nom": {
+            "fr": "Taëf",
+            "en": "Ta'if"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 40.41583,
+        "lat": 21.27028,
+        "x": 1217.1891343409511,
+        "y": 329.44667545812484,
+        "val": 688693,
+        "info": "population"
+    },
+    "c-changsha-kaiping": {
+        "nom": {
+            "fr": "sous-district de Changsha",
+            "en": "Changsha (Kaiping)"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.68492,
+        "lat": 22.38124,
+        "x": 1603.3748080966611,
+        "y": 321.4524935460379,
+        "val": 688242,
+        "info": "population"
+    },
+    "c-huangshi": {
+        "nom": {
+            "fr": "Huangshi",
+            "en": "Huangshi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.04814,
+        "lat": 30.24706,
+        "x": 1597.1740866722957,
+        "y": 265.9384209951975,
+        "val": 688090,
+        "info": "population"
+    },
+    "c-liaoyang": {
+        "nom": {
+            "fr": "Liaoyang",
+            "en": "Liaoyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 123.17306,
+        "lat": 41.27194,
+        "x": 1601.5988908437303,
+        "y": 192.339266479373,
+        "val": 687890,
+        "info": "population"
+    },
+    "c-hlaingthaya": {
+        "nom": {
+            "fr": "Hlaingthaya",
+            "en": "Hlaingthaya"
+        },
+        "pays": "MM",
+        "capitale": false,
+        "lon": 96.06667,
+        "lat": 16.85,
+        "x": 1522.723170585285,
+        "y": 361.556791435682,
+        "val": 687867,
+        "info": "population"
+    },
+    "c-beira": {
+        "nom": {
+            "fr": "Beira",
+            "en": "Beira"
+        },
+        "pays": "MZ",
+        "capitale": false,
+        "lon": 34.83889,
+        "lat": -19.84361,
+        "x": 1188.0353795667802,
+        "y": 633.6741123725093,
+        "val": 687764,
+        "info": "population"
+    },
+    "c-hongkou": {
+        "nom": {
+            "fr": "Hongkou",
+            "en": "Hongkou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.48917,
+        "lat": 31.25,
+        "x": 1627.6620306644265,
+        "y": 259.0175716938817,
+        "val": 687500,
+        "info": "population"
+    },
+    "c-zaragoza": {
+        "nom": {
+            "fr": "Ville de Saragosse",
+            "en": "Zaragoza"
+        },
+        "pays": "ES",
+        "capitale": false,
+        "lon": -0.87734,
+        "lat": 41.65606,
+        "x": 995.7256398721145,
+        "y": 189.88562084642626,
+        "val": 686986,
+        "info": "population"
+    },
+    "c-seville-city": {
+        "nom": {
+            "fr": "Sevilla",
+            "en": "Seville city"
+        },
+        "pays": "ES",
+        "capitale": false,
+        "lon": -5.97317,
+        "lat": 37.38283,
+        "x": 970.1211230725805,
+        "y": 217.63424740854003,
+        "val": 686741,
+        "info": "population"
+    },
+    "c-baicheng-subdistrict": {
+        "nom": {
+            "fr": "Baise",
+            "en": "Baicheng Subdistrict"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.62684,
+        "lat": 23.89013,
+        "x": 1567.9740934413269,
+        "y": 310.6500029482845,
+        "val": 686078,
+        "info": "population"
+    },
+    "c-pontianak": {
+        "nom": {
+            "fr": "Pontianak",
+            "en": "Pontianak"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 109.325,
+        "lat": -0.03194,
+        "x": 1607.3610660314025,
+        "y": 486.95603398266604,
+        "val": 686019,
+        "info": "population"
+    },
+    "c-situbondo": {
+        "nom": {
+            "fr": "Situbondo",
+            "en": "Situbondo"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 114.00976,
+        "lat": -7.70623,
+        "x": 1630.653168811411,
+        "y": 544.304189426383,
+        "val": 685967,
+        "info": "population"
+    },
+    "c-agege": {
+        "nom": {
+            "fr": "Agege",
+            "en": "Agege"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.33337,
+        "lat": 6.61563,
+        "x": 1018.4597897874231,
+        "y": 437.25905510865937,
+        "val": 683600,
+        "info": "population"
+    },
+    "c-binzhou": {
+        "nom": {
+            "fr": "Binzhou",
+            "en": "Binzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 118.01667,
+        "lat": 37.36667,
+        "x": 1590.3959944491708,
+        "y": 217.74099352460075,
+        "val": 682717,
+        "info": "population"
+    },
+    "c-oklahoma-city": {
+        "nom": {
+            "fr": "Oklahoma City",
+            "en": "Oklahoma City"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -97.51643,
+        "lat": 35.46756,
+        "x": 506.9195313743039,
+        "y": 230.37438774746272,
+        "val": 681054,
+        "info": "population"
+    },
+    "c-yuncheng": {
+        "nom": {
+            "fr": "Yuncheng",
+            "en": "Yuncheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.99278,
+        "lat": 35.02306,
+        "x": 1562.5766325066807,
+        "y": 233.35605481565162,
+        "val": 680036,
+        "info": "population"
+    },
+    "c-dezhou": {
+        "nom": {
+            "fr": "Dezhou",
+            "en": "Dezhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.36706,
+        "lat": 37.44661,
+        "x": 1581.873820918863,
+        "y": 217.21307080284095,
+        "val": 679535,
+        "info": "population"
+    },
+    "c-dushanbe": {
+        "nom": {
+            "fr": "Dushanbe",
+            "en": "Dushanbe"
+        },
+        "pays": "TJ",
+        "capitale": true,
+        "lon": 68.77905,
+        "lat": 38.53575,
+        "x": 1341.7148635741194,
+        "y": 210.05254353015846,
+        "val": 679400,
+        "info": "population"
+    },
+    "c-cotonou": {
+        "nom": {
+            "fr": "Cotonou",
+            "en": "Cotonou"
+        },
+        "pays": "BJ",
+        "capitale": false,
+        "lon": 2.41833,
+        "lat": 6.36536,
+        "x": 1013.3955835880545,
+        "y": 439.12594155662964,
+        "val": 679012,
+        "info": "population"
+    },
+    "c-el-paso": {
+        "nom": {
+            "fr": "El Paso",
+            "en": "El Paso"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -106.48693,
+        "lat": 31.75872,
+        "x": 451.1852588212023,
+        "y": 255.52247598348757,
+        "val": 678815,
+        "info": "population"
+    },
+    "c-gorakhpur": {
+        "nom": {
+            "fr": "Gorakhpur",
+            "en": "Gorakhpur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 83.36889,
+        "lat": 26.76628,
+        "x": 1439.2668681237483,
+        "y": 290.2503858098755,
+        "val": 674246,
+        "info": "population"
+    },
+    "c-guadalupe": {
+        "nom": {
+            "fr": "Guadalupe",
+            "en": "Guadalupe"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -100.25907,
+        "lat": 25.67663,
+        "x": 469.47001159642184,
+        "y": 297.947919212859,
+        "val": 673616,
+        "info": "population"
+    },
+    "c-wroc-aw": {
+        "nom": {
+            "fr": "Wrocław",
+            "en": "Wrocław"
+        },
+        "pays": "PL",
+        "capitale": false,
+        "lon": 17.03006,
+        "lat": 51.10286,
+        "x": 1077.3368021790732,
+        "y": 132.46566395130657,
+        "val": 672545,
+        "info": "population"
+    },
+    "c-denpasar": {
+        "nom": {
+            "fr": "Denpasar",
+            "en": "Denpasar"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 115.21667,
+        "lat": -8.65,
+        "x": 1636.6117403216367,
+        "y": 551.3302253255596,
+        "val": 670210,
+        "info": "population"
+    },
+    "c-guntur": {
+        "nom": {
+            "fr": "Guntur",
+            "en": "Guntur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 80.45729,
+        "lat": 16.29974,
+        "x": 1438.3771446208382,
+        "y": 365.5843250365275,
+        "val": 670073,
+        "info": "population"
+    },
+    "c-katsina": {
+        "nom": {
+            "fr": "Katsina",
+            "en": "Katsina"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.60177,
+        "lat": 12.99082,
+        "x": 1041.714742139139,
+        "y": 389.92245492083924,
+        "val": 670000,
+        "info": "population"
+    },
+    "c-sanmenxia": {
+        "nom": {
+            "fr": "Sanmenxia",
+            "en": "Sanmenxia"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 111.19287,
+        "lat": 34.78081,
+        "x": 1564.323708339595,
+        "y": 234.9848813710913,
+        "val": 669307,
+        "info": "population"
+    },
+    "c-e-zhou": {
+        "nom": {
+            "fr": "E’zhou",
+            "en": "E’zhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.88655,
+        "lat": 30.39607,
+        "x": 1595.9269585011693,
+        "y": 264.9076700600108,
+        "val": 668727,
+        "info": "population"
+    },
+    "c-camama": {
+        "nom": {
+            "fr": "Camama",
+            "en": "Camama"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.26518,
+        "lat": -8.93611,
+        "x": 1073.2677634353136,
+        "y": 553.4584379428732,
+        "val": 667094,
+        "info": "population"
+    },
+    "c-tabuk": {
+        "nom": {
+            "fr": "Tabuk",
+            "en": "Tabuk"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 36.57151,
+        "lat": 28.3998,
+        "x": 1191.3910133851427,
+        "y": 278.7863511096667,
+        "val": 667000,
+        "info": "population"
+    },
+    "c-kitwe": {
+        "nom": {
+            "fr": "Kitwe",
+            "en": "Kitwe"
+        },
+        "pays": "ZM",
+        "capitale": false,
+        "lon": 28.21323,
+        "lat": -12.80243,
+        "x": 1154.875361671213,
+        "y": 582.1202421980495,
+        "val": 665961,
+        "info": "population"
+    },
+    "c-bulawayo": {
+        "nom": {
+            "fr": "Bulawayo",
+            "en": "Bulawayo"
+        },
+        "pays": "ZW",
+        "capitale": false,
+        "lon": 28.58333,
+        "lat": -20.15,
+        "x": 1154.1323978903556,
+        "y": 635.8932636090921,
+        "val": 665952,
+        "info": "population"
+    },
+    "c-mudanjiang": {
+        "nom": {
+            "fr": "Mudanjiang",
+            "en": "Mudanjiang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 129.62594,
+        "lat": 44.54804,
+        "x": 1619.1907790935606,
+        "y": 171.69068836215382,
+        "val": 665915,
+        "info": "population"
+    },
+    "c-aracaju": {
+        "nom": {
+            "fr": "Aracaju",
+            "en": "Aracaju"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -37.07167,
+        "lat": -10.91111,
+        "x": 795.8272243966004,
+        "y": 568.1239316794376,
+        "val": 664908,
+        "info": "population"
+    },
+    "c-joinville": {
+        "nom": {
+            "fr": "Joinville",
+            "en": "Joinville"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -48.84556,
+        "lat": -26.30444,
+        "x": 742.1609585413805,
+        "y": 679.925803144394,
+        "val": 664500,
+        "info": "population"
+    },
+    "c-athens": {
+        "nom": {
+            "fr": "Athènes",
+            "en": "Athens"
+        },
+        "pays": "GR",
+        "capitale": true,
+        "lon": 23.72784,
+        "lat": 37.98376,
+        "x": 1118.2746807321378,
+        "y": 213.67405491931873,
+        "val": 664046,
+        "info": "population"
+    },
+    "c-zagreb": {
+        "nom": {
+            "fr": "Zagreb",
+            "en": "Zagreb"
+        },
+        "pays": "HR",
+        "capitale": true,
+        "lon": 15.97798,
+        "lat": 45.81444,
+        "x": 1075.6289766653656,
+        "y": 163.88520739101563,
+        "val": 663592,
+        "info": "population"
+    },
+    "c-leshan": {
+        "nom": {
+            "fr": "Leshan",
+            "en": "Leshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 103.76386,
+        "lat": 29.56227,
+        "x": 1540.2743770329523,
+        "y": 270.68631094452485,
+        "val": 662814,
+        "info": "population"
+    },
+    "c-santo-andre": {
+        "nom": {
+            "fr": "Santo André",
+            "en": "Santo André"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -46.53833,
+        "lat": -23.66389,
+        "x": 751.9030646838247,
+        "y": 661.1684431882995,
+        "val": 662373,
+        "info": "population"
+    },
+    "c-vancouver": {
+        "nom": {
+            "fr": "Vancouver",
+            "en": "Vancouver"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -123.11934,
+        "lat": 49.24966,
+        "x": 432.3666397563146,
+        "y": 143.24951181433522,
+        "val": 662248,
+        "info": "population"
+    },
+    "c-rizhao": {
+        "nom": {
+            "fr": "Rizhao",
+            "en": "Rizhao"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.52908,
+        "lat": 35.41414,
+        "x": 1604.5610793156038,
+        "y": 230.73223936474784,
+        "val": 661943,
+        "info": "population"
+    },
+    "c-helsinki": {
+        "nom": {
+            "fr": "Helsinki",
+            "en": "Helsinki"
+        },
+        "pays": "FI",
+        "capitale": true,
+        "lon": 24.93545,
+        "lat": 60.16952,
+        "x": 1104.186796083133,
+        "y": 83.78929547563075,
+        "val": 658864,
+        "info": "population"
+    },
+    "c-cheonan": {
+        "nom": {
+            "fr": "Cheonan",
+            "en": "Cheonan"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 127.1522,
+        "lat": 36.8065,
+        "x": 1638.1471468076234,
+        "y": 221.44922809521012,
+        "val": 658831,
+        "info": "population"
+    },
+    "c-acapulco": {
+        "nom": {
+            "fr": "Acapulco",
+            "en": "Acapulco"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.90891,
+        "lat": 16.84942,
+        "x": 456.3694419762902,
+        "y": 361.56103341541206,
+        "val": 658609,
+        "info": "population"
+    },
+    "c-dongcun": {
+        "nom": {
+            "fr": "Dongcun",
+            "en": "Dongcun"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.15972,
+        "lat": 36.77667,
+        "x": 1608.175520149012,
+        "y": 221.6471304394447,
+        "val": 658000,
+        "info": "population"
+    },
+    "c-banjarmasin": {
+        "nom": {
+            "fr": "Banjarmasin",
+            "en": "Banjarmasin"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 114.59075,
+        "lat": -3.31987,
+        "x": 1636.1048698745863,
+        "y": 511.55766003838437,
+        "val": 657663,
+        "info": "population"
+    },
+    "c-pondicherry": {
+        "nom": {
+            "fr": "Pondichéry",
+            "en": "Pondicherry"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 79.82979,
+        "lat": 11.93381,
+        "x": 1438.9126540482923,
+        "y": 397.73539395549415,
+        "val": 657209,
+        "info": "population"
+    },
+    "c-suining": {
+        "nom": {
+            "fr": "Suining",
+            "en": "Suining"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.57332,
+        "lat": 30.50802,
+        "x": 1547.3353092746518,
+        "y": 264.13384350837435,
+        "val": 656760,
+        "info": "population"
+    },
+    "c-brampton": {
+        "nom": {
+            "fr": "Brampton",
+            "en": "Brampton"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -79.76633,
+        "lat": 43.68341,
+        "x": 616.6591617029574,
+        "y": 177.07774841520927,
+        "val": 656480,
+        "info": "population"
+    },
+    "c-huangpu": {
+        "nom": {
+            "fr": "Huangpu",
+            "en": "Huangpu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.4781,
+        "lat": 31.2378,
+        "x": 1627.6412042884458,
+        "y": 259.10151871966093,
+        "val": 656200,
+        "info": "population"
+    },
+    "c-golfe": {
+        "nom": {
+            "fr": "Golfe",
+            "en": "Golfe"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.26173,
+        "lat": -8.86639,
+        "x": 1073.2553465071287,
+        "y": 552.939909437839,
+        "val": 655796,
+        "info": "population"
+    },
+    "c-puyang": {
+        "nom": {
+            "fr": "Puyang",
+            "en": "Puyang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.04363,
+        "lat": 35.75641,
+        "x": 1580.7835906415726,
+        "y": 228.44174482852452,
+        "val": 655674,
+        "info": "population"
+    },
+    "c-soacha": {
+        "nom": {
+            "fr": "Soacha",
+            "en": "Soacha"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -74.21682,
+        "lat": 4.57937,
+        "x": 588.3132305610922,
+        "y": 452.46122309390773,
+        "val": 655025,
+        "info": "population"
+    },
+    "c-boston": {
+        "nom": {
+            "fr": "Boston",
+            "en": "Boston"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -71.05977,
+        "lat": 42.35843,
+        "x": 655.406510733412,
+        "y": 185.4209829992131,
+        "val": 653833,
+        "info": "population"
+    },
+    "c-tlalnepantla": {
+        "nom": {
+            "fr": "Tlalnepantla",
+            "en": "Tlalnepantla"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.19538,
+        "lat": 19.54005,
+        "x": 464.14035242020975,
+        "y": 341.96074649441783,
+        "val": 653410,
+        "info": "population"
+    },
+    "c-portland": {
+        "nom": {
+            "fr": "Portland",
+            "en": "Portland"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -122.67621,
+        "lat": 45.52345,
+        "x": 418.09826014779446,
+        "y": 165.66964205729005,
+        "val": 652503,
+        "info": "population"
+    },
+    "c-calumbo": {
+        "nom": {
+            "fr": "Calumbo",
+            "en": "Calumbo"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.41936,
+        "lat": -9.14692,
+        "x": 1074.098718284986,
+        "y": 555.0259767838589,
+        "val": 652270,
+        "info": "population"
+    },
+    "c-tlaquepaque": {
+        "nom": {
+            "fr": "Tlaquepaque",
+            "en": "Tlaquepaque"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -103.29342,
+        "lat": 20.64121,
+        "x": 443.82841645436395,
+        "y": 333.9877674966094,
+        "val": 650123,
+        "info": "population"
+    },
+    "c-frankfurt": {
+        "nom": {
+            "fr": "Francfort-sur-le-Main",
+            "en": "Frankfurt"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 8.68417,
+        "lat": 50.11552,
+        "x": 1039.7589840054275,
+        "y": 138.17930036072227,
+        "val": 650000,
+        "info": "population"
+    },
+    "c-macau": {
+        "nom": {
+            "fr": "Macao",
+            "en": "Macau"
+        },
+        "pays": "MO",
+        "capitale": true,
+        "lon": 113.54611,
+        "lat": 22.20056,
+        "x": 1608.3504729253784,
+        "y": 322.75034097922844,
+        "val": 649335,
+        "info": "population"
+    },
+    "c-palermo": {
+        "nom": {
+            "fr": "Palermo",
+            "en": "Palermo"
+        },
+        "pays": "IT",
+        "capitale": false,
+        "lon": 13.3636,
+        "lat": 38.1166,
+        "x": 1066.560416814412,
+        "y": 212.80108915844602,
+        "val": 648260,
+        "info": "population"
+    },
+    "c-izhevsk": {
+        "nom": {
+            "fr": "Ijevsk",
+            "en": "Izhevsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 53.19862,
+        "lat": 56.85225,
+        "x": 1229.5488064400472,
+        "y": 100.74925727708961,
+        "val": 648213,
+        "info": "population"
+    },
+    "c-colombo": {
+        "nom": {
+            "fr": "Colombo",
+            "en": "Colombo"
+        },
+        "pays": "LK",
+        "capitale": true,
+        "lon": 79.84868,
+        "lat": 6.93548,
+        "x": 1442.0523804317786,
+        "y": 434.8738605598252,
+        "val": 648034,
+        "info": "population"
+    },
+    "c-maturin": {
+        "nom": {
+            "fr": "Maturín",
+            "en": "Maturín"
+        },
+        "pays": "VE",
+        "capitale": false,
+        "lon": -63.18323,
+        "lat": 9.74569,
+        "x": 651.404449662193,
+        "y": 413.95834074861466,
+        "val": 647459,
+        "info": "population"
+    },
+    "c-amravati": {
+        "nom": {
+            "fr": "Amravati",
+            "en": "Amravati"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.75,
+        "lat": 20.93333,
+        "x": 1418.259033327259,
+        "y": 331.87776001972907,
+        "val": 647057,
+        "info": "population"
+    },
+    "c-lingyuan": {
+        "nom": {
+            "fr": "Lingyuan",
+            "en": "Lingyuan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.40111,
+        "lat": 41.24,
+        "x": 1583.2968258359724,
+        "y": 192.5436666291206,
+        "val": 646000,
+        "info": "population"
+    },
+    "c-detroit": {
+        "nom": {
+            "fr": "Détroit",
+            "en": "Detroit"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -83.04575,
+        "lat": 42.33143,
+        "x": 597.2096516649715,
+        "y": 185.5920803488172,
+        "val": 645705,
+        "info": "population"
+    },
+    "c-mingguang": {
+        "nom": {
+            "fr": "Mingguang",
+            "en": "Mingguang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.96378,
+        "lat": 32.78017,
+        "x": 1604.9167720579671,
+        "y": 248.53693883238248,
+        "val": 645000,
+        "info": "population"
+    },
+    "c-osogbo": {
+        "nom": {
+            "fr": "Osogbo",
+            "en": "Osogbo"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 4.55698,
+        "lat": 7.77104,
+        "x": 1025.2054173677864,
+        "y": 428.64699957975256,
+        "val": 645000,
+        "info": "population"
+    },
+    "c-bikaner": {
+        "nom": {
+            "fr": "Bîkâner",
+            "en": "Bikaner"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.31495,
+        "lat": 28.01762,
+        "x": 1384.305951648214,
+        "y": 281.4601057320456,
+        "val": 644406,
+        "info": "population"
+    },
+    "c-jaboatao-dos-guararapes": {
+        "nom": {
+            "fr": "Jaboatão dos Guararapes",
+            "en": "Jaboatão dos Guararapes"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -35.01472,
+        "lat": -8.11278,
+        "x": 806.4044249477939,
+        "y": 547.3318772048303,
+        "val": 644037,
+        "info": "population"
+    },
+    "c-hoji-ya-henda": {
+        "nom": {
+            "fr": "Hoji ya Henda",
+            "en": "Hoji ya Henda"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.2897,
+        "lat": -8.80523,
+        "x": 1073.4156406410336,
+        "y": 552.4850016951513,
+        "val": 642050,
+        "info": "population"
+    },
+    "c-las-vegas": {
+        "nom": {
+            "fr": "Las Vegas",
+            "en": "Las Vegas"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -115.13722,
+        "lat": 36.17497,
+        "x": 420.09199076060486,
+        "y": 225.64822870916396,
+        "val": 641903,
+        "info": "population"
+    },
+    "c-hwaseong": {
+        "nom": {
+            "fr": "Hwaseong",
+            "en": "Hwaseong"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.8169,
+        "lat": 37.20682,
+        "x": 1635.0065814542213,
+        "y": 218.79759423088723,
+        "val": 640890,
+        "info": "population"
+    },
+    "c-gold-coast": {
+        "nom": {
+            "fr": "Gold Coast",
+            "en": "Gold Coast"
+        },
+        "pays": "AU",
+        "capitale": false,
+        "lon": 153.43088,
+        "lat": -28.00029,
+        "x": 1804.3204496465205,
+        "y": 691.8524799213416,
+        "val": 640778,
+        "info": "population"
+    },
+    "c-odz": {
+        "nom": {
+            "fr": "Łódź",
+            "en": "Łódź"
+        },
+        "pays": "PL",
+        "capitale": false,
+        "lon": 19.47395,
+        "lat": 51.77058,
+        "x": 1087.9398967871284,
+        "y": 128.64372004000688,
+        "val": 639890,
+        "info": "population"
+    },
+    "c-jeonju": {
+        "nom": {
+            "fr": "Jeonju",
+            "en": "Jeonju"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 127.14796,
+        "lat": 35.82483,
+        "x": 1641.6485514292044,
+        "y": 227.98453403928136,
+        "val": 638421,
+        "info": "population"
+    },
+    "c-chongming": {
+        "nom": {
+            "fr": "Chongming",
+            "en": "Chongming"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 121.69621,
+        "lat": 31.61852,
+        "x": 1627.6249264043788,
+        "y": 256.48465268243115,
+        "val": 637921,
+        "info": "population"
+    },
+    "c-al-ahmadi": {
+        "nom": {
+            "fr": "Al Ahmadi",
+            "en": "Al Ahmadi"
+        },
+        "pays": "KW",
+        "capitale": false,
+        "lon": 48.08389,
+        "lat": 29.07694,
+        "x": 1250.9009396079605,
+        "y": 274.06200599782846,
+        "val": 637411,
+        "info": "population"
+    },
+    "c-tumebamba": {
+        "nom": {
+            "fr": "Cuenca",
+            "en": "Tumebamba"
+        },
+        "pays": "EC",
+        "capitale": false,
+        "lon": -78.9963,
+        "lat": -2.8953,
+        "x": 561.3992970447075,
+        "y": 508.382363054902,
+        "val": 636996,
+        "info": "population"
+    },
+    "c-chisinau": {
+        "nom": {
+            "fr": "Chișinău",
+            "en": "Chișinău"
+        },
+        "pays": "MD",
+        "capitale": true,
+        "lon": 28.85938,
+        "lat": 47.00902,
+        "x": 1135.3914982930412,
+        "y": 156.6179639443709,
+        "val": 635994,
+        "info": "population"
+    },
+    "c-likasi": {
+        "nom": {
+            "fr": "Likasi",
+            "en": "Likasi"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 26.7384,
+        "lat": -10.98303,
+        "x": 1147.2451761391749,
+        "y": 568.65707046545,
+        "val": 635768,
+        "info": "population"
+    },
+    "c-jambi": {
+        "nom": {
+            "fr": "Jambi",
+            "en": "Jambi"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 103.61667,
+        "lat": -1.6,
+        "x": 1575.540954012737,
+        "y": 498.69154631636934,
+        "val": 635101,
+        "info": "population"
+    },
+    "c-hebi": {
+        "nom": {
+            "fr": "Hebi",
+            "en": "Hebi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.28616,
+        "lat": 35.73231,
+        "x": 1577.0362054590912,
+        "y": 228.6028436225725,
+        "val": 634721,
+        "info": "population"
+    },
+    "c-cumilla": {
+        "nom": {
+            "fr": "Comilla",
+            "en": "Cumilla"
+        },
+        "pays": "BD",
+        "capitale": false,
+        "lon": 91.18503,
+        "lat": 23.46186,
+        "x": 1486.4548277819154,
+        "y": 313.7094098495121,
+        "val": 634654,
+        "info": "population"
+    },
+    "c-tshikapa": {
+        "nom": {
+            "fr": "Tshikapa",
+            "en": "Tshikapa"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 20.79995,
+        "lat": -6.41621,
+        "x": 1115.2093674166545,
+        "y": 534.6873634218367,
+        "val": 634529,
+        "info": "population"
+    },
+    "c-chunian": {
+        "nom": {
+            "fr": "Chunian",
+            "en": "Chunian"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.97908,
+        "lat": 30.96621,
+        "x": 1382.7188026818712,
+        "y": 260.9718463901126,
+        "val": 634236,
+        "info": "population"
+    },
+    "c-kochi": {
+        "nom": {
+            "fr": "Cochin",
+            "en": "Kochi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.26022,
+        "lat": 9.93988,
+        "x": 1420.6266198776552,
+        "y": 412.5161458816267,
+        "val": 633553,
+        "info": "population"
+    },
+    "c-memphis": {
+        "nom": {
+            "fr": "Memphis",
+            "en": "Memphis"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -90.04898,
+        "lat": 35.14953,
+        "x": 543.890230917776,
+        "y": 232.50677409175316,
+        "val": 633104,
+        "info": "population"
+    },
+    "c-jingmen": {
+        "nom": {
+            "fr": "Jingmen",
+            "en": "Jingmen"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.20472,
+        "lat": 31.03361,
+        "x": 1580.2887624683433,
+        "y": 260.50741576749704,
+        "val": 632954,
+        "info": "population"
+    },
+    "c-barnaul": {
+        "nom": {
+            "fr": "Barnaoul",
+            "en": "Barnaul"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 83.72786,
+        "lat": 53.36199,
+        "x": 1372.9420589663807,
+        "y": 119.67618931998607,
+        "val": 632372,
+        "info": "population"
+    },
+    "c-piura": {
+        "nom": {
+            "fr": "Piura",
+            "en": "Piura"
+        },
+        "pays": "PE",
+        "capitale": false,
+        "lon": -80.65715,
+        "lat": -5.18192,
+        "x": 552.779816299485,
+        "y": 525.4740177485639,
+        "val": 630000,
+        "info": "population"
+    },
+    "c-siping": {
+        "nom": {
+            "fr": "Siping",
+            "en": "Siping"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 124.37785,
+        "lat": 43.16143,
+        "x": 1599.886069880271,
+        "y": 180.35206361555572,
+        "val": 627957,
+        "info": "population"
+    },
+    "c-bhilai": {
+        "nom": {
+            "fr": "Bhilai",
+            "en": "Bhilai"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 81.4285,
+        "lat": 21.20919,
+        "x": 1437.6699102339812,
+        "y": 329.887218599904,
+        "val": 627734,
+        "info": "population"
+    },
+    "c-ndola": {
+        "nom": {
+            "fr": "Ndola",
+            "en": "Ndola"
+        },
+        "pays": "ZM",
+        "capitale": false,
+        "lon": 28.63659,
+        "lat": -12.95867,
+        "x": 1157.1530087171666,
+        "y": 583.2741083308775,
+        "val": 627503,
+        "info": "population"
+    },
+    "c-contagem": {
+        "nom": {
+            "fr": "Contagem",
+            "en": "Contagem"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -44.05361,
+        "lat": -19.93167,
+        "x": 762.2918230166179,
+        "y": 634.3121575998828,
+        "val": 627123,
+        "info": "population"
+    },
+    "c-ulyanovsk": {
+        "nom": {
+            "fr": "Oulianovsk",
+            "en": "Ulyanovsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 48.38657,
+        "lat": 54.32824,
+        "x": 1213.6855409208601,
+        "y": 114.33192093860032,
+        "val": 626540,
+        "info": "population"
+    },
+    "c-djibouti": {
+        "nom": {
+            "fr": "Djibouti",
+            "en": "Djibouti"
+        },
+        "pays": "DJ",
+        "capitale": true,
+        "lon": 43.14503,
+        "lat": 11.58901,
+        "x": 1237.3568454251965,
+        "y": 400.2875411358249,
+        "val": 626512,
+        "info": "population"
+    },
+    "c-glasgow": {
+        "nom": {
+            "fr": "Glasgow",
+            "en": "Glasgow"
+        },
+        "pays": "GB",
+        "capitale": false,
+        "lon": -4.25763,
+        "lat": 55.86515,
+        "x": 981.4585676526659,
+        "y": 105.99452434186145,
+        "val": 626410,
+        "info": "population"
+    },
+    "c-panshan": {
+        "nom": {
+            "fr": "Panshan",
+            "en": "Panshan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.04944,
+        "lat": 41.18806,
+        "x": 1596.4350359754017,
+        "y": 192.8761797840417,
+        "val": 625040,
+        "info": "population"
+    },
+    "c-louisville": {
+        "nom": {
+            "fr": "Louisville",
+            "en": "Louisville"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -85.75941,
+        "lat": 38.25424,
+        "x": 573.2047394840295,
+        "y": 211.8975300274917,
+        "val": 624444,
+        "info": "population"
+    },
+    "c-irkutsk": {
+        "nom": {
+            "fr": "Irkoutsk",
+            "en": "Irkutsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 104.29076,
+        "lat": 52.29566,
+        "x": 1468.8504406079692,
+        "y": 125.66261192128167,
+        "val": 623869,
+        "info": "population"
+    },
+    "c-ansan": {
+        "nom": {
+            "fr": "Ansan",
+            "en": "Ansan"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.82194,
+        "lat": 37.32361,
+        "x": 1634.6037917053086,
+        "y": 218.0254931112068,
+        "val": 623256,
+        "info": "population"
+    },
+    "c-mansoura": {
+        "nom": {
+            "fr": "Mansourah",
+            "en": "Mansoura"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 31.38069,
+        "lat": 31.03637,
+        "x": 1162.2892941164068,
+        "y": 260.48840139679555,
+        "val": 621953,
+        "info": "population"
+    },
+    "c-kermanshah": {
+        "nom": {
+            "fr": "Kermanchah",
+            "en": "Kermanshah"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 47.065,
+        "lat": 34.31417,
+        "x": 1239.4552384310582,
+        "y": 238.1299727287481,
+        "val": 621100,
+        "info": "population"
+    },
+    "c-jiaozhou": {
+        "nom": {
+            "fr": "Jiaozhou",
+            "en": "Jiaozhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 120.00333,
+        "lat": 36.28389,
+        "x": 1604.048901735775,
+        "y": 224.92265395465478,
+        "val": 619266,
+        "info": "population"
+    },
+    "c-dusseldorf": {
+        "nom": {
+            "fr": "Düsseldorf",
+            "en": "Düsseldorf"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 6.77927,
+        "lat": 51.22319,
+        "x": 1030.755042875566,
+        "y": 131.77437394164775,
+        "val": 618685,
+        "info": "population"
+    },
+    "c-suizhou": {
+        "nom": {
+            "fr": "Suizhou",
+            "en": "Suizhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.36306,
+        "lat": 31.71111,
+        "x": 1584.3874849945892,
+        "y": 255.8491279634158,
+        "val": 618582,
+        "info": "population"
+    },
+    "c-villa-nueva": {
+        "nom": {
+            "fr": "Villa Nueva",
+            "en": "Villa Nueva"
+        },
+        "pays": "GT",
+        "capitale": false,
+        "lon": -90.58544,
+        "lat": 14.52512,
+        "x": 504.44954769814444,
+        "y": 378.6131413704935,
+        "val": 618397,
+        "info": "population"
+    },
+    "c-khabarovsk": {
+        "nom": {
+            "fr": "Khabarovsk",
+            "en": "Khabarovsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 135.0971,
+        "lat": 48.46204,
+        "x": 1626.7491103647703,
+        "y": 147.90864488778152,
+        "val": 618150,
+        "info": "population"
+    },
+    "c-cuiaba": {
+        "nom": {
+            "fr": "Cuiabá",
+            "en": "Cuiabá"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -56.09667,
+        "lat": -15.59611,
+        "x": 693.8481879895551,
+        "y": 602.6908194658824,
+        "val": 618124,
+        "info": "population"
+    },
+    "c-arusha": {
+        "nom": {
+            "fr": "Arusha",
+            "en": "Arusha"
+        },
+        "pays": "TZ",
+        "capitale": false,
+        "lon": 36.68333,
+        "lat": -3.36667,
+        "x": 1203.6282451403063,
+        "y": 511.9076284143268,
+        "val": 617631,
+        "info": "population"
+    },
+    "c-feira-de-santana": {
+        "nom": {
+            "fr": "Feira de Santana",
+            "en": "Feira de Santana"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -38.96667,
+        "lat": -12.26667,
+        "x": 785.8834666283378,
+        "y": 578.1607069223136,
+        "val": 616272,
+        "info": "population"
+    },
+    "c-las-pinas": {
+        "nom": {
+            "fr": "Las Piñas",
+            "en": "Las Piñas"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 120.98278,
+        "lat": 14.45056,
+        "x": 1661.9450616898557,
+        "y": 379.16180261010027,
+        "val": 615549,
+        "info": "population"
+    },
+    "c-chizhou": {
+        "nom": {
+            "fr": "Chizhou",
+            "en": "Chizhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.47783,
+        "lat": 30.66134,
+        "x": 1608.6199843844443,
+        "y": 263.0748523342887,
+        "val": 615274,
+        "info": "population"
+    },
+    "c-coyoacan": {
+        "nom": {
+            "fr": "Coyoacán",
+            "en": "Coyoacán"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.16174,
+        "lat": 19.3467,
+        "x": 464.023978246567,
+        "y": 343.3637494695047,
+        "val": 614447,
+        "info": "population"
+    },
+    "c-stuttgart": {
+        "nom": {
+            "fr": "Stuttgart",
+            "en": "Stuttgart"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 9.17702,
+        "lat": 48.78232,
+        "x": 1042.4673556775979,
+        "y": 146.00870456674625,
+        "val": 612663,
+        "info": "population"
+    },
+    "c-ya-an": {
+        "nom": {
+            "fr": "Ya'an",
+            "en": "Ya'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 102.999,
+        "lat": 29.98521,
+        "x": 1535.2705210570232,
+        "y": 267.7518018831546,
+        "val": 612056,
+        "info": "population"
+    },
+    "c-cuttack": {
+        "nom": {
+            "fr": "Cuttack",
+            "en": "Cuttack"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 85.87927,
+        "lat": 20.46497,
+        "x": 1462.6555156986276,
+        "y": 335.26181396349114,
+        "val": 610189,
+        "info": "population"
+    },
+    "c-borivali": {
+        "nom": {
+            "fr": "Borivli",
+            "en": "Borivali"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.85976,
+        "lat": 19.23496,
+        "x": 1393.937621818946,
+        "y": 344.17497153420356,
+        "val": 609617,
+        "info": "population"
+    },
+    "c-chiclayo": {
+        "nom": {
+            "fr": "Chiclayo",
+            "en": "Chiclayo"
+        },
+        "pays": "PE",
+        "capitale": false,
+        "lon": -79.85495,
+        "lat": -6.77008,
+        "x": 557.8398346597914,
+        "y": 537.3267679980517,
+        "val": 609400,
+        "info": "population"
+    },
+    "c-yaroslavl": {
+        "nom": {
+            "fr": "Iaroslavl",
+            "en": "Yaroslavl"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 39.87368,
+        "lat": 57.62987,
+        "x": 1170.787591636414,
+        "y": 96.67955787831755,
+        "val": 608722,
+        "info": "population"
+    },
+    "c-gothenburg": {
+        "nom": {
+            "fr": "Göteborg",
+            "en": "Gothenburg"
+        },
+        "pays": "SE",
+        "capitale": false,
+        "lon": 11.96679,
+        "lat": 57.70716,
+        "x": 1051.2184746147652,
+        "y": 96.27812247665855,
+        "val": 608462,
+        "info": "population"
+    },
+    "c-kawaguchi": {
+        "nom": {
+            "fr": "Kawaguchi",
+            "en": "Kawaguchi"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.71072,
+        "lat": 35.80521,
+        "x": 1705.1225424463726,
+        "y": 228.11562039969033,
+        "val": 607373,
+        "info": "population"
+    },
+    "c-bukit-rahman-putra": {
+        "nom": {
+            "fr": "Bukit Rahman Putra",
+            "en": "Bukit Rahman Putra"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 101.5608,
+        "lat": 3.21727,
+        "x": 1563.8018213526689,
+        "y": 462.6435592538471,
+        "val": 607000,
+        "info": "population"
+    },
+    "c-jhang-sadar": {
+        "nom": {
+            "fr": "Jhang",
+            "en": "Jhang Sadar"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 72.31687,
+        "lat": 31.26981,
+        "x": 1373.5829354121217,
+        "y": 258.8812737333849,
+        "val": 606533,
+        "info": "population"
+    },
+    "c-ha-il": {
+        "nom": {
+            "fr": "Haïl",
+            "en": "Ha'il"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 41.69073,
+        "lat": 27.52188,
+        "x": 1218.990106679515,
+        "y": 284.93603953122187,
+        "val": 605930,
+        "info": "population"
+    },
+    "c-bhavnagar": {
+        "nom": {
+            "fr": "Bhavnagar",
+            "en": "Bhavnagar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.15331,
+        "lat": 21.76287,
+        "x": 1387.1320193115203,
+        "y": 325.8980236907314,
+        "val": 605882,
+        "info": "population"
+    },
+    "c-benoni": {
+        "nom": {
+            "fr": "Benoni",
+            "en": "Benoni"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 28.32078,
+        "lat": -26.18848,
+        "x": 1149.5640197612133,
+        "y": 679.1067231761365,
+        "val": 605344,
+        "info": "population"
+    },
+    "c-vladivostok": {
+        "nom": {
+            "fr": "Vladivostok",
+            "en": "Vladivostok"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 131.87353,
+        "lat": 43.10562,
+        "x": 1636.2809019598562,
+        "y": 180.70312405639658,
+        "val": 604901,
+        "info": "population"
+    },
+    "c-tuxtla-gutierrez": {
+        "nom": {
+            "fr": "Tuxtla Gutiérrez",
+            "en": "Tuxtla Gutiérrez"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -93.11578,
+        "lat": 16.75357,
+        "x": 493.2123911889757,
+        "y": 362.2621516829781,
+        "val": 604147,
+        "info": "population"
+    },
+    "c-kryvyi-rih": {
+        "nom": {
+            "fr": "Kryvyï Rih",
+            "en": "Kryvyi Rih"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 33.39404,
+        "lat": 47.90572,
+        "x": 1155.5954454472278,
+        "y": 151.22595857164544,
+        "val": 603904,
+        "info": "population"
+    },
+    "c-sanming": {
+        "nom": {
+            "fr": "Sanming",
+            "en": "Sanming"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.61861,
+        "lat": 26.24861,
+        "x": 1621.0051950455281,
+        "y": 293.9024458145959,
+        "val": 602166,
+        "info": "population"
+    },
+    "c-islamabad": {
+        "nom": {
+            "fr": "Islamabad",
+            "en": "Islamabad"
+        },
+        "pays": "PK",
+        "capitale": true,
+        "lon": 73.04329,
+        "lat": 33.72148,
+        "x": 1372.7766612057947,
+        "y": 242.13869134649687,
+        "val": 601600,
+        "info": "population"
+    },
+    "c-sangli": {
+        "nom": {
+            "fr": "Sangli",
+            "en": "Sangli"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 74.56417,
+        "lat": 16.85438,
+        "x": 1405.7181890681668,
+        "y": 361.5247573976568,
+        "val": 601214,
+        "info": "population"
+    },
+    "c-jamnagar": {
+        "nom": {
+            "fr": "Jamnagar",
+            "en": "Jamnagar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 70.06673,
+        "lat": 22.47292,
+        "x": 1375.0596479725139,
+        "y": 320.7942897075792,
+        "val": 600943,
+        "info": "population"
+    },
+    "c-lubango": {
+        "nom": {
+            "fr": "Lubango",
+            "en": "Lubango"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.4925,
+        "lat": -14.91717,
+        "x": 1073.7485739405854,
+        "y": 597.7041502502157,
+        "val": 600751,
+        "info": "population"
+    },
+    "c-pokhara": {
+        "nom": {
+            "fr": "Pokhara",
+            "en": "Pokhara"
+        },
+        "pays": "NP",
+        "capitale": false,
+        "lon": 83.96851,
+        "lat": 28.26689,
+        "x": 1439.6851063613258,
+        "y": 279.71560506753497,
+        "val": 600051,
+        "info": "population"
+    },
+    "c-shuangyashan": {
+        "nom": {
+            "fr": "Shuangyashan",
+            "en": "Shuangyashan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 131.13273,
+        "lat": 46.67686,
+        "x": 1616.7386352835101,
+        "y": 158.62914758581388,
+        "val": 600000,
+        "info": "population"
+    },
+    "c-borama": {
+        "nom": {
+            "fr": "Borama",
+            "en": "Borama"
+        },
+        "pays": "SO",
+        "capitale": false,
+        "lon": 43.18278,
+        "lat": 9.93611,
+        "x": 1238.183501877094,
+        "y": 412.54414036694794,
+        "val": 597842,
+        "info": "population"
+    },
+    "c-luancheng": {
+        "nom": {
+            "fr": "Luancheng",
+            "en": "Luancheng"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.64629,
+        "lat": 37.88452,
+        "x": 1571.804360907508,
+        "y": 214.32680173789862,
+        "val": 597130,
+        "info": "population"
+    },
+    "c-makhachkala": {
+        "nom": {
+            "fr": "Makhatchkala",
+            "en": "Makhachkala"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 47.50027,
+        "lat": 42.97782,
+        "x": 1229.3852188195074,
+        "y": 181.50772328927712,
+        "val": 596356,
+        "info": "population"
+    },
+    "c-anyang-si": {
+        "nom": {
+            "fr": "Anyang-si",
+            "en": "Anyang-si"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 126.92694,
+        "lat": 37.3925,
+        "x": 1634.8759402563182,
+        "y": 217.5703777048941,
+        "val": 595644,
+        "info": "population"
+    },
+    "c-huambo": {
+        "nom": {
+            "fr": "Huambo",
+            "en": "Huambo"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 15.73917,
+        "lat": -12.77611,
+        "x": 1086.4037873105513,
+        "y": 581.9258261081205,
+        "val": 595304,
+        "info": "population"
+    },
+    "c-samarkand": {
+        "nom": {
+            "fr": "Samarcande",
+            "en": "Samarkand"
+        },
+        "pays": "UZ",
+        "capitale": false,
+        "lon": 66.96445,
+        "lat": 39.65456,
+        "x": 1330.437960188774,
+        "y": 202.76088819532913,
+        "val": 595200,
+        "info": "population"
+    },
+    "c-mengzi": {
+        "nom": {
+            "fr": "Mengzi",
+            "en": "Mengzi"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 103.38212,
+        "lat": 23.36779,
+        "x": 1551.7051567950089,
+        "y": 314.38213186866915,
+        "val": 595100,
+        "info": "population"
+    },
+    "c-kagoshima": {
+        "nom": {
+            "fr": "Kagoshima",
+            "en": "Kagoshima"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 130.55,
+        "lat": 31.56667,
+        "x": 1673.45449275657,
+        "y": 256.8406964077595,
+        "val": 595049,
+        "info": "population"
+    },
+    "c-mukalla": {
+        "nom": {
+            "fr": "Al Mukalla",
+            "en": "Mukalla"
+        },
+        "pays": "YE",
+        "capitale": false,
+        "lon": 49.12424,
+        "lat": 14.54248,
+        "x": 1268.7257151078904,
+        "y": 378.4854091394905,
+        "val": 594951,
+        "info": "population"
+    },
+    "c-rasht": {
+        "nom": {
+            "fr": "Racht",
+            "en": "Rasht"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 49.58862,
+        "lat": 37.27611,
+        "x": 1248.204420997724,
+        "y": 218.33943493001414,
+        "val": 594590,
+        "info": "population"
+    },
+    "c-mar-del-plata": {
+        "nom": {
+            "fr": "Mar del Plata",
+            "en": "Mar del Plata"
+        },
+        "pays": "AR",
+        "capitale": false,
+        "lon": -57.5562,
+        "lat": -38.00042,
+        "x": 713.1314103053824,
+        "y": 759.8694272708815,
+        "val": 593337,
+        "info": "population"
+    },
+    "c-essen": {
+        "nom": {
+            "fr": "Essen",
+            "en": "Essen"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 7.01228,
+        "lat": 51.45657,
+        "x": 1031.7499006492192,
+        "y": 130.43678590451606,
+        "val": 593085,
+        "info": "population"
+    },
+    "c-el-mahalla-el-kubra": {
+        "nom": {
+            "fr": "El-Mahalla El-Koubra",
+            "en": "El Mahalla El Kubra"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 31.1669,
+        "lat": 30.97063,
+        "x": 1161.2335630325592,
+        "y": 260.94138412430124,
+        "val": 592573,
+        "info": "population"
+    },
+    "c-malaga-city": {
+        "nom": {
+            "fr": "Ville de Málaga",
+            "en": "Málaga City"
+        },
+        "pays": "ES",
+        "capitale": false,
+        "lon": -4.42034,
+        "lat": 36.72016,
+        "x": 977.8044545203097,
+        "y": 222.02215601848854,
+        "val": 592346,
+        "info": "population"
+    },
+    "c-sheikhupura": {
+        "nom": {
+            "fr": "Shekhupura",
+            "en": "Sheikhupura"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.98556,
+        "lat": 31.71287,
+        "x": 1381.3929160302814,
+        "y": 255.83705096156555,
+        "val": 591424,
+        "info": "population"
+    },
+    "c-yingkou": {
+        "nom": {
+            "fr": "Yingkou",
+            "en": "Yingkou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.23176,
+        "lat": 40.66472,
+        "x": 1599.33786297401,
+        "y": 196.2349753902132,
+        "val": 591159,
+        "info": "population"
+    },
+    "c-zhangzhou": {
+        "nom": {
+            "fr": "Zhangzhou",
+            "en": "Zhangzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.65556,
+        "lat": 24.51333,
+        "x": 1625.3110463886155,
+        "y": 306.2078544820717,
+        "val": 589831,
+        "info": "population"
+    },
+    "c-reynosa": {
+        "nom": {
+            "fr": "Reynosa",
+            "en": "Reynosa"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -98.28456,
+        "lat": 26.08005,
+        "x": 480.7316775256447,
+        "y": 295.09351976505855,
+        "val": 589466,
+        "info": "population"
+    },
+    "c-thuan-an": {
+        "nom": {
+            "fr": "Thuận An",
+            "en": "Thuận An"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 106.71428,
+        "lat": 10.9239,
+        "x": 1587.7184834961392,
+        "y": 405.21520259758455,
+        "val": 588616,
+        "info": "population"
+    },
+    "c-dortmund": {
+        "nom": {
+            "fr": "Dortmund",
+            "en": "Dortmund"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 7.466,
+        "lat": 51.51494,
+        "x": 1033.787630342065,
+        "y": 130.10290204013972,
+        "val": 588462,
+        "info": "population"
+    },
+    "c-baltimore": {
+        "nom": {
+            "fr": "Baltimore",
+            "en": "Baltimore"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -76.61219,
+        "lat": 39.29038,
+        "x": 621.105494997566,
+        "y": 205.12711346213854,
+        "val": 585708,
+        "info": "population"
+    },
+    "c-mukim-plentong": {
+        "nom": {
+            "fr": "Pelentong",
+            "en": "Mukim Plentong"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 103.824,
+        "lat": 1.5243,
+        "x": 1576.7024973263929,
+        "y": 475.3088797850474,
+        "val": 583640,
+        "info": "population"
+    },
+    "c-cimahi": {
+        "nom": {
+            "fr": "Cimahi",
+            "en": "Cimahi"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 107.5425,
+        "lat": -6.87222,
+        "x": 1595.4067849129938,
+        "y": 538.0884119597021,
+        "val": 581994,
+        "info": "population"
+    },
+    "c-londrina": {
+        "nom": {
+            "fr": "Londrina",
+            "en": "Londrina"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -51.16278,
+        "lat": -23.31028,
+        "x": 726.911979376912,
+        "y": 658.6404215601453,
+        "val": 581382,
+        "info": "population"
+    },
+    "c-bucaramanga": {
+        "nom": {
+            "fr": "Bucaramanga",
+            "en": "Bucaramanga"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -73.11895,
+        "lat": 7.125,
+        "x": 595.2829017447784,
+        "y": 433.4609641548643,
+        "val": 581130,
+        "info": "population"
+    },
+    "c-genoa": {
+        "nom": {
+            "fr": "Genoa",
+            "en": "Genoa"
+        },
+        "pays": "IT",
+        "capitale": false,
+        "lon": 8.94439,
+        "lat": 44.40478,
+        "x": 1042.7684711354889,
+        "y": 172.58006659908216,
+        "val": 580097,
+        "info": "population"
+    },
+    "c-hachioji-shi": {
+        "nom": {
+            "fr": "Hachiōji",
+            "en": "Hachiōji-shi"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.32389,
+        "lat": 35.65583,
+        "x": 1703.7488743006306,
+        "y": 229.11426276711057,
+        "val": 579355,
+        "info": "population"
+    },
+    "c-malacca-city": {
+        "nom": {
+            "fr": "Malacca",
+            "en": "Malacca City"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 102.2405,
+        "lat": 2.196,
+        "x": 1567.8035038332328,
+        "y": 470.2828630280017,
+        "val": 579000,
+        "info": "population"
+    },
+    "c-nha-trang": {
+        "nom": {
+            "fr": "Nha Trang",
+            "en": "Nha Trang"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 109.19432,
+        "lat": 12.24507,
+        "x": 1600.0311546210817,
+        "y": 395.4329688877883,
+        "val": 579000,
+        "info": "population"
+    },
+    "c-kerman": {
+        "nom": {
+            "fr": "Kerman",
+            "en": "Kerman"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 57.07879,
+        "lat": 30.28321,
+        "x": 1296.2266178586042,
+        "y": 265.6882804843649,
+        "val": 577514,
+        "info": "population"
+    },
+    "c-urmia": {
+        "nom": {
+            "fr": "Ourmia",
+            "en": "Urmia"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 45.07605,
+        "lat": 37.55274,
+        "x": 1225.2561310003248,
+        "y": 216.5126827223981,
+        "val": 577307,
+        "info": "population"
+    },
+    "c-bahcelievler": {
+        "nom": {
+            "fr": "Bahçelievler",
+            "en": "Bahçelievler"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.863,
+        "lat": 41.001,
+        "x": 1141.2190420897305,
+        "y": 194.07497155162775,
+        "val": 576799,
+        "info": "population"
+    },
+    "c-tanta": {
+        "nom": {
+            "fr": "Tanta",
+            "en": "Tanta"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 31.00192,
+        "lat": 30.78847,
+        "x": 1160.5171339810663,
+        "y": 262.19745775177535,
+        "val": 576648,
+        "info": "population"
+    },
+    "c-jammu": {
+        "nom": {
+            "fr": "Jammu",
+            "en": "Jammu"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 74.86167,
+        "lat": 32.73528,
+        "x": 1383.975897298601,
+        "y": 248.84301485583592,
+        "val": 576198,
+        "info": "population"
+    },
+    "c-iskandar-puteri": {
+        "nom": {
+            "fr": "Iskandar Puteri",
+            "en": "Iskandar Puteri"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 103.62322,
+        "lat": 1.39324,
+        "x": 1575.603255823583,
+        "y": 476.2896472337601,
+        "val": 575977,
+        "info": "population"
+    },
+    "c-calamba": {
+        "nom": {
+            "fr": "Calamba",
+            "en": "Calamba"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.16528,
+        "lat": 14.21167,
+        "x": 1663.276982550389,
+        "y": 380.92036334243363,
+        "val": 575046,
+        "info": "population"
+    },
+    "c-tlalpan": {
+        "nom": {
+            "fr": "Tlalpan",
+            "en": "Tlalpan"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.16206,
+        "lat": 19.29513,
+        "x": 463.94322938266555,
+        "y": 343.73810623476356,
+        "val": 574577,
+        "info": "population"
+    },
+    "c-herat": {
+        "nom": {
+            "fr": "Hérat",
+            "en": "Herat"
+        },
+        "pays": "AF",
+        "capitale": false,
+        "lon": 62.19967,
+        "lat": 34.34817,
+        "x": 1316.400079204444,
+        "y": 237.90048528359097,
+        "val": 574300,
+        "info": "population"
+    },
+    "c-dongsheng-district": {
+        "nom": {
+            "fr": "district de Dongsheng",
+            "en": "Dongsheng District"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.97763,
+        "lat": 39.81609,
+        "x": 1542.1435757744166,
+        "y": 201.71363553562526,
+        "val": 574242,
+        "info": "population"
+    },
+    "c-gujrat": {
+        "nom": {
+            "fr": "Gujrat",
+            "en": "Gujrat"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 74.07542,
+        "lat": 32.5742,
+        "x": 1380.248278436302,
+        "y": 249.94201862469282,
+        "val": 574240,
+        "info": "population"
+    },
+    "c-tomsk": {
+        "nom": {
+            "fr": "Tomsk",
+            "en": "Tomsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 84.98216,
+        "lat": 56.50049,
+        "x": 1367.9059743490307,
+        "y": 102.60839721868683,
+        "val": 574002,
+        "info": "population"
+    },
+    "c-umraniye": {
+        "nom": {
+            "fr": "Ümraniye",
+            "en": "Ümraniye"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 29.12476,
+        "lat": 41.01643,
+        "x": 1142.4856055527027,
+        "y": 193.97601259758773,
+        "val": 573265,
+        "info": "population"
+    },
+    "c-shihezi-town": {
+        "nom": {
+            "fr": "bourg de Shihezi",
+            "en": "Shihezi Town"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 86.03694,
+        "lat": 44.3023,
+        "x": 1411.6915889907211,
+        "y": 173.21706171073419,
+        "val": 572772,
+        "info": "population"
+    },
+    "c-nakuru": {
+        "nom": {
+            "fr": "Nakuru",
+            "en": "Nakuru"
+        },
+        "pays": "KE",
+        "capitale": false,
+        "lon": 36.07225,
+        "lat": -0.30719,
+        "x": 1200.4000130150534,
+        "y": 489.01616850260126,
+        "val": 570674,
+        "info": "population"
+    },
+    "c-hamilton": {
+        "nom": {
+            "fr": "Hamilton",
+            "en": "Hamilton"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -79.84963,
+        "lat": 43.25011,
+        "x": 615.1113426418397,
+        "y": 179.794625942423,
+        "val": 569353,
+        "info": "population"
+    },
+    "c-irbid": {
+        "nom": {
+            "fr": "Irbid",
+            "en": "Irbid"
+        },
+        "pays": "JO",
+        "capitale": false,
+        "lon": 35.85,
+        "lat": 32.55556,
+        "x": 1184.044363360389,
+        "y": 250.06926491051098,
+        "val": 569068,
+        "info": "population"
+    },
+    "c-manchester": {
+        "nom": {
+            "fr": "Manchester",
+            "en": "Manchester"
+        },
+        "pays": "GB",
+        "capitale": false,
+        "lon": -2.23743,
+        "lat": 53.48095,
+        "x": 990.0444135331144,
+        "y": 119.01405797752597,
+        "val": 568996,
+        "info": "population"
+    },
+    "c-kota-bharu": {
+        "nom": {
+            "fr": "Kota Bharu",
+            "en": "Kota Bharu"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 102.24333,
+        "lat": 6.12361,
+        "x": 1566.469625181759,
+        "y": 440.92972552583694,
+        "val": 568900,
+        "info": "population"
+    },
+    "c-surrey": {
+        "nom": {
+            "fr": "Surrey",
+            "en": "Surrey"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -122.82509,
+        "lat": 49.10635,
+        "x": 433.0758539198099,
+        "y": 144.09395269421725,
+        "val": 568322,
+        "info": "population"
+    },
+    "c-meknes": {
+        "nom": {
+            "fr": "Meknès",
+            "en": "Meknes"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -5.54727,
+        "lat": 33.89352,
+        "x": 971.7147004123539,
+        "y": 240.97347677106774,
+        "val": 568295,
+        "info": "population"
+    },
+    "c-puente-alto": {
+        "nom": {
+            "fr": "Puente Alto",
+            "en": "Puente Alto"
+        },
+        "pays": "CL",
+        "capitale": false,
+        "lon": -70.57577,
+        "lat": -33.61169,
+        "x": 639.6124422913756,
+        "y": 730.5509791767422,
+        "val": 568106,
+        "info": "population"
+    },
+    "c-nyala": {
+        "nom": {
+            "fr": "Nyala",
+            "en": "Nyala"
+        },
+        "pays": "SD",
+        "capitale": false,
+        "lon": 24.88069,
+        "lat": 12.04888,
+        "x": 1136.769031744891,
+        "y": 396.8840441828473,
+        "val": 565734,
+        "info": "population"
+    },
+    "c-xinmin": {
+        "nom": {
+            "fr": "Xinmin",
+            "en": "Xinmin"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 122.82528,
+        "lat": 41.99083,
+        "x": 1597.0807741840504,
+        "y": 187.7540868710954,
+        "val": 565634,
+        "info": "population"
+    },
+    "c-dresden": {
+        "nom": {
+            "fr": "Dresde",
+            "en": "Dresden"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 13.73832,
+        "lat": 51.05089,
+        "x": 1062.4154151113007,
+        "y": 132.76457139565173,
+        "val": 564904,
+        "info": "population"
+    },
+    "c-orenburg": {
+        "nom": {
+            "fr": "Orenbourg",
+            "en": "Orenburg"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 55.09883,
+        "lat": 51.76712,
+        "x": 1248.820986549198,
+        "y": 128.6634356421597,
+        "val": 564773,
+        "info": "population"
+    },
+    "c-albuquerque": {
+        "nom": {
+            "fr": "Albuquerque",
+            "en": "Albuquerque"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -106.65114,
+        "lat": 35.08449,
+        "x": 459.60832638643944,
+        "y": 232.94344344381466,
+        "val": 564559,
+        "info": "population"
+    },
+    "c-bokaro": {
+        "nom": {
+            "fr": "Bokaro",
+            "en": "Bokaro"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 86.15161,
+        "lat": 23.66934,
+        "x": 1459.2674280164056,
+        "y": 312.22657318515434,
+        "val": 564319,
+        "info": "population"
+    },
+    "c-asmara": {
+        "nom": {
+            "fr": "Asmara",
+            "en": "Asmara"
+        },
+        "pays": "ER",
+        "capitale": true,
+        "lon": 38.93184,
+        "lat": 15.33805,
+        "x": 1212.5982247638221,
+        "y": 372.63752096254,
+        "val": 563930,
+        "info": "population"
+    },
+    "c-sukkur": {
+        "nom": {
+            "fr": "Sukkur",
+            "en": "Sukkur"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 68.85889,
+        "lat": 27.70323,
+        "x": 1361.4245218724327,
+        "y": 283.66348456817013,
+        "val": 563851,
+        "info": "population"
+    },
+    "c-milwaukee": {
+        "nom": {
+            "fr": "Milwaukee",
+            "en": "Milwaukee"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -87.90647,
+        "lat": 43.0389,
+        "x": 575.6642219773814,
+        "y": 181.12305603963972,
+        "val": 563531,
+        "info": "population"
+    },
+    "c-wenchang": {
+        "nom": {
+            "fr": "Wenchang",
+            "en": "Wenchang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.80279,
+        "lat": 19.55158,
+        "x": 1598.5436367897187,
+        "y": 341.8771097116771,
+        "val": 560894,
+        "info": "population"
+    },
+    "c-gombe": {
+        "nom": {
+            "fr": "Gombe",
+            "en": "Gombe"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 11.16729,
+        "lat": 10.28969,
+        "x": 1061.5632963867797,
+        "y": 409.919345327551,
+        "val": 560000,
+        "info": "population"
+    },
+    "c-ile-ife": {
+        "nom": {
+            "fr": "Ile Ife",
+            "en": "Ile Ife"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 4.56032,
+        "lat": 7.4824,
+        "x": 1025.2319937668594,
+        "y": 430.79733934611227,
+        "val": 560000,
+        "info": "population"
+    },
+    "c-hamhung": {
+        "nom": {
+            "fr": "Hamhŭng",
+            "en": "Hamhŭng"
+        },
+        "pays": "KP",
+        "capitale": false,
+        "lon": 127.53639,
+        "lat": 39.91833,
+        "x": 1628.3003119522398,
+        "y": 201.0515064739945,
+        "val": 559056,
+        "info": "population"
+    },
+    "c-kemerovo": {
+        "nom": {
+            "fr": "Kemerovo",
+            "en": "Kemerovo"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 86.10435,
+        "lat": 55.35417,
+        "x": 1376.739587665974,
+        "y": 108.7437870048957,
+        "val": 558973,
+        "info": "population"
+    },
+    "c-nasiriyah": {
+        "nom": {
+            "fr": "Nassiriya",
+            "en": "Nasiriyah"
+        },
+        "pays": "IQ",
+        "capitale": false,
+        "lon": 46.25726,
+        "lat": 31.05799,
+        "x": 1239.2010042616603,
+        "y": 260.33946600263323,
+        "val": 558400,
+        "info": "population"
+    },
+    "c-bloemfontein": {
+        "nom": {
+            "fr": "Bloemfontein",
+            "en": "Bloemfontein"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 26.214,
+        "lat": -29.12107,
+        "x": 1136.7576753302612,
+        "y": 699.6792519796858,
+        "val": 556637,
+        "info": "population"
+    },
+    "c-sheffield": {
+        "nom": {
+            "fr": "Sheffield",
+            "en": "Sheffield"
+        },
+        "pays": "GB",
+        "capitale": false,
+        "lon": -1.4659,
+        "lat": 53.38297,
+        "x": 993.4717656306951,
+        "y": 119.55933039718792,
+        "val": 556500,
+        "info": "population"
+    },
+    "c-santiago-de-cuba": {
+        "nom": {
+            "fr": "Santiago de Cuba",
+            "en": "Santiago de Cuba"
+        },
+        "pays": "CU",
+        "capitale": false,
+        "lon": -75.82171,
+        "lat": 20.02287,
+        "x": 590.9852314565132,
+        "y": 338.4611968251286,
+        "val": 555865,
+        "info": "population"
+    },
+    "c-cuautitlan-izcalli": {
+        "nom": {
+            "fr": "Cuautitlán Izcalli",
+            "en": "Cuautitlán Izcalli"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.21598,
+        "lat": 19.64388,
+        "x": 464.1904349268806,
+        "y": 341.20769523836645,
+        "val": 555163,
+        "info": "population"
+    },
+    "c-benguela": {
+        "nom": {
+            "fr": "Benguela",
+            "en": "Benguela"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 13.40268,
+        "lat": -12.57674,
+        "x": 1073.6043476579812,
+        "y": 580.4528088864919,
+        "val": 555124,
+        "info": "population"
+    },
+    "c-chuxiong-city": {
+        "nom": {
+            "fr": "Chuxiong",
+            "en": "Chuxiong City"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 101.54556,
+        "lat": 25.03639,
+        "x": 1538.6453938029028,
+        "y": 302.48865266936593,
+        "val": 555081,
+        "info": "population"
+    },
+    "c-balbala": {
+        "nom": {
+            "fr": "Balbala",
+            "en": "Balbala"
+        },
+        "pays": "DJ",
+        "capitale": false,
+        "lon": 43.10666,
+        "lat": 11.56194,
+        "x": 1237.156636047272,
+        "y": 400.48797919094056,
+        "val": 554350,
+        "info": "population"
+    },
+    "c-huaihua": {
+        "nom": {
+            "fr": "Huaihua",
+            "en": "Huaihua"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.00404,
+        "lat": 27.56337,
+        "x": 1577.722031929597,
+        "y": 284.6447979994049,
+        "val": 552622,
+        "info": "population"
+    },
+    "c-sishui-county": {
+        "nom": {
+            "fr": "xian de Sishui",
+            "en": "Sishui County"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.27583,
+        "lat": 35.64889,
+        "x": 1592.4029243128953,
+        "y": 229.1606839263436,
+        "val": 552300,
+        "info": "population"
+    },
+    "c-muntinlupa": {
+        "nom": {
+            "fr": "Muntinlupa",
+            "en": "Muntinlupa"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.0475,
+        "lat": 14.39028,
+        "x": 1662.3837320090986,
+        "y": 379.6054533346122,
+        "val": 552225,
+        "info": "population"
+    },
+    "c-zahedan": {
+        "nom": {
+            "fr": "Zâhedân",
+            "en": "Zahedan"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 60.8629,
+        "lat": 29.4963,
+        "x": 1316.9924293551576,
+        "y": 271.14464512850384,
+        "val": 551980,
+        "info": "population"
+    },
+    "c-banqiao-district": {
+        "nom": {
+            "fr": "Banqiao",
+            "en": "Banqiao District"
+        },
+        "pays": "TW",
+        "capitale": false,
+        "lon": 121.46719,
+        "lat": 25.01427,
+        "x": 1644.372456288282,
+        "y": 302.6457642532807,
+        "val": 551221,
+        "info": "population"
+    },
+    "c-nanded": {
+        "nom": {
+            "fr": "Nanded",
+            "en": "Nanded"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.31497,
+        "lat": 19.16023,
+        "x": 1418.1147404351204,
+        "y": 344.71766867173096,
+        "val": 550564,
+        "info": "population"
+    },
+    "c-kozhikode": {
+        "nom": {
+            "fr": "Kozhikode",
+            "en": "Kozhikode"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.7804,
+        "lat": 11.24802,
+        "x": 1417.1337964338488,
+        "y": 402.81311743534417,
+        "val": 550440,
+        "info": "population"
+    },
+    "c-ulanqab": {
+        "nom": {
+            "fr": "Ulaan Chab",
+            "en": "Ulanqab"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 113.133,
+        "lat": 40.993,
+        "x": 1553.5584220335447,
+        "y": 194.12628410163984,
+        "val": 550231,
+        "info": "population"
+    },
+    "c-ajegunle": {
+        "nom": {
+            "fr": "Ajegunle",
+            "en": "Ajegunle"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.33115,
+        "lat": 6.45197,
+        "x": 1018.4503718394552,
+        "y": 438.4798203266257,
+        "val": 550000,
+        "info": "population"
+    },
+    "c-cabinda": {
+        "nom": {
+            "fr": "Cabinda",
+            "en": "Cabinda"
+        },
+        "pays": "AO",
+        "capitale": false,
+        "lon": 12.19476,
+        "lat": -5.56198,
+        "x": 1067.5962480672347,
+        "y": 528.3120803462298,
+        "val": 550000,
+        "info": "population"
+    },
+    "c-pristina": {
+        "nom": {
+            "fr": "Pristina",
+            "en": "Pristina"
+        },
+        "pays": "XK",
+        "capitale": true,
+        "lon": 21.16688,
+        "lat": 42.67272,
+        "x": 1102.4291426190678,
+        "y": 183.4324916253281,
+        "val": 550000,
+        "info": "population"
+    },
+    "c-ogbia": {
+        "nom": {
+            "fr": "Ogbia",
+            "en": "Ogbia"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 6.31525,
+        "lat": 4.68836,
+        "x": 1035.028631343618,
+        "y": 451.6468695607333,
+        "val": 549774,
+        "info": "population"
     },
     "c-jiamusi": {
         "nom": {
             "fr": "Jiamusi",
             "en": "Jiamusi"
-        }
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 130.31118,
+        "lat": 46.79711,
+        "x": 1612.3218399994103,
+        "y": 157.90019519872095,
+        "val": 549549,
+        "info": "population"
     },
-    "c-bridgeport": {
+    "c-korla": {
         "nom": {
-            "fr": "Bridgeport",
-            "en": "Bridgeport"
-        }
+            "fr": "Korla",
+            "en": "Korla"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 86.15231,
+        "lat": 41.76055,
+        "x": 1419.4421693100721,
+        "y": 189.219625106278,
+        "val": 549324,
+        "info": "population"
     },
-    "c-ufa": {
+    "c-kolhapur": {
         "nom": {
-            "fr": "Oufa",
-            "en": "Ufa"
-        }
+            "fr": "Kolhāpur",
+            "en": "Kolhapur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 74.23167,
+        "lat": 16.69563,
+        "x": 1404.0675184868478,
+        "y": 362.6860588426647,
+        "val": 549236,
+        "info": "population"
     },
-    "c-hengyang": {
+    "c-porto-velho": {
         "nom": {
-            "fr": "Hengyang",
-            "en": "Hengyang"
-        }
+            "fr": "Porto Velho",
+            "en": "Porto Velho"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -63.90389,
+        "lat": -8.76194,
+        "x": 646.9592607279671,
+        "y": 552.1629870546498,
+        "val": 548952,
+        "info": "population"
     },
-    "c-buffalo": {
+    "c-san-miguel-de-tucuman": {
         "nom": {
-            "fr": "Buffalo",
-            "en": "Buffalo"
-        }
+            "fr": "San Miguel de Tucumán",
+            "en": "San Miguel de Tucumán"
+        },
+        "pays": "AR",
+        "capitale": false,
+        "lon": -65.21051,
+        "lat": -26.81601,
+        "x": 656.4775763034058,
+        "y": 683.5339280210741,
+        "val": 548866,
+        "info": "population"
     },
-    "c-medina": {
+    "c-kuantan": {
         "nom": {
-            "fr": "Médine",
-            "en": "Medina"
-        }
+            "fr": "Kuantan",
+            "en": "Kuantan"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 103.326,
+        "lat": 3.8077,
+        "x": 1573.4279369117564,
+        "y": 458.2287676204434,
+        "val": 548014,
+        "info": "population"
     },
-    "c-fez": {
+    "c-sevastopol": {
         "nom": {
-            "fr": "Fès",
-            "en": "Fez"
-        }
+            "fr": "Sébastopol",
+            "en": "Sevastopol"
+        },
+        "pays": "UA",
+        "capitale": false,
+        "lon": 33.52134,
+        "lat": 44.60795,
+        "x": 1160.0550020055296,
+        "y": 171.31913918859516,
+        "val": 547820,
+        "info": "population"
     },
-    "c-da-nang": {
+    "c-nellore": {
         "nom": {
-            "fr": "Da Nang",
-            "en": "Da Nang"
-        }
+            "fr": "Nellore",
+            "en": "Nellore"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 79.98697,
+        "lat": 14.44992,
+        "x": 1437.6412222585368,
+        "y": 379.1665125700123,
+        "val": 547621,
+        "info": "population"
     },
-    "c-baoshan": {
+    "c-bremen": {
         "nom": {
-            "fr": "Baoshan",
-            "en": "Baoshan"
-        }
+            "fr": "Brême",
+            "en": "Bremen"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 8.80717,
+        "lat": 53.07582,
+        "x": 1039.3273846622171,
+        "y": 121.27374808040861,
+        "val": 546501,
+        "info": "population"
     },
-    "c-aden": {
+    "c-wanning": {
         "nom": {
-            "fr": "Aden",
-            "en": "Aden"
-        }
+            "fr": "Wanning",
+            "en": "Wanning"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.3841,
+        "lat": 18.79931,
+        "x": 1597.555596746325,
+        "y": 347.34054250741394,
+        "val": 545992,
+        "info": "population"
+    },
+    "c-owerri": {
+        "nom": {
+            "fr": "Owerri",
+            "en": "Owerri"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 7.03325,
+        "lat": 5.48363,
+        "x": 1038.9881628122507,
+        "y": 445.7068654447106,
+        "val": 545000,
+        "info": "population"
+    },
+    "c-kota-kuala-muda": {
+        "nom": {
+            "fr": "Kota Kuala Muda",
+            "en": "Kota Kuala Muda"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 100.37085,
+        "lat": 5.58822,
+        "x": 1556.3494689351642,
+        "y": 444.92596031091415,
+        "val": 544984,
+        "info": "population"
+    },
+    "c-sungai-petani": {
+        "nom": {
+            "fr": "Sungai Petani",
+            "en": "Sungai Petani"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 100.48772,
+        "lat": 5.647,
+        "x": 1556.9704721066155,
+        "y": 444.4871204280756,
+        "val": 544851,
+        "info": "population"
+    },
+    "c-xinzhou": {
+        "nom": {
+            "fr": "Xinzhou",
+            "en": "Xinzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.73333,
+        "lat": 38.40917,
+        "x": 1560.5173697355717,
+        "y": 210.88163020958405,
+        "val": 544683,
+        "info": "population"
+    },
+    "c-koto": {
+        "nom": {
+            "fr": "Kotō",
+            "en": "Kotō"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 130.74537,
+        "lat": 32.77856,
+        "x": 1670.4660067493169,
+        "y": 248.54791490646633,
+        "val": 543730,
+        "info": "population"
+    },
+    "c-kalaburagi": {
+        "nom": {
+            "fr": "Gulbarga",
+            "en": "Kalaburagi"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 76.83757,
+        "lat": 17.33583,
+        "x": 1417.5812168929133,
+        "y": 358.005994786819,
+        "val": 543147,
+        "info": "population"
+    },
+    "c-tucson": {
+        "nom": {
+            "fr": "Tucson",
+            "en": "Tucson"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -110.92648,
+        "lat": 32.22174,
+        "x": 429.5931401184637,
+        "y": 252.35056362302194,
+        "val": 542629,
+        "info": "population"
+    },
+    "c-bandar-baru-selayang": {
+        "nom": {
+            "fr": "Bandar Baru Selayang",
+            "en": "Bandar Baru Selayang"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 101.6668,
+        "lat": 3.2549,
+        "x": 1564.380261543624,
+        "y": 462.3621479264245,
+        "val": 542409,
+        "info": "population"
+    },
+    "c-vilnius": {
+        "nom": {
+            "fr": "Vilnius",
+            "en": "Vilnius"
+        },
+        "pays": "LT",
+        "capitale": true,
+        "lon": 25.2798,
+        "lat": 54.68916,
+        "x": 1111.279314713211,
+        "y": 112.35576379918331,
+        "val": 542366,
+        "info": "population"
+    },
+    "c-ajmer": {
+        "nom": {
+            "fr": "Ajmer",
+            "en": "Ajmer"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 74.63867,
+        "lat": 26.4521,
+        "x": 1393.7617963090074,
+        "y": 292.4657991911954,
+        "val": 542321,
+        "info": "population"
+    },
+    "c-pingdu": {
+        "nom": {
+            "fr": "Pingdu",
+            "en": "Pingdu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 119.94639,
+        "lat": 36.78444,
+        "x": 1602.058454950968,
+        "y": 221.59557743664686,
+        "val": 542234,
+        "info": "population"
+    },
+    "c-fresno": {
+        "nom": {
+            "fr": "Fresno",
+            "en": "Fresno"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -119.77237,
+        "lat": 36.74773,
+        "x": 398.68951746024163,
+        "y": 221.83916973759955,
+        "val": 542107,
+        "info": "population"
+    },
+    "c-mbeya": {
+        "nom": {
+            "fr": "Mbeya",
+            "en": "Mbeya"
+        },
+        "pays": "TZ",
+        "capitale": false,
+        "lon": 33.45,
+        "lat": -8.9,
+        "x": 1184.763564711149,
+        "y": 553.189883536274,
+        "val": 541603,
+        "info": "population"
+    },
+    "c-juiz-de-fora": {
+        "nom": {
+            "fr": "Juiz de Fora",
+            "en": "Juiz de Fora"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.35028,
+        "lat": -21.76417,
+        "x": 767.4089952426443,
+        "y": 647.5452838155012,
+        "val": 540756,
+        "info": "population"
+    },
+    "c-calabar": {
+        "nom": {
+            "fr": "Calabar",
+            "en": "Calabar"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 8.32695,
+        "lat": 4.95893,
+        "x": 1046.1780951476585,
+        "y": 449.62551000567305,
+        "val": 540000,
+        "info": "population"
+    },
+    "c-oujda": {
+        "nom": {
+            "fr": "Oujda",
+            "en": "Oujda"
+        },
+        "pays": "MA",
+        "capitale": false,
+        "lon": -1.90858,
+        "lat": 34.68139,
+        "x": 990.3084755856358,
+        "y": 235.65413175829983,
+        "val": 539711,
+        "info": "population"
+    },
+    "c-novokuznetsk": {
+        "nom": {
+            "fr": "Novokouznetsk",
+            "en": "Novokuznetsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 87.13599,
+        "lat": 53.75752,
+        "x": 1386.7719755927067,
+        "y": 117.47916980755605,
+        "val": 539616,
+        "info": "population"
+    },
+    "c-ryazan": {
+        "nom": {
+            "fr": "Riazan",
+            "en": "Ryazan"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 39.70415,
+        "lat": 54.62696,
+        "x": 1174.872039128691,
+        "y": 112.69554090699796,
+        "val": 538962,
+        "info": "population"
+    },
+    "c-ji-an": {
+        "nom": {
+            "fr": "Ji'an",
+            "en": "Ji'an"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.97927,
+        "lat": 27.11716,
+        "x": 1604.9603662381933,
+        "y": 287.7801191260712,
+        "val": 538699,
+        "info": "population"
+    },
+    "c-sahiwal": {
+        "nom": {
+            "fr": "Sahiwal",
+            "en": "Sahiwal"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.10186,
+        "lat": 30.66595,
+        "x": 1378.7122935628802,
+        "y": 263.04302504931263,
+        "val": 538344,
+        "info": "population"
+    },
+    "c-mersin": {
+        "nom": {
+            "fr": "Mersin",
+            "en": "Mersin"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 34.63886,
+        "lat": 36.81196,
+        "x": 1173.838930943405,
+        "y": 221.41300930880413,
+        "val": 537842,
+        "info": "population"
+    },
+    "c-nilufer": {
+        "nom": {
+            "fr": "Nilüfer",
+            "en": "Nilüfer"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.91567,
+        "lat": 40.21401,
+        "x": 1142.1874630230209,
+        "y": 199.13980690869727,
+        "val": 536365,
+        "info": "population"
+    },
+    "c-leeds": {
+        "nom": {
+            "fr": "Leeds",
+            "en": "Leeds"
+        },
+        "pays": "GB",
+        "capitale": false,
+        "lon": -1.54785,
+        "lat": 53.79648,
+        "x": 993.1319020545427,
+        "y": 117.26346040766737,
+        "val": 536280,
+        "info": "population"
+    },
+    "c-poznan": {
+        "nom": {
+            "fr": "Poznań",
+            "en": "Poznań"
+        },
+        "pays": "PL",
+        "capitale": false,
+        "lon": 16.92993,
+        "lat": 52.40692,
+        "x": 1076.037691216857,
+        "y": 125.03373327336419,
+        "val": 536151,
+        "info": "population"
+    },
+    "c-aqsu": {
+        "nom": {
+            "fr": "Aqsu",
+            "en": "Aqsu"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 80.27921,
+        "lat": 41.18418,
+        "x": 1392.3208160701688,
+        "y": 192.90102514711424,
+        "val": 535657,
+        "info": "population"
+    },
+    "c-ebute-ikorodu": {
+        "nom": {
+            "fr": "Ebute Ikorodu",
+            "en": "Ebute Ikorodu"
+        },
+        "pays": "NG",
+        "capitale": false,
+        "lon": 3.48818,
+        "lat": 6.60086,
+        "x": 1019.3173832651294,
+        "y": 437.3692182079793,
+        "val": 535619,
+        "info": "population"
+    },
+    "c-ananindeua": {
+        "nom": {
+            "fr": "Ananindeua",
+            "en": "Ananindeua"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -48.37222,
+        "lat": -1.36556,
+        "x": 731.3019028953885,
+        "y": 496.9371607622157,
+        "val": 535547,
+        "info": "population"
+    },
+    "c-tanggu-district": {
+        "nom": {
+            "fr": "district de Tanggu",
+            "en": "Tanggu District"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 117.64694,
+        "lat": 39.02111,
+        "x": 1582.7941913065415,
+        "y": 206.8811972736852,
+        "val": 535298,
+        "info": "population"
+    },
+    "c-pasir-gudang": {
+        "nom": {
+            "fr": "Pasir Gudang",
+            "en": "Pasir Gudang"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 103.9053,
+        "lat": 1.462,
+        "x": 1577.161900758319,
+        "y": 475.77508857466205,
+        "val": 534659,
+        "info": "population"
+    },
+    "c-astrakhan": {
+        "nom": {
+            "fr": "Astrakhan",
+            "en": "Astrakhan"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 48.04076,
+        "lat": 46.34968,
+        "x": 1226.495924325814,
+        "y": 160.61738321986445,
+        "val": 533925,
+        "info": "population"
+    },
+    "c-okara": {
+        "nom": {
+            "fr": "Okara",
+            "en": "Okara"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 73.45155,
+        "lat": 30.81029,
+        "x": 1380.2677195151373,
+        "y": 262.04692994388245,
+        "val": 533693,
+        "info": "population"
+    },
+    "c-nansana": {
+        "nom": {
+            "fr": "Nansana",
+            "en": "Nansana"
+        },
+        "pays": "UG",
+        "capitale": false,
+        "lon": 32.52861,
+        "lat": 0.36389,
+        "x": 1180.7127590080972,
+        "y": 483.9934084142234,
+        "val": 532800,
+        "info": "population"
+    },
+    "c-kimhae": {
+        "nom": {
+            "fr": "Kimhae",
+            "en": "Kimhae"
+        },
+        "pays": "KR",
+        "capitale": false,
+        "lon": 128.88111,
+        "lat": 35.23417,
+        "x": 1652.5004637482207,
+        "y": 231.93880579594637,
+        "val": 531966,
+        "info": "population"
+    },
+    "c-raqqa": {
+        "nom": {
+            "fr": "Raqqa",
+            "en": "Raqqa"
+        },
+        "pays": "SY",
+        "capitale": false,
+        "lon": 39.00788,
+        "lat": 35.95283,
+        "x": 1196.7127594332264,
+        "y": 227.12977968609374,
+        "val": 531952,
+        "info": "population"
+    },
+    "c-quebec-city": {
+        "nom": {
+            "fr": "Québec",
+            "en": "Quebec City"
+        },
+        "pays": "CA",
+        "capitale": false,
+        "lon": -71.21454,
+        "lat": 46.81228,
+        "x": 665.4067224370926,
+        "y": 157.80830384093082,
+        "val": 531902,
+        "info": "population"
+    },
+    "c-cuauhtemoc": {
+        "nom": {
+            "fr": "Cuauhtémoc",
+            "en": "Cuauhtémoc"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -99.14612,
+        "lat": 19.44506,
+        "x": 464.2596670942718,
+        "y": 342.64990982053934,
+        "val": 531831,
+        "info": "population"
+    },
+    "c-shangluo": {
+        "nom": {
+            "fr": "Shangluo",
+            "en": "Shangluo"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.93056,
+        "lat": 33.86667,
+        "x": 1560.6094914254345,
+        "y": 241.15524390693548,
+        "val": 531696,
+        "info": "population"
+    },
+    "c-himeji": {
+        "nom": {
+            "fr": "Himeji",
+            "en": "Himeji"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 134.7,
+        "lat": 34.81667,
+        "x": 1683.4955316710434,
+        "y": 234.74359864978672,
+        "val": 530495,
+        "info": "population"
+    },
+    "c-ibague": {
+        "nom": {
+            "fr": "Ibagué",
+            "en": "Ibagué"
+        },
+        "pays": "CO",
+        "capitale": false,
+        "lon": -75.20289,
+        "lat": 4.43573,
+        "x": 582.8040802164885,
+        "y": 453.53457399674704,
+        "val": 529635,
+        "info": "population"
+    },
+    "c-antwerp": {
+        "nom": {
+            "fr": "Anvers",
+            "en": "Antwerp"
+        },
+        "pays": "BE",
+        "capitale": false,
+        "lon": 4.40026,
+        "lat": 51.22047,
+        "x": 1019.9628078923434,
+        "y": 131.78998795926896,
+        "val": 529247,
+        "info": "population"
+    },
+    "c-asyut": {
+        "nom": {
+            "fr": "Assiout",
+            "en": "Asyut"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 31.18368,
+        "lat": 27.18096,
+        "x": 1164.0293723506352,
+        "y": 287.3314046188261,
+        "val": 528669,
+        "info": "population"
+    },
+    "c-hamadan": {
+        "nom": {
+            "fr": "Hamadan",
+            "en": "Hamadan"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 48.51456,
+        "lat": 34.79922,
+        "x": 1246.1958422727344,
+        "y": 234.861003016926,
+        "val": 528256,
+        "info": "population"
+    },
+    "c-qionghai": {
+        "nom": {
+            "fr": "Qionghai",
+            "en": "Qionghai"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 110.46417,
+        "lat": 19.2425,
+        "x": 1597.2440564246144,
+        "y": 344.12022255704676,
+        "val": 528238,
+        "info": "population"
+    },
+    "c-aparecida-de-goiania": {
+        "nom": {
+            "fr": "Aparecida de Goiânia",
+            "en": "Aparecida de Goiânia"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -49.24389,
+        "lat": -16.82333,
+        "x": 732.0337458787235,
+        "y": 611.6820942810369,
+        "val": 527796,
+        "info": "population"
+    },
+    "c-cangzhou": {
+        "nom": {
+            "fr": "Cangzhou",
+            "en": "Cangzhou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 116.85334,
+        "lat": 38.31124,
+        "x": 1581.341856624214,
+        "y": 211.52362884173192,
+        "val": 527681,
+        "info": "population"
+    },
+    "c-mohammadpur": {
+        "nom": {
+            "fr": "Mohammadpur",
+            "en": "Mohammadpur"
+        },
+        "pays": "BD",
+        "capitale": false,
+        "lon": 88.52844,
+        "lat": 24.89843,
+        "x": 1469.838529707669,
+        "y": 303.4687897426757,
+        "val": 527571,
+        "info": "population"
+    },
+    "c-surakarta": {
+        "nom": {
+            "fr": "Surakarta",
+            "en": "Surakarta"
+        },
+        "pays": "ID",
+        "capitale": false,
+        "lon": 110.83167,
+        "lat": -7.55611,
+        "x": 1613.1758094405332,
+        "y": 543.1858157471801,
+        "val": 526870,
+        "info": "population"
+    },
+    "c-yuanping": {
+        "nom": {
+            "fr": "Yuanping",
+            "en": "Yuanping"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 112.7575,
+        "lat": 38.71528,
+        "x": 1559.6085438239083,
+        "y": 208.87806216754637,
+        "val": 526000,
+        "info": "population"
+    },
+    "c-san-salvador": {
+        "nom": {
+            "fr": "San Salvador",
+            "en": "San Salvador"
+        },
+        "pays": "SV",
+        "capitale": true,
+        "lon": -89.18718,
+        "lat": 13.68935,
+        "x": 511.25348160854577,
+        "y": 384.768753138071,
+        "val": 525990,
+        "info": "population"
+    },
+    "c-beihai": {
+        "nom": {
+            "fr": "Beihai",
+            "en": "Beihai"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 109.11549,
+        "lat": 21.48349,
+        "x": 1585.9749431283037,
+        "y": 327.9099059998061,
+        "val": 525329,
+        "info": "population"
+    },
+    "c-van": {
+        "nom": {
+            "fr": "Van",
+            "en": "Van"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 43.38323,
+        "lat": 38.49457,
+        "x": 1215.594045579969,
+        "y": 210.3221777008455,
+        "val": 525016,
+        "info": "population"
+    },
+    "c-sacramento": {
+        "nom": {
+            "fr": "Sacramento",
+            "en": "Sacramento"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -121.4944,
+        "lat": 38.58157,
+        "x": 396.5454788819727,
+        "y": 209.75263118580432,
+        "val": 524943,
+        "info": "population"
+    },
+    "c-thu-uc-district": {
+        "nom": {
+            "fr": "District de Thủ Đức",
+            "en": "Thủ Đức district"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 106.77209,
+        "lat": 10.84863,
+        "x": 1588.1073580781813,
+        "y": 405.77323476588475,
+        "val": 524670,
+        "info": "population"
+    },
+    "c-uskudar": {
+        "nom": {
+            "fr": "Üsküdar",
+            "en": "Üsküdar"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 29.01366,
+        "lat": 41.02274,
+        "x": 1141.93630702003,
+        "y": 193.93554780884165,
+        "val": 524452,
+        "info": "population"
+    },
+    "c-penza": {
+        "nom": {
+            "fr": "Penza",
+            "en": "Penza"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 45.01075,
+        "lat": 53.19568,
+        "x": 1200.7799522873518,
+        "y": 120.6038114228694,
+        "val": 523553,
+        "info": "population"
+    },
+    "c-kandahar": {
+        "nom": {
+            "fr": "Kandahâr",
+            "en": "Kandahar"
+        },
+        "pays": "AF",
+        "capitale": false,
+        "lon": 65.71013,
+        "lat": 31.61332,
+        "x": 1338.895905335532,
+        "y": 256.5203551192295,
+        "val": 523300,
+        "info": "population"
+    },
+    "c-mazar-i-sharif": {
+        "nom": {
+            "fr": "Mazâr-e Charîf",
+            "en": "Mazar-i-Sharif"
+        },
+        "pays": "AF",
+        "capitale": false,
+        "lon": 67.11087,
+        "lat": 36.70904,
+        "x": 1337.0004131744063,
+        "y": 222.0959716325919,
+        "val": 523300,
+        "info": "population"
+    },
+    "c-hengshui": {
+        "nom": {
+            "fr": "Hengshui",
+            "en": "Hengshui"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 115.68348,
+        "lat": 37.73908,
+        "x": 1577.4701128945317,
+        "y": 215.2843278328117,
+        "val": 522147,
+        "info": "population"
+    },
+    "c-dehradun": {
+        "nom": {
+            "fr": "Dehradun",
+            "en": "Dehradun"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 78.03392,
+        "lat": 30.32443,
+        "x": 1404.9025389318228,
+        "y": 265.4031198253208,
+        "val": 522081,
+        "info": "population"
+    },
+    "c-erode": {
+        "nom": {
+            "fr": "Erode",
+            "en": "Erode"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.72741,
+        "lat": 11.3428,
+        "x": 1427.7840994459727,
+        "y": 402.11096010878333,
+        "val": 521891,
+        "info": "population"
+    },
+    "c-lyon": {
+        "nom": {
+            "fr": "Lyon",
+            "en": "Lyon"
+        },
+        "pays": "FR",
+        "capitale": false,
+        "lon": 4.84789,
+        "lat": 45.74906,
+        "x": 1022.9576316548304,
+        "y": 164.28565832590266,
+        "val": 520774,
+        "info": "population"
+    },
+    "c-salta": {
+        "nom": {
+            "fr": "Salta",
+            "en": "Salta"
+        },
+        "pays": "AR",
+        "capitale": false,
+        "lon": -65.41999,
+        "lat": -24.80645,
+        "x": 652.6840081207899,
+        "y": 669.3113598270345,
+        "val": 520683,
+        "info": "population"
+    },
+    "c-serra": {
+        "nom": {
+            "fr": "Serra",
+            "en": "Serra"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -40.30778,
+        "lat": -20.12861,
+        "x": 782.6309481664662,
+        "y": 635.7384130397166,
+        "val": 520653,
+        "info": "population"
+    },
+    "c-esenler": {
+        "nom": {
+            "fr": "Esenler",
+            "en": "Esenler"
+        },
+        "pays": "TR",
+        "capitale": false,
+        "lon": 28.87619,
+        "lat": 41.0435,
+        "x": 1141.244899187611,
+        "y": 193.8024337662406,
+        "val": 520235,
+        "info": "population"
+    },
+    "c-daxing-anling": {
+        "nom": {
+            "fr": "Daxing’anling",
+            "en": "Daxing’anling"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 124.71242,
+        "lat": 52.33385,
+        "x": 1560.4746317577628,
+        "y": 125.44663858534915,
+        "val": 520000,
+        "info": "population"
+    },
+    "c-quy-nhon": {
+        "nom": {
+            "fr": "Quy Nhơn",
+            "en": "Quy Nhon"
+        },
+        "pays": "VN",
+        "capitale": false,
+        "lon": 109.22367,
+        "lat": 13.77648,
+        "x": 1598.4415685821787,
+        "y": 384.12647174773946,
+        "val": 519208,
+        "info": "population"
+    },
+    "c-faiyum": {
+        "nom": {
+            "fr": "Médinet el-Fayoum",
+            "en": "Faiyum"
+        },
+        "pays": "EG",
+        "capitale": false,
+        "lon": 30.8418,
+        "lat": 29.30995,
+        "x": 1160.7666117979068,
+        "y": 272.44021584905397,
+        "val": 519047,
+        "info": "population"
+    },
+    "c-durgapur": {
+        "nom": {
+            "fr": "Durgapur",
+            "en": "Durgapur"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 87.30801,
+        "lat": 23.51583,
+        "x": 1465.68361403292,
+        "y": 313.3235709921227,
+        "val": 518872,
+        "info": "population"
+    },
+    "c-utsunomiya": {
+        "nom": {
+            "fr": "Utsunomiya",
+            "en": "Utsunomiya"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 139.88333,
+        "lat": 36.56667,
+        "x": 1702.9974078706841,
+        "y": 223.04156860196997,
+        "val": 518757,
+        "info": "population"
+    },
+    "c-durango": {
+        "nom": {
+            "fr": "Durango",
+            "en": "Durango"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -104.65756,
+        "lat": 24.02032,
+        "x": 442.77524494732654,
+        "y": 309.721048114367,
+        "val": 518709,
+        "info": "population"
+    },
+    "c-belford-roxo": {
+        "nom": {
+            "fr": "Belford Roxo",
+            "en": "Belford Roxo"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.39944,
+        "lat": -22.76417,
+        "x": 767.9151920601879,
+        "y": 654.7290938846983,
+        "val": 518384,
+        "info": "population"
+    },
+    "c-lisbon": {
+        "nom": {
+            "fr": "Lisbonne",
+            "en": "Lisbon"
+        },
+        "pays": "PT",
+        "capitale": true,
+        "lon": -9.1498,
+        "lat": 38.72509,
+        "x": 954.5927906853622,
+        "y": 208.8139336099129,
+        "val": 517802,
+        "info": "population"
+    },
+    "c-rahim-yar-khan": {
+        "nom": {
+            "fr": "Rahim Yar Khan",
+            "en": "Rahim Yar Khan"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 70.30345,
+        "lat": 28.41987,
+        "x": 1367.8899576547594,
+        "y": 278.6460848425912,
+        "val": 517000,
+        "info": "population"
+    },
+    "c-ulhasnagar": {
+        "nom": {
+            "fr": "Ulhasnagar",
+            "en": "Ulhasnagar"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 73.15,
+        "lat": 19.21667,
+        "x": 1395.527463518987,
+        "y": 344.30778330369594,
+        "val": 516584,
+        "info": "population"
+    },
+    "c-guangyuan": {
+        "nom": {
+            "fr": "Guangyuan",
+            "en": "Guangyuan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 105.823,
+        "lat": 32.44201,
+        "x": 1543.5730769610996,
+        "y": 250.84473200016373,
+        "val": 516424,
+        "info": "population"
+    },
+    "c-loni": {
+        "nom": {
+            "fr": "Loni",
+            "en": "Loni"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 77.29023,
+        "lat": 28.75143,
+        "x": 1403.872882352091,
+        "y": 276.33097075109504,
+        "val": 516082,
+        "info": "population"
+    },
+    "c-siliguri": {
+        "nom": {
+            "fr": "Siliguri",
+            "en": "Siliguri"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 88.42851,
+        "lat": 26.71004,
+        "x": 1466.031039225796,
+        "y": 290.6467142073519,
+        "val": 515574,
+        "info": "population"
+    },
+    "c-nuremberg": {
+        "nom": {
+            "fr": "Nuremberg",
+            "en": "Nuremberg"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 11.07752,
+        "lat": 49.45421,
+        "x": 1050.9885803789577,
+        "y": 142.04679118095692,
+        "val": 515543,
+        "info": "population"
+    },
+    "c-niteroi": {
+        "nom": {
+            "fr": "Niterói",
+            "en": "Niterói"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -43.10361,
+        "lat": -22.88333,
+        "x": 769.5905292922988,
+        "y": 655.5832620624574,
+        "val": 515317,
+        "info": "population"
+    },
+    "c-ujjain": {
+        "nom": {
+            "fr": "Ujjain",
+            "en": "Ujjain"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 75.77643,
+        "lat": 23.18239,
+        "x": 1404.6458689988242,
+        "y": 315.7087320865442,
+        "val": 515215,
+        "info": "population"
+    },
+    "c-hannover": {
+        "nom": {
+            "fr": "Hannover",
+            "en": "Hannover"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 9.73322,
+        "lat": 52.37052,
+        "x": 1043.7286528574357,
+        "y": 125.23937007230813,
+        "val": 515140,
+        "info": "population"
+    },
+    "c-edinburgh": {
+        "nom": {
+            "fr": "Édimbourg",
+            "en": "Edinburgh"
+        },
+        "pays": "GB",
+        "capitale": false,
+        "lon": -3.19648,
+        "lat": 55.95206,
+        "x": 986.0909271690377,
+        "y": 105.52920325317024,
+        "val": 514990,
+        "info": "population"
+    },
+    "c-macapa": {
+        "nom": {
+            "fr": "Macapá",
+            "en": "Macapá"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -51.06639,
+        "lat": 0.03889,
+        "x": 716.297864551172,
+        "y": 486.4258987233982,
+        "val": 512902,
+        "info": "population"
+    },
+    "c-xianning": {
+        "nom": {
+            "fr": "Xianning",
+            "en": "Xianning"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.32201,
+        "lat": 29.84347,
+        "x": 1594.4961563856145,
+        "y": 268.73448665465105,
+        "val": 512517,
+        "info": "population"
+    },
+    "c-toulouse": {
+        "nom": {
+            "fr": "Toulouse",
+            "en": "Toulouse"
+        },
+        "pays": "FR",
+        "capitale": false,
+        "lon": 1.44367,
+        "lat": 43.60426,
+        "x": 1006.9417890082411,
+        "y": 177.57318525338968,
+        "val": 511684,
+        "info": "population"
+    },
+    "c-thembisa": {
+        "nom": {
+            "fr": "Tembisa",
+            "en": "Thembisa"
+        },
+        "pays": "ZA",
+        "capitale": false,
+        "lon": 28.2268,
+        "lat": -25.99636,
+        "x": 1149.179831823083,
+        "y": 677.7487171165794,
+        "val": 511655,
+        "info": "population"
+    },
+    "c-carrefour": {
+        "nom": {
+            "fr": "Carrefour",
+            "en": "Carrefour"
+        },
+        "pays": "HT",
+        "capitale": false,
+        "lon": -72.4,
+        "lat": 18.53333,
+        "x": 607.7806331144079,
+        "y": 349.27538993332246,
+        "val": 511345,
+        "info": "population"
+    },
+    "c-matsuyama": {
+        "nom": {
+            "fr": "Matsuyama",
+            "en": "Matsuyama"
+        },
+        "pays": "JP",
+        "capitale": false,
+        "lon": 132.76574,
+        "lat": 33.83916,
+        "x": 1677.1579583859484,
+        "y": 241.34151209302067,
+        "val": 511192,
+        "info": "population"
+    },
+    "c-bilimora": {
+        "nom": {
+            "fr": "Bilimora",
+            "en": "Bilimora"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 72.96134,
+        "lat": 20.76957,
+        "x": 1392.6971448714235,
+        "y": 333.06034355733715,
+        "val": 510879,
+        "info": "population"
+    },
+    "c-kasur": {
+        "nom": {
+            "fr": "Kasur",
+            "en": "Kasur"
+        },
+        "pays": "PK",
+        "capitale": false,
+        "lon": 74.45025,
+        "lat": 31.11866,
+        "x": 1384.8795128879447,
+        "y": 259.9216234533329,
+        "val": 510875,
+        "info": "population"
+    },
+    "c-atlanta": {
+        "nom": {
+            "fr": "Atlanta",
+            "en": "Atlanta"
+        },
+        "pays": "US",
+        "capitale": false,
+        "lon": -84.38798,
+        "lat": 33.749,
+        "x": 569.3869034761168,
+        "y": 241.95221275593374,
+        "val": 510823,
+        "info": "population"
+    },
+    "c-matamoros": {
+        "nom": {
+            "fr": "Matamoros",
+            "en": "Matamoros"
+        },
+        "pays": "MX",
+        "capitale": false,
+        "lon": -97.50417,
+        "lat": 25.87972,
+        "x": 484.45252129680716,
+        "y": 296.51029505285993,
+        "val": 510739,
+        "info": "population"
+    },
+    "c-makati-city": {
+        "nom": {
+            "fr": "Makati City",
+            "en": "Makati City"
+        },
+        "pays": "PH",
+        "capitale": false,
+        "lon": 121.03269,
+        "lat": 14.55027,
+        "x": 1662.0775157430403,
+        "y": 378.4280932313443,
+        "val": 510383,
+        "info": "population"
+    },
+    "c-mianzhu-deyang-sichuan": {
+        "nom": {
+            "fr": "Mianzhu, Deyang, Sichuan",
+            "en": "Mianzhu, Deyang, Sichuan"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 104.22057,
+        "lat": 31.33786,
+        "x": 1538.22045541882,
+        "y": 258.41319230307704,
+        "val": 510000,
+        "info": "population"
+    },
+    "c-tonghua": {
+        "nom": {
+            "fr": "Tonghua",
+            "en": "Tonghua"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 125.92639,
+        "lat": 41.71972,
+        "x": 1613.2512917656936,
+        "y": 189.47979187772432,
+        "val": 510000,
+        "info": "population"
+    },
+    "c-naberezhnye-chelny": {
+        "nom": {
+            "fr": "Naberejnye Tchelny",
+            "en": "Naberezhnye Chelny"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 52.41961,
+        "lat": 55.73718,
+        "x": 1228.550511848323,
+        "y": 106.6808981054653,
+        "val": 509870,
+        "info": "population"
+    },
+    "c-lipetsk": {
+        "nom": {
+            "fr": "Lipetsk",
+            "en": "Lipetsk"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 39.55151,
+        "lat": 52.5876,
+        "x": 1177.362224393162,
+        "y": 124.0145677336734,
+        "val": 509735,
+        "info": "population"
+    },
+    "c-kikwit": {
+        "nom": {
+            "fr": "Kikwit",
+            "en": "Kikwit"
+        },
+        "pays": "CD",
+        "capitale": false,
+        "lon": 18.81619,
+        "lat": -5.04098,
+        "x": 1104.3411917105186,
+        "y": 524.4213309256734,
+        "val": 509367,
+        "info": "population"
+    },
+    "c-florianopolis": {
+        "nom": {
+            "fr": "Florianópolis",
+            "en": "Florianópolis"
+        },
+        "pays": "BR",
+        "capitale": false,
+        "lon": -48.54917,
+        "lat": -27.59667,
+        "x": 745.0634746683479,
+        "y": 689.0228607567249,
+        "val": 508826,
+        "info": "population"
+    },
+    "c-longzhouwan-subdistrict": {
+        "nom": {
+            "fr": "sous-district de Long Zhou Wan",
+            "en": "Longzhouwan Subdistrict"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.54,
+        "lat": 29.37861,
+        "x": 1555.183460180574,
+        "y": 271.9627160686425,
+        "val": 508703,
+        "info": "population"
+    },
+    "c-newcastle": {
+        "nom": {
+            "fr": "Newcastle",
+            "en": "Newcastle"
+        },
+        "pays": "AU",
+        "capitale": false,
+        "lon": 151.7801,
+        "lat": -32.92953,
+        "x": 1777.7433244533772,
+        "y": 725.9147843682346,
+        "val": 508437,
+        "info": "population"
+    },
+    "c-tuen-mun": {
+        "nom": {
+            "fr": "Tuen Mun",
+            "en": "Tuen Mun"
+        },
+        "pays": "HK",
+        "capitale": false,
+        "lon": 113.97157,
+        "lat": 22.39175,
+        "x": 1610.2428497892565,
+        "y": 321.3770266270403,
+        "val": 507900,
+        "info": "population"
+    },
+    "c-zhangye": {
+        "nom": {
+            "fr": "Zhangye",
+            "en": "Zhangye"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 100.45167,
+        "lat": 38.93417,
+        "x": 1497.875920747666,
+        "y": 207.44835911233463,
+        "val": 507433,
+        "info": "population"
+    },
+    "c-kirov": {
+        "nom": {
+            "fr": "Kirov",
+            "en": "Kirov"
+        },
+        "pays": "RU",
+        "capitale": false,
+        "lon": 49.65783,
+        "lat": 58.59809,
+        "x": 1210.719278376233,
+        "y": 91.69147973420564,
+        "val": 507155,
+        "info": "population"
+    },
+    "c-kashgar": {
+        "nom": {
+            "fr": "Kachgar",
+            "en": "Kashgar"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 75.98675,
+        "lat": 39.46718,
+        "x": 1375.3931495809102,
+        "y": 203.97748855072462,
+        "val": 506640,
+        "info": "population"
+    },
+    "c-mukim-pulai": {
+        "nom": {
+            "fr": "Mukim Pulai",
+            "en": "Mukim Pulai"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 103.66667,
+        "lat": 1.53333,
+        "x": 1575.827432675661,
+        "y": 475.24130627994504,
+        "val": 505661,
+        "info": "population"
+    },
+    "c-najran": {
+        "nom": {
+            "fr": "Najran",
+            "en": "Najran"
+        },
+        "pays": "SA",
+        "capitale": false,
+        "lon": 44.12766,
+        "lat": 17.49326,
+        "x": 1239.7190878263414,
+        "y": 356.85644483656415,
+        "val": 505652,
+        "info": "population"
+    },
+    "c-zhoukou": {
+        "nom": {
+            "fr": "Zhoukou",
+            "en": "Zhoukou"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 114.64986,
+        "lat": 33.61473,
+        "x": 1585.4379870260045,
+        "y": 242.86235594157475,
+        "val": 505171,
+        "info": "population"
+    },
+    "c-leipzig": {
+        "nom": {
+            "fr": "Leipzig",
+            "en": "Leipzig"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 12.37129,
+        "lat": 51.33962,
+        "x": 1056.0692525863983,
+        "y": 131.10654614113093,
+        "val": 504971,
+        "info": "population"
+    },
+    "c-pingliang": {
+        "nom": {
+            "fr": "Pingliang",
+            "en": "Pingliang"
+        },
+        "pays": "CN",
+        "capitale": false,
+        "lon": 106.68611,
+        "lat": 35.53917,
+        "x": 1539.2347129924333,
+        "y": 229.89489348343557,
+        "val": 504848,
+        "info": "population"
+    },
+    "c-lsjbot-duisburg": {
+        "nom": {
+            "fr": "Duisburg",
+            "en": "lsjbot Duisburg"
+        },
+        "pays": "DE",
+        "capitale": false,
+        "lon": 6.76516,
+        "lat": 51.43247,
+        "x": 1030.6372096966793,
+        "y": 130.57471776153653,
+        "val": 504358,
+        "info": "population"
+    },
+    "c-asansol": {
+        "nom": {
+            "fr": "Asansol",
+            "en": "Asansol"
+        },
+        "pays": "IN",
+        "capitale": false,
+        "lon": 86.98333,
+        "lat": 23.68333,
+        "x": 1463.6783474875945,
+        "y": 312.1266336504593,
+        "val": 504271,
+        "info": "population"
+    },
+    "c-arak": {
+        "nom": {
+            "fr": "Arak",
+            "en": "Arak"
+        },
+        "pays": "IR",
+        "capitale": false,
+        "lon": 49.69809,
+        "lat": 34.09493,
+        "x": 1253.1427235381748,
+        "y": 239.61100483128035,
+        "val": 503647,
+        "info": "population"
+    },
+    "c-maipu": {
+        "nom": {
+            "fr": "Maipú",
+            "en": "Maipú"
+        },
+        "pays": "CL",
+        "capitale": false,
+        "lon": -70.7651,
+        "lat": -33.51421,
+        "x": 638.4646520539187,
+        "y": 729.8897076207343,
+        "val": 503635,
+        "info": "population"
+    },
+    "c-gomel": {
+        "nom": {
+            "fr": "Homiel",
+            "en": "Gomel"
+        },
+        "pays": "BY",
+        "capitale": false,
+        "lon": 30.9754,
+        "lat": 52.4345,
+        "x": 1139.0873764024384,
+        "y": 124.87799398488761,
+        "val": 501193,
+        "info": "population"
+    },
+    "c-aktobe": {
+        "nom": {
+            "fr": "Aktioubé",
+            "en": "Aktobe"
+        },
+        "pays": "KZ",
+        "capitale": false,
+        "lon": 57.20718,
+        "lat": 50.27969,
+        "x": 1261.562240217323,
+        "y": 137.22419617896435,
+        "val": 500757,
+        "info": "population"
+    },
+    "c-kota-kinabalu": {
+        "nom": {
+            "fr": "Kota Kinabalu",
+            "en": "Kota Kinabalu"
+        },
+        "pays": "MY",
+        "capitale": false,
+        "lon": 116.0724,
+        "lat": 5.9749,
+        "x": 1643.1726206700282,
+        "y": 442.0395178717566,
+        "val": 500421,
+        "info": "population"
     }
 },
 
@@ -245207,6 +259049,8 @@ const L_allCity = [
 
 
 
+
+
 const L_detroits = [
     {
         "id": "Q79883",
@@ -246009,3 +259853,4 @@ const L_detroits = [
         "notoriete": 23
     }
 ]
+

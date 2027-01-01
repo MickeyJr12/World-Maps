@@ -18896,7 +18896,7 @@
         />
       </svg>
       <div class="btnHomeBox">
-        <div class="btnPlay" id="play" style="display : none">
+        <div class="btnPlay" id="play" style="display : flex">
           <!-- <svg
             class="iconPlay"
             xmlns="http://www.w3.org/2000/svg"
@@ -65085,11 +65085,11 @@ window.addEventListener("click", (e) => {
         },
         "city" : ()=>{
           
-          const L_lblCity = L_allCity.map(el=>{
+          const L_lblCity = Object.values(D_infosC.city).map(el=>{
             return {nom : maj(el.nom[currentIlg]), x : el.x, y : el.y, population : el.population,cap : el.capitale}
           })
           /* Object.keys(D_infosC.city).map(id=>{
-             const el = L_allCity.find(el=>el.id === id);
+             const el = D_infosC.city.find(el=>el.id === id);
              return {nom : maj(D_infosC.city[id].nom[currentIlg]), x : projeter(el.x,el.y)[0], y : projeter(el.x,el.y)[1], population : el.population, cap : el.capitale}
           }
           ) */
@@ -65342,10 +65342,11 @@ window.addEventListener("click", (e) => {
         );
       });
 
-      L_allCity.forEach((el) => {
+      Object.keys(D_infosC.city).forEach((id) => {
+        const el = D_infosC.city[id]
         const d = D_land.city;
         creerReperes(
-          el.id,
+          id,
           el.lat,
           el.lon,
           0.5,
@@ -65571,7 +65572,7 @@ svgMonde.addEventListener('click', e => {
           ? t(info, D_ilg[L.info][currentIlg])
           : (bottom.style.display = "none",lineInCouche.style.display="none" );
         L.val
-          ? (t(val, L.val[currentIlg] ?? L.val), (val.textContent = val.textContent + (L.info ==="ville" ? "" : " m")))
+          ? (t(val, L.val[currentIlg] ?? L.val), (val.textContent = val.textContent + (["ville","population"].includes(L.info) ? "" : " m")))
           : (bottom.style.display = "none",lineInCouche.style.display="none" );
         if (
           [...cadreBCouches.children].filter((el) => el.style.display === "")
