@@ -49448,6 +49448,18 @@
         });
       }
 
+
+      // Utile Carte /*************/
+      function clickPath(path) { // Simuler un click sur un path
+  path.dispatchEvent(new MouseEvent("click", {
+    bubbles: true,
+    cancelable: true,
+    view: window
+  }));
+}
+// cliquerPath(document.querySelector("#france"));
+
+
       function plouf(e) {
   const { clientX, clientY } = e.changedTouches?.[0] ?? e;
   const point = new DOMPoint(clientX, clientY)
@@ -49471,7 +49483,6 @@
 }
 // Détecter plus facilement les cliques sur la map 
 // Regarde quel pays est le plus proche de là où on a cliqué dans un cerce de 18px
-// ⚠️ À adapter : les classes (ou sélecteurs) de tout ce qui est cliquable
 const CLIQUABLE = "path, .halo, .repere";
 
 function plusProche(x, y, rayonMax = 18, pas = 3) { // en pixels écran
@@ -49509,7 +49520,7 @@ window.addEventListener("click", (e) => {
   }));
 }, true);
 
-
+/****************************/
       function isApple() {
         const ua = navigator.userAgent;
         const iOS = /iPhone|iPad|iPod/.test(ua);
@@ -65371,7 +65382,7 @@ window.addEventListener("click", (e) => {
           el.lat,
           el.lng,
           1.8,
-          10,
+          8,
           d.vb,
           d.icone,
           d.class + " repere",
@@ -65755,8 +65766,8 @@ svgMonde.addEventListener('click', e => {
         crtCouche = null;
         setTimeout(() => {
           const crtG = M_couches.get(crtView);
-          const crtP = crtG.querySelector(".active");
-          if (crtP) crtP.classList.remove("active");
+          const pActive = crtG.querySelector('.active') 
+          pActive ? clickPath(pActive) : ""
           crtG.remove();
         }, 500);
       }
