@@ -49204,34 +49204,49 @@
 // Regarde quel pays est le plus proche de là où on a cliqué dans un cerce de 18px
 const CLIQUABLE = "path, .halo, .repere";
 
-function plusProche(x, y, rayonMax = 18, pas = 3) { // en pixels écran
-  for (let r = pas; r <= rayonMax; r += pas) {
-    const n = Math.ceil((2 * Math.PI * r) / 4);      // un point tous les ~4 px
+function plusProche(x, y, rayonMax = 18, pas = 2) { // en pixels écran
+  let repli = null;                                  // premier path/halo trouvé
+
+  for (let r = 0; r <= rayonMax; r += pas) {         // r = 0 : le point touché
+    const n = Math.max(1, Math.ceil((2 * Math.PI * r) / 4));
     for (let i = 0; i < n; i++) {
       const a = (2 * Math.PI * i) / n;
       const px = x + r * Math.cos(a);
       const py = y + r * Math.sin(a);
-      const cible = document.elementFromPoint(px, py)?.closest(CLIQUABLE);
-      if (cible && svgMonde.contains(cible)) return { cible, px, py };
+      const el = document.elementFromPoint(px, py);
+      if (!el || !svgMonde.contains(el)) continue;
+
+      const repere = el.closest(".repere");
+      if (repere) return { cible: repere, px, py, estRepere: true };  // prioritaire
+
+      if (!repli) {
+        const cible = el.closest(CLIQUABLE);
+        if (cible) repli = { cible, px, py, estRepere: false };
+      }
     }
   }
-  return null;
+  return repli;                                      // aucun repère dans le rayon
 }
 
 let depart = null;
 window.addEventListener("pointerdown", (e) => (depart = [e.clientX, e.clientY]), true);
 
 window.addEventListener("click", (e) => {
+  if (!e.isTrusted) return;                          // ignore notre propre clic simulé
   if (!svgMonde.contains(e.target)) return;
-  if (e.target.closest(CLIQUABLE)) return;          // clic direct : rien à faire
-  if(gPays.classList.contains('viewCouche'))return
   // ignore la fin d'un drag
   if (depart && Math.hypot(e.clientX - depart[0], e.clientY - depart[1]) > 6) return;
 
   const trouve = plusProche(e.clientX, e.clientY);
-  if (!trouve) return;                              // vraiment dans le vide
+  if (!trouve) return;                               // vraiment dans le vide
 
-  e.stopImmediatePropagation();                     // remplace le clic d'origine
+  // en vue couche, seuls les repères sont "aimantés"
+  if (gPays.classList.contains("viewCouche") && !trouve.estRepere) return;
+
+  // clic déjà sur la bonne cible : on laisse passer l'original
+  if (e.target.closest(CLIQUABLE) === trouve.cible) return;
+
+  e.stopImmediatePropagation();                      // remplace le clic d'origine
   trouve.cible.dispatchEvent(new MouseEvent("click", {
     bubbles: true,
     clientX: trouve.px,
