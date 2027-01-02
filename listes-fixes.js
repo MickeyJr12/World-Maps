@@ -142183,13 +142183,25 @@ const D_groupesDeserts = { // Les déserts qui en contiennent d'autres
   ],
   "ds-desert-de-chihuahua": ["ds-white-sands"],
 };
-const D_groupesZonesMontagnes  = {
-  "mt-atlas": ["mt-haut-atlas", "mt-anti-atlas", "mt-atlas-saharien"],
-  "mt-himalaya": ["mt-siwaliks"],
-  "mt-tian-shan": ["mt-borohoro"],
-  "mt-caucase": ["mt-petit-caucase"],
-  "mt-chaines-cotieres-du-pacifique": ["mt-chaine-cotiere", "mt-chugach"]
-};;
+const D_groupesZonesMontagnes = {
+    "mt-andes": ["mt-cordillere-royale", "mt-cordillere-centrale", "mt-cordillere-occidentale", "mt-cordillere-orientale", "mt-cordillere-occidentale-colombie", "mt-cordillere-orientale-colombie", "mt-cordillere-de-merida"],
+    "mt-rocheuses": ["mt-front-range", "mt-bitterroot-range", "mt-chaine-wasatch", "mt-montagnes-salmon-river"],
+    "mt-cordillere-australienne": ["mt-alpes-australiennes", "mt-montagnes-bleues"],
+    "mt-appalaches": ["mt-montagnes-blue-ridge"],
+    "mt-atlas": ["mt-haut-atlas", "mt-moyen-atlas", "mt-anti-atlas", "mt-atlas-saharien", "mt-atlas-tellien"],
+    "mt-hautes-terres-d-ethiopie": ["mt-montagnes-ahmar"],
+    "mt-himalaya": ["mt-siwaliks"],
+    "mt-tian-shan": ["mt-montagnes-borohoro", "mt-montagnes-karatau"],
+    "mt-caucase": ["mt-petit-caucase"],
+    "mt-carpates": ["mt-montagnes-des-tatras", "mt-alpes-de-transylvanie"],
+    "mt-hindou-kouch": ["mt-chaine-du-paropamisus"],
+    "mt-monts-saian": ["mt-monts-saian-occidentaux"],
+    "mt-ghats-occidentaux": ["mt-ghats-occidentaux-du-sud"],
+    "mt-chaine-de-l-arakan": ["mt-chin-hills", "mt-naga-hills"],
+    "mt-chaines-cotieres-du-pacifique": ["mt-chaine-cotiere", "mt-montagnes-chugach", "mt-montagnes-wrangell", "mt-monts-klamath"],
+    "mt-plateau-des-guyanes": ["mt-serra-de-pakaraima", "mt-monts-tumuc-humac", "mt-monts-wilhelmina", "mt-serra-acarai", "mt-serra-de-curupira"],
+    "mt-chaine-transantarctique": ["mt-chaine-de-la-reine-maud", "mt-monts-de-la-reine-alexandra", "mt-monts-du-prince-albert", "mt-chaine-de-l-amiraute", "mt-monts-pensacola"]
+};
 
 const D_groupesFleuves = {
   // ===== AFRIQUE =====
@@ -148004,522 +148016,225 @@ const D_infosC = {
     }
 },
 "zonesmontagnes" : {
-    "mt-andes": {
-        "nom": {
-            "fr": "Andes",
-            "en": "Andes"
-        }
-    },
-    "mt-rocheuses": {
-        "nom": {
-            "fr": "Rocheuses",
-            "en": "Rocky Mountains"
-        }
-    },
-    "mt-appalaches": {
-        "nom": {
-            "fr": "Appalaches",
-            "en": "Appalachian Mountains"
-        }
-    },
-    "mt-cordillere-australienne": {
-        "nom": {
-            "fr": "Cordillère australienne",
-            "en": "Great Dividing Range"
-        }
-    },
-    "mt-atlas": {
-        "nom": {
-            "fr": "Atlas",
-            "en": "Atlas Mountains"
-        }
-    },
-    "mt-hautes-terres-d-ethiopie": {
-        "nom": {
-            "fr": "Hautes terres d'Éthiopie",
-            "en": "Ethiopian Highlands"
-        }
-    },
-    "mt-himalaya": {
-        "nom": {
-            "fr": "Himalaya",
-            "en": "Himalayas"
-        }
-    },
-    "mt-altai": {
-        "nom": {
-            "fr": "Altaï",
-            "en": "Altai Mountains"
-        }
-    },
-    "mt-tian-shan": {
-        "nom": {
-            "fr": "Tian Shan",
-            "en": "Tian Shan"
-        }
-    },
-    "mt-plateau-des-guyanes": {
-        "nom": {
-            "fr": "Plateau des Guyanes",
-            "en": "Guiana Shield"
-        }
-    },
-    "mt-chaine-brooks": {
-        "nom": {
-            "fr": "Chaîne Brooks",
-            "en": "Brooks Range"
-        }
-    },
-    "mt-grand-khingan": {
-        "nom": {
-            "fr": "Grand Khingan",
-            "en": "Greater Khingan"
-        }
-    },
-    "mt-iablonovy": {
-        "nom": {
-            "fr": "Iablonovy",
-            "en": "Yablonovy Mountains"
-        }
-    },
-    "mt-monts-mackenzie": {
-        "nom": {
-            "fr": "Monts Mackenzie",
-            "en": "Mackenzie Mountains"
-        }
-    },
-    "mt-chaine-annamitique": {
-        "nom": {
-            "fr": "Chaîne annamitique",
-            "en": "Annamite Range"
-        }
-    },
-    "mt-sierra-madre-occidentale": {
-        "nom": {
-            "fr": "Sierra Madre occidentale",
-            "en": "Sierra Madre Occidental"
-        }
-    },
-    "mt-kunlun": {
-        "nom": {
-            "fr": "Kunlun",
-            "en": "Kunlun Mountains"
-        }
-    },
-    "mt-drakensberg": {
-        "nom": {
-            "fr": "Drakensberg",
-            "en": "Drakensberg"
-        }
-    },
-    "mt-sierra-madre-del-sur": {
-        "nom": {
-            "fr": "Sierra Madre del Sur",
-            "en": "Sierra Madre del Sur"
-        }
-    },
-    "mt-zagros": {
-        "nom": {
-            "fr": "Zagros",
-            "en": "Zagros Mountains"
-        }
-    },
-    "mt-hindou-kouch": {
-        "nom": {
-            "fr": "Hindou Kouch",
-            "en": "Hindu Kush"
-        }
-    },
-    "mt-chaine-centrale-nouvelle-guinee": {
-        "nom": {
-            "fr": "Chaîne Centrale (Nouvelle-Guinée)",
-            "en": "Central Range (New Guinea)"
-        }
-    },
-    "mt-carpates": {
-        "nom": {
-            "fr": "Carpates",
-            "en": "Carpathian Mountains"
-        }
-    },
-    "mt-stanovoi": {
-        "nom": {
-            "fr": "Stanovoï",
-            "en": "Stanovoy Range"
-        }
-    },
-    "mt-alpes-scandinaves": {
-        "nom": {
-            "fr": "Alpes scandinaves",
-            "en": "Scandinavian Mountains"
-        }
-    },
-    "mt-oural": {
-        "nom": {
-            "fr": "Oural",
-            "en": "Ural Mountains"
-        }
-    },
-    "mt-chaine-cotiere": {
-        "nom": {
-            "fr": "Chaîne Côtière",
-            "en": "Coast Mountains"
-        }
-    },
-    "mt-sierra-madre-orientale": {
-        "nom": {
-            "fr": "Sierra Madre orientale",
-            "en": "Sierra Madre Oriental"
-        }
-    },
-    "mt-saian-oriental": {
-        "nom": {
-            "fr": "Saïan oriental",
-            "en": "Eastern Sayan"
-        }
-    },
-    "mt-ghats-orientaux": {
-        "nom": {
-            "fr": "Ghâts orientaux",
-            "en": "Eastern Ghats"
-        }
-    },
-    "mt-ahaggar": {
-        "nom": {
-            "fr": "Ahaggar",
-            "en": "Hoggar Mountains"
-        }
-    },
-    "mt-qilian": {
-        "nom": {
-            "fr": "Qilian",
-            "en": "Qilian Mountains"
-        }
-    },
-    "mt-alpes": {
-        "nom": {
-            "fr": "Alpes",
-            "en": "Alps"
-        }
-    },
-    "mt-monts-de-cristal": {
-        "nom": {
-            "fr": "Monts de Cristal",
-            "en": "Crystal Mountains"
-        }
-    },
-    "mt-sikhote-alin": {
-        "nom": {
-            "fr": "Sikhote-Alin",
-            "en": "Sikhote-Alin"
-        }
-    },
-    "mt-verkhoiansk": {
-        "nom": {
-            "fr": "Verkhoïansk",
-            "en": "Verkhoyansk Range"
-        }
-    },
-    "mt-chaines-cotieres-du-pacifique": {
-        "nom": {
-            "fr": "Chaînes côtières du Pacifique",
-            "en": "Pacific Coast Ranges"
-        }
-    },
-    "mt-caucase": {
-        "nom": {
-            "fr": "Caucase",
-            "en": "Caucasus Mountains"
-        }
-    },
-    "mt-columbia": {
-        "nom": {
-            "fr": "Columbia",
-            "en": "Columbia Mountains"
-        }
-    },
-    "mt-cascades": {
-        "nom": {
-            "fr": "Cascades",
-            "en": "Cascade Range"
-        }
-    },
-    "mt-qinling": {
-        "nom": {
-            "fr": "Qinling",
-            "en": "Qinling Mountains"
-        }
-    },
-    "mt-ghats-occidentaux": {
-        "nom": {
-            "fr": "Ghâts occidentaux",
-            "en": "Western Ghats"
-        }
-    },
-    "mt-khangai": {
-        "nom": {
-            "fr": "Khangaï",
-            "en": "Khangai Mountains"
-        }
-    },
-    "mt-alpes-dinariques": {
-        "nom": {
-            "fr": "Alpes dinariques",
-            "en": "Dinaric Alps"
-        }
-    },
-    "mt-tibesti": {
-        "nom": {
-            "fr": "Tibesti",
-            "en": "Tibesti Mountains"
-        }
-    },
-    "mt-petit-khingan": {
-        "nom": {
-            "fr": "Petit Khingan",
-            "en": "Lesser Khingan"
-        }
-    },
-    "mt-selwyn": {
-        "nom": {
-            "fr": "Selwyn",
-            "en": "Selwyn Mountains"
-        }
-    },
-    "mt-karakoram": {
-        "nom": {
-            "fr": "Karakoram",
-            "en": "Karakoram"
-        }
-    },
-    "mt-chaine-d-alaska": {
-        "nom": {
-            "fr": "Chaîne d'Alaska",
-            "en": "Alaska Range"
-        }
-    },
-    "mt-monts-du-hedjaz": {
-        "nom": {
-            "fr": "Monts du Hedjaz",
-            "en": "Hijaz Mountains"
-        }
-    },
-    "mt-pamir": {
-        "nom": {
-            "fr": "Pamir",
-            "en": "Pamir Mountains"
-        }
-    },
-    "mt-nanling": {
-        "nom": {
-            "fr": "Nanling",
-            "en": "Nanling Mountains"
-        }
-    },
-    "mt-altyn-tagh": {
-        "nom": {
-            "fr": "Altyn-Tagh",
-            "en": "Altyn-Tagh"
-        }
-    },
-    "mt-muchinga": {
-        "nom": {
-            "fr": "Muchinga",
-            "en": "Muchinga Mountains"
-        }
-    },
-    "mt-taihang": {
-        "nom": {
-            "fr": "Taihang",
-            "en": "Taihang Mountains"
-        }
-    },
-    "mt-koriakie": {
-        "nom": {
-            "fr": "Koriakie",
-            "en": "Koryak Mountains"
-        }
-    },
-    "mt-anti-atlas": {
-        "nom": {
-            "fr": "Anti-Atlas",
-            "en": "Anti-Atlas"
-        }
-    },
-    "mt-abakan": {
-        "nom": {
-            "fr": "Abakan",
-            "en": "Abakan Range"
-        }
-    },
-    "mt-sierra-nevada": {
-        "nom": {
-            "fr": "Sierra Nevada",
-            "en": "Sierra Nevada"
-        }
-    },
-    "mt-asir": {
-        "nom": {
-            "fr": "Asir",
-            "en": "Asir Mountains"
-        }
-    },
-    "mt-vindhya": {
-        "nom": {
-            "fr": "Vindhya",
-            "en": "Vindhya Range"
-        }
-    },
-    "mt-siwaliks": {
-        "nom": {
-            "fr": "Siwaliks",
-            "en": "Sivalik Hills"
-        }
-    },
-    "mt-tarbagatai": {
-        "nom": {
-            "fr": "Tarbagataï",
-            "en": "Tarbagatai Mountains"
-        }
-    },
-    "mt-monts-mitumba": {
-        "nom": {
-            "fr": "Monts Mitumba",
-            "en": "Mitumba Mountains"
-        }
-    },
-    "mt-tcherski": {
-        "nom": {
-            "fr": "Tcherski",
-            "en": "Chersky Range"
-        }
-    },
-    "mt-satpura": {
-        "nom": {
-            "fr": "Satpura",
-            "en": "Satpura Range"
-        }
-    },
-    "mt-petit-caucase": {
-        "nom": {
-            "fr": "Petit Caucase",
-            "en": "Lesser Caucasus"
-        }
-    },
-    "mt-serra-do-mar": {
-        "nom": {
-            "fr": "Serra do Mar",
-            "en": "Serra do Mar"
-        }
-    },
-    "mt-apennins": {
-        "nom": {
-            "fr": "Apennins",
-            "en": "Apennine Mountains"
-        }
-    },
-    "mt-elbourz": {
-        "nom": {
-            "fr": "Elbourz",
-            "en": "Alborz"
-        }
-    },
-    "mt-atlas-saharien": {
-        "nom": {
-            "fr": "Atlas saharien",
-            "en": "Saharan Atlas"
-        }
-    },
-    "mt-saian-occidental": {
-        "nom": {
-            "fr": "Saïan occidental",
-            "en": "Western Sayan"
-        }
-    },
-    "mt-chugach": {
-        "nom": {
-            "fr": "Chugach",
-            "en": "Chugach Mountains"
-        }
-    },
-    "mt-chaine-pontique": {
-        "nom": {
-            "fr": "Chaîne pontique",
-            "en": "Pontic Mountains"
-        }
-    },
-    "mt-kolyma": {
-        "nom": {
-            "fr": "Kolyma",
-            "en": "Kolyma Mountains"
-        }
-    },
-    "mt-borohoro": {
-        "nom": {
-            "fr": "Borohoro",
-            "en": "Borohoro Mountains"
-        }
-    },
-    "mt-haut-atlas": {
-        "nom": {
-            "fr": "Haut Atlas",
-            "en": "High Atlas"
-        }
-    },
-    "mt-massif-de-l-air": {
-        "nom": {
-            "fr": "Massif de l'Aïr",
-            "en": "Aïr Mountains"
-        }
-    },
-    "mt-alpes-neo-zelandaises": {
-        "nom": {
-            "fr": "Alpes néo-zélandaises",
-            "en": "Southern Alps"
-        }
-    },
-    "mt-arakan": {
-        "nom": {
-            "fr": "Arakan",
-            "en": "Arakan Mountains"
-        }
-    },
-    "mt-pyrenees": {
-        "nom": {
-            "fr": "Pyrénées",
-            "en": "Pyrenees"
-        }
-    },
-    "mt-khasi": {
-        "nom": {
-            "fr": "Khasi",
-            "en": "Khasi Hills"
-        }
-    },
-    "mt-balkans": {
-        "nom": {
-            "fr": "Balkans",
-            "en": "Balkan Mountains"
-        }
-    },
-    "mt-sierra-morena": {
-        "nom": {
-            "fr": "Sierra Morena",
-            "en": "Sierra Morena"
-        }
-    },
-    "mt-cordillere-cantabrique": {
-        "nom": {
-            "fr": "Cordillère Cantabrique",
-            "en": "Cantabrian Mountains"
-        }
-    },
-    "mt-torngat": {
-        "nom": {
-            "fr": "Torngat",
-            "en": "Torngat Mountains"
-        }
-    }
+    "mt-cordillere-australienne": { "nom": { "fr": "Cordillère australienne", "en": "Great Dividing Range" } },
+    "mt-alpes": { "nom": { "fr": "Alpes", "en": "Alps" } },
+    "mt-tian-shan": { "nom": { "fr": "Tian Shan", "en": "Tian Shan" } },
+    "mt-oural": { "nom": { "fr": "Oural", "en": "Ural Mountains" } },
+    "mt-caucase": { "nom": { "fr": "Caucase", "en": "Caucasus Mountains" } },
+    "mt-himalaya": { "nom": { "fr": "Himalaya", "en": "Himalayas" } },
+    "mt-andes": { "nom": { "fr": "Andes", "en": "Andes" } },
+    "mt-rocheuses": { "nom": { "fr": "Rocheuses", "en": "Rocky Mountains" } },
+    "mt-chaine-transantarctique": { "nom": { "fr": "Chaîne Transantarctique", "en": "Transantarctic Mountains" } },
+    "mt-hautes-terres-d-ethiopie": { "nom": { "fr": "Hautes terres d'Éthiopie", "en": "Ethiopian Highlands" } },
+    "mt-zagros": { "nom": { "fr": "Zagros", "en": "Zagros Mountains" } },
+    "mt-altai": { "nom": { "fr": "Altaï", "en": "Altai Mountains" } },
+    "mt-grand-khingan": { "nom": { "fr": "Grand Khingan", "en": "Greater Khingan" } },
+    "mt-monts-stanovoi": { "nom": { "fr": "Monts Stanovoï", "en": "Stanovoy Range" } },
+    "mt-chaine-annamitique": { "nom": { "fr": "Chaîne Annamitique", "en": "Annamite Range" } },
+    "mt-siwaliks": { "nom": { "fr": "Siwaliks", "en": "Siwalik Hills" } },
+    "mt-pamir": { "nom": { "fr": "Pamir", "en": "Pamir Mountains" } },
+    "mt-hindou-kouch": { "nom": { "fr": "Hindou Kouch", "en": "Hindu Kush" } },
+    "mt-karakoram": { "nom": { "fr": "Karakoram", "en": "Karakoram" } },
+    "mt-cordillere-du-kunlun": { "nom": { "fr": "Cordillère du Kunlun", "en": "Kunlun Mountains" } },
+    "mt-atlas": { "nom": { "fr": "Atlas", "en": "Atlas Mountains" } },
+    "mt-appalaches": { "nom": { "fr": "Appalaches", "en": "Appalachian Mountains" } },
+    "mt-chaine-brooks": { "nom": { "fr": "Chaîne Brooks", "en": "Brooks Range" } },
+    "mt-chaine-cotiere": { "nom": { "fr": "Chaîne Côtière", "en": "Coast Mountains" } },
+    "mt-chaine-des-cascades": { "nom": { "fr": "Chaîne des Cascades", "en": "Cascade Range" } },
+    "mt-chaine-d-alaska": { "nom": { "fr": "Chaîne d'Alaska", "en": "Alaska Range" } },
+    "mt-monts-pensacola": { "nom": { "fr": "Monts Pensacola", "en": "Pensacola Mountains" } },
+    "mt-monts-ellsworth": { "nom": { "fr": "Monts Ellsworth", "en": "Ellsworth Mountains" } },
+    "mt-chaine-de-la-reine-maud": { "nom": { "fr": "Chaîne de la Reine-Maud", "en": "Queen Maud Mountains" } },
+    "mt-atlas-saharien": { "nom": { "fr": "Atlas saharien", "en": "Saharan Atlas" } },
+    "mt-haut-atlas": { "nom": { "fr": "Haut Atlas", "en": "High Atlas" } },
+    "mt-drakensberg": { "nom": { "fr": "Drakensberg", "en": "Drakensberg" } },
+    "mt-monts-de-cristal": { "nom": { "fr": "Monts de Cristal", "en": "Crystal Mountains" } },
+    "mt-massif-du-tibesti": { "nom": { "fr": "Massif du Tibesti", "en": "Tibesti Mountains" } },
+    "mt-ahaggar": { "nom": { "fr": "Ahaggar", "en": "Ahaggar Mountains" } },
+    "mt-massif-de-l-air": { "nom": { "fr": "Massif de l'Aïr", "en": "Aïr Mountains" } },
+    "mt-monts-mitumba": { "nom": { "fr": "Monts Mitumba", "en": "Mitumba Mountains" } },
+    "mt-petit-khingan": { "nom": { "fr": "Petit Khingan", "en": "Lesser Khingan" } },
+    "mt-sikhote-aline": { "nom": { "fr": "Sikhote-Aline", "en": "Sikhote-Alin" } },
+    "mt-monts-de-verkhoiansk": { "nom": { "fr": "Monts de Verkhoïansk", "en": "Verkhoyansk Range" } },
+    "mt-montagnes-centrales": { "nom": { "fr": "Montagnes centrales", "en": "Central Highlands" } },
+    "mt-monts-qilian": { "nom": { "fr": "Monts Qilian", "en": "Qilian Mountains" } },
+    "mt-monts-saian": { "nom": { "fr": "Saïan oriental", "en": "Eastern Sayan Mountains" } },
+    "mt-monts-iablonovy": { "nom": { "fr": "Monts Iablonovy", "en": "Yablonoi Mountains" } },
+    "mt-monts-dabie": { "nom": { "fr": "Monts Dabie", "en": "Dabie Mountains" } },
+    "mt-monts-nanling": { "nom": { "fr": "Monts Nanling", "en": "Nanling Mountains" } },
+    "mt-ghats-occidentaux": { "nom": { "fr": "Ghâts occidentaux", "en": "Western Ghats" } },
+    "mt-ghats-orientaux": { "nom": { "fr": "Ghâts orientaux", "en": "Eastern Ghats" } },
+    "mt-vindhya": { "nom": { "fr": "Vindhya", "en": "Vindhya Range" } },
+    "mt-monts-wuyi": { "nom": { "fr": "Monts Wuyi", "en": "Wuyi Mountains" } },
+    "mt-tarbagatai": { "nom": { "fr": "Tarbagataï", "en": "Tarbagatai Mountains" } },
+    "mt-altyn-tagh": { "nom": { "fr": "Altyn-Tagh", "en": "Altyn-Tagh" } },
+    "mt-monts-du-hedjaz": { "nom": { "fr": "Monts du Hedjaz", "en": "Hejaz Mountains" } },
+    "mt-chaine-montagneuse-asir": { "nom": { "fr": "Monts d'Asir", "en": "Asir Mountains" } },
+    "mt-elbourz": { "nom": { "fr": "Elbourz", "en": "Elburz Mountains" } },
+    "mt-alpes-scandinaves": { "nom": { "fr": "Alpes scandinaves", "en": "Scandinavian Mountains" } },
+    "mt-carpates": { "nom": { "fr": "Carpates", "en": "Carpathian Mountains" } },
+    "mt-apennins": { "nom": { "fr": "Apennins", "en": "Apennines" } },
+    "mt-pyrenees": { "nom": { "fr": "Pyrénées", "en": "Pyrenees" } },
+    "mt-sierra-madre-del-sur": { "nom": { "fr": "Sierra Madre del Sur", "en": "Sierra Madre del Sur" } },
+    "mt-chaines-cotieres-du-pacifique": { "nom": { "fr": "Chaînes côtières du Pacifique", "en": "Pacific Coast Ranges" } },
+    "mt-sierra-madre-orientale": { "nom": { "fr": "Sierra Madre orientale", "en": "Sierra Madre Oriental" } },
+    "mt-sierra-nevada": { "nom": { "fr": "Sierra Nevada", "en": "Sierra Nevada" } },
+    "mt-sierra-madre-occidentale": { "nom": { "fr": "Sierra Madre occidentale", "en": "Sierra Madre Occidental" } },
+    "mt-montagnes-chugach": { "nom": { "fr": "Montagnes Chugach", "en": "Chugach Mountains" } },
+    "mt-monts-mackenzie": { "nom": { "fr": "Monts Mackenzie", "en": "Mackenzie Mountains" } },
+    "mt-cordillere-occidentale": { "nom": { "fr": "Cordillère Occidentale", "en": "Cordillera Occidental" } },
+    "mt-cordillere-royale": { "nom": { "fr": "Cordillère Royale", "en": "Cordillera Real" } },
+    "mt-cordillere-orientale": { "nom": { "fr": "Cordillère Orientale", "en": "Cordillera Oriental" } },
+    "mt-cordillere-centrale": { "nom": { "fr": "Cordillère Centrale", "en": "Cordillera Central" } },
+    "mt-cordillere-occidentale-colombie": { "nom": { "fr": "Cordillère Occidentale (Colombie)", "en": "Western Cordillera (Colombia)" } },
+    "mt-cordillere-orientale-colombie": { "nom": { "fr": "Cordillère Orientale (Colombie)", "en": "Eastern Cordillera (Colombia)" } },
+    "mt-alpes-du-sud": { "nom": { "fr": "Alpes du Sud", "en": "Southern Alps" } },
+    "mt-anti-atlas": { "nom": { "fr": "Anti-Atlas", "en": "Anti-Atlas" } },
+    "mt-escarpement-muchinga": { "nom": { "fr": "Escarpement Muchinga", "en": "Muchinga Mountains" } },
+    "mt-serra-do-mar": { "nom": { "fr": "Serra do Mar", "en": "Serra do Mar" } },
+    "mt-serra-geral": { "nom": { "fr": "Serra Geral", "en": "Serra Geral" } },
+    "mt-serra-da-mantiqueira": { "nom": { "fr": "Serra da Mantiqueira", "en": "Serra da Mantiqueira" } },
+    "mt-plateau-des-guyanes": { "nom": { "fr": "Plateau des Guyanes", "en": "Guiana Highlands" } },
+    "mt-sierra-madre-de-chiapas": { "nom": { "fr": "Sierra Madre de Chiapas", "en": "Sierra Madre de Chiapas" } },
+    "mt-montagnes-de-selwyn": { "nom": { "fr": "Montagnes de Selwyn", "en": "Selwyn Mountains" } },
+    "mt-chaine-columbia": { "nom": { "fr": "Chaîne Columbia", "en": "Columbia Mountains" } },
+    "mt-monts-torngat": { "nom": { "fr": "Monts Torngat", "en": "Torngat Mountains" } },
+    "mt-chaine-centrale-nouvelle-guinee": { "nom": { "fr": "Chaîne centrale de Nouvelle-Guinée", "en": "New Guinea Highlands" } },
+    "mt-monts-khangai": { "nom": { "fr": "Monts Khangaï", "en": "Khangai Mountains" } },
+    "mt-monts-hamgyong": { "nom": { "fr": "Monts Hamgyong", "en": "Hamgyong Mountains" } },
+    "mt-chaine-centrale-kamtchatka": { "nom": { "fr": "Chaîne centrale du Kamtchatka", "en": "Sredinny Range" } },
+    "mt-monts-koryak": { "nom": { "fr": "Monts Koryak", "en": "Koryak Mountains" } },
+    "mt-monts-de-la-kolyma": { "nom": { "fr": "Monts de la Kolyma", "en": "Kolyma Mountains" } },
+    "mt-monts-tcherski": { "nom": { "fr": "Monts Tcherski", "en": "Chersky Range" } },
+    "mt-chin-hills": { "nom": { "fr": "Collines Chin", "en": "Chin Hills" } },
+    "mt-monts-yin": { "nom": { "fr": "Monts Yin", "en": "Yin Mountains" } },
+    "mt-monts-saian-occidentaux": { "nom": { "fr": "Saïan occidental", "en": "Western Sayan Mountains" } },
+    "mt-abakan-range": { "nom": { "fr": "Monts d'Abakan", "en": "Abakan Range" } },
+    "mt-monts-tannou-ola": { "nom": { "fr": "Monts Tannou-Ola", "en": "Tannu-Ola mountains" } },
+    "mt-monts-taihang": { "nom": { "fr": "Monts Taihang", "en": "Taihang Mountains" } },
+    "mt-luliang": { "nom": { "fr": "Monts Lüliang", "en": "Lüliang Mountains" } },
+    "mt-monts-qinling": { "nom": { "fr": "Monts Qinling", "en": "Qinling Mountains" } },
+    "mt-monts-dalou": { "nom": { "fr": "Monts Dalou", "en": "Dalou Mountains" } },
+    "mt-monts-dangrek": { "nom": { "fr": "Monts Dângrêk", "en": "Dângrêk Mountains" } },
+    "mt-naga-hills": { "nom": { "fr": "Collines Naga", "en": "Naga Hills" } },
+    "mt-chaine-de-l-arakan": { "nom": { "fr": "Chaîne de l'Arakan", "en": "Arakan Mountains" } },
+    "mt-ghats-occidentaux-du-sud": { "nom": { "fr": "Ghats occidentaux du Sud", "en": "Southern Ghats" } },
+    "mt-satpura": { "nom": { "fr": "Satpura", "en": "Satpura Range" } },
+    "mt-salt-range": { "nom": { "fr": "Chaîne du Sel", "en": "Salt Range" } },
+    "mt-montagnes-borohoro": { "nom": { "fr": "Montagnes Borohoro", "en": "Borohoro Mountains" } },
+    "mt-monts-alataw": { "nom": { "fr": "Monts Alataw", "en": "Alataw Mountains" } },
+    "mt-khasi": { "nom": { "fr": "Monts Khasi", "en": "Khasi Hills" } },
+    "mt-petit-caucase": { "nom": { "fr": "Petit Caucase", "en": "Lesser Caucasus" } },
+    "mt-chaine-pontique": { "nom": { "fr": "Chaîne pontique", "en": "Pontic Mountains" } },
+    "mt-monts-kuh-rud": { "nom": { "fr": "Monts Kuh Rud", "en": "Kuhrud Mountains" } },
+    "mt-grand-balkan": { "nom": { "fr": "Grand Balkan", "en": "Balkan Mountains" } },
+    "mt-alpes-dinariques": { "nom": { "fr": "Alpes dinariques", "en": "Dinaric Alps" } },
+    "mt-cordillere-cantabrique": { "nom": { "fr": "Cordillère Cantabrique", "en": "Cantabrian Mountains" } },
+    "mt-sierra-nevada-espagne": { "nom": { "fr": "Sierra Nevada (Espagne)", "en": "Sierra Nevada (Spain)" } },
+    "mt-sierra-morena": { "nom": { "fr": "Sierra Morena", "en": "Sierra Morena" } },
+    "mt-hadramaout": { "nom": { "fr": "Hadramaout", "en": "Hadhramaut" } },
+    "mt-chaine-de-l-amiraute": { "nom": { "fr": "Chaîne de l'Amirauté", "en": "Admiralty Mountains" } },
+    "mt-monts-du-prince-albert": { "nom": { "fr": "Monts du Prince-Albert", "en": "Prince Albert Mountains" } },
+    "mt-monts-de-la-reine-alexandra": { "nom": { "fr": "Monts de la Reine-Alexandra", "en": "Queen Alexandra Range" } },
+    "mt-flood-range": { "nom": { "fr": "Chaîne Flood", "en": "Flood Range" } },
+    "mt-ford-ranges": { "nom": { "fr": "Chaînes Ford", "en": "Ford Ranges" } },
+    "mt-montagnes-du-prince-charles": { "nom": { "fr": "Montagnes du Prince Charles", "en": "Prince Charles Mountains" } },
+    "mt-massif-scott": { "nom": { "fr": "Massif Scott", "en": "Scott Mountains" } },
+    "mt-monts-napier": { "nom": { "fr": "Monts Napier", "en": "Napier Mountains" } },
+    "mt-chaine-shackleton": { "nom": { "fr": "Chaîne Shackleton", "en": "Shackleton Range" } },
+    "mt-monts-maya": { "nom": { "fr": "Monts Maya", "en": "Maya Mountains" } },
+    "mt-front-range": { "nom": { "fr": "Front Range", "en": "Front Range" } },
+    "mt-bitterroot-range": { "nom": { "fr": "Chaîne Bitterroot", "en": "Bitterroot Range" } },
+    "mt-hardangervidda": { "nom": { "fr": "Hardangervidda", "en": "Hardangervidda" } },
+    "mt-chaine-des-mongos": { "nom": { "fr": "Chaîne des Mongos", "en": "Mongos Range" } },
+    "mt-monts-ogo": { "nom": { "fr": "Monts Ogo", "en": "Ogo Mountains" } },
+    "mt-groot-karasberge": { "nom": { "fr": "Groot Karasberge", "en": "Karas Mountains" } },
+    "mt-hauts-plateaux-de-guinee": { "nom": { "fr": "Hauts plateaux de Guinée", "en": "Guinea Highlands" } },
+    "mt-djebel-marra": { "nom": { "fr": "Djebel Marra", "en": "Marrah Mountains" } },
+    "mt-montagnes-ahmar": { "nom": { "fr": "Montagnes Ahmar", "en": "Ahmar Mountains" } },
+    "mt-al-jabal-al-akhdar": { "nom": { "fr": "Al Jabal al Akhdar", "en": "Al Jabal Al Akhdar" } },
+    "mt-rif": { "nom": { "fr": "Rif", "en": "Rif" } },
+    "mt-atlas-tellien": { "nom": { "fr": "Atlas tellien", "en": "Tell Atlas" } },
+    "mt-monts-inyanga": { "nom": { "fr": "Monts Inyanga", "en": "Mount Nyangani" } },
+    "mt-alpes-australiennes": { "nom": { "fr": "Alpes australiennes", "en": "Australian Alps" } },
+    "mt-chaine-de-flinders": { "nom": { "fr": "Chaîne de Flinders", "en": "Flinders Ranges" } },
+    "mt-montagnes-bleues": { "nom": { "fr": "Montagnes Bleues", "en": "Blue Mountains" } },
+    "mt-gregory-range": { "nom": { "fr": "Chaîne Gregory", "en": "Gregory Range" } },
+    "mt-chaine-de-selwyn": { "nom": { "fr": "Chaîne de Selwyn", "en": "Selwyn Mountains" } },
+    "mt-monts-macdonnell": { "nom": { "fr": "Monts MacDonnell", "en": "MacDonnell Ranges" } },
+    "mt-darling-scarp": { "nom": { "fr": "Chaîne Darling", "en": "Darling Range" } },
+    "mt-monts-hamersley": { "nom": { "fr": "Monts Hamersley", "en": "Hamersley Range" } },
+    "mt-chaine-owen-stanley": { "nom": { "fr": "Chaîne Owen Stanley", "en": "Owen Stanley Range" } },
+    "mt-monts-maoke": { "nom": { "fr": "Monts Maoke", "en": "Maoke Mountains" } },
+    "mt-bukit-barisan": { "nom": { "fr": "Bukit Barisan", "en": "Barisan Mountains" } },
+    "mt-monts-khentii": { "nom": { "fr": "Monts Khentii", "en": "Khentii Mountains" } },
+    "mt-bureinsky-ridge": { "nom": { "fr": "Monts de la Boureïa", "en": "Bureinsky Ridge" } },
+    "mt-monts-yam-alin": { "nom": { "fr": "Monts Yam Alin’", "en": "Yam-Alin" } },
+    "mt-monts-tchouktches": { "nom": { "fr": "Monts Tchouktches", "en": "Chukotka Mountains" } },
+    "mt-chaine-de-montagnes-de-suntar-khayata": { "nom": { "fr": "Chaîne de montagnes de Suntar-Khayata", "en": "Suntar-Khayata Range" } },
+    "mt-dzhugdzhur": { "nom": { "fr": "Monts Djougdjour", "en": "Dzhugdzhur Mountains" } },
+    "mt-monts-de-la-moma": { "nom": { "fr": "Monts de la Moma", "en": "Momskiy Khrebet" } },
+    "mt-central-bruhui-range": { "nom": { "fr": "Chaîne centrale du Brahui", "en": "Central Brahui Range" } },
+    "mt-montagnes-karatau": { "nom": { "fr": "Montagnes Karatau", "en": "Karatau Mountains" } },
+    "mt-aravalli": { "nom": { "fr": "Aravalli", "en": "Aravalli Range" } },
+    "mt-montagne-de-sulaiman-too": { "nom": { "fr": "Monts Sulaiman", "en": "Sulaiman Mountains" } },
+    "mt-central-makran-range": { "nom": { "fr": "Chaîne centrale du Makran", "en": "Central Makran Range" } },
+    "mt-kirthar-mountains": { "nom": { "fr": "Monts Kirthar", "en": "Kirthar Mountains" } },
+    "mt-mont-liban": { "nom": { "fr": "Mont-Liban", "en": "Mount Lebanon Range" } },
+    "mt-kopet-dag": { "nom": { "fr": "Kopet-Dag", "en": "Kopet Dag" } },
+    "mt-chaine-du-paropamisus": { "nom": { "fr": "Chaîne du Paropamisus", "en": "Paropamisus Mountains" } },
+    "mt-monts-hajar": { "nom": { "fr": "Monts Hajar", "en": "Al Hajar Mountains" } },
+    "mt-monts-tuwaiq": { "nom": { "fr": "Monts Tuwaiq", "en": "Tuwayq Mountains" } },
+    "mt-monts-taurus": { "nom": { "fr": "Monts Taurus", "en": "Taurus mountains" } },
+    "mt-bohmerwald": { "nom": { "fr": "Böhmerwald", "en": "Böhmerwald" } },
+    "mt-alpes-de-transylvanie": { "nom": { "fr": "Alpes de Transylvanie", "en": "Southern Carpathians" } },
+    "mt-montagnes-des-tatras": { "nom": { "fr": "Montagnes des Tatras", "en": "Tatra Mountains" } },
+    "mt-pinde": { "nom": { "fr": "Pinde", "en": "Pindus" } },
+    "mt-calabre": { "nom": { "fr": "Calabre", "en": "Calabria" } },
+    "mt-harz": { "nom": { "fr": "Harz", "en": "Harz" } },
+    "mt-vosges": { "nom": { "fr": "Vosges", "en": "Vosges Mountains" } },
+    "mt-sudetes": { "nom": { "fr": "Sudètes", "en": "Sudetes" } },
+    "mt-monts-metalliferes": { "nom": { "fr": "Monts Métallifères", "en": "Ore Mountains" } },
+    "mt-ardenne": { "nom": { "fr": "Ardenne", "en": "Ardennes" } },
+    "mt-jura": { "nom": { "fr": "Jura", "en": "Jura Mountains" } },
+    "mt-monts-grampians": { "nom": { "fr": "Monts Grampians", "en": "Grampian Mountains" } },
+    "mt-monts-cambriens": { "nom": { "fr": "Monts Cambriens", "en": "Cambrian Mountains" } },
+    "mt-vatnajokull": { "nom": { "fr": "Vatnajökull", "en": "Vatnajökull" } },
+    "mt-birch": { "nom": { "fr": "Monts Birch", "en": "Birch Mountains" } },
+    "mt-monts-caribou": { "nom": { "fr": "Monts Caribou", "en": "Caribou Mountains" } },
+    "mt-chaine-des-cassiars": { "nom": { "fr": "Chaîne des Cassiars", "en": "Cassiar Mountains" } },
+    "mt-monts-ogilvie": { "nom": { "fr": "Monts Ogilvie", "en": "Ogilvie Mountains" } },
+    "mt-montagnes-wrangell": { "nom": { "fr": "Montagnes Wrangell", "en": "Wrangell Mountains" } },
+    "mt-adirondacks": { "nom": { "fr": "Adirondacks", "en": "Adirondack Mountains" } },
+    "mt-montagnes-blue-ridge": { "nom": { "fr": "Montagnes Blue Ridge", "en": "Blue Ridge Mountains" } },
+    "mt-monts-klamath": { "nom": { "fr": "Monts Klamath", "en": "Klamath Mountains" } },
+    "mt-montagnes-ouachita": { "nom": { "fr": "Montagnes Ouachita", "en": "Ouachita Mountains" } },
+    "mt-montagnes-salmon-river": { "nom": { "fr": "Montagnes Salmon River", "en": "Salmon River Mountains" } },
+    "mt-black-hills": { "nom": { "fr": "Black Hills", "en": "Black Hills" } },
+    "mt-mogollon-rim": { "nom": { "fr": "Mogollon Rim", "en": "Mogollon Rim" } },
+    "mt-cordillere-de-merida": { "nom": { "fr": "Cordillère de Mérida", "en": "Cordillera de Mérida" } },
+    "mt-cuchilla-grande": { "nom": { "fr": "Cuchilla Grande", "en": "Cuchilla Grande" } },
+    "mt-monts-tumuc-humac": { "nom": { "fr": "Monts Tumuc-Humac", "en": "Tumuc-Humac Mountains" } },
+    "mt-monts-wilhelmina": { "nom": { "fr": "Monts Wilhelmina", "en": "Wilhelmina Mountains" } },
+    "mt-serra-do-piaui": { "nom": { "fr": "Serra do Piaui", "en": "Serra do Piauí" } },
+    "mt-serra-da-ibiapaba": { "nom": { "fr": "Serra da Ibiapaba", "en": "Serra da Ibiapaba" } },
+    "mt-serra-acarai": { "nom": { "fr": "Serra Acaraí", "en": "Acarai Mountains" } },
+    "mt-serra-de-curupira": { "nom": { "fr": "Serra de Curupira", "en": "Serra de Curupira" } },
+    "mt-serra-do-cachimbo": { "nom": { "fr": "Serra do Cachimbo", "en": "Serra do Cachimbo" } },
+    "mt-serra-dourada": { "nom": { "fr": "Serra Dourada", "en": "Serra Dourada" } },
+    "mt-serra-dos-gradaus": { "nom": { "fr": "Serra dos Gradaús", "en": "Serra dos Gradaús" } },
+    "mt-serra-do-espinhaco": { "nom": { "fr": "Serra do Espinhaço", "en": "Serra do Espinhaço" } },
+    "mt-serra-de-pakaraima": { "nom": { "fr": "Serra de Pakaraima", "en": "Pakaraima Mountains" } },
+    "mt-jones-mountain": { "nom": { "fr": "Monts Jones", "en": "Jones Mountains" } },
+    "mt-chaine-du-comite-executif": { "nom": { "fr": "Chaîne du Comité Exécutif", "en": "Executive Committee Range" } },
+    "mt-witwatersrand": { "nom": { "fr": "Witwatersrand", "en": "Witwatersrand" } },
+    "mt-jabal-bin-ghunaymah": { "nom": { "fr": "Jabal Bin Ghunaymah", "en": "Jabal Bin Ghunaymah" } },
+    "mt-chaine-wasatch": { "nom": { "fr": "Chaîne Wasatch", "en": "Wasatch Range" } },
+    "mt-monts-lebombo": { "nom": { "fr": "Monts Lebombo", "en": "Lebombo Mountains" } },
+    "mt-chaine-du-rwenzori": { "nom": { "fr": "Chaîne du Rwenzori", "en": "Rwenzori Mountains" } },
+    "mt-moyen-atlas": { "nom": { "fr": "Moyen Atlas", "en": "Moyen Atlas" } },
+    "mt-monts-loma": { "nom": { "fr": "Monts Loma", "en": "Loma Mountains" } },
+    "mt-monts-mbang": { "nom": { "fr": "Monts Mbang", "en": "Mbang Mountains" } }
 },
 "sommets" : {
     "mt-everest": {
@@ -255488,4 +255203,6 @@ const L_detroits = [
         "notoriete": 23
     }
 ]
+
+
 
